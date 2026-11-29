@@ -1,0 +1,542 @@
+<!--
+  Author: Leslie Brockman
+  Date modified: 11-29-2026
+  This oasis of learning explores measurement conversions in a bilingual setting.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore ten measurement stations with Professor David in MPGA Education's bilingual conversion laboratory.">
+    <title>Professor David's Great Conversion Laboratory — MPGA Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=Uncial+Antiqua&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles2.css">
+    <link rel="stylesheet" href="../styles/converter.css">
+</head>
+<body class="edu-page conversion-page">
+  <header class="site-header" data-global-chrome>
+      <div class="header-container">
+
+  <!-- Existing  wordmark and decorative botanical SVGs. Do not touch the SVGS. EVER. -->
+        <div class="header-logo mpga-wordmark">
+          <svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg><span>MPGA</span><svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg></div>
+
+          <div class="header-center">
+              <h1 class="site-title state-title">
+                  <span class="lang-en">State of Palestine</span>
+                  <span class="lang-ar">دولة فلسطين</span>
+              </h1>
+              <nav id="edu-navigation" class="main-nav" aria-label="Main navigation">
+                <ul class="nav-menu">
+                  <li><a href="../index.html" class="nav-btn">
+                        <span class="lang-en">Home</span>
+                        <span class="lang-ar">الرئيسية</span>
+                  </a></li>
+                  <li><a href="../mpga.html" class="nav-btn">
+                          <span class="lang-en">MPGA</span>
+                          <span class="lang-ar">MPGA</span>
+                  </a></li>
+                  <li><a href="../about.html" class="nav-btn">
+                        <span class="lang-en">About Us</span>
+                        <span class="lang-ar">من نحن</span>
+                  </a></li>                 
+                </ul>
+              </nav>
+          </div>
+              <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                      English | العربية
+              </button>
+  <!-- Hamburger for Mobile--DO NOT TOUCH THIS!!!!!--EVER!-->
+              <button id="menu-toggle" aria-controls="edu-navigation" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                  ☰
+              </button>
+        </div>
+  </header>
+  <main class="conversion-main">
+    <svg class="lab-svg-library" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="lab-instrument-brass" x2=".9" y2="1">
+          <stop stop-color="#ffeab1"/><stop offset=".4" stop-color="#e5b075"/><stop offset=".72" stop-color="#9d6340"/><stop offset="1" stop-color="#eac184"/>
+        </linearGradient>
+        <linearGradient id="lab-instrument-glass" x2=".8" y2="1">
+          <stop stop-color="#c4f7e3"/><stop offset=".45" stop-color="#488f83"/><stop offset="1" stop-color="#275c60"/>
+        </linearGradient>
+        <linearGradient id="lab-chamber-steel" x2=".76" y2="1">
+          <stop stop-color="#596f84"/><stop offset=".35" stop-color="#293d50"/><stop offset=".68" stop-color="#142534"/><stop offset="1" stop-color="#314a60"/>
+        </linearGradient>
+        <linearGradient id="lab-chamber-copper" x2=".74" y2="1">
+          <stop stop-color="#ffeeac"/><stop offset=".28" stop-color="#cc895c"/><stop offset=".62" stop-color="#80452e"/><stop offset="1" stop-color="#d6a275"/>
+        </linearGradient>
+        <linearGradient id="lab-chamber-glass" x2="1" y2=".75">
+          <stop stop-color="#d6fbff"/><stop offset=".24" stop-color="#5589a1"/><stop offset=".55" stop-color="#244759"/><stop offset=".85" stop-color="#5699ad"/><stop offset="1" stop-color="#b2eeec"/>
+        </linearGradient>
+        <symbol id="lab-wall-gear" viewBox="0 0 60 60">
+          <circle cx="30" cy="30" r="23" fill="none" stroke="#9d7256" stroke-width="9" stroke-dasharray="6 4"/>
+          <circle cx="30" cy="30" r="20" fill="#1a2938" stroke="url(#lab-chamber-copper)" stroke-width="3"/>
+          <path d="M30 10v40M10 30h40M16 16l28 28m0-28L16 44" stroke="#9d7256" stroke-width="3"/>
+          <circle cx="30" cy="30" r="6" fill="url(#lab-chamber-copper)" stroke="#e4bc8e"/>
+        </symbol>
+        <symbol id="lab-icon-temperature" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M27 37V13a5 5 0 0 1 10 0v24a10 10 0 1 1-10 0Z" fill="url(#lab-instrument-glass)"/><path d="M32 43V20m10-4h8m-8 8h5m-5 8h8" fill="none"/><circle cx="32" cy="46" r="4" fill="currentColor" stroke="none"/></g>
+        </symbol>
+        <symbol id="lab-icon-mass" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 14v37m-13 2h26M12 18h40M14 21 6 37h16L14 21Zm36 0-8 16h16l-8-16Z" fill="none"/><path d="M6 37a8 8 0 0 0 16 0zm36 0a8 8 0 0 0 16 0z" fill="currentColor"/><circle cx="32" cy="16" r="5" fill="url(#lab-instrument-brass)"/></g>
+        </symbol>
+        <symbol id="lab-icon-length" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-24 32 32)"><rect x="6" y="21" width="52" height="22" rx="4" fill="url(#lab-instrument-brass)"/><path d="M13 23v10m7-10v6m8-6v10m8-10v6m8-6v10m8-10v6" stroke="#74482e"/><path d="M11 38h42" opacity=".65"/></g></g>
+        </symbol>
+        <symbol id="lab-icon-volume" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17h37l-5 6v24q0 7-7 7H25q-8 0-8-7V22Z" fill="url(#lab-instrument-glass)"/><path d="M19 34q7-4 13 0t12 0v12q0 6-6 6H25q-6 0-6-6Z" fill="currentColor" stroke="none" opacity=".8"/><path d="M38 26h7m-5 6h5m-7 7h7"/><circle class="lab-bubble" cx="27" cy="33" r="2"/><circle class="lab-bubble" cx="35" cy="12" r="3"/></g>
+        </symbol>
+        <symbol id="lab-icon-area" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="40" rx="4" fill="url(#lab-instrument-brass)"/><rect x="18" y="18" width="28" height="28" rx="1" fill="#285e4f"/><path d="M27 18v28m10-28v28M18 27h28M18 37h28"/><path d="M28 28h8v8h-8z" fill="currentColor" stroke="none"/></g>
+        </symbol>
+        <symbol id="lab-icon-time" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="34" r="22" fill="url(#lab-instrument-brass)"/><circle cx="32" cy="34" r="16" fill="#2d6960"/><path d="M32 22v12l8 5m-8 7v2M18 34h2m24 0h2M29 8h6"/><circle cx="32" cy="34" r="2" fill="currentColor" stroke="none"/></g>
+        </symbol>
+        <symbol id="lab-icon-currency" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m13 30 8-15h21l9 15v20H13z" fill="url(#lab-instrument-brass)"/><path d="M22 20h20v8H22zM17 38h30v7H17z" fill="#265b50"/><circle cx="47" cy="15" r="9" fill="url(#lab-instrument-brass)"/><path d="M44 15h6m-3-3v6m-25 15h4m4 0h4m4 0h4"/></g>
+        </symbol>
+        <symbol id="lab-icon-speed" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 47v-4a24 24 0 0 1 48 0v4z" fill="url(#lab-instrument-brass)"/><path d="M14 43a18 18 0 0 1 36 0Z" fill="#2b6354"/><path d="m19 37 4 2m9-11v4m13 5-4 2m-9 4 10-11"/><circle cx="32" cy="43" r="3" fill="currentColor" stroke="none"/></g>
+        </symbol>
+        <symbol id="lab-icon-energy" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="10" width="38" height="44" rx="9" fill="url(#lab-instrument-brass)"/><rect x="19" y="16" width="26" height="28" rx="5" fill="#285e54"/><path d="m35 20-12 13h8l-3 8 13-14h-9Z" fill="currentColor" stroke="none"/><path d="M27 49h10" stroke="#6c462b"/></g>
+        </symbol>
+        <symbol id="lab-icon-storage" viewBox="0 0 64 64">
+          <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="46" height="33" rx="6" fill="url(#lab-instrument-brass)"/><rect x="15" y="18" width="34" height="19" rx="3" fill="#295e56"/><path d="M21 28h5l3-5 4 10 4-5h6m-11 18v6m-12 1h24"/><circle cx="44" cy="41" r="1.5" fill="#784530" stroke="none"/></g>
+        </symbol>
+      </defs>
+      <symbol id="lab-peace-symbol" viewBox="0 0 28 28">
+        <circle cx="14" cy="14" r="11"/><path d="M14 3v22m0-11-8 8m8-8 8 8"/>
+      </symbol>
+    </svg>
+
+    <svg class="lab-wall-detail" viewBox="0 0 1400 480" aria-hidden="true" focusable="false">
+      <path d="M-8 88h63q22 0 22 22v162q0 25 25 25h68M1408 163h-63q-22 0-22 22v175q0 25-25 25h-78" fill="none" stroke="#0d1522" stroke-width="17"/>
+      <path d="M-8 88h63q22 0 22 22v162q0 25 25 25h68M1408 163h-63q-22 0-22 22v175q0 25-25 25h-78" fill="none" stroke="url(#lab-chamber-copper)" stroke-width="11"/>
+      <path d="M70 145h14M70 235h14m1232 16h14m-14 66h14" stroke="#e3b47c" stroke-width="6"/>
+      <use href="#lab-wall-gear" x="8" y="335" width="85" height="85"/><use href="#lab-wall-gear" x="1296" y="15" width="80" height="80"/>
+      <use class="lab-wall-peace" href="#lab-peace-symbol" x="19" y="195" width="27" height="27"/>
+      <use class="lab-wall-peace" href="#lab-peace-symbol" x="1352" y="291" width="23" height="23"/>
+    </svg>
+    <section class="lab-panel lab-welcome" aria-labelledby="lab-title">
+      <svg class="lab-pipes" viewBox="0 0 500 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="lab-pipe-metal">
+            <stop stop-color="#623929"/><stop offset=".25" stop-color="#b57955"/><stop offset=".46" stop-color="#f7cc92"/><stop offset=".62" stop-color="#b37348"/><stop offset="1" stop-color="#68422f"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke-linejoin="round">
+          <path d="M-12 60h93q22 0 22 22v9h44M513 100h-97q-24 0-24-24V65h-35" stroke="#080d13" stroke-width="19"/>
+          <path d="M-12 60h93q22 0 22 22v9h44M513 100h-97q-24 0-24-24V65h-35" stroke="url(#lab-pipe-metal)" stroke-width="12"/>
+          <path d="M33 51v18m61 17h18m341 5v18m-70-37h18" stroke="#805238" stroke-width="9"/>
+          <path d="M33 53v14m63 19h14m343 7v14m-68-35h14" stroke="#e7b27a" stroke-width="4"/>
+          <path class="lab-pipe-light" d="M1 60h19m92 31h22m225-26h24m86 35h26" stroke="#80ecff" stroke-width="2.25"/>
+        </g>
+        <g fill="#bf854d" stroke="#f4cf8b" stroke-width="4"><circle cx="152" cy="91" r="13" stroke-dasharray="5 3"/><circle cx="350" cy="65" r="13" stroke-dasharray="5 3"/></g>
+        <g class="lab-pipe-light" fill="none" stroke="#80ecff" stroke-width="1.3"><circle cx="152" cy="91" r="6"/><path d="M152 85v12m0-6-4 4m4-4 4 4"/><circle cx="350" cy="65" r="6"/><path d="M350 59v12m0-6-4 4m4-4 4 4"/></g>
+      </svg>
+      <h2 id="lab-title"><span class="lang-en" lang="en">Professor David's Great Conversion Laboratory</span><span class="lang-ar hidden" lang="ar" dir="rtl">مختبر البروفيسور ديفيد للتحويلات</span></h2>
+      <div class="lab-welcome-content">
+        <svg class="lab-david" aria-hidden="true" viewBox="0 0 290 248" focusable="false">
+            <defs>
+              <linearGradient id="professor-david-brass" x2=".78" y2="1">
+                <stop stop-color="#fff3c4"/><stop offset=".19" stop-color="#e6b66d"/>
+                <stop offset=".43" stop-color="#a66a36"/><stop offset=".65" stop-color="#dba564"/>
+                <stop offset=".85" stop-color="#9a5a30"/><stop offset="1" stop-color="#533624"/>
+              </linearGradient>
+              <linearGradient id="professor-david-copper" x2=".65" y2="1">
+                <stop stop-color="#ffd49e"/><stop offset=".27" stop-color="#c98150"/>
+                <stop offset=".65" stop-color="#8e4932"/><stop offset="1" stop-color="#4a2926"/>
+              </linearGradient>
+              <linearGradient id="professor-david-glass" x2=".22" y2="1">
+                <stop stop-color="#1f6869"/><stop offset=".45" stop-color="#102e36"/><stop offset="1" stop-color="#071e26"/>
+              </linearGradient>
+              <radialGradient id="professor-david-cyan" cx=".36" cy=".29" r=".78">
+                <stop stop-color="#efffff"/><stop offset=".42" stop-color="#76f5fa"/><stop offset="1" stop-color="#1ab0c1"/>
+              </radialGradient>
+              <linearGradient id="professor-coat" x2=".8" y2="1"><stop stop-color="#fffdf3"/><stop offset=".56" stop-color="#dfefdf"/><stop offset="1" stop-color="#95bdb5"/></linearGradient>
+              <g id="professor-david-rivet">
+                <circle r="3.4" fill="#f3cc8b" stroke="#6b4028"/>
+                <path d="m-1.4 1.4 2.8-2.8" stroke="#765039" stroke-linecap="round"/>
+              </g>
+              <g id="professor-david-ear">
+                <circle r="18" fill="url(#professor-david-copper)" stroke="#643d29" stroke-width="2"/>
+                <circle r="12" fill="#593725" stroke="#f1c181" stroke-width="2"/>
+                <circle r="10" fill="none" stroke="#d19a60" stroke-width="3" stroke-dasharray="2 3"/>
+                <circle r="4" fill="#7ce8d9" stroke="#2b605c"/>
+              </g>
+            </defs>
+            <ellipse cx="151" cy="231" rx="87" ry="9" fill="#051b16" opacity=".65"/>
+            <g stroke-linecap="round" stroke-linejoin="round">
+              <path d="m121 137-26 5-24-20-15-31M185 140l25 14 10 27" fill="none" stroke="#472f27" stroke-width="21"/>
+              <path d="m121 137-26 5-24-20-15-31M185 140l25 14 10 27" fill="none" stroke="url(#professor-david-copper)" stroke-width="15"/>
+              <path d="m88 138-14-13M196 147l9 6" fill="none" stroke="#efb27b" stroke-width="2"/>
+              <g fill="url(#professor-david-brass)" stroke="#603a29" stroke-width="2">
+                <circle cx="71" cy="122" r="9"/><circle cx="210" cy="154" r="9"/>
+                <path d="M47 94c-7-4-13-11-13-20l-1-9c0-5 6-6 8-2l4 10-2-19c0-6 7-7 9-1l5 18 2-17c1-6 8-5 8 1l-1 21 6-8c4-4 10 1 7 6l-9 16c-5 9-14 12-23 4z"/>
+                <path d="M215 178c8-6 18 0 20 9l1 9c0 6-7 7-9 2l-3-7 1 11c0 5-7 6-9 1l-3-11-2 6c-2 5-8 3-8-2 0-8 4-14 12-18z"/>
+              </g>
+              <path d="m48 86 9 3 7-3M24 73l-7-4m11-11-4-8" fill="none" stroke="#f4d69d" stroke-width="2"/>
+              <path d="M126 193v19m52-19v19" stroke="#643f2a" stroke-width="16"/>
+              <path d="M126 195v14m52-14v14" stroke="url(#professor-david-copper)" stroke-width="10"/>
+              <path d="M118 207h15c8 0 10 7 10 17v4h-39v-5c0-10 5-16 14-16zm47 21v-4c0-10 3-17 10-17h14c9 0 15 7 15 17v4z" fill="url(#professor-david-brass)" stroke="#573626" stroke-width="2"/>
+              <path d="M105 224h37m24 0h37" stroke="#4e3228" stroke-width="3"/>
+              <rect x="107" y="129" width="92" height="73" rx="26" fill="url(#professor-david-brass)" stroke="#583824" stroke-width="3"/>
+              <path d="M115 137q14-9 25-7l13 17 13-17q14 1 24 8l5 49q-1 14-16 16h-53q-15-2-17-16Z" fill="url(#professor-coat)" stroke="#668d83" stroke-width="2"/>
+              <path d="m139 132-10 17 11 6-8 8 21 28 21-28-8-8 11-6-11-17-13 15z" fill="#f9fff1" stroke="#8caaa0" stroke-width="1.4"/>
+              <path d="M116 178h13v12h-12m60-12h13l-1 12h-12" fill="none" stroke="#8eaea0" stroke-width="1.5"/>
+              <circle cx="153" cy="165" r="27" fill="url(#professor-david-copper)" stroke="#ffce90" stroke-width="2"/>
+              <circle cx="153" cy="165" r="21" fill="url(#professor-david-glass)" stroke="#3d2922" stroke-width="3"/>
+              <circle cx="153" cy="165" r="16.5" fill="none" stroke="#62e8cc" stroke-width="1.5" opacity=".8"/>
+              <g class="lab-chest-light" fill="none" stroke="#baffb0" stroke-width="2.2">
+                <circle cx="153" cy="165" r="12"/><path d="M153 153v24m0-12-8 8m8-8 8 8"/>
+              </g>
+              <use href="#professor-david-rivet" x="120" y="173"/><use href="#professor-david-rivet" x="186" y="173"/>
+              <path d="M152 38l9-21" stroke="#77462d" stroke-width="8"/>
+              <path d="M153 36l9-20" stroke="#e5b27a" stroke-width="3"/>
+              <circle class="lab-antenna" cx="163" cy="15" r="11" fill="#89ff83"/>
+              <circle cx="163" cy="15" r="7" fill="#81fa75" stroke="#3c8150" stroke-width="2"/>
+              <circle cx="161" cy="13" r="2" fill="#e8ffd2"/>
+              <use href="#professor-david-ear" x="94" y="86"/><use href="#professor-david-ear" x="211" y="86"/>
+              <rect x="95" y="36" width="116" height="99" rx="34" fill="url(#professor-david-brass)" stroke="#533424" stroke-width="3"/>
+              <path d="M104 67c3-14 17-24 34-24h31" fill="none" stroke="#fff0bc" stroke-width="2.5" opacity=".8"/>
+              <rect x="105" y="57" width="96" height="65" rx="24" fill="url(#professor-david-copper)" stroke="#f2c584" stroke-width="2"/>
+              <rect x="110" y="62" width="86" height="54" rx="19" fill="url(#professor-david-glass)" stroke="#563b2c" stroke-width="2"/>
+              <path d="M116 79q3-11 15-12h43" fill="none" stroke="#76d6cb" stroke-width="1.3" opacity=".35"/>
+              <path d="M95 82h14m87 0h15" stroke="#663c2b" stroke-width="8"/>
+              <path d="M143 81q10-6 20 0" fill="none" stroke="#f1c184" stroke-width="5"/>
+              <rect x="116" y="68" width="31" height="29" rx="10" fill="#57d3d5" fill-opacity=".22" stroke="url(#professor-david-brass)" stroke-width="3"/>
+              <rect x="159" y="68" width="31" height="29" rx="10" fill="#57d3d5" fill-opacity=".22" stroke="url(#professor-david-brass)" stroke-width="3"/>
+              <g class="lab-eyes" fill="url(#professor-david-cyan)">
+                <ellipse cx="132" cy="84" rx="10" ry="12"/><ellipse cx="174" cy="84" rx="10" ry="12"/>
+                <path d="M129 80h.01m42 0h.01" stroke="#fff" stroke-width="4"/>
+              </g>
+              <path d="M141 100q12 15 24 0" fill="none" stroke="#93f2e5" stroke-width="2.7"/>
+              <use href="#professor-david-rivet" x="116" y="53"/><use href="#professor-david-rivet" x="190" y="53"/>
+              <use href="#professor-david-rivet" x="119" y="124"/><use href="#professor-david-rivet" x="187" y="124"/>
+            </g>
+        </svg>
+        <p><span class="lang-en" lang="en">Hello, little scientists! I'm Professor David. Put on your goggles, warm up your curiosity, and let's discover how the world measures things!</span><span class="lang-ar hidden" lang="ar" dir="rtl">مرحبًا أيها العلماء الصغار! أنا البروفيسور ديفيد. ارتدوا نظارات المختبر واستعدوا للاستكشاف، ولنتعلم كيف نقيس الأشياء من حولنا!</span></p>
+      </div>
+    </section>
+
+    <fieldset class="lab-stations" aria-describedby="lab-stations-help">
+      <legend><span class="lang-en" lang="en">Measurement stations</span><span class="lang-ar hidden" lang="ar" dir="rtl">محطات القياس</span></legend>
+      <p id="lab-stations-help"><span class="lang-en" lang="en">Choose a station, then enter a measurement and pick two units.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر محطة، ثم أدخل قيمة وحدد وحدتين.</span></p>
+      <div class="lab-station-grid">
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-temperature" value="temperature" data-station="temperature" checked>
+          <label for="station-temperature"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-temperature"/></svg><span class="lang-en" lang="en">Temperature</span><span class="lang-ar hidden" lang="ar" dir="rtl">درجة الحرارة</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-mass" value="mass" data-station="mass">
+          <label for="station-mass"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-mass"/></svg><span class="lang-en" lang="en">Mass &amp; Weight</span><span class="lang-ar hidden" lang="ar" dir="rtl">الكتلة والوزن</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-length" value="length" data-station="length">
+          <label for="station-length"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-length"/></svg><span class="lang-en" lang="en">Length &amp; Distance</span><span class="lang-ar hidden" lang="ar" dir="rtl">الطول والمسافة</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-volume" value="volume" data-station="volume">
+          <label for="station-volume"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-volume"/></svg><span class="lang-en" lang="en">Volume &amp; Capacity</span><span class="lang-ar hidden" lang="ar" dir="rtl">الحجم والسعة</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-area" value="area" data-station="area">
+          <label for="station-area"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-area"/></svg><span class="lang-en" lang="en">Area</span><span class="lang-ar hidden" lang="ar" dir="rtl">المساحة</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-time" value="time" data-station="time">
+          <label for="station-time"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-time"/></svg><span class="lang-en" lang="en">Time</span><span class="lang-ar hidden" lang="ar" dir="rtl">الزمن</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-currency" value="currency" data-station="currency">
+          <label for="station-currency"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-currency"/></svg><span class="lang-en" lang="en">Currency</span><span class="lang-ar hidden" lang="ar" dir="rtl">العملات</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-speed" value="speed" data-station="speed">
+          <label for="station-speed"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-speed"/></svg><span class="lang-en" lang="en">Speed</span><span class="lang-ar hidden" lang="ar" dir="rtl">السرعة</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-energy" value="energy" data-station="energy">
+          <label for="station-energy"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-energy"/></svg><span class="lang-en" lang="en">Energy</span><span class="lang-ar hidden" lang="ar" dir="rtl">الطاقة</span></label>
+        </div>
+        <div class="lab-station">
+          <input type="radio" name="measurement-station" id="station-storage" value="storage" data-station="storage">
+          <label for="station-storage"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-storage"/></svg><span class="lang-en" lang="en">Digital Storage</span><span class="lang-ar hidden" lang="ar" dir="rtl">التخزين الرقمي</span></label>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="lab-workbench">
+    <section class="lab-panel lab-console" aria-labelledby="lab-console-title">
+      <h2 id="lab-console-title"><span class="lang-en" lang="en">Experiment console</span><span class="lang-ar hidden" lang="ar" dir="rtl">لوحة التجارب</span></h2>
+      <div class="lab-console-layout">
+        <div class="lab-instrument-bay">
+          <div class="lab-preview" data-preview="temperature">
+            <h3><span class="lang-en" lang="en">Temperature</span><span class="lang-ar hidden" lang="ar" dir="rtl">درجة الحرارة</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <rect x="21" y="6" width="22" height="51" rx="9" fill="url(#lab-chamber-steel)" stroke="#6c8fa4"/><path d="M23 12h-5v9h5m18-9h5v9h-5M23 44h-5v9h5m18-9h5v9h-5" fill="url(#lab-chamber-copper)" stroke="#bd8a57"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M27 37V13a5 5 0 0 1 10 0v24a10 10 0 1 1-10 0Z" fill="url(#lab-chamber-glass)"/><path d="M42 16h8m-8 8h5m-5 8h8" fill="none"/><path class="lab-temperature-liquid" d="M32 45V13" stroke-width="4"/><circle cx="32" cy="46" r="4" fill="currentColor" stroke="none"/></g>
+              <path d="M29 15v18m-3 10q-2 7 4 10" fill="none" stroke="#e2faff" stroke-width="1.4" stroke-linecap="round" opacity=".8"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="mass" hidden>
+            <h3><span class="lang-en" lang="en">Mass &amp; Weight</span><span class="lang-ar hidden" lang="ar" dir="rtl">الكتلة والوزن</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <path d="M32 16v34m-12 3h24" fill="none" stroke="url(#lab-instrument-brass)" stroke-width="6" stroke-linecap="round"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 14v37m-13 2h26" fill="none"/>
+              <g class="lab-balance-beam">
+                <path d="M12 18h40" stroke="url(#lab-instrument-brass)" stroke-width="5"/><circle cx="12" cy="18" r="2" fill="#ffde9d"/><circle cx="52" cy="18" r="2" fill="#ffde9d"/>
+                <path d="M12 18h40M14 21 6 37h16L14 21Zm36 0-8 16h16l-8-16Z" fill="none"/>
+                <path d="M6 37a8 8 0 0 0 16 0zm36 0a8 8 0 0 0 16 0z" fill="currentColor"/>
+              </g>
+              <circle cx="32" cy="18" r="5" fill="url(#lab-instrument-brass)"/>
+            </g>
+              <circle cx="32" cy="18" r="2.2" fill="url(#lab-chamber-copper)" stroke="#f4c88d"/><path d="M22 51h20" stroke="#f7d39a" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="length" hidden>
+            <h3><span class="lang-en" lang="en">Length &amp; Distance</span><span class="lang-ar hidden" lang="ar" dir="rtl">الطول والمسافة</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-24 32 32)"><rect x="6" y="21" width="52" height="22" rx="4" fill="url(#lab-instrument-brass)" stroke="#f4d7a0"/><path d="M13 23v10m7-10v6m8-6v10m8-10v6m8-6v10m8-10v6" stroke="#74482e"/><path d="M11 38h42" stroke="#986544"/><path class="lab-ruler-light" d="M11 38h42" stroke-width="3"/></g></g>
+              <g transform="rotate(-24 32 32)"><path d="M9 25h46M9 40h46" stroke="#fff2bb" opacity=".65"/><circle cx="12" cy="36" r="2" fill="url(#lab-chamber-copper)" stroke="#815435"/><circle cx="53" cy="36" r="2" fill="url(#lab-chamber-copper)" stroke="#815435"/></g>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="volume" hidden>
+            <h3><span class="lang-en" lang="en">Volume &amp; Capacity</span><span class="lang-ar hidden" lang="ar" dir="rtl">الحجم والسعة</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17h37l-5 6v24q0 7-7 7H25q-8 0-8-7V22Z" fill="url(#lab-chamber-glass)"/><path class="lab-beaker-liquid" d="M19 24q7-4 13 0t12 0v22q0 6-6 6H25q-6 0-6-6Z" fill="currentColor" stroke="none" opacity=".8"/><path d="M38 26h7m-5 6h5m-7 7h7"/><circle class="lab-bubble" cx="27" cy="33" r="2"/><circle class="lab-bubble" cx="35" cy="12" r="3"/></g>
+              <path d="M20 25v19q0 5 4 6m-8-33h34" fill="none" stroke="#e9fbff" stroke-width="1.6" opacity=".76" stroke-linecap="round"/><path d="M19 53q13 5 26 0l-1 3H21Z" fill="url(#lab-chamber-copper)" stroke="#f1c18f"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="area" hidden>
+            <h3><span class="lang-en" lang="en">Area</span><span class="lang-ar hidden" lang="ar" dir="rtl">المساحة</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="40" rx="4" fill="url(#lab-instrument-brass)"/><rect x="18" y="18" width="28" height="28" rx="1" fill="url(#lab-chamber-steel)"/><path d="M27 18v28m10-28v28M18 27h28M18 37h28"/><rect class="lab-segment" style="--step:0" x="19" y="19" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:1" x="28" y="19" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:2" x="38" y="19" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:3" x="19" y="28" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:4" x="28" y="28" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:5" x="38" y="28" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:6" x="19" y="38" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:7" x="28" y="38" width="7" height="7" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:8" x="38" y="38" width="7" height="7" fill="currentColor" stroke="none"/></g>
+              <path d="M18 18h28v28H18Z" fill="none" stroke="#d5f8ff" opacity=".55"/><path d="M15 15h3m28 0h3m-34 34h3m28 0h3" stroke="#ffe7ae" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="time" hidden>
+            <h3><span class="lang-en" lang="en">Time</span><span class="lang-ar hidden" lang="ar" dir="rtl">الزمن</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <path d="M26 12V7h12v5" fill="url(#lab-chamber-copper)" stroke="#f0c78d"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="34" r="22" fill="url(#lab-instrument-brass)"/><circle cx="32" cy="34" r="16" fill="url(#lab-chamber-steel)"/><path d="M32 46v2M18 34h2m24 0h2M29 8h6"/><path class="lab-hour-hand" d="M32 34v-8" stroke-width="3"/><path class="lab-minute-hand" d="M32 34V22"/><circle cx="32" cy="34" r="2" fill="currentColor" stroke="none"/></g>
+              <circle cx="32" cy="34" r="19.5" fill="none" stroke="#ac7649" stroke-width="1.4" stroke-dasharray="2 3"/><path d="M21 24q5-6 13-6" stroke="#d0f5ff" opacity=".72" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="currency" hidden>
+            <h3><span class="lang-en" lang="en">Currency</span><span class="lang-ar hidden" lang="ar" dir="rtl">العملات</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <circle cx="53" cy="22" r="7" fill="url(#lab-chamber-copper)" stroke="#efd397"/><path d="M12 49h40v5H12Z" fill="url(#lab-chamber-copper)" stroke="#af7959"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m13 30 8-15h21l9 15v20H13z" fill="url(#lab-instrument-brass)"/><path d="M22 20h20v8H22zM17 38h30v7H17z" fill="url(#lab-chamber-steel)"/><circle cx="47" cy="15" r="9" fill="url(#lab-instrument-brass)"/><path d="M22 33h4m4 0h4m4 0h4"/><g class="lab-currency-light"><path d="M44 15h6m-3-3v6m-22 6h3m3 0h3m3 0h3m-16 18h16"/></g></g>
+              <path d="M20 18h19m-21 18h27m-30 11h4m26 0h4" stroke="#ffedb6" opacity=".75" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="speed" hidden>
+            <h3><span class="lang-en" lang="en">Speed</span><span class="lang-ar hidden" lang="ar" dir="rtl">السرعة</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <path d="M10 46h44v7H10Z" fill="url(#lab-chamber-copper)" stroke="#eab883"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 47v-4a24 24 0 0 1 48 0v4z" fill="url(#lab-instrument-brass)"/><path d="M14 43a18 18 0 0 1 36 0Z" fill="url(#lab-chamber-steel)"/><path d="m19 37 4 2m9-11v4m13 5-4 2"/><path class="lab-speed-needle" d="M32 43V26"/><circle cx="32" cy="43" r="3" fill="currentColor" stroke="none"/></g>
+              <path d="M13 36a20 20 0 0 1 38 0" fill="none" stroke="#ffecba" opacity=".78"/><circle cx="15" cy="46" r="1.4" fill="#ffe9ac"/><circle cx="49" cy="46" r="1.4" fill="#ffe9ac"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="energy" hidden>
+            <h3><span class="lang-en" lang="en">Energy</span><span class="lang-ar hidden" lang="ar" dir="rtl">الطاقة</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <path d="M20 10V6h7v4m10 0V6h7v4" fill="url(#lab-chamber-copper)" stroke="#d9a978"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="10" width="38" height="44" rx="9" fill="url(#lab-instrument-brass)"/><rect x="19" y="16" width="26" height="28" rx="5" fill="url(#lab-chamber-steel)"/><rect class="lab-energy-fill" x="21" y="18" width="22" height="24" rx="3" fill="#74ce84" stroke="none"/><path class="lab-energy-bolt" d="m35 20-12 13h8l-3 8 13-14h-9Z" fill="currentColor" stroke="none"/><path d="M27 49h10" stroke="#6c462b"/></g>
+              <path d="M23 20h18m-18 0v17" fill="none" stroke="#e7fff0" opacity=".48"/><circle cx="21" cy="49" r="1.5" fill="#fff3a8"/><circle cx="43" cy="49" r="1.5" fill="#82e3b3"/>
+            </svg>
+          </div>
+          <div class="lab-preview" data-preview="storage" hidden>
+            <h3><span class="lang-en" lang="en">Digital Storage</span><span class="lang-ar hidden" lang="ar" dir="rtl">التخزين الرقمي</span></h3>
+            <svg class="lab-instrument" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <path d="M10 20H6v15h4m44-15h4v15h-4M27 48h10v5H27Z" fill="url(#lab-chamber-copper)" stroke="#c29059"/>
+              <g stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="46" height="33" rx="6" fill="url(#lab-instrument-brass)"/><rect x="15" y="18" width="34" height="19" rx="3" fill="url(#lab-chamber-steel)"/><path d="M32 46v6m-12 1h24"/><rect class="lab-segment" style="--step:0" x="20" y="22" width="3" height="11" rx="1" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:1" x="25" y="22" width="3" height="11" rx="1" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:2" x="30" y="22" width="3" height="11" rx="1" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:3" x="35" y="22" width="3" height="11" rx="1" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:4" x="40" y="22" width="3" height="11" rx="1" fill="currentColor" stroke="none"/><rect class="lab-segment" style="--step:5" x="45" y="22" width="3" height="11" rx="1" fill="currentColor" stroke="none"/><circle cx="44" cy="41" r="1.5" fill="#784530" stroke="none"/></g>
+              <path d="M16 20h32m-32 0v14" fill="none" stroke="#b8efff" opacity=".62"/><path d="M14 41h15" stroke="#8a5e44" stroke-width="2" stroke-dasharray="1.4 1.3"/><circle cx="39" cy="41" r="1.1" fill="#8afaac"/><circle cx="49" cy="41" r="1.1" fill="#f9bafd"/>
+            </svg>
+          </div>
+        </div>
+        <div class="lab-console-controls">
+          <p class="lab-console-notice" id="lab-currency-notice" hidden><span class="lang-en" lang="en">Practice exchange rates for learning only. These are not live currency rates.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أسعار صرف تدريبية للتعلم فقط، وليست أسعار صرف مباشرة أو فعلية.</span></p>
+          <noscript><p class="lab-console-notice"><span class="lang-en" lang="en">Enable JavaScript to run conversions.</span><span class="lang-ar hidden" lang="ar" dir="rtl">فعّل جافاسكريبت لإجراء التحويلات.</span></p></noscript>
+          <form id="lab-experiment" novalidate>
+            <fieldset class="lab-controls" id="lab-controls" disabled>
+              <legend><span class="lang-en" lang="en">Conversion controls</span><span class="lang-ar hidden" lang="ar" dir="rtl">أدوات التحويل</span></legend>
+              <div class="lab-fields">
+                <label for="lab-value"><span class="lang-en" lang="en">Value</span><span class="lang-ar hidden" lang="ar" dir="rtl">القيمة</span><input id="lab-value" type="text" inputmode="decimal" dir="ltr" autocomplete="off" aria-describedby="lab-error"></label>
+                <label for="lab-from"><span class="lang-en" lang="en">Convert From</span><span class="lang-ar hidden" lang="ar" dir="rtl">التحويل من</span><select id="lab-from"><option value="">—</option></select></label>
+                <label for="lab-to"><span class="lang-en" lang="en">Convert To</span><span class="lang-ar hidden" lang="ar" dir="rtl">التحويل إلى</span><select id="lab-to"><option value="">—</option></select></label>
+              </div>
+              <div class="lab-actions">
+                <button type="button" id="lab-swap"><span class="lab-swap-icon" aria-hidden="true">⇄</span><span class="lab-swap-label"><span class="lang-en" lang="en">Swap Units</span><span class="lang-ar hidden" lang="ar" dir="rtl">بدّل الوحدات</span></span></button>
+                <button type="submit"><span class="lang-en" lang="en">Convert</span><span class="lang-ar hidden" lang="ar" dir="rtl">حوّل</span></button>
+                <button type="reset"><span class="lang-en" lang="en">Reset</span><span class="lang-ar hidden" lang="ar" dir="rtl">إعادة ضبط</span></button>
+              </div>
+            </fieldset>
+          </form>
+          <p id="lab-error" class="lab-error" role="alert"></p>
+          <dl class="lab-readouts">
+            <div class="lab-readout">
+              <dt id="lab-result-label"><span class="lang-en" lang="en">Result</span><span class="lang-ar hidden" lang="ar" dir="rtl">النتيجة</span></dt>
+              <dd><output id="lab-result" dir="ltr" for="lab-value lab-from lab-to" aria-labelledby="lab-result-label" aria-live="polite">—</output></dd>
+            </div>
+            <div id="lab-rate-row" hidden>
+              <dt><span class="lang-en" lang="en">Practice rate</span><span class="lang-ar hidden" lang="ar" dir="rtl">سعر الصرف التدريبي</span></dt>
+              <dd id="lab-rate"></dd>
+            </div>
+            <div class="lab-formula-strip">
+              <dt><span class="lang-en" lang="en">Formula</span><span class="lang-ar hidden" lang="ar" dir="rtl">الصيغة</span></dt>
+              <dd id="lab-formula">—</dd>
+            </div>
+            <div class="lab-comms">
+              <dt><span class="lang-en" lang="en">Professor David's feedback</span><span class="lang-ar hidden" lang="ar" dir="rtl">ملاحظات البروفيسور ديفيد</span></dt>
+              <dd id="lab-reaction" role="status" aria-atomic="true"></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+      <section class="lab-notebook" aria-labelledby="lab-notebook-title">
+        <h2 id="lab-notebook-title"><span class="lang-en" lang="en">Discovery Notebook</span><span class="lang-ar hidden" lang="ar" dir="rtl">دفتر الاكتشافات</span></h2>
+        <svg class="lab-notebook-doodles" viewBox="0 0 126 38" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 7h12m-10 0v10l-8 13q-1 3 3 3h18q4 0 3-3l-8-13V7M16 24q5-2 9 0t8 0m-10 4h1m4 2h1"/>
+            <ellipse cx="62" cy="19" rx="14" ry="5" transform="rotate(27 62 19)"/><ellipse cx="62" cy="19" rx="14" ry="5" transform="rotate(-55 62 19)"/><circle cx="62" cy="19" r="1.8"/>
+            <circle cx="102" cy="20" r="12"/><path d="M102 8v24m0-12-8 8m8-8 8 8"/>
+          </g>
+        </svg>
+        <dl class="lab-notebook-entries">
+          <div><dt><span class="lang-en" lang="en">Scientific fact</span><span class="lang-ar hidden" lang="ar" dir="rtl">حقيقة علمية</span></dt><dd id="lab-fact"></dd></div>
+          <div><dt><span class="lang-en" lang="en">Reference measurement</span><span class="lang-ar hidden" lang="ar" dir="rtl">قياس مرجعي</span></dt><dd id="lab-reference"></dd></div>
+          <div><dt><span class="lang-en" lang="en">How it works</span><span class="lang-ar hidden" lang="ar" dir="rtl">كيف يعمل التحويل؟</span></dt><dd id="lab-explanation"></dd></div>
+          <div><dt><span class="lang-en" lang="en">Try it in everyday life</span><span class="lang-ar hidden" lang="ar" dir="rtl">مثال من حياتنا اليومية</span></dt><dd id="lab-example"></dd></div>
+          <div><dt><span class="lang-en" lang="en">Formula for these units</span><span class="lang-ar hidden" lang="ar" dir="rtl">صيغة التحويل بين الوحدتين</span></dt><dd id="lab-notebook-formula"></dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="lab-modes" role="group" aria-labelledby="lab-modes-title">
+      <h2 id="lab-modes-title"><span class="lang-en" lang="en">Choose Your Adventure</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر مغامرتك</span></h2>
+      <div class="lab-mode-grid">
+        <button type="button" id="lab-mode-free" aria-pressed="true" aria-controls="lab-exploration">
+          <svg class="lab-mode-beaker" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-volume"/></svg>
+          <span class="lang-en" lang="en">Free Exploration</span><span class="lang-ar hidden" lang="ar" dir="rtl">الاستكشاف الحر</span>
+        </button>
+        <button type="button" id="lab-mode-challenge" aria-pressed="false" aria-controls="lab-challenges">
+          <svg class="lab-peace" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><use href="#lab-peace-symbol"/></svg>
+          <span class="lang-en" lang="en">David's Challenges</span><span class="lang-ar hidden" lang="ar" dir="rtl">تحديات ديفيد</span>
+        </button>
+      </div>
+    </div>
+
+    <section id="lab-exploration" class="lab-panel lab-exploration" aria-labelledby="lab-exploration-title">
+      <h2 id="lab-exploration-title"><span class="lang-en" lang="en">Free Exploration</span><span class="lang-ar hidden" lang="ar" dir="rtl">الاستكشاف الحر</span></h2>
+      <p class="lab-exploration-message"><span class="lang-en" lang="en">Science is all about curiosity! Let's experiment and discover something new!</span><span class="lang-ar hidden" lang="ar" dir="rtl">العلم يبدأ بالفضول! فلنجرّب ونكتشف شيئًا جديدًا!</span></p>
+      <div class="lab-experiment-display">
+        <svg class="lab-exploration-beaker" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#lab-icon-volume"/></svg>
+        <p id="lab-guided-prompt" aria-live="polite"></p>
+      </div>
+      <div class="lab-challenge-actions">
+        <button type="button" id="lab-guided-surprise" disabled><span class="lang-en" lang="en">Surprise Me</span><span class="lang-ar hidden" lang="ar" dir="rtl">فاجئني</span></button>
+        <button type="button" id="lab-guided-try" disabled><span class="lang-en" lang="en">Try an Experiment</span><span class="lang-ar hidden" lang="ar" dir="rtl">جرّب تجربة</span></button>
+        <button type="button" id="lab-guided-another" disabled><span class="lang-en" lang="en">Another Experiment</span><span class="lang-ar hidden" lang="ar" dir="rtl">تجربة أخرى</span></button>
+      </div>
+      <p class="lab-discovery-counter"><span id="lab-discovery-count" role="status" aria-atomic="true"></span></p>
+    </section>
+
+    <section id="lab-challenges" class="lab-panel lab-challenges" aria-labelledby="lab-challenges-title" hidden>
+      <h2 id="lab-challenges-title"><span class="lang-en" lang="en">David's Challenges</span><span class="lang-ar hidden" lang="ar" dir="rtl">تحديات ديفيد</span></h2>
+      <div id="lab-challenge-question-panel">
+        <div class="lab-question-display">
+          <div class="lab-question-meta"><span id="lab-challenge-progress"></span><span id="lab-challenge-station"></span></div>
+          <h3 id="lab-challenge-question" tabindex="-1" aria-describedby="lab-challenge-progress lab-challenge-station"></h3>
+        </div>
+        <form id="lab-challenge-form" novalidate>
+          <label for="lab-challenge-answer"><span class="lang-en" lang="en">Your answer</span><span class="lang-ar hidden" lang="ar" dir="rtl">إجابتك</span></label>
+          <div class="lab-challenge-answer">
+            <input id="lab-challenge-answer" type="text" inputmode="decimal" dir="ltr" autocomplete="off" aria-describedby="lab-challenge-unit lab-challenge-feedback lab-challenge-hint">
+            <span id="lab-challenge-unit"></span>
+          </div>
+          <div class="lab-challenge-actions">
+            <button type="submit" id="lab-challenge-check"><span class="lang-en" lang="en">Check Answer</span><span class="lang-ar hidden" lang="ar" dir="rtl">تحقّق من الإجابة</span></button>
+            <button type="button" id="lab-challenge-ask" aria-controls="lab-challenge-hint" aria-expanded="false"><span class="lang-en" lang="en">Ask David for a Hint</span><span class="lang-ar hidden" lang="ar" dir="rtl">اطلب تلميحًا من ديفيد</span></button>
+            <button type="button" id="lab-challenge-next" disabled><span class="lang-en" lang="en">Next Challenge</span><span class="lang-ar hidden" lang="ar" dir="rtl">التحدّي التالي</span></button>
+          </div>
+        </form>
+        <p id="lab-challenge-feedback" class="lab-challenge-feedback" role="status" aria-atomic="true"></p>
+        <p id="lab-challenge-hint" class="lab-challenge-hint" aria-live="polite" hidden></p>
+      </div>
+      <div id="lab-challenge-achievement" class="lab-challenge-achievement" hidden>
+        <svg class="lab-achievement-stars" viewBox="0 0 54 28" aria-hidden="true" focusable="false">
+          <path d="M11 5l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#9ff7ff"/>
+          <path d="M30 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#eac5ff"/>
+          <path d="M45 12l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#abffb4"/>
+        </svg>
+        <h3 id="lab-achievement-title" tabindex="-1" aria-describedby="lab-challenge-congratulations lab-challenge-score"><span class="lang-en" lang="en">Certified Little Scientist</span><span class="lang-ar hidden" lang="ar" dir="rtl">عالِم صغير معتمد</span></h3>
+        <p id="lab-challenge-congratulations"></p>
+        <div class="lab-challenge-actions">
+          <button type="button" id="lab-challenge-replay"><span class="lang-en" lang="en">Play Again</span><span class="lang-ar hidden" lang="ar" dir="rtl">العب من جديد</span></button>
+          <button type="button" id="lab-challenge-return"><span class="lang-en" lang="en">Return to Free Exploration</span><span class="lang-ar hidden" lang="ar" dir="rtl">عُد إلى الاستكشاف الحر</span></button>
+        </div>
+      </div>
+      <div class="lab-challenge-reward-display">
+        <span id="lab-challenge-score" role="status" aria-atomic="true"></span>
+        <div id="lab-challenge-rewards" class="lab-challenge-rewards" aria-hidden="true"></div>
+      </div>
+    </section>
+    <a class="lab-back" href="science.html"><span class="lang-en" lang="en">← Back to Science</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى العلوم →</span></a>
+  </main>
+  <footer class="site-footer" data-global-chrome>
+        <div class="footer-container">
+        <div class="footer-row">
+          <a href="../legal.html" class="footer-btn footer-btn-left">
+            <span class="lang-en">Legal</span>
+            <span class="lang-ar">قانوني</span>
+          </a>
+
+          <div class="footer-content">
+            <svg class="footer-flourish" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
+              <g fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                <g>
+                  <path d="M70 25Q38 27 10 9" fill="none"/>
+                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+                </g>
+                <g transform="translate(140 0) scale(-1 1)">
+                  <path d="M70 25Q38 27 10 9" fill="none"/>
+                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+                </g>
+              </g>
+            </svg>
+            <p class="footer-text">
+              <span class="lang-en">From the Ashes, A State rises</span>
+              <span class="lang-ar">من الرماد، تنهض دولة</span>
+            </p>
+            <p class="copyright">
+              <span class="lang-en">&copy; 2026 American Nobody999</span>
+              <span class="lang-ar">&copy; 2026 أمريكي Nobody999</span>
+            </p>
+          </div>
+          <a href="../contact.html" class="footer-btn footer-btn-right">
+            <span class="lang-en">Contact Us</span>
+            <span class="lang-ar">اتصل بنا</span>
+          </a>
+            </div>
+        </div>
+  </footer>
+  <script src="../js/main.js"></script>
+  <script src="../js/converter.js" defer></script>
+</body>
+</html>
