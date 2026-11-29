@@ -495,7 +495,7 @@ FLAG|علم|What cloth with four colors represents Palestine?|ما الشيء ا
                 square => square.row === currentRow && square.col === currentCol
             );
             const next = activeWord.squares[index + 1];
-            if (next) moveTo(next.row, next.col);
+            if (index >= 0 && next) moveTo(next.row, next.col, activeWord);
         }
 
         function updateCompletion(announce) {
@@ -613,6 +613,8 @@ FLAG|علم|What cloth with four colors represents Palestine?|ما الشيء ا
             }
             const input = element("input");
             input.type = "text";
+            // Arabic input may need multiple code units before normalization.
+            if (!arabic) input.maxLength = 1;
             input.autocomplete = "off";
             input.autocapitalize = arabic ? "off" : "characters";
             input.spellcheck = false;
@@ -632,44 +634,75 @@ FLAG|علم|What cloth with four colors represents Palestine?|ما الشيء ا
             cells[row][col] = cell;
 
             let composing = false;
-            let committedComposition;
+            let committedComposition = null;
             function enterLetter(event) {
                 if (revealed || composing || event.isComposing) return;
-                const letter = normalizeLetters(input.value, language).slice(0, 1);
-                if (event.type === "input" && committedComposition !== undefined) {
-                    const duplicate = committedComposition === letter ||
-                        (currentRow !== row || currentCol !== col);
-                    committedComposition = undefined;
-                    if (duplicate) {
-                        input.value = state.letters.get(position) ?? "";
-                        return;
+                const previous = state.letters.get(position) ?? "";
+                const compositionEnd = event.type === "compositionend";
+                const beforeInput = event.type === "beforeinput";
+                const inputType = event.inputType ?? "";
+                const focused = document.activeElement === input;
+
+                // Some keyboards emit a final input after compositionend has committed the letter.
+                if (!compositionEnd && (!focused || /composition/i.test(inputType) ||
+                    (committedComposition !== null && event.data === committedComposition))) {
+                    if (beforeInput && event.cancelable) {
+                        event.preventDefault();
+                        committedComposition = null;
+                    } else if (!beforeInput) {
+                        input.value = previous;
+                        committedComposition = null;
                     }
+                    return;
                 }
+
+                if (beforeInput) {
+                    if (!event.cancelable || !inputType.startsWith("insert") || typeof event.data !== "string") return;
+                    event.preventDefault();
+                }
+
+                committedComposition = compositionEnd ? event.data : null;
+                const deletion = !compositionEnd && !beforeInput &&
+                    (inputType.startsWith("delete") || (!inputType && input.value === "" && event.data == null));
+                const letter = deletion ? "" : normalizeLetters(event.data ?? input.value, language).slice(0, 1);
+                if (!letter && !deletion) {
+                    input.value = previous;
+                    if (focused) input.select();
+                    return;
+                }
+
                 setLetter(cell, letter);
                 if (state.message !== "celebration") setMessage("");
-                if (letter && currentRow === row && currentCol === col) {
+                if (letter && focused && currentRow === row && currentCol === col) {
                     moveInDirection();
-                    if (currentRow === row && currentCol === col) input.select();
+                    if (document.activeElement === input) input.select();
                 }
                 updateCompletion(true);
             }
 
-            input.addEventListener("compositionstart", () => { composing = true; });
+            input.addEventListener("compositionstart", () => {
+                composing = true;
+                committedComposition = null;
+            });
             input.addEventListener("compositionend", event => {
                 composing = false;
-                committedComposition = normalizeLetters(input.value, language).slice(0, 1);
                 enterLetter(event);
-                // Some keyboards send a final input event after compositionend.
-                setTimeout(() => { committedComposition = undefined; }, 0);
             });
+            input.addEventListener("beforeinput", enterLetter);
             input.addEventListener("input", enterLetter);
-            input.addEventListener("keydown", event => handleKeyDown(event, cell));
+            input.addEventListener("keydown", event => {
+                if (composing || event.isComposing || event.keyCode === 229) return;
+                committedComposition = null;
+                handleKeyDown(event, cell);
+            });
             input.addEventListener("focus", () => {
-                committedComposition = undefined;
+                committedComposition = null;
                 selectCell(row, col);
                 input.select();
             });
-            input.addEventListener("click", () => input.select());
+            input.addEventListener("click", () => {
+                if (!composing) input.select();
+            });
         }
 
         for (let row = 0; row < rows; row += 1) {
