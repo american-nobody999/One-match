@@ -1,6 +1,6 @@
 <!-- Author: Leslie Brockman
  Date: 10-27-2026
- Date modified: 11-07-2026 -->
+ Date modified: 11-29-2026 -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +9,7 @@
     <meta name="author" content="American Nobody999">
     <meta name="description" content="Bilingual learning at the American Nobody educational schoolhouse.">
     <title>Science — MPGA Education</title>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=Uncial+Antiqua&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles/styles2.css">
     <link rel="stylesheet" href="../styles/edu.css">
     <link rel="stylesheet" href="../styles/science.css">
@@ -54,6 +54,27 @@
         </div>
   </header>
   <main class="classroom-main">
+    <svg class="science-wall-art" viewBox="0 0 1200 440" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="science-wall-copper" x2="0" y2="1">
+          <stop stop-color="#754f3e"/><stop offset=".45" stop-color="#efbc82"/><stop offset="1" stop-color="#98614e"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0 152h40q18 0 18 18v80q0 18 18 18h66M1200 97h-39q-18 0-18 18v117q0 18-18 18h-57" stroke="url(#science-wall-copper)" stroke-width="12"/>
+        <path d="M49 211h18m-18 22h18m1067-67h18m-18 22h18" stroke="#edc197" stroke-width="6"/>
+        <g transform="translate(45 79)" stroke="#8be7ff" stroke-width="2">
+          <ellipse rx="28" ry="11"/><ellipse rx="28" ry="11" transform="rotate(60)"/><ellipse rx="28" ry="11" transform="rotate(-60)"/><circle r="4" fill="#8be7ff"/>
+        </g>
+        <g transform="translate(1124 62)" stroke="#9ff9c2" stroke-width="2">
+          <path d="m-17 3 20-12 18 14m-18-14v29"/><circle cx="-17" cy="3" r="5"/><circle cx="3" cy="-9" r="6"/><circle cx="21" cy="5" r="5"/><circle cx="3" cy="20" r="4"/>
+        </g>
+        <g transform="translate(1164 311)" stroke="#a8dcff" stroke-width="2.5">
+          <circle r="16"/><path d="M0-16v32m0-16-11 11m11-11 11 11"/>
+        </g>
+        <path class="science-wall-star" d="M36 310v16m-8-8h16M1110 142v12m-6-6h12" stroke="#ffdc9d" stroke-width="3"/>
+      </g>
+    </svg>
     <section class="weekly-board science-welcome-board" aria-labelledby="classroom-title">
       <h2 id="classroom-title"><span lang="en">Welcome to Science!</span><span lang="ar" dir="rtl">مرحبًا بكم في صف العلوم!</span></h2>
       <p lang="en">Stay curious, ask questions, and keep discovering. There's always something new to learn!</p>
@@ -133,7 +154,7 @@
       </form>
       <div data-student-greeting hidden><p role="status" aria-atomic="true"><span class="lang-en" lang="en" dir="ltr">Welcome, <bdi data-name-en>Student</bdi>!</span><span class="lang-ar" lang="ar" dir="rtl">أهلًا، <bdi data-name-ar>طالب</bdi>!</span></p><button type="button" class="science-button" data-change-name><span class="lang-en" lang="en" dir="ltr">Change nickname</span><span class="lang-ar" lang="ar" dir="rtl">تغيير الاسم المستعار</span></button></div>
       <section data-game-choices aria-labelledby="science-choices-title" hidden>
-        <h3 id="science-choices-title" tabindex="-1"><span class="lang-en" lang="en" dir="ltr">Choose a science game</span><span class="lang-ar" lang="ar" dir="rtl">اختر لعبة علوم</span></h3>
+        <h3 id="science-choices-title" tabindex="-1"><span class="lang-en" lang="en" dir="ltr">Choose Your Science Adventure</span><span class="lang-ar" lang="ar" dir="rtl">اختر مغامرتك العلمية</span></h3>
         <div class="science-game-cards">
           <button type="button" class="science-game-card" data-game="science-explorers" data-available="true" data-activity="science-explorers" aria-controls="science-explorers">
             <svg viewBox="0 0 240 140" class="science-card-art" aria-hidden="true" focusable="false">
@@ -149,7 +170,7 @@
                 <g stroke="url(#card-explore-gold)" stroke-width="8"><path d="M193 17V9m26 24 7-4m-8 42 7 4m-32 16v9m-28-27-7 4m8-44-7-4"/></g>
                 <circle cx="193" cy="55" r="27" fill="url(#card-explore-gold)" filter="url(#card-explore-depth)"/><path d="M175 39q8-8 18-7" fill="none" stroke="#fff0bc" opacity=".5" stroke-width="4"/>
                 <g fill="#fff5df"><ellipse cx="184" cy="52" rx="4" ry="5"/><ellipse cx="201" cy="52" rx="4" ry="5"/></g><g fill="#62482d"><circle cx="185" cy="53" r="2"/><circle cx="200" cy="53" r="2"/></g><g fill="#efaa76"><ellipse cx="175" cy="63" rx="5" ry="3"/><ellipse cx="211" cy="63" rx="5" ry="3"/></g><path d="M184 66q8 7 17-1" stroke="#96632e" stroke-width="2.8" fill="none"/>
-                <path d="m164 9 2 5 5 2-5 2-2 5-2-5-5-2 5-2Zm60 92 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="url(#card-explore-gold)"/>
+                <path class="science-card-spark" d="m164 9 2 5 5 2-5 2-2 5-2-5-5-2 5-2Zm60 92 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="url(#card-explore-gold)"/>
               </g>
             </svg>
             <strong><span class="lang-en" lang="en" dir="ltr">Little Science Explorers</span><span class="lang-ar" lang="ar" dir="rtl">مستكشفو العلوم الصغار</span></strong><span><span class="lang-en" lang="en" dir="ltr">Easy: discover animals, plants, weather, space and everyday science.</span><span class="lang-ar" lang="ar" dir="rtl">سهل: اكتشف الحيوانات والنباتات والطقس والفضاء والعلوم اليومية.</span></span><span class="science-play"><span class="lang-en" lang="en" dir="ltr">Play →</span><span class="lang-ar" lang="ar" dir="rtl">العب ←</span></span>
@@ -162,7 +183,7 @@
                 <g stroke="url(#card-lab-green)" stroke-width="11" fill="none"><path d="M34 91q-19-1-20-13m78 14q16 7 25-5"/></g><g fill="url(#card-lab-green)"><ellipse cx="14" cy="77" rx="8" ry="9"/><ellipse cx="117" cy="87" rx="8" ry="7"/></g><g fill="#6a854e"><ellipse cx="47" cy="122" rx="13" ry="7"/><ellipse cx="80" cy="122" rx="13" ry="7"/></g>
                 <path d="M44 24q0-5 6-5h28q6 0 6 5v7h-9v30l24 39q9 17-9 18H37q-18-1-9-18l25-39V31h-9Z" fill="url(#card-lab-cream)" stroke="#9cb77e" stroke-width="2" filter="url(#card-lab-depth)"/>
                 <path d="m41 78-13 25q-4 10 10 10h51q14 0 9-10L83 78q-22 9-42 0Z" fill="url(#card-lab-green)"/><path d="M35 98q24 8 56-1" stroke="#bfe587" stroke-width="5" opacity=".65" fill="none"/><path d="M55 35v26L41 85" stroke="#fffbe0" stroke-width="5" opacity=".55" fill="none"/><path d="M73 36v20" stroke="#d7e4ae" stroke-width="3" opacity=".55"/>
-                <circle cx="62" cy="68" r="5" fill="url(#card-lab-gold)"/><circle cx="70" cy="51" r="3" fill="#aaca77"/>
+                <circle class="science-card-bubble" cx="62" cy="68" r="5" fill="url(#card-lab-gold)"/><circle class="science-card-bubble" cx="70" cy="51" r="3" fill="#aaca77"/>
                 <g fill="#fff5df"><ellipse cx="54" cy="91" rx="4.5" ry="5.5"/><ellipse cx="74" cy="91" rx="4.5" ry="5.5"/></g><g fill="#40542e"><circle cx="55" cy="92" r="2.3"/><circle cx="73" cy="92" r="2.3"/></g><g fill="#b9d77f"><ellipse cx="44" cy="101" rx="5" ry="3"/><ellipse cx="85" cy="101" rx="5" ry="3"/></g><path d="M55 103q9 6 18-1" stroke="#577633" stroke-width="3" fill="none"/>
                 <g transform="rotate(5 170 76)"><path d="M139 79q-12-5-17 6m78-7q15 2 18-10" fill="none" stroke="url(#card-lab-red)" stroke-width="11"/><g fill="#6a854e"><ellipse cx="153" cy="121" rx="13" ry="7"/><ellipse cx="188" cy="121" rx="14" ry="7"/></g>
                   <path d="M139 42v35q0 31 31 31t31-31V42" stroke="#a9463c" stroke-width="30" fill="none" opacity=".2" transform="translate(0 3)"/><path d="M139 42v35q0 31 31 31t31-31V42" stroke="url(#card-lab-red)" stroke-width="27" fill="none" filter="url(#card-lab-depth)"/><path d="M139 36v17m62-17v17" stroke="url(#card-lab-cream)" stroke-width="27"/>
@@ -188,6 +209,47 @@
             </svg>
             <strong><span class="lang-en" lang="en" dir="ltr">Science Detectives: Who Am I?</span><span class="lang-ar" lang="ar" dir="rtl">محققو العلوم: من أنا؟</span></strong><span><span class="lang-en" lang="en" dir="ltr">Challenge: solve a six-scientist logic puzzle using clues.</span><span class="lang-ar" lang="ar" dir="rtl">تحدٍّ: حل لغزًا منطقيًا عن ستة علماء باستخدام الأدلة.</span></span><span class="science-play"><span class="lang-en" lang="en" dir="ltr">Play →</span><span class="lang-ar" lang="ar" dir="rtl">العب ←</span></span>
           </button>
+          <a class="science-game-card science-converter-card" href="converter.html">
+            <svg viewBox="0 0 240 140" class="science-card-art" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="conversion-card-brass" x2=".85" y2="1">
+                  <stop stop-color="#fff0b7"/><stop offset=".35" stop-color="#eeb574"/><stop offset=".68" stop-color="#9a5c3b"/><stop offset="1" stop-color="#f2cd83"/>
+                </linearGradient>
+                <linearGradient id="conversion-card-glass" x2=".9" y2="1">
+                  <stop stop-color="#f4ffec"/><stop offset=".54" stop-color="#b0ecdf"/><stop offset="1" stop-color="#599fb8"/>
+                </linearGradient>
+                <linearGradient id="conversion-card-liquid" x2=".5" y2="1">
+                  <stop stop-color="#c7ff7a"/><stop offset=".47" stop-color="#66efd1"/><stop offset="1" stop-color="#ab78f3"/>
+                </linearGradient>
+                <filter id="conversion-card-glow" x="-60%" y="-60%" width="220%" height="220%">
+                  <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#42eeca"/>
+                </filter>
+              </defs>
+              <ellipse cx="119" cy="124" rx="94" ry="8" fill="#775943" opacity=".18"/>
+              <g stroke-linecap="round" stroke-linejoin="round">
+                <g transform="rotate(-20 54 78)">
+                  <rect x="37" y="34" width="29" height="87" rx="5" fill="url(#conversion-card-brass)" stroke="#855237" stroke-width="2"/>
+                  <path d="M65 45H52m13 9h-8m8 9H52m13 9h-8m8 9H52m13 9h-8m8 9H52m13 9h-8" stroke="#684732" stroke-width="2"/>
+                </g>
+                <g transform="translate(183 96)">
+                  <circle r="23" fill="url(#conversion-card-brass)" stroke="#a36c42" stroke-width="8" stroke-dasharray="7 5"/>
+                  <circle r="17" fill="none" stroke="#ffdea0" stroke-width="2"/>
+                  <circle r="8" fill="#327d68" stroke="#805233" stroke-width="3"/>
+                </g>
+                <path d="M88 35h66l-7 9v66q0 12-13 12h-32q-13 0-13-12V43l-8-8z" fill="url(#conversion-card-glass)" stroke="#36776d" stroke-width="2.5"/>
+                <path d="M91 72q14-6 27 0t27 0v37q0 10-11 10h-32q-11 0-11-10z" fill="url(#conversion-card-liquid)"/>
+                <path d="M96 46v59m4-65h45" stroke="#f6fff1" stroke-width="3" opacity=".8"/>
+                <path d="M145 57h-12m12 10h-7m7 10h-12m12 10h-7" stroke="#337769" stroke-width="2"/>
+                <g class="science-card-bubble" fill="#d6fff2" stroke="#83ceb2"><circle cx="103" cy="86" r="3"/><circle cx="115" cy="65" r="4"/><circle cx="130" cy="54" r="2.5"/><circle cx="122" cy="24" r="4"/></g>
+                <g class="science-card-indicator" transform="translate(119 97)" fill="#236d65" stroke="#d4ffad" stroke-width="2.3" filter="url(#conversion-card-glow)">
+                  <circle r="13"/><path d="M0-12v24m0-13-9 9m9-9 9 9" fill="none"/>
+                </g>
+              </g>
+            </svg>
+            <strong><span class="lang-en" lang="en" dir="ltr">Professor David's Great Conversion Laboratory</span><span class="lang-ar hidden" lang="ar" dir="rtl">مختبر البروفيسور ديفيد للتحويلات</span></strong>
+            <span><span class="lang-en" lang="en" dir="ltr">Experiment with Professor David! Explore measurements, currencies, temperatures and much more in our magical science laboratory.</span><span class="lang-ar hidden" lang="ar" dir="rtl">جرّب وتعلّم مع البروفيسور ديفيد! استكشف القياسات والعملات ودرجات الحرارة والمزيد في مختبرنا العلمي الساحر.</span></span>
+            <span class="science-play"><span class="lang-en" lang="en" dir="ltr">Let's Experiment!</span><span class="lang-ar hidden" lang="ar" dir="rtl">هيا نجرب!</span></span>
+          </a>
         </div>
       </section>
     </section>
