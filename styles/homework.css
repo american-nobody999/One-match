@@ -1,5 +1,7 @@
 /* Author: Leslie Brockman
- Date: 10-27-2026 */
+ Date: 10-27-2026 
+ Date Modified: 2026-11-28
+ */
 .edu-page.homework-classroom {
     --classroom-accent: #426580;
     --classroom-tint: #e3eaf0;
@@ -166,9 +168,6 @@ body.edu-page.homework-classroom {
     .homework-classroom .schoolhouse-back:focus-visible { transform: none; }
 }
 
-/* One quiet, spacious area for future reviewed Homework materials. */
-.homework-classroom .classroom-materials { min-height: 12rem; }
-
 /* Exact landing Homework artwork, centered as a quiet chalkboard emblem. */
 .homework-classroom .homework-board-emblem {
     width: clamp(72px, 12vw, 100px);
@@ -180,4 +179,223 @@ body.edu-page.homework-classroom {
     display: block;
     width: 100%;
     height: auto;
+}
+
+.homework-classroom .classroom-materials {
+    --homework-cog: polygon(37% 0, 63% 0, 67% 14%, 75% 18%, 88% 12%, 100% 34%,
+        89% 44%, 89% 56%, 100% 66%, 88% 88%, 75% 82%, 67% 86%, 63% 100%, 37% 100%,
+        33% 86%, 25% 82%, 12% 88%, 0 66%, 11% 56%, 11% 44%, 0 34%, 12% 12%, 25% 18%, 33% 14%);
+    --homework-cog-metal: radial-gradient(circle, #ce8a5b 0 14%, #764530 16% 22%, #f3d18a 24% 30%,
+        transparent 32%), linear-gradient(145deg, #ffdf9d, #b87643 48%, #eac483 65%, #945732);
+    position: relative;
+    margin: 1.15rem 0 1.4rem;
+    padding: clamp(.8rem, 2.3vw, 1.4rem) clamp(.6rem, 2.4vw, 1.65rem);
+    border: 7px solid transparent;
+    border-radius: 19px;
+    background:
+        radial-gradient(circle at 10px calc(100% - 10px), #d59a63 0 2px, #824b36 2.5px 4px, transparent 4.5px) padding-box,
+        radial-gradient(circle at calc(100% - 10px) calc(100% - 10px), #d59a63 0 2px, #824b36 2.5px 4px, transparent 4.5px) padding-box,
+        radial-gradient(ellipse at 24% 0, #fff5d6, transparent 64%) padding-box,
+        radial-gradient(ellipse at 100% 86%, rgb(121 243 202 / 42%), transparent 54%) padding-box,
+        linear-gradient(145deg, #f6e6bd, #d5ecd6) padding-box,
+        repeating-linear-gradient(6deg, transparent 0 4px, rgb(104 55 29 / 24%) 5px 6px) border-box,
+        linear-gradient(145deg, #f0cc8a, #9c5e35 31%, #d59c5d 51%, #734027 79%, #c88d54) border-box;
+    box-shadow: inset 0 0 0 2px #e9bb7d, inset 0 0 0 4px #9a5c39,
+        inset 0 0 16px rgb(100 239 210 / 25%), 0 4px 0 #7e4c2e, 0 9px 17px rgb(74 67 35 / 26%);
+}
+.homework-classroom .classroom-materials::before,
+.homework-classroom .classroom-materials::after,
+.homework-classroom .homework-game-illustration::before {
+    content: "";
+    position: absolute;
+    aspect-ratio: 1;
+    background: var(--homework-cog-metal);
+    clip-path: var(--homework-cog);
+    pointer-events: none;
+}
+.homework-classroom .classroom-materials::before,
+.homework-classroom .classroom-materials::after {
+    inset-block-start: .35rem;
+    width: clamp(.95rem, 3vw, 1.9rem);
+}
+.homework-classroom .classroom-materials::before {
+    inset-inline-start: .35rem;
+    transform: rotate(-12deg);
+}
+.homework-classroom .classroom-materials::after {
+    inset-inline-end: .35rem;
+    transform: rotate(16deg);
+}
+.homework-classroom .classroom-materials > h3 {
+    margin: 0 auto .7rem;
+    padding-inline: 1.5rem;
+    color: #254c3d;
+    font-size: clamp(1.25rem, 3vw, 1.85rem);
+    line-height: 1.35;
+    text-align: center;
+    text-shadow: 0 1px #fff9e5;
+}
+.homework-classroom .classroom-materials > h3 .lang-en {
+    font-family: "Uncial Antiqua", Georgia, serif;
+}
+.homework-classroom .homework-games {
+    --homework-game-gap: clamp(.65rem, 2vw, 1.15rem);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--homework-game-gap);
+    max-width: calc(900px + 2 * var(--homework-game-gap));
+    margin-inline: auto;
+}
+.homework-classroom .homework-game-card {
+    container-type: inline-size;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 0 1 clamp(235px, calc((100% - 2 * var(--homework-game-gap)) / 3), 300px);
+    min-width: 0;
+    max-width: 300px;
+    padding: .65rem .8rem .85rem;
+    border: 5px solid transparent;
+    border-radius: 17px;
+    background:
+        radial-gradient(ellipse at 16% 12%, rgb(111 255 175 / 33%), transparent 46%) padding-box,
+        radial-gradient(ellipse at 90% 10%, rgb(88 227 255 / 28%), transparent 44%) padding-box,
+        radial-gradient(ellipse at 96% 68%, rgb(204 141 255 / 24%), transparent 43%) padding-box,
+        linear-gradient(155deg, #35866a, #266854 48%, #1b5849) padding-box,
+        linear-gradient(150deg, #ffe9ae, #b87843 32%, #e5b276 55%, #8a4e31 82%, #d7a273) border-box;
+    box-shadow: inset 0 0 0 1px #e6bd7e, inset 0 0 0 4px #965c3d,
+        0 4px 0 #7e4a30, 0 8px 13px rgb(43 63 38 / 26%);
+    text-align: center;
+}
+.homework-classroom .homework-game-card::before {
+    --homework-rivet: radial-gradient(circle at 35% 30%, #fff0bc 0 1px, #ce9464 2px, #925337 3px, transparent 4px);
+    content: "";
+    position: absolute;
+    inset: 5px;
+    background:
+        var(--homework-rivet) left top / 8px 8px no-repeat,
+        var(--homework-rivet) right top / 8px 8px no-repeat,
+        var(--homework-rivet) left bottom / 8px 8px no-repeat,
+        var(--homework-rivet) right bottom / 8px 8px no-repeat;
+    pointer-events: none;
+}
+.homework-classroom .homework-game-illustration {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.homework-classroom .homework-game-illustration::before {
+    inset: auto auto .65rem .3rem;
+    width: 1.25rem;
+    transform: rotate(12deg);
+    opacity: .7;
+}
+.homework-classroom .homework-game-illustration .david-robot {
+    display: block;
+    width: min(67%, 9.5rem);
+    filter: drop-shadow(0 4px 4px rgb(15 62 43 / 58%));
+}
+.homework-classroom .homework-crossword-tiles {
+    width: clamp(2rem, 24%, 3.25rem);
+    margin-inline-start: -.55rem;
+    transform: rotate(9deg);
+    filter: drop-shadow(0 2px 2px #285c45);
+}
+.homework-classroom .homework-game-star {
+    position: absolute;
+    inset: 19% auto auto 12%;
+    width: .85rem;
+    color: #d0ffea;
+    filter: drop-shadow(0 0 4px currentColor);
+    animation: homework-light-pulse 4.8s ease-in-out infinite;
+}
+.homework-classroom .homework-game-star::before {
+    content: "";
+    display: block;
+    aspect-ratio: 1;
+    background: currentColor;
+    clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+}
+.homework-classroom .homework-game-star:last-child {
+    inset: 11% 13% auto auto;
+    width: .65rem;
+    color: #eee1ff;
+    animation-delay: -2s;
+}
+.homework-classroom .homework-game-illustration .david-antenna-halo {
+    opacity: .55;
+    filter: drop-shadow(0 0 4px #89ff83);
+    animation: homework-light-pulse 3.8s ease-in-out infinite;
+}
+.homework-classroom .homework-game-illustration .david-eyes {
+    filter: drop-shadow(0 0 3px #76f5fa);
+}
+.homework-classroom .classroom-materials .homework-game-card h4 {
+    margin: .15rem 0 0;
+    color: #ffedb1;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    text-shadow: 0 2px #315140, 0 0 7px rgb(255 216 129 / 45%);
+}
+.homework-classroom .classroom-materials .homework-game-card p {
+    margin: .45rem 0 .75rem;
+    color: #fff8e5;
+    font-size: .95rem;
+    line-height: 1.5;
+}
+.homework-classroom .homework-game-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin-top: auto;
+    padding: .35rem 1.1rem;
+    border: 2px solid #99ff9b;
+    border-radius: .6rem;
+    background: linear-gradient(#ffe7a6, #eac17c 56%, #d39b5c);
+    color: #233c2d;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: inset 0 0 0 2px #b77d54, inset 0 3px #fff3c8, 0 3px 0 #73452c;
+}
+.homework-classroom .homework-game-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 0 8px #72ff91;
+    opacity: .6;
+    pointer-events: none;
+    animation: homework-light-pulse 4.5s ease-in-out infinite;
+}
+.homework-classroom .homework-game-link:hover,
+.homework-classroom .homework-game-link:focus-visible {
+    color: #162e22;
+    background: linear-gradient(#fff0ba, #efcb87 56%, #dcac69);
+}
+.homework-classroom .homework-game-link:active {
+    transform: translateY(2px);
+    box-shadow: inset 0 2px 5px #875532, 0 1px 0 #73452c;
+}
+.homework-classroom .homework-game-link:focus-visible {
+    outline: 2px solid #b8f9ff;
+    outline-offset: 3px;
+}
+@container (max-width: 11rem) {
+    .homework-classroom .homework-crossword-tiles { display: none; }
+}
+@keyframes homework-light-pulse {
+    0%, 100% { opacity: .4; }
+    50% { opacity: .9; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .homework-classroom .homework-game-star,
+    .homework-classroom .homework-game-illustration .david-antenna-halo,
+    .homework-classroom .homework-game-link::after { animation: none; }
+    .homework-classroom .homework-game-link:active { transform: none; }
 }
