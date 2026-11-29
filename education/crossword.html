@@ -1,0 +1,280 @@
+<!-- Author: Leslie Brockman -->
+<!-- Date: 2026-11-28 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="American Nobody999">
+    <meta name="description" content="David's bilingual crossword workshop at MPGA Education.">
+    <title>David's Crossword Workshop — MPGA Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=Uncial+Antiqua&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles2.css">
+    <link rel="stylesheet" href="../styles/edu.css">
+    <link rel="stylesheet" href="../styles/crossword.css">
+</head>
+<body class="edu-page crossword-page">
+  <header class="site-header" data-global-chrome>
+      <div class="header-container">
+
+  <!-- Existing  wordmark and decorative botanical SVGs. Do not touch the SVGS. EVER. -->
+        <div class="header-logo mpga-wordmark">
+          <svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg><span>MPGA</span><svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg></div>
+
+          <div class="header-center">
+              <h1 class="site-title state-title">
+                  <span class="lang-en">State of Palestine</span>
+                  <span class="lang-ar">دولة فلسطين</span>
+              </h1>
+              <nav id="edu-navigation" class="main-nav" aria-label="Main navigation">
+                <ul class="nav-menu">
+                  <li><a href="../index.html" class="nav-btn">
+                        <span class="lang-en">Home</span>
+                        <span class="lang-ar">الرئيسية</span>
+                  </a></li>
+                  <li><a href="../mpga.html" class="nav-btn">
+                          <span class="lang-en">MPGA</span>
+                          <span class="lang-ar">MPGA</span>
+                  </a></li>
+                  <li><a href="../about.html" class="nav-btn">
+                        <span class="lang-en">About Us</span>
+                        <span class="lang-ar">من نحن</span>
+                  </a></li>                 
+                </ul>
+              </nav>
+          </div>
+              <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                      English | العربية
+              </button>
+  <!-- Hamburger for Mobile--DO NOT TOUCH THIS!!!!!--EVER!-->
+              <button id="menu-toggle" aria-controls="edu-navigation" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                  ☰
+              </button>
+        </div>
+  </header>
+  <main class="crossword-main">
+    <svg class="workshop-pipes" viewBox="0 0 1160 650" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="workshop-pipe-metal">
+          <stop stop-color="#482918"/><stop offset=".28" stop-color="#a55e35"/>
+          <stop offset=".49" stop-color="#f2ad71"/><stop offset=".68" stop-color="#a05833"/>
+          <stop offset="1" stop-color="#41251a"/>
+        </linearGradient>
+      </defs>
+      <g opacity=".37">
+        <use href="#workshop-gear-wheel" transform="translate(56 375) rotate(-14) scale(.82)"/>
+        <use href="#workshop-gear-wheel" transform="translate(1090 529) rotate(17) scale(.95)"/>
+        <use href="#workshop-gear-wheel" transform="translate(1020 579) rotate(-8) scale(.57)"/>
+      </g>
+      <g fill="none" stroke-linejoin="round">
+        <path d="M20 32v275q0 28 28 28h126M1140 98v353q0 32-32 32H982" stroke="#09241d" stroke-width="24"/>
+        <path d="M20 32v275q0 28 28 28h126M1140 98v353q0 32-32 32H982" stroke="url(#workshop-pipe-metal)" stroke-width="15"/>
+        <path d="M9 100h22M9 270h22m1098-98h22m-22 215h22" stroke="#dba269" stroke-width="8"/>
+      </g>
+    </svg>
+    <section class="workshop-welcome workshop-panel" aria-labelledby="workshop-title">
+      <svg class="workshop-gear" viewBox="0 0 216 168" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="workshop-gear-brass" x2=".72" y2="1">
+            <stop stop-color="#ffe6a4"/><stop offset=".28" stop-color="#d49a54"/>
+            <stop offset=".64" stop-color="#815129"/><stop offset="1" stop-color="#e5b56c"/>
+          </linearGradient>
+          <g id="workshop-gear-wheel">
+            <path d="M-11-51h22l3 12 10 5 12-6 15 15-6 12 5 10 12 3v21l-12 3-5 10 6 12-15 15-12-6-10 5-3 12h-22l-3-12-10-5-12 6-15-15 6-12-5-10-12-3V0l12-3 5-10-6-12 15-15 12 6 10-5z" transform="translate(0 -10)" fill="url(#workshop-gear-brass)" stroke="#4d2b1a" stroke-width="3"/>
+            <circle r="36" fill="#5e3b24" stroke="#ffdc95" stroke-width="2"/>
+            <circle r="32" fill="#0b3229" stroke="#a86d42" stroke-width="2"/>
+            <path d="M0-31v62M-27-16l54 32m0-32-54 32" stroke="url(#workshop-gear-brass)" stroke-width="9"/>
+            <circle r="13" fill="url(#workshop-gear-brass)" stroke="#eac080" stroke-width="2"/>
+            <circle r="6" fill="#48311e"/>
+          </g>
+        </defs>
+        <use href="#workshop-gear-wheel" transform="translate(134 65) rotate(12)"/>
+        <use href="#workshop-gear-wheel" transform="translate(62 114) rotate(-19) scale(.55)"/>
+      </svg>
+      <h2 id="workshop-title"><span class="lang-en" lang="en">David's Crossword Workshop</span><span class="lang-ar hidden" lang="ar" dir="rtl">ورشة ديفيد للكلمات المتقاطعة</span></h2>
+      <div class="david-welcome">
+        <div class="david-reserved" aria-hidden="true">
+          <svg class="david-robot" viewBox="0 0 290 248" focusable="false">
+            <defs>
+              <linearGradient id="david-brass" x2=".78" y2="1">
+                <stop stop-color="#fff3c4"/><stop offset=".19" stop-color="#e6b66d"/>
+                <stop offset=".43" stop-color="#a66a36"/><stop offset=".65" stop-color="#dba564"/>
+                <stop offset=".85" stop-color="#9a5a30"/><stop offset="1" stop-color="#533624"/>
+              </linearGradient>
+              <linearGradient id="david-copper" x2=".65" y2="1">
+                <stop stop-color="#ffd49e"/><stop offset=".27" stop-color="#c98150"/>
+                <stop offset=".65" stop-color="#8e4932"/><stop offset="1" stop-color="#4a2926"/>
+              </linearGradient>
+              <linearGradient id="david-glass" x2=".22" y2="1">
+                <stop stop-color="#1f6869"/><stop offset=".45" stop-color="#102e36"/><stop offset="1" stop-color="#071e26"/>
+              </linearGradient>
+              <radialGradient id="david-cyan" cx=".36" cy=".29" r=".78">
+                <stop stop-color="#efffff"/><stop offset=".42" stop-color="#76f5fa"/><stop offset="1" stop-color="#1ab0c1"/>
+              </radialGradient>
+              <g id="david-rivet">
+                <circle r="3.4" fill="#f3cc8b" stroke="#6b4028"/>
+                <path d="m-1.4 1.4 2.8-2.8" stroke="#765039" stroke-linecap="round"/>
+              </g>
+              <g id="david-ear">
+                <circle r="18" fill="url(#david-copper)" stroke="#643d29" stroke-width="2"/>
+                <circle r="12" fill="#593725" stroke="#f1c181" stroke-width="2"/>
+                <circle r="10" fill="none" stroke="#d19a60" stroke-width="3" stroke-dasharray="2 3"/>
+                <circle r="4" fill="#7ce8d9" stroke="#2b605c"/>
+              </g>
+            </defs>
+            <ellipse cx="151" cy="231" rx="87" ry="9" fill="#051b16" opacity=".65"/>
+            <g stroke-linecap="round" stroke-linejoin="round">
+              <path d="m121 137-26 5-24-20-15-31M185 140l25 14 10 27" fill="none" stroke="#472f27" stroke-width="21"/>
+              <path d="m121 137-26 5-24-20-15-31M185 140l25 14 10 27" fill="none" stroke="url(#david-copper)" stroke-width="15"/>
+              <path d="m88 138-14-13M196 147l9 6" fill="none" stroke="#efb27b" stroke-width="2"/>
+              <g fill="url(#david-brass)" stroke="#603a29" stroke-width="2">
+                <circle cx="71" cy="122" r="9"/><circle cx="210" cy="154" r="9"/>
+                <path d="M47 94c-7-4-13-11-13-20l-1-9c0-5 6-6 8-2l4 10-2-19c0-6 7-7 9-1l5 18 2-17c1-6 8-5 8 1l-1 21 6-8c4-4 10 1 7 6l-9 16c-5 9-14 12-23 4z"/>
+                <path d="M215 178c8-6 18 0 20 9l1 9c0 6-7 7-9 2l-3-7 1 11c0 5-7 6-9 1l-3-11-2 6c-2 5-8 3-8-2 0-8 4-14 12-18z"/>
+              </g>
+              <path d="m48 86 9 3 7-3M24 73l-7-4m11-11-4-8" fill="none" stroke="#f4d69d" stroke-width="2"/>
+              <path d="M126 193v19m52-19v19" stroke="#643f2a" stroke-width="16"/>
+              <path d="M126 195v14m52-14v14" stroke="url(#david-copper)" stroke-width="10"/>
+              <path d="M118 207h15c8 0 10 7 10 17v4h-39v-5c0-10 5-16 14-16zm47 21v-4c0-10 3-17 10-17h14c9 0 15 7 15 17v4z" fill="url(#david-brass)" stroke="#573626" stroke-width="2"/>
+              <path d="M105 224h37m24 0h37" stroke="#4e3228" stroke-width="3"/>
+              <rect x="107" y="129" width="92" height="73" rx="26" fill="url(#david-brass)" stroke="#583824" stroke-width="3"/>
+              <path d="M115 155c2-12 10-18 23-19m52 41c-2 9-8 15-17 18" fill="none" stroke="#ffdc9b" stroke-width="2" opacity=".7"/>
+              <circle cx="153" cy="165" r="27" fill="url(#david-copper)" stroke="#ffce90" stroke-width="2"/>
+              <circle cx="153" cy="165" r="21" fill="url(#david-glass)" stroke="#3d2922" stroke-width="3"/>
+              <circle cx="153" cy="165" r="16.5" fill="none" stroke="#62e8cc" stroke-width="1.5" opacity=".8"/>
+              <text x="153" y="173" fill="#bbfff1" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22">D</text>
+              <use href="#david-rivet" x="120" y="173"/><use href="#david-rivet" x="186" y="173"/>
+              <path d="M152 38l9-21" stroke="#77462d" stroke-width="8"/>
+              <path d="M153 36l9-20" stroke="#e5b27a" stroke-width="3"/>
+              <circle class="david-antenna-halo" cx="163" cy="15" r="11" fill="#89ff83"/>
+              <circle cx="163" cy="15" r="7" fill="#81fa75" stroke="#3c8150" stroke-width="2"/>
+              <circle cx="161" cy="13" r="2" fill="#e8ffd2"/>
+              <use href="#david-ear" x="94" y="86"/><use href="#david-ear" x="211" y="86"/>
+              <rect x="95" y="36" width="116" height="99" rx="34" fill="url(#david-brass)" stroke="#533424" stroke-width="3"/>
+              <path d="M104 67c3-14 17-24 34-24h31" fill="none" stroke="#fff0bc" stroke-width="2.5" opacity=".8"/>
+              <rect x="105" y="57" width="96" height="65" rx="24" fill="url(#david-copper)" stroke="#f2c584" stroke-width="2"/>
+              <rect x="110" y="62" width="86" height="54" rx="19" fill="url(#david-glass)" stroke="#563b2c" stroke-width="2"/>
+              <path d="M116 79q3-11 15-12h43" fill="none" stroke="#76d6cb" stroke-width="1.3" opacity=".35"/>
+              <g class="david-eyes" fill="url(#david-cyan)">
+                <ellipse cx="132" cy="84" rx="10" ry="12"/><ellipse cx="174" cy="84" rx="10" ry="12"/>
+                <path d="M129 80h.01m42 0h.01" stroke="#fff" stroke-width="4"/>
+              </g>
+              <path d="M141 100q12 15 24 0" fill="none" stroke="#93f2e5" stroke-width="2.7"/>
+              <use href="#david-rivet" x="116" y="53"/><use href="#david-rivet" x="190" y="53"/>
+              <use href="#david-rivet" x="119" y="124"/><use href="#david-rivet" x="187" y="124"/>
+            </g>
+          </svg>
+        </div>
+        <p><span class="lang-en" lang="en">Hello, little explorers! I'm David. Let's discover Palestine, one word at a time!</span><span class="lang-ar hidden" lang="ar" dir="rtl">مرحبًا أيها المستكشفون الصغار! أنا ديفيد. هيا نكتشف فلسطين، كلمةً تلو الأخرى!</span></p>
+      </div>
+    </section>
+    <section class="workshop-levels" aria-labelledby="levels-title">
+      <h2 id="levels-title"><span class="lang-en" lang="en">Choose your level</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر مستواك</span></h2>
+      <div class="level-grid">
+        <button type="button" class="level-console level-one" data-level="1">
+          <svg class="level-peace" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <circle class="level-peace-tube" cx="32" cy="32" r="24"/>
+            <path class="level-peace-tube" d="M32 8v48M15 49l17-17 17 17"/>
+            <circle class="level-peace-center" cx="32" cy="32" r="9"/>
+            <text x="32" y="32">1</text>
+          </svg>
+          <span class="level-name"><span class="lang-en" lang="en">Little Explorer</span><span class="lang-ar hidden" lang="ar" dir="rtl">المستكشف الصغير</span></span>
+          <span class="level-clues"><span class="lang-en" lang="en">, 5 clues</span><span class="lang-ar hidden" lang="ar" dir="rtl">، ٥ تلميحات</span></span>
+        </button>
+        <button type="button" class="level-console level-two" data-level="2">
+          <svg class="level-peace" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <circle class="level-peace-tube" cx="32" cy="32" r="24"/>
+            <path class="level-peace-tube" d="M32 8v48M15 49l17-17 17 17"/>
+            <circle class="level-peace-center" cx="32" cy="32" r="9"/>
+            <text x="32" y="32">2</text>
+          </svg>
+          <span class="level-name"><span class="lang-en" lang="en">Curious Inventor</span><span class="lang-ar hidden" lang="ar" dir="rtl">المخترع الفضولي</span></span>
+          <span class="level-clues"><span class="lang-en" lang="en">, 8 clues</span><span class="lang-ar hidden" lang="ar" dir="rtl">، ٨ تلميحات</span></span>
+        </button>
+        <button type="button" class="level-console level-three" data-level="3">
+          <svg class="level-peace" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <circle class="level-peace-tube" cx="32" cy="32" r="24"/>
+            <path class="level-peace-tube" d="M32 8v48M15 49l17-17 17 17"/>
+            <circle class="level-peace-center" cx="32" cy="32" r="9"/>
+            <text x="32" y="32">3</text>
+          </svg>
+          <span class="level-name"><span class="lang-en" lang="en">Junior Adventurer</span><span class="lang-ar hidden" lang="ar" dir="rtl">المغامر الصغير</span></span>
+          <span class="level-clues"><span class="lang-en" lang="en">, 12 clues</span><span class="lang-ar hidden" lang="ar" dir="rtl">، ١٢ تلميحًا</span></span>
+        </button>
+        <button type="button" class="level-console level-four" data-level="4">
+          <svg class="level-peace" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <circle class="level-peace-tube" cx="32" cy="32" r="24"/>
+            <path class="level-peace-tube" d="M32 8v48M15 49l17-17 17 17"/>
+            <circle class="level-peace-center" cx="32" cy="32" r="9"/>
+            <text x="32" y="32">4</text>
+          </svg>
+          <span class="level-name"><span class="lang-en" lang="en">Word Engineer</span><span class="lang-ar hidden" lang="ar" dir="rtl">مهندس الكلمات</span></span>
+          <span class="level-clues"><span class="lang-en" lang="en">, 16 clues</span><span class="lang-ar hidden" lang="ar" dir="rtl">، ١٦ تلميحًا</span></span>
+        </button>
+        <button type="button" class="level-console level-five" data-level="5">
+          <svg class="level-peace" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <circle class="level-peace-tube" cx="32" cy="32" r="24"/>
+            <path class="level-peace-tube" d="M32 8v48M15 49l17-17 17 17"/>
+            <circle class="level-peace-center" cx="32" cy="32" r="9"/>
+            <text x="32" y="32">5</text>
+          </svg>
+          <span class="level-name"><span class="lang-en" lang="en">Explorer of Palestine</span><span class="lang-ar hidden" lang="ar" dir="rtl">مستكشف فلسطين</span></span>
+          <span class="level-clues"><span class="lang-en" lang="en">, 20 clues</span><span class="lang-ar hidden" lang="ar" dir="rtl">، ٢٠ تلميحًا</span></span>
+        </button>
+      </div>
+    </section>
+    <section class="workshop-gameplay workshop-panel" aria-labelledby="gameplay-title">
+      <h2 id="gameplay-title">Little Explorer</h2>
+      <div id="crossword-game"></div>
+    </section>
+    <a class="workshop-back" href="homework.html"><span class="lang-en" lang="en">← Back to Homework</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى الواجبات المنزلية →</span></a>
+  </main>
+  <footer class="site-footer" data-global-chrome>
+        <div class="footer-container">
+        <div class="footer-row">
+          <a href="../legal.html" class="footer-btn footer-btn-left">
+            <span class="lang-en">Legal</span>
+            <span class="lang-ar">قانوني</span>
+          </a>
+
+          <div class="footer-content">
+            <svg class="footer-flourish" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
+              <g fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                <g>
+                  <path d="M70 25Q38 27 10 9" fill="none"/>
+                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+                </g>
+                <g transform="translate(140 0) scale(-1 1)">
+                  <path d="M70 25Q38 27 10 9" fill="none"/>
+                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+                </g>
+              </g>
+            </svg>
+            <p class="footer-text">
+              <span class="lang-en">From the Ashes, A State rises</span>
+              <span class="lang-ar">من الرماد، تنهض دولة</span>
+            </p>
+            <p class="copyright">
+              <span class="lang-en">&copy; 2026 American Nobody999</span>
+              <span class="lang-ar">&copy; 2026 أمريكي Nobody999</span>
+            </p>
+          </div>
+          <a href="../contact.html" class="footer-btn footer-btn-right">
+            <span class="lang-en">Contact Us</span>
+            <span class="lang-ar">اتصل بنا</span>
+          </a>
+            </div>
+        </div>
+  </footer>
+  <script src="../js/main.js"></script>
+  <script src="../js/crossword.js"></script>
+</body>
+</html>
