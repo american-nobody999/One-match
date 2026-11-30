@@ -1,0 +1,618 @@
+
+/* Author: Leslie Brockman
+modified: 11-30-2026 */
+
+
+@import url("https://fonts.googleapis.com/css2?family=Bungee&display=swap");
+
+.soccer-page { background: linear-gradient(#b5dceb, #deedd2 42%, #acc17d); }
+
+.soccer-page .academy {
+    --ink: #203c34;
+    --cream: #fff3cf;
+    --brass: linear-gradient(135deg, #f0ce82, #a76d39 42%, #f2cf83 63%, #805132);
+    --wood: repeating-linear-gradient(3deg, transparent 0 6px, #52322027 7px 8px),
+        linear-gradient(130deg, #a56d43, #784730 52%, #9b6942);
+    --metal: linear-gradient(145deg, #394943, #212e2c 52%, #47554d);
+    max-width: 1180px;
+    margin-inline: auto;
+    padding: clamp(.7rem, 2.5vw, 1.6rem);
+    color: var(--ink);
+    text-align: center;
+}
+
+.soccer-page .academy [hidden] { display: none !important; }
+.soccer-page .academy :is(button, input, a, .academy-controls):focus-visible {
+    outline: 3px solid #fff1b0;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 7px #25493c;
+}
+.soccer-page .academy button { cursor: pointer; }
+.soccer-page .academy button:disabled { opacity: .62; cursor: default; }
+.soccer-page .academy :is(button, input) { font: inherit; }
+.soccer-page .academy .lang-ar { text-align: center; }
+
+.soccer-page .academy-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.soccer-page .academy-heading {
+    display: grid;
+    justify-items: center;
+    gap: .3rem;
+    margin-bottom: .35rem;
+}
+.soccer-page .academy-heading h2 {
+    position: relative;
+    max-width: 100%;
+    margin: 0;
+    color: #173e2d;
+    font-size: clamp(1.15rem, 4vw, 2.15rem);
+    line-height: 1.15;
+    text-align: center;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+    text-shadow: 0 1px 1px #d2a356;
+}
+
+.soccer-page .academy-heading h2 .lang-en {
+    font-family: "Bungee", "Arial Black", system-ui, sans-serif;
+    font-weight: 900;
+    letter-spacing: .035em;
+}
+
+.soccer-page .academy-heading h2::after {
+    display: block;
+    width: 4.4rem;
+    height: 1rem;
+    margin: .22rem auto 0;
+    background:
+        var(--brass) left center / 1.45rem 2px no-repeat,
+        var(--brass) right center / 1.45rem 2px no-repeat;
+    content: "";
+}
+
+.soccer-page .academy-heading h2::before {
+    position: absolute;
+    bottom: 0;
+    left: calc(50% - .5rem);
+    width: 1rem;
+    height: 1rem;
+    direction: ltr;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='8.5' fill='%23fff6db' stroke='%2324382c'/%3E%3Cpath d='m10 6 4 3-1.5 4h-5L6 9Zm0-4 2 2-2 2-2-2ZM2 9l2-2 2 2-1 3-3-1Zm16 0-2-2-2 2 1 3 3-1ZM5 16l2-3 2 3-1 2Zm10 0-2-3-2 3 1 2Z' fill='%2324382c'/%3E%3C/svg%3E") center / 1rem 1rem no-repeat;
+    transform-origin: center;
+    animation: academy-heading-ball-spin 2s linear infinite;
+    pointer-events: none;
+    content: "";
+}
+
+@keyframes academy-heading-ball-spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .soccer-page .academy-heading h2::before { animation: none; }
+}
+
+.soccer-page .academy :is(.academy-link, .academy-start) {
+    display: inline-grid;
+    place-items: center;
+    min-height: 44px;
+    padding: .45rem 1rem;
+    border: 2px solid #c38f50;
+    border-radius: .65rem;
+    background: var(--wood);
+    color: var(--cream);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: inset 0 0 0 1px #e2b976, 0 3px 0 #5e3d29;
+}
+
+.soccer-page .academy-stadium {
+    overflow: hidden;
+    border: 3px solid #8a643b;
+    border-radius: 1.25rem;
+    background: #69974e;
+    box-shadow: 0 10px 24px #374a362d;
+}
+.soccer-page .academy-board-frame {
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .55rem;
+    border-bottom: 3px solid #6c4b30;
+    background: radial-gradient(circle, #fff4c8 10%, #dcac69 28%, #7d5637 55%, transparent 58%) left .17rem top .14rem / .65rem .65rem no-repeat,
+        radial-gradient(circle, #fff4c8 10%, #dcac69 28%, #7d5637 55%, transparent 58%) right .17rem top .14rem / .65rem .65rem no-repeat,
+        var(--brass);
+}
+.soccer-page .academy-scoreboard {
+    display: grid;
+    grid-template-columns: 1.25fr repeat(4, 1fr);
+    flex: 1;
+    gap: clamp(.2rem, .8vw, .6rem);
+    min-width: 0;
+    margin: 0;
+    padding: .45rem .35rem;
+    border: 2px solid #61442e;
+    border-radius: .65rem;
+    background: var(--metal);
+    color: var(--cream);
+    box-shadow: inset 0 1px 6px #121d1b;
+}
+.soccer-page .academy-scoreboard > div { min-width: 0; }
+.soccer-page .academy-scoreboard dt { font-size: clamp(.65rem, 2vw, .95rem); overflow-wrap: anywhere; }
+.soccer-page .academy-scoreboard dd {
+    min-width: 0;
+    margin: .22rem 0 0;
+    padding: .25em .12em;
+    border: 1px solid #697057;
+    border-radius: .28rem;
+    background: linear-gradient(#151f1d 48%, #514e36 50%, #151f1d 54%);
+    color: #ffdc85;
+    font: 700 clamp(.62rem, 2vw, 1.1rem)/1.25 ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+.soccer-page .academy-scene { display: block; width: 100%; height: auto; }
+
+.soccer-page .academy-player[data-kit="olive"] { --jersey: #308259; --trim: #f1c863; --shorts: #254e43; }
+.soccer-page .academy-player[data-kit="poppy"] { --jersey: #b4414e; --trim: #fff0c9; --shorts: #603b43; }
+.soccer-page .academy-player[data-kit="sky"] { --jersey: #438bb4; --trim: #d3edfc; --shorts: #263f68; }
+.soccer-page .academy-player[data-kit="violet"] { --jersey: #775dac; --trim: #b8ebc9; --shorts: #46385a; }
+
+.soccer-page .academy-cloud-drift { animation: academy-drift 26s ease-in-out infinite alternate; }
+.soccer-page .academy-cloud-delay { animation-delay: -13s; }
+.soccer-page .academy-flag-cloth { transform-origin: 0 0; animation: academy-wave 3s ease-in-out infinite alternate; }
+.soccer-page .academy-fan { animation: academy-cheer 2.4s ease-in-out infinite alternate; }
+.soccer-page .academy-fan-delay { animation-delay: -.9s; }
+
+.soccer-page .academy-player[data-pose="run"] :is(.academy-leg-front, .academy-leg-back) {
+    transform-origin: 0 -17px;
+    animation: academy-stride .28s ease-in-out infinite alternate;
+}
+.soccer-page .academy-player[data-pose="run"] .academy-leg-back { animation-delay: -.28s; }
+.soccer-page .academy-player[data-pose="kick"] .academy-leg-front {
+    transform-origin: 0 -17px;
+    animation: academy-strike .25s ease-out both;
+}
+@keyframes academy-drift { from { transform: translateX(-9px); } to { transform: translateX(24px); } }
+@keyframes academy-wave { from { transform: skewY(-4deg) scaleX(.92); } to { transform: skewY(4deg); } }
+@keyframes academy-cheer { from { transform: translateY(1px); } to { transform: translateY(-3px); } }
+@keyframes academy-stride { from { transform: rotate(-26deg); } to { transform: rotate(26deg); } }
+@keyframes academy-strike { 0% { transform: rotate(-15deg); } 38% { transform: rotate(-59deg); } 100% { transform: rotate(0); } }
+
+.soccer-page .academy-controls {
+    --joystick-size: 116px;
+    --kick-size: 100px;
+    --pause-size: 46px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: max-content max-content;
+    align-items: start;
+    justify-content: center;
+    gap: .15rem clamp(1rem, 3vw, 2rem);
+    width: fit-content;
+    max-width: min(100%, 440px);
+    margin: .18rem auto .3rem;
+    padding: .3rem clamp(.45rem, 2vw, 1rem) .24rem;
+    border: 2px solid #bc894f;
+    border-radius: .85rem;
+    background: var(--wood);
+    color: var(--cream);
+    box-shadow: inset 0 0 0 1px #eac079, 0 3px 0 #695039;
+    direction: ltr;
+}
+
+.soccer-page .academy-control {
+    display: grid;
+    grid-template-rows: var(--joystick-size) auto;
+    align-items: center;
+    justify-items: center;
+    gap: .15rem;
+}
+
+.soccer-page .academy-control-label {
+    font-size: .72rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.soccer-page .academy-control-info {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-width: 0;
+}
+
+.soccer-page .academy-joystick {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: var(--joystick-size);
+    aspect-ratio: 1;
+    padding: 5px;
+    border: 5px solid #a87443;
+    border-radius: 50%;
+    background: var(--metal);
+    color: #ffe2a1;
+    box-shadow: inset 0 0 0 2px #e2b973, inset 0 0 12px #081616, 0 3px 0 #58412e;
+    touch-action: none;
+    user-select: none;
+}
+.soccer-page .academy-stick-marks { position: absolute; inset: 7%; pointer-events: none; font-size: .63rem; }
+.soccer-page .academy-stick-marks > span { position: absolute; }
+.soccer-page .academy-stick-marks > :nth-child(1) { top: 0; left: 50%; translate: -50% 0; }
+.soccer-page .academy-stick-marks > :nth-child(2) { right: 0; top: 50%; translate: 0 -50%; }
+.soccer-page .academy-stick-marks > :nth-child(3) { bottom: 0; left: 50%; translate: -50% 0; }
+.soccer-page .academy-stick-marks > :nth-child(4) { left: 0; top: 50%; translate: 0 -50%; }
+.soccer-page .academy-stick-handle {
+    width: 43%;
+    aspect-ratio: 1;
+    border: 2px solid #bf8c50;
+    border-radius: 50%;
+    background: radial-gradient(circle at 32% 26%, #f6d78a, #96704c 45%, #283c37 65%);
+    box-shadow: 0 4px 7px #0d1719;
+    transform: translate(var(--stick-x, 0px), var(--stick-y, 0px));
+    pointer-events: none;
+}
+
+.soccer-page .academy-action-controls {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    align-items: start;
+    gap: clamp(.35rem, 1.5vw, .65rem);
+}
+.soccer-page .academy :is(.academy-kick, .academy-pause) {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 .35em;
+    border: 2px solid #bc894f;
+    border-radius: .65rem;
+    background: var(--metal);
+    color: var(--cream);
+    font-weight: 700;
+    box-shadow: inset 0 0 0 1px #eac079, 0 3px 0 #695039;
+    touch-action: none;
+    user-select: none;
+}
+.soccer-page .academy .academy-kick {
+    width: var(--kick-size);
+    min-width: var(--kick-size);
+    align-content: center;
+    gap: .15rem;
+    aspect-ratio: 1;
+    border: 4px solid #bd8c50;
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 26%, #4f9866, #22543d 65%, #17352d);
+    color: #fff7d7;
+    box-shadow: inset 0 0 0 2px #f1ce7e, 0 4px 0 #61492f;
+}
+.soccer-page .academy-controls .academy-pause {
+    width: var(--pause-size);
+    height: var(--pause-size);
+}
+.soccer-page .academy-control-ball { width: clamp(18px, 4vw, 26px); height: auto; }
+.soccer-page .academy-joystick,
+.soccer-page .academy-controls :is(.academy-kick, .academy-pause) { box-sizing: border-box; }
+.soccer-page .academy-kick:is(.is-charging, :active) { transform: translateY(2px); filter: brightness(1.17); }
+.soccer-page .academy-control-info p { margin: .18rem 0; text-indent: 0; text-align: center; }
+.soccer-page .academy-status { font-weight: 700; overflow-wrap: anywhere; }
+.soccer-page .academy-status bdi { margin-inline-end: .2em; }
+.soccer-page .academy-key-guide { font-size: clamp(.72rem, 1.8vw, .95rem); line-height: 1.4; }
+.soccer-page .academy-power { margin-block: .35rem; font-size: .85rem; }
+.soccer-page .academy-power progress { display: block; width: min(100%, 12rem); margin: .25rem auto; accent-color: #286e4c; }
+
+.soccer-page .academy-stage {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    overflow: hidden;
+    align-items: start;
+    background: #537d43;
+}
+
+.soccer-page .academy-stage > * { grid-area: 1 / 1; }
+.soccer-page .academy-stage .academy-scene { margin-top: -5.5%; }
+.soccer-page .academy[data-activity="penalty"] .academy-scoreboard { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.soccer-page .academy-overlay {
+    position: relative;
+    z-index: 2;
+    align-self: center;
+    width: min(calc(100% - 1.1rem), 540px);
+    margin: .65rem auto;
+    padding: clamp(.65rem, 2vw, 1rem);
+    border: 4px solid #a87749;
+    border-radius: 1rem;
+    background: var(--wood);
+    color: var(--cream);
+    box-shadow: inset 0 0 0 2px #e0b271, 0 0 0 1px #57392b, 0 8px 15px #172b25aa;
+}
+
+.soccer-page .academy-setup {
+    display: grid;
+    grid-template-columns: minmax(55px, .4fr) minmax(0, 1.6fr);
+    align-items: center;
+    gap: clamp(.4rem, 2vw, 1rem);
+}
+
+.soccer-page .academy-setup form { min-width: 0; }
+.soccer-page .academy-setup .academy-start { margin: .2rem .12rem; }
+
+.soccer-page .academy-results svg { display: block; width: 65px; height: auto; margin: 0 auto .35rem; }
+.soccer-page .academy-results h3 { margin-bottom: .35rem; }
+.soccer-page .academy-results p { margin: .3rem 0; text-indent: 0; }
+.soccer-page .academy-result-actions,
+.soccer-page .academy-return { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.soccer-page .academy-return { align-items: stretch; margin-block: .45rem; }
+.soccer-page .academy-return > * { max-width: 100%; overflow-wrap: anywhere; }
+
+.soccer-page .academy-shot-feedback {
+    z-index: 1;
+    align-self: center;
+    justify-self: center;
+    max-width: 85%;
+    padding: .3em .75em;
+    border: 2px solid #e9bb6e;
+    border-radius: .7rem;
+    background: #203b31;
+    color: #fff0c2;
+    font-size: clamp(1rem, 4vw, 2.5rem);
+    font-weight: 800;
+    pointer-events: none;
+}
+.soccer-page .academy-shot-feedback:empty { opacity: 0; }
+.soccer-page .academy[data-state="results"] .academy-shot-feedback { opacity: 0; }
+
+.soccer-page .academy-celebration {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+.soccer-page .academy-celebration i {
+    position: absolute;
+    top: 44%;
+    left: 50%;
+    color: #ffe38a;
+    font-size: clamp(.85rem, 4vw, 2.4rem);
+    font-style: normal;
+    text-shadow: 0 0 5px #8b5631;
+    animation: academy-burst .95s ease-out both;
+}
+.soccer-page .academy-celebration i:nth-child(1) { --burst-x: -24vw; --burst-y: -9vw; }
+.soccer-page .academy-celebration i:nth-child(2) { --burst-x: -14vw; --burst-y: 9vw; }
+.soccer-page .academy-celebration i:nth-child(3) { --burst-x: 1vw; --burst-y: -13vw; }
+.soccer-page .academy-celebration i:nth-child(4) { --burst-x: 14vw; --burst-y: 9vw; }
+.soccer-page .academy-celebration i:nth-child(5) { --burst-x: 23vw; --burst-y: -8vw; }
+.soccer-page .academy[data-outcome="goal"] #academy-right-net { animation: academy-net .65s ease-out; }
+.soccer-page .academy[data-outcome="goal"] .academy-fan { animation-duration: .18s; }
+.soccer-page .academy[data-state="paused"] :is(#academy-right-net, .academy-fan, .academy-celebration i) { animation-play-state: paused; }
+.soccer-page .academy-kick[aria-disabled="true"] { opacity: .62; cursor: default; }
+@keyframes academy-burst {
+    from { transform: translate(-50%, -50%) scale(.5); opacity: 1; }
+    to { transform: translate(var(--burst-x), var(--burst-y)) rotate(45deg); opacity: 0; }
+}
+@keyframes academy-net {
+    25% { transform: translateX(-7px) skewY(-3deg); }
+    65% { transform: translateX(2px) skewY(2deg); }
+    100% { transform: none; }
+}
+
+.soccer-page .academy-preview svg { display: block; width: min(100%, 160px); height: auto; margin: auto; }
+.soccer-page .academy-setup h3 { margin: 0 0 .55rem; }
+.soccer-page .academy-setup fieldset { min-width: 0; margin: .6rem 0; padding: 0; border: 0; }
+.soccer-page .academy-setup legend { margin: 0 auto .25rem; padding: 0; font-weight: 700; }
+.soccer-page .academy-name { display: block; font-size: .9rem; }
+.soccer-page #academy-name {
+    width: min(100%, 15rem);
+    min-height: 44px;
+    padding: .35rem .6rem;
+    border: 2px solid #827952;
+    border-radius: .45rem;
+    background: #fff9e6;
+    color: var(--ink);
+}
+.soccer-page :is(.academy-kit-options, .academy-difficulties) { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
+.soccer-page :is(.academy-kit-choice, .academy-difficulties label) { position: relative; cursor: pointer; }
+.soccer-page :is(.academy-kit-choice, .academy-difficulties label) input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.soccer-page .academy-kit-swatch {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border: 3px solid #795e3b;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--jersey) 48%, var(--trim) 49% 59%, var(--shorts) 60%);
+}
+.soccer-page .academy-difficulties label > span {
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    padding: .25rem .55rem;
+    border: 2px solid #9e8960;
+    border-radius: .45rem;
+    background: #f6efd1;
+}
+.soccer-page :is(.academy-kit-choice, .academy-difficulties label) input:checked + span { border-color: #255141; box-shadow: inset 0 0 0 2px #fff0af; }
+.soccer-page :is(.academy-kit-choice, .academy-difficulties label) input:focus-visible + span { outline: 3px solid #235743; outline-offset: 2px; }
+
+.soccer-page .academy-difficulties label > span { color: #27382d; }
+.soccer-page .academy-difficulties label input:checked + span {
+    border-color: #f3ce7e;
+    background: #214738;
+    color: #fff3cf;
+    box-shadow: inset 0 0 0 1px #cc9b58, 0 0 6px #f3ce7e80;
+}
+.soccer-page .academy-difficulties label:hover > span { filter: brightness(1.08); }
+.soccer-page .academy-difficulties label:active > span { transform: translateY(1px); }
+
+.soccer-page .academy-scoreboard dd[data-warning="true"] {
+    border-color: #ffc282;
+    background: #733d31;
+    color: #fff1bf;
+}
+.soccer-page .academy[data-activity="course"] .academy-shot-feedback {
+    align-self: start;
+    margin-top: .4rem;
+    font-size: clamp(.85rem, 2.5vw, 1.45rem);
+}
+.soccer-page .academy[data-activity="course"][data-outcome="goal"] .academy-shot-feedback {
+    font-size: clamp(1rem, 4vw, 2.5rem);
+}
+.soccer-page .academy[data-state="paused"] .academy-player :is(.academy-leg-front, .academy-leg-back) {
+    animation-play-state: paused;
+}
+
+@media (max-width: 560px) {
+    .soccer-page .academy-stage .academy-scene { margin-top: -14%; }
+    .soccer-page .academy-board-frame { gap: .3rem; padding: .4rem .35rem; }
+}
+
+@media (orientation: landscape) and (max-height: 560px) and (max-width: 1000px) {
+    .soccer-page .academy { max-width: 720px; }
+    .soccer-page .academy-stage .academy-scene { margin-top: -17%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .soccer-page .academy :is(.academy-cloud-drift, .academy-flag-cloth, .academy-fan, .academy-leg-front, .academy-leg-back, #academy-right-net, .academy-celebration i) {
+        animation: none !important;
+    }
+}
+
+/* Championship scoreboard, match effects and trophy */
+.soccer-page .academy-overtime {
+    position: absolute;
+    z-index: 3;
+    inset: auto auto -.7rem 50%;
+    transform: translateX(-50%);
+    padding: .15rem .55rem;
+    border: 1px solid #ffd67e;
+    border-radius: .5rem;
+    background: #603d29;
+    color: #fff0bb;
+    font-size: clamp(.68rem, 2vw, .9rem);
+    font-weight: 700;
+    white-space: nowrap;
+}
+.soccer-page .academy-board-frame { position: relative; }
+.soccer-page .academy-total-stars { margin: 0 0 .4rem; color: #ffdf8e; font-weight: 700; text-indent: 0; }
+.soccer-page .academy-results .academy-trophy { width: min(48%, 190px); }
+.soccer-page .academy-results #academy-result-name { color: #ffe293; font-weight: 700; overflow-wrap: anywhere; }
+.soccer-page .academy[data-activity="match"] .academy-shot-feedback {
+    align-self: start;
+    margin-top: .65rem;
+    font-size: clamp(.9rem, 3vw, 1.75rem);
+}
+.soccer-page .academy-whistle {
+    position: absolute;
+    top: 4%;
+    right: 4%;
+    z-index: 1;
+    width: clamp(24px, 6vw, 50px);
+    height: auto;
+    pointer-events: none;
+}
+.soccer-page .academy[data-outcome="opponentGoal"] #academy-left-net { animation: academy-net .65s ease-out; }
+.soccer-page .academy[data-outcome="opponentGoal"] .academy-fan { animation-duration: .24s; }
+.soccer-page .academy[data-state="paused"] #academy-left-net { animation-play-state: paused; }
+.soccer-page .academy-celebration .academy-confetti { display: none; }
+.soccer-page .academy[data-activity="match"] .academy-celebration .academy-confetti {
+    display: block;
+    width: .35em;
+    height: .65em;
+    border-radius: .08em;
+    background: var(--confetti, #e47970);
+}
+.soccer-page .academy-confetti:nth-child(6) { --burst-x: -22vw; --burst-y: 6vw; }
+.soccer-page .academy-confetti:nth-child(7) { --burst-x: -8vw; --burst-y: -10vw; --confetti: #83c3ac; }
+.soccer-page .academy-confetti:nth-child(8) { --burst-x: 11vw; --burst-y: -8vw; --confetti: #f4c366; }
+.soccer-page .academy-confetti:nth-child(9) { --burst-x: 24vw; --burst-y: 8vw; --confetti: #9bc8ea; }
+
+@media (prefers-reduced-motion: reduce) {
+    .soccer-page .academy #academy-left-net { animation: none !important; }
+    .soccer-page .academy-celebration { display: none; }
+}
+
+/* Gameplay controls and aiming */
+.soccer-page .academy-status { line-height: 1.3; }
+.soccer-page .academy-joystick.is-held { border-color: #eac177; box-shadow: inset 0 0 0 2px #ffd780, inset 0 0 12px #081616; }
+.soccer-page .academy-pause:active { transform: translateY(2px); filter: brightness(1.2); }
+.soccer-page .academy-power {
+    width: min(100%, 12rem);
+    margin: .1rem auto;
+    padding: .15rem .45rem;
+    border: 1px solid #e4b677;
+    border-radius: .4rem;
+    background: #233d32;
+    color: #fff3cf;
+}
+.soccer-page .academy-power progress { height: .65rem; accent-color: #edbe6c; }
+.soccer-page .academy-help {
+    margin: .35rem auto;
+    width: fit-content;
+    max-width: 100%;
+    color: #203c34;
+    font-size: .88rem;
+}
+.soccer-page .academy-help summary { padding: .35rem .65rem; cursor: pointer; }
+.soccer-page .academy-help summary:focus-visible { outline: 3px solid #214738; outline-offset: 2px; }
+.soccer-page .academy-help-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65rem;
+    padding: .55rem .7rem;
+    border: 1px solid #bc894f;
+    border-radius: .65rem;
+    background: #fff4d7;
+    text-align: start;
+}
+.soccer-page .academy-help-panel h3 { margin: 0 0 .25rem; font-size: .93rem; }
+.soccer-page .academy-help-panel ul { margin: 0; padding-inline-start: 1.15rem; }
+.soccer-page .academy-help-panel li + li { margin-top: .18rem; }
+.soccer-page .academy-help-panel kbd {
+    display: inline-block;
+    padding: 0 .25em;
+    border: 1px solid #b99b66;
+    border-radius: .23rem;
+    background: #fffbec;
+    box-shadow: 0 1px #b99b66;
+    font: inherit;
+    font-weight: 700;
+    direction: ltr;
+}
+.soccer-page .academy-help-panel .lang-ar { text-align: start; }
+html[lang="ar"] .soccer-page .academy-help-panel { direction: rtl; }
+.soccer-page #academy-goal-aim-area { fill-opacity: .09; touch-action: manipulation; cursor: crosshair; }
+.soccer-page #academy-goal-aim-area:hover { fill-opacity: .16; }
+.soccer-page :is(#academy-aim, #academy-target, #academy-shot-guide, #academy-ball-spin) {
+    filter: drop-shadow(0 1px 2px #172d22);
+}
+.soccer-page .academy-shot-feedback {
+    align-self: start;
+    margin-top: .4rem;
+    box-shadow: 0 2px 6px #192d2677;
+}
+
+@media (max-width: 560px), (orientation: landscape) and (max-height: 560px) and (max-width: 1000px) {
+    .soccer-page .academy-controls {
+        --joystick-size: clamp(80px, 19vw, 88px);
+        --kick-size: clamp(75px, 18vw, 84px);
+        --pause-size: 44px;
+        width: min(100%, 21rem);
+        justify-content: space-between;
+        column-gap: .75rem;
+        padding-inline: clamp(.45rem, 2vw, .75rem);
+    }
+}
+
+@media (max-width: 420px) {
+    .soccer-page .academy-help-panel { grid-template-columns: minmax(0, 1fr); }
+}
