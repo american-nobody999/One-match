@@ -1,6 +1,8 @@
 
 <!-- Author: Leslie Brockman
- Date: 10-27-2026-->  
+ Date: 10-27-2026
+ modified: 11-30-2026
+ -->  
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -54,197 +56,614 @@
         </div>
   </header>
   <main class="classroom-main">
-    <section class="weekly-board recess-welcome-board" aria-labelledby="classroom-title">
-      <div class="recess-board-emblem" aria-hidden="true"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><defs><radialGradient id="subject-ball" cx=".3" cy=".25" r=".8"><stop stop-color="#fffef6"/><stop offset=".7" stop-color="#eee9d9"/><stop offset="1" stop-color="#b9bdaf"/></radialGradient><clipPath id="subject-ball-clip"><circle cx="60" cy="57" r="43"/></clipPath></defs>
-<ellipse cx="60" cy="105" rx="39" ry="6" fill="#4a5431" opacity=".2"/><circle cx="60" cy="57" r="43" fill="url(#subject-ball)" stroke="#596052" stroke-width="2"/>
-<g clip-path="url(#subject-ball-clip)" stroke="#5b6257" stroke-width="1.5"><path d="m60 36 19 14-7 22H48l-7-22Z" fill="#30382e"/><path d="m28 22 15 5-6 20-19 7-7-16Zm53-6 23 12-3 25-18-7-7-19ZM25 77l19 3 9 22-26 7-15-17Zm58 2 20-6 10 21-21 16-17-10Z" fill="#30382e"/>
-<path d="m60 36-17-9m36 23 4-4M72 72l11 7M48 72l-4 8M41 50l-4-3" fill="none"/></g><path d="M35 31q9-9 20-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/></svg></div>
-      <h2 id="classroom-title"><span lang="en">Welcome to Recess!</span><span lang="ar" dir="rtl">مرحبًا بكم في وقت الاستراحة!</span></h2>
-      <p lang="en">Time to play, smile, and have a little fun!</p>
-      <p lang="ar" dir="rtl">حان وقت اللعب والابتسام والاستمتاع ببعض المرح!</p>
-      <div class="board-tray" aria-hidden="true">
-        <svg class="tray-eraser" viewBox="0 0 150 65" aria-hidden="true" focusable="false">
+    <section class="recess-playground" aria-labelledby="playground-title">
+      <div class="playground-scene">
+        <svg class="playground-landscape" viewBox="0 0 1100 610" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
           <defs>
-            <linearGradient id="edu-eraser-red" x2="0" y2="1"><stop stop-color="#cc695b"/><stop offset=".5" stop-color="#993e34"/><stop offset="1" stop-color="#672a24"/></linearGradient>
-            <linearGradient id="edu-felt" x2="0" y2="1"><stop stop-color="#4a4940"/><stop offset="1" stop-color="#22291f"/></linearGradient>
+            <linearGradient id="play-sky" x2="0" y2="1"><stop stop-color="#358fcd"/><stop offset=".67" stop-color="#a0e0f1"/><stop offset="1" stop-color="#f9edc7"/></linearGradient>
+            <radialGradient id="play-sun"><stop offset=".38" stop-color="#fff2b0"/><stop offset=".43" stop-color="#ffd676"/><stop offset=".47" stop-color="#ffce68" stop-opacity=".46"/><stop offset="1" stop-color="#ffde87" stop-opacity="0"/></radialGradient>
+            <linearGradient id="play-cloud" x2="0" y2="1"><stop stop-color="#fffdf0"/><stop offset=".67" stop-color="#f4fbfc"/><stop offset="1" stop-color="#a5d3e6"/></linearGradient>
+            <linearGradient id="play-far-hill" x2="0" y2="1"><stop stop-color="#bace7b"/><stop offset="1" stop-color="#698f59"/></linearGradient>
+            <linearGradient id="play-near-hill" x2="0" y2="1"><stop stop-color="#bed777"/><stop offset=".46" stop-color="#82ac53"/><stop offset="1" stop-color="#527c3d"/></linearGradient>
+            <linearGradient id="play-grass" x2=".13" y2="1"><stop stop-color="#a9c768"/><stop offset=".55" stop-color="#779b4e"/><stop offset="1" stop-color="#58783e"/></linearGradient>
+            <linearGradient id="play-sand" x2=".25" y2="1"><stop stop-color="#f4d8a3"/><stop offset=".56" stop-color="#e9bd80"/><stop offset="1" stop-color="#f7d9a1"/></linearGradient>
+            <linearGradient id="play-bark"><stop stop-color="#403124"/><stop offset=".48" stop-color="#a47648"/><stop offset=".69" stop-color="#c3965f"/><stop offset="1" stop-color="#65472f"/></linearGradient>
+            <radialGradient id="play-leaves" cx=".35" cy=".24" r=".78"><stop stop-color="#c0cd88"/><stop offset=".46" stop-color="#7d9e60"/><stop offset="1" stop-color="#395e3d"/></radialGradient>
+            <linearGradient id="play-brass" x2=".2" y2="1"><stop stop-color="#ffedac"/><stop offset=".42" stop-color="#e5b35f"/><stop offset=".64" stop-color="#98602f"/><stop offset="1" stop-color="#edc77a"/></linearGradient>
+            <linearGradient id="play-path-desktop-sand" gradientUnits="userSpaceOnUse" x2="0" y1="370" y2="610"><stop stop-color="#f4d8a3"/><stop offset=".56" stop-color="#e9bd80"/><stop offset="1" stop-color="#f7d9a1"/></linearGradient>
+            <linearGradient id="play-path-mobile-sand" href="#play-path-desktop-sand" y1="192" y2="880"/>
+            <linearGradient id="play-path-meadow-sand" gradientUnits="userSpaceOnUse" x2="0" y2="800"><stop stop-color="#f7d9a1"/><stop offset=".31" stop-color="#e9bd80"/><stop offset="1" stop-color="#f4d8a3"/></linearGradient>
+            <pattern id="play-grass-blades" width="64" height="39" patternUnits="userSpaceOnUse">
+              <path d="M5 29q-1-6-5-8m5 8q2-8 6-10m18-7q-3-5-6-6m6 6 4-7m17 28q-1-6-4-8m4 8q1-8 6-10" fill="none" stroke="#385c31" stroke-opacity=".32" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="m14 12 3-3m22 16 2-4m21-6-2-4m-38 26 5-3" stroke="#dbe893" stroke-opacity=".63" stroke-linecap="round"/>
+            </pattern>
+            <pattern id="play-sand-grains" width="36" height="23" patternUnits="userSpaceOnUse">
+              <path d="m3 9 2-1m23 11 3-1m-12-11 2 1m-10 14h2" stroke="#9d6b46" stroke-opacity=".32" stroke-linecap="round"/>
+              <path d="m7 16 2-1m23-11h2" stroke="#fff1ca" stroke-linecap="round"/>
+            </pattern>
+            <pattern id="play-meadow-sand-grains" href="#play-sand-grains" patternTransform="translate(0 -12)"/>
+            <path id="play-path-shape" d="M482 368c-16 60-76 93-133 102-38 6-42-23-26-57l-29-6c-40 71 4 111 69 105 81-15 152 13 147 98l-1 10h176l-8-10c-53-67-102-96-94-119 12-34 159-27 236-55l-9-34c-77 27-250 29-267 74-11-19-4-72-16-108Z"/>
+            <g id="play-cloud-shape">
+              <path d="M10 66c-16-12-7-34 11-34 5-19 26-26 43-16C76-10 116-3 126 22c20-9 42 2 44 21 26-3 37 22 19 32-17 10-155 10-179-9Z" fill="url(#play-cloud)"/>
+              <path d="M22 57c20 6 33-1 42-10 17 8 38 7 54-4 16 9 30 11 48 7-10 14-29 18-51 15-28 9-72 9-93-8Z" fill="#d2e8f0" opacity=".8"/>
+              <path d="M27 34c9-15 25-17 39-9 12-22 40-24 53-4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".76"/>
+            </g>
+            <g id="play-olive">
+              <ellipse cx="87" cy="152" rx="72" ry="13" fill="#294c36" opacity=".28"/>
+              <path d="M58 151c25-15 26-35 28-58L59 64l9-9 27 24 7-35 10 8-4 34 31-22 7 8-36 34c-6 18-4 30 10 45l-17-4-10 9-9-9Z" fill="url(#play-bark)" stroke="#593f30" stroke-width="2"/>
+              <path d="M85 145c12-20 6-38 17-59m-8 61c1-18 12-22 8-37M91 91 67 65m42 29 27-21" fill="none" stroke="#e1ad73" stroke-opacity=".66" stroke-width="2"/>
+              <path d="M19 76C1 67 9 45 23 42 18 27 42 16 57 20 63 3 89 2 104 12c17-12 42-4 47 8 19-1 32 10 30 24 20 11 11 33-8 39-9 14-33 16-47 6-14 17-44 14-54 2-21 13-48 7-53-15Z" fill="url(#play-leaves)"/>
+              <path d="M17 58c12-12 25-10 36-7-2-19 28-30 44-15 12-12 29-12 44 2 17-6 32 3 36 17-13-5-22-2-30 6-16-7-31-2-37 9-13-12-38-10-47 4-14-10-29-8-46-16Z" fill="#b6c786" opacity=".62"/>
+              <path d="m30 39 12-6m23-7 10-5m7 29 11-3m35-24 11 5m19 16 10 4M37 68l11 1m83 8 12-5m-73 9 8-2" fill="none" stroke="#e2e8ab" stroke-width="3" stroke-linecap="round" opacity=".73"/>
+              <path d="M29 64q12-6 25-1m20-6q13-9 28-4m9 27q24 7 39-5m-87 6q15 10 26 4m60-29q9 3 16 9" fill="none" stroke="#3e6943" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+              <path d="m25 51 7-2m9 25 8 3m33-12 8-3m47-12 9 2m-29 35 10 1" fill="none" stroke="#d9de9c" stroke-width="2" stroke-linecap="round"/>
+              <g fill="#43503a" stroke="#acc17c" stroke-width=".8"><ellipse cx="40" cy="61" rx="3" ry="4"/><ellipse cx="61" cy="77" rx="3" ry="4"/><ellipse cx="118" cy="61" rx="3" ry="4"/><ellipse cx="148" cy="72" rx="3" ry="4"/><ellipse cx="152" cy="43" rx="3" ry="4"/></g>
+            </g>
+            <g id="play-flowers" stroke-linecap="round">
+              <path d="M18 44Q23 27 17 14m3 30 18-24m-20 24L7 28" fill="none" stroke="#345e3e" stroke-width="2"/>
+              <path d="M19 37q-12 0-11-8 8-2 11 8Zm8-3q4-13 12-9-3 8-12 9Z" fill="#7aab57"/>
+              <path d="M17 10c-11-12-17 6-6 7-4 11 10 14 11 3 10 3 13-11 2-10 4-10-10-13-7 0Z" fill="#e96865"/>
+              <path d="M38 17c-6-9-12 3-4 5-3 7 6 9 8 2 8 0 8-10-4-7Z" fill="#f5d478"/>
+              <path d="M7 26c-4-7-10 0-6 4-2 6 7 8 9 1 6-3 1-9-3-5Z" fill="#eee5f5"/>
+              <circle cx="18" cy="15" r="3.5" fill="#ffd583"/><circle cx="38" cy="21" r="2" fill="#9a5d39"/><circle cx="6" cy="29" r="1.6" fill="#a56a3f"/>
+            </g>
+            <g id="play-butterfly-shape">
+              <path d="M0 0C-10-22-27-19-21-5c2 5 8 9 16 9-13 4-14 12-7 14C-4 18-1 8 0 0 5-22 22-23 22-10 20-3 13 1 4 3c12 4 12 13 5 14C3 16 1 9 0 0Z" fill="#f2a551" stroke="#925138" stroke-width="1.5"/>
+              <path d="M-5 0q-6-10-12-11m22 9q4-10 12-13M0 10V-4l-4-5m4 5 4-6" fill="none" stroke="#663d39" stroke-width="1.5" stroke-linecap="round"/>
+            </g>
+            <g id="play-fence">
+              <path d="M4 17 112 5v8L4 26Zm0 18 108-13v8L4 44Z" fill="#caa16a" stroke="#795331" stroke-width="2"/>
+              <path d="M5 54 4 9l7-8 7 6 1 45Zm34-4-1-45 7-8 7 6 1 45Zm34-4-1-45 7-8 7 6 1 45Zm34-4-1-45 7-8 7 6 1 45Z" fill="url(#play-bark)" stroke="#745233" stroke-width="1.2"/>
+              <path d="m11 22 0 1m34-5 0 1m34-5 0 1m34-5 0 1" stroke="#f5d591" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g id="play-daisies">
+              <path d="M12 29q3-12-1-21m1 21q8-13 16-15M13 25q-8-6-11-4 3 6 11 4Zm7-4q-2-7 2-9 2 4-2 9Z" fill="none" stroke="#416e42" stroke-width="1.5"/>
+              <path d="M11 8c-12 6-13-5-4-4-4-9 6-10 6-2 8-5 13 4 4 5 7 7-4 11-6 1Zm17 6c-7 3-10-3-4-5-1-5 5-6 6-1 6-1 9 5 2 6 3 5-5 6-4 0Z" fill="#fff3d9"/>
+              <circle cx="12" cy="6" r="2.8" fill="#eab448"/><circle cx="28" cy="11" r="2" fill="#eab448"/>
+            </g>
+            <g id="play-path-verge">
+              <path d="M3 16Q5 10 9 9q6 0 8 6Zm18 3q4-9 9-6l5 5Z" fill="#a09672" stroke="#706d4d" stroke-width="1.2"/>
+              <path d="m7 12 4-1m15 5 4-1" stroke="#e6d3a1" stroke-linecap="round"/>
+              <path d="M39 15q0-8-4-11m4 11q1-9 5-12m5 13 1-7m0 7 5-5" fill="none" stroke="#486d3c" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <g id="play-bench">
+              <ellipse cx="50" cy="41" rx="48" ry="7" fill="#365333" opacity=".34"/>
+              <path d="m12 40 5-30m55 30 5-30m8 17 6 15m-61-16 6 15" fill="none" stroke="#54442f" stroke-width="5" stroke-linecap="round"/>
+              <path d="m12 8 65-4 6 5-67 5Zm2 7 66-4 3 6-66 4Zm13 7 60-4 10 7-64 6-13-5Z" fill="url(#play-bark)" stroke="#694a30" stroke-width="1.5"/>
+              <path d="m20 10 53-4m-51 12 54-4m-43 12 48-5" fill="none" stroke="#e6bd7e" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="22" cy="17" r="1.8" fill="url(#play-brass)"/><circle cx="75" cy="14" r="1.8" fill="url(#play-brass)"/>
+            </g>
+            <g id="play-trail-paw" fill="#865d44">
+              <path d="M-8 6c0-4 5-9 8-9s8 5 8 9c0 5-5 4-8 3-3 1-8 2-8-3Z"/>
+              <ellipse cx="-9" cy="-4" rx="2.4" ry="3.6" transform="rotate(-24 -9 -4)"/>
+              <ellipse cx="-3" cy="-8" rx="2.3" ry="3.6"/><ellipse cx="3" cy="-8" rx="2.3" ry="3.6"/>
+              <ellipse cx="9" cy="-4" rx="2.4" ry="3.6" transform="rotate(24 9 -4)"/>
+            </g>
+            <path id="play-lower-trail" d="M511-10 510 0c-4 54 64 71 42 133-27 63-130 134-86 238 55 126 75 169 17 245-50 68-37 131-6 197h162c-39-82-42-114-3-170 57-83 52-161-9-278-40-81 46-131 79-213 19-50 12-101-29-152l-8-10Z"/>
+            <g id="play-bunting">
+              <path d="M4 65V3m141 62V3" stroke="url(#play-bark)" stroke-width="6" stroke-linecap="round"/>
+              <path d="M4 9q70 60 141 0" fill="none" stroke="#67452d" stroke-width="2"/>
+              <path d="m15 18 16 9-14 10Z" fill="#cf654f"/><path d="m37 30 17 6-12 13Z" fill="#f6d17e"/>
+              <path d="m61 38 18 1-10 15Z" fill="#5b9e9a"/><path d="m85 38 18-5-4 17Z" fill="#c87ba0"/>
+              <path d="m111 30 17-8-2 18Z" fill="#e9ab56"/>
+              <circle cx="4" cy="3" r="4" fill="url(#play-brass)"/><circle cx="145" cy="3" r="4" fill="url(#play-brass)"/>
+            </g>
+            <g id="play-sign-sprig">
+              <path d="M3 26q26 2 60-21" fill="none" stroke="#f0c472" stroke-width="2"/>
+              <path d="M17 25Q4 21 6 13q11 0 16 11m6-3Q13 15 17 8q13 0 16 11m8-4Q32 9 35 4q10-2 12 9m-20 8q13-2 17 5-7 5-17-5m18-8q11-3 17 2-5 7-17-2" fill="url(#play-brass)"/>
+            </g>
+            <g id="play-flag">
+              <path d="M0 38V-3" stroke="url(#play-brass)" stroke-width="3"/>
+              <circle cy="-3" r="2.6" fill="#ffdd83"/>
+              <g class="play-flag-cloth">
+                <path d="M1 0c16-6 22 6 39 0v9c-17 6-23-6-39 0Z" fill="#242b29"/>
+                <path d="M1 9c16-6 22 6 39 0v9c-17 6-23-6-39 0Z" fill="#fff8e8"/>
+                <path d="M1 18c16-6 22 6 39 0v9c-17 6-23-6-39 0Z" fill="#21804b"/>
+                <path d="M1 0q9-3 19 13L1 27Z" fill="#c93743"/>
+              </g>
+            </g>
           </defs>
-          <path d="M13 33 125 23 141 38 29 53Z" fill="url(#edu-felt)"/>
-          <path d="m13 20 112-10 16 13v15L29 49 13 33Z" fill="#622e24"/>
-          <path d="m13 20 112-10 16 13L29 35Z" fill="url(#edu-eraser-red)" stroke="#612c22"/>
-          <path d="m29 35 112-12v10L29 45Z" fill="#86392e"/>
-          <path d="m27 23 35-3m17-2 27-2m-53 11 19-2" stroke="#ebad91" stroke-opacity=".5" stroke-width="2"/>
+          <path d="M0 0h1100v410H0Z" fill="url(#play-sky)"/>
+          <circle cx="838" cy="100" r="126" fill="url(#play-sun)"/>
+          <circle cx="838" cy="100" r="41" fill="#fff0b0"/>
+          <path d="M807 94q7-25 31-28" fill="none" stroke="#fff9d4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+          <g transform="translate(60 84)"><use class="play-cloud" href="#play-cloud-shape"/></g>
+          <g transform="translate(424 37) scale(.65)"><use class="play-cloud play-cloud-delayed" href="#play-cloud-shape"/></g>
+          <g transform="translate(912 113) scale(.78)"><use class="play-cloud play-cloud-delayed" href="#play-cloud-shape"/></g>
+          <g class="play-birds" fill="none" stroke="#436b78" stroke-width="2.4" stroke-linecap="round">
+            <path d="M650 107q9-4 17 6 6-11 16-10m21 24q6-5 13 2 4-7 12-7m-112 11q6-2 10 4 5-7 11-6"/>
+          </g>
+          <path d="M0 243c90-6 171-109 301-73 117 32 131 103 258 65 104-30 159-98 297-70 89 18 145 74 244 52v209H0Z" fill="url(#play-far-hill)"/>
+          <path d="M0 290c212-106 302 25 444-13 95-26 150-75 290-56 143 19 211 97 366 22v367H0Z" fill="url(#play-near-hill)"/>
+          <path d="M0 374c144-89 302-73 436-24 143 52 232-25 365-35 106-8 204 15 299 42v253H0Z" fill="url(#play-grass)"/>
+          <path d="M0 374c144-89 302-73 436-24 143 52 232-25 365-35 106-8 204 15 299 42v253H0Z" fill="url(#play-grass-blades)"/>
+          <g class="playground-desktop-path">
+            <use href="#play-path-shape" fill="url(#play-path-desktop-sand)" stroke="#81934d" stroke-width="7" stroke-linejoin="round"/>
+            <use href="#play-path-shape" fill="url(#play-sand-grains)"/>
+          </g>
+          <g transform="translate(-44 278)"><use href="#play-olive"/></g>
+          <g transform="translate(1013 266) scale(.84)"><use href="#play-olive"/></g>
+          <g transform="translate(617 258) scale(.39)"><use href="#play-olive"/></g>
+          <g transform="translate(50 493)"><use href="#play-fence"/></g>
+          <g transform="translate(1019 482) scale(-.8 .8)"><use href="#play-fence"/></g>
+          <g transform="translate(85 548) scale(1.16)"><use class="play-flowers" href="#play-flowers"/></g>
+          <g transform="translate(219 518) scale(.82)"><use class="play-flowers" href="#play-flowers"/></g>
+          <g transform="translate(424 536)"><use class="play-flowers" href="#play-flowers"/></g>
+          <g transform="translate(729 530) scale(.88)"><use class="play-flowers" href="#play-flowers"/></g>
+          <g transform="translate(995 541)"><use class="play-flowers" href="#play-flowers"/></g>
+          <g transform="translate(930 439) scale(.82)"><use href="#play-bench"/></g>
+          <g transform="translate(45 459) scale(.78)"><use href="#play-bunting"/></g>
+          <use href="#play-flag" x="119" y="337"/>
+          <use href="#play-flag" x="960" y="365"/>
+          <g transform="translate(343 522) scale(.82)"><use href="#play-path-verge"/></g>
+          <use href="#play-path-verge" x="676" y="529"/>
+          <g transform="translate(64 564) scale(.8)"><use class="play-flowers" href="#play-daisies"/></g>
+          <g transform="translate(806 542) scale(1.5)"><use class="play-flowers" href="#play-daisies"/></g>
+          <use class="play-flowers" href="#play-daisies" x="459" y="544"/>
+          <g transform="translate(431 339) scale(.62)"><use class="play-butterfly" href="#play-butterfly-shape"/></g>
+          <g transform="translate(862 492) scale(.69)"><use class="play-butterfly play-butterfly-delayed" href="#play-butterfly-shape"/></g>
         </svg>
-        <svg class="tray-chalk" viewBox="0 0 120 28" aria-hidden="true" focusable="false">
-          <defs><linearGradient id="edu-chalk" x2="0" y2="1"><stop stop-color="#fffdf4"/><stop offset=".55" stop-color="#eeede5"/><stop offset="1" stop-color="#aaa99f"/></linearGradient></defs>
-          <path d="m9 8 97-3 7 4-1 12-98 3-8-4Z" fill="url(#edu-chalk)" stroke="#b8b7aa"/>
-          <path d="m10 9 8 4-2 10-8-4Z" fill="#fffef5"/>
-          <path d="m24 10 75-2" stroke="#fff" stroke-opacity=".7"/>
+        <svg class="playground-mobile-path" viewBox="0 0 360 880" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M184 192c54 72 131 155 59 230-49 51-107 61-100 132 9 88 47 129 48 188 1 52 3 92 3 150" fill="none" stroke="#81934d" stroke-width="43"/>
+          <path d="M184 192c54 72 131 155 59 230-49 51-107 61-100 132 9 88 47 129 48 188 1 52 3 92 3 150" fill="none" stroke="url(#play-path-mobile-sand)" stroke-width="36"/>
+          <path d="M184 192c54 72 131 155 59 230-49 51-107 61-100 132 9 88 47 129 48 188 1 52 3 92 3 150" fill="none" stroke="url(#play-sand-grains)" stroke-width="34"/>
+          <g transform="translate(-27 595) scale(.55)"><use href="#play-olive"/></g>
+          <g transform="translate(271 697) scale(.65)"><use href="#play-bench"/></g>
+          <use href="#play-flag" x="31" y="473"/>
+          <use href="#play-path-verge" x="111" y="765"/>
+          <use class="play-flowers" href="#play-daisies" x="265" y="489"/>
+          <use class="play-flowers" href="#play-flowers" x="58" y="445"/>
+          <use class="play-flowers" href="#play-flowers" x="250" y="738"/>
+        </svg>
+
+        <div class="playground-entrance">
+          <h2 class="playground-sign" id="playground-title">
+            <svg class="playground-sign-sprig" viewBox="0 0 68 32" aria-hidden="true" focusable="false">
+              <use href="#play-sign-sprig"/>
+            </svg>
+            <span class="lang-en" lang="en">Welcome to the Playground!</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">مرحبًا بكم في ساحة اللعب!</span>
+          </h2>
+        </div>
+
+        <div class="playground-attractions">
+          <a class="playground-attraction playground-big-top" href="../circus.html" aria-labelledby="big-top-title">
+            <svg class="playground-attraction-art" viewBox="0 0 440 340" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="tent-cream" x2=".16" y2="1"><stop stop-color="#fff5d6"/><stop offset=".54" stop-color="#f9dfae"/><stop offset="1" stop-color="#b78963"/></linearGradient>
+                <linearGradient id="tent-red" x2=".12" y2="1"><stop stop-color="#ff8a72"/><stop offset=".56" stop-color="#c43740"/><stop offset="1" stop-color="#7f2434"/></linearGradient>
+                <linearGradient id="tent-wall-shade"><stop stop-color="#501c28" stop-opacity=".47"/><stop offset=".44" stop-color="#fff0b3" stop-opacity=".16"/><stop offset="1" stop-color="#421825" stop-opacity=".55"/></linearGradient>
+                <radialGradient id="tent-interior" cx=".53" cy=".76" r=".66"><stop stop-color="#a86a3a"/><stop offset=".66" stop-color="#4a2829"/><stop offset="1" stop-color="#251c21"/></radialGradient>
+                <radialGradient id="tent-lamp"><stop stop-color="#fff5ad"/><stop offset=".25" stop-color="#ffda7b"/><stop offset="1" stop-color="#f4ae4f" stop-opacity="0"/></radialGradient>
+                <path id="tent-walls" d="M69 174q-5 63-20 113c73 44 259 46 341 0-16-44-24-81-23-113Z"/>
+                <clipPath id="tent-walls-clip"><use href="#tent-walls"/></clipPath>
+                <path id="tent-scallop" d="M0 0h28c-1 18-25 23-28 0Z"/>
+              </defs>
+              <ellipse cx="220" cy="297" rx="185" ry="32" fill="#2b512e" opacity=".30"/>
+              <g transform="translate(221 22) scale(1.23)"><use href="#play-flag"/></g>
+              <path d="m69 183-29 109m325-112 40 109" stroke="#eed29c" stroke-width="2.5"/>
+              <path d="m37 297 4-16m366 15-3-16" stroke="#684d37" stroke-width="4" stroke-linecap="round"/>
+              <use href="#tent-walls" fill="url(#tent-cream)" stroke="#8e4f3d" stroke-width="2"/>
+              <g clip-path="url(#tent-walls-clip)">
+                <path d="M82 167h41q-16 70-17 147H52q27-77 30-147Zm82 0h37l-13 157h-48q6-86 24-157Zm75 0h37q16 70 21 158h-53Zm73 0h38q7 76 39 143l-53 14q-3-85-24-157Z" fill="url(#tent-red)"/>
+                <use href="#tent-walls" fill="url(#tent-wall-shade)"/>
+                <path d="M112 182q-16 62-20 118m57-111q-13 52-16 123m154-122q12 64 13 124m39-127q8 57 31 110" fill="none" stroke="#f8cd95" stroke-opacity=".44" stroke-width="2"/>
+              </g>
+              <path d="M219 52c-22 32-95 74-171 113 24 49 310 50 344 0C317 127 243 84 219 52Z" fill="url(#tent-cream)" stroke="#a36650" stroke-width="2"/>
+              <path d="M219 53C180 94 107 145 48 165q17 17 44 21c47-35 101-89 127-133Zm0 0c-19 48-54 102-81 142q18 5 47 6c18-48 31-99 34-148Zm0 0c5 51 14 100 27 148q30-1 52-8c-36-40-60-88-79-140Zm0 0c25 44 81 100 124 132q31-8 49-20c-66-28-135-78-173-112Z" fill="url(#tent-red)"/>
+              <path d="M219 53c-41 59-92 111-127 133m127-133c-15 57-24 103-34 148m34-148c24 54 48 107 79 140m-79-140c40 53 94 106 124 132" stroke="#fff3cb" stroke-opacity=".68" stroke-width="2" fill="none"/>
+              <g fill="url(#tent-cream)" stroke="#b78450" stroke-width="1">
+                <use href="#tent-scallop" transform="translate(49 165) rotate(19)"/><use href="#tent-scallop" transform="translate(76 175) rotate(14)"/>
+                <use href="#tent-scallop" transform="translate(103 182) rotate(10)"/><use href="#tent-scallop" transform="translate(131 187) rotate(7)"/>
+                <use href="#tent-scallop" transform="translate(159 191) rotate(4)"/><use href="#tent-scallop" transform="translate(187 193) rotate(2)"/>
+                <use href="#tent-scallop" transform="translate(215 194) rotate(-2)"/><use href="#tent-scallop" transform="translate(243 193) rotate(-4)"/>
+                <use href="#tent-scallop" transform="translate(271 191) rotate(-7)"/><use href="#tent-scallop" transform="translate(299 187) rotate(-10)"/>
+                <use href="#tent-scallop" transform="translate(327 182) rotate(-14)"/><use href="#tent-scallop" transform="translate(354 175) rotate(-19)"/>
+              </g>
+              <path d="M49 164q29 17 72 21m199 0q41-5 74-22" stroke="#694839" stroke-width="1.5" fill="none"/>
+              <path d="m56 168 6 15 9-9m7 2 5 14 9-11m6 2 5 13 9-10m218 0 11 9 4-12m5-1 11 8 4-12m5-1 12 6 3-12" fill="#309977"/>
+              <path d="m67 173 5 14 9-11m16 5 5 14 9-11m229-1 10 8 4-12m16-4 11 7 4-13" fill="#e9b34e"/>
+              <path d="M75 207q-4 47-18 76m66-77q-15 52-17 95m209-95q18 45 23 92m-5-94q20 38 29 82" fill="none" stroke="#66313a" stroke-width="4" opacity=".27"/>
+              <path d="M81 210q-3 39-13 62m59-63q-12 45-15 75m207-75q13 31 18 60" fill="none" stroke="#ffe2ab" stroke-width="2" opacity=".55"/>
+              <path d="M219 60q-31 66-70 114m70-114q-3 64-17 116m18-115q17 59 36 109m-35-109q44 62 99 103" fill="none" stroke="#722f35" stroke-width="3" opacity=".23"/>
+              <path class="tent-doorway" d="M157 306v-54a63 63 0 0 1 126 0v54q-61 23-126 0Z" fill="url(#tent-interior)" stroke="url(#play-brass)" stroke-width="5"/>
+              <path d="M184 308q20-43 34-50 20 20 38 50-33 10-72 0Z" fill="#c58e52" opacity=".6"/>
+              <circle class="tent-lamp-glow" cx="220" cy="259" r="38" fill="url(#tent-lamp)"/>
+              <path d="M220 233v16m-6 1h12l-2 13h-8Z" fill="#ffc768" stroke="#a46839" stroke-width="1.6"/>
+              <path d="M159 287q15 3 27-33-4 33-16 55l-12-3Zm122 0q-15 3-27-33 4 33 16 55l12-3Z" fill="url(#tent-red)"/>
+              <path d="M193 307q25 7 53 0l28 26q-49 12-111 0Z" fill="#5a302b" opacity=".35"/>
+              <path d="M194 305q25 6 51 0l24 26q-49 9-100 0Z" fill="url(#tent-red)" stroke="#e7ae64" stroke-width="2"/>
+              <path d="m199 307-19 23m60-23 18 23" stroke="#ffc97e" stroke-width="1.5"/>
+              <path d="M154 273v-18a66 66 0 0 1 132 0v18" fill="none" stroke="#e1b66d" stroke-width="1.5"/>
+              <g class="tent-fairy-lights" stroke="#744735" stroke-width="1">
+                <circle cx="154" cy="267" r="3.5" fill="#ffdb75"/><circle cx="158" cy="238" r="3.5" fill="#a8d9a5"/>
+                <circle cx="173" cy="214" r="3.5" fill="#f2a8ad"/><circle cx="195" cy="198" r="3.5" fill="#ffdc7d"/>
+                <circle cx="245" cy="198" r="3.5" fill="#ffdc7d"/><circle cx="268" cy="214" r="3.5" fill="#92d1cc"/>
+                <circle cx="282" cy="238" r="3.5" fill="#f2a8ad"/><circle cx="286" cy="267" r="3.5" fill="#ffdb75"/>
+              </g>
+            </svg>
+            <h3 class="playground-sign" id="big-top-title">
+              <span class="lang-en" lang="en">The Big Top</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">خيمة السيرك الكبرى</span>
+            </h3>
+          </a>
+
+          <a class="playground-attraction playground-soccer" href="soccer.html" aria-labelledby="soccer-title">
+            <svg class="playground-attraction-art" viewBox="0 0 440 310" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="pitch-turf" x2=".2" y2="1"><stop stop-color="#95bf66"/><stop offset="1" stop-color="#437f40"/></linearGradient>
+                <linearGradient id="pitch-post" x2=".35" y2="1"><stop stop-color="#fffdf0"/><stop offset=".44" stop-color="#d7e6d1"/><stop offset=".74" stop-color="#849c89"/><stop offset="1" stop-color="#f0efdc"/></linearGradient>
+                <radialGradient id="pitch-ball" cx=".32" cy=".24" r=".76"><stop stop-color="#fffef1"/><stop offset=".62" stop-color="#eee8d6"/><stop offset="1" stop-color="#9caa94"/></radialGradient>
+                <pattern id="pitch-net" width="6" height="5" patternUnits="userSpaceOnUse" patternTransform="skewX(-11)"><path d="M0 5V0h6" fill="none" stroke="#e7eed6" stroke-width=".85"/></pattern>
+                <clipPath id="pitch-ball-clip"><circle cx="314" cy="241" r="23"/></clipPath>
+              </defs>
+              <path d="M86 103h264l77 167q-195 33-416 0Z" fill="#294f32" opacity=".30" transform="translate(1 6)"/>
+              <path d="M88 98h257l75 167q-202 23-404 0Z" fill="url(#pitch-turf)" stroke="#4e7741" stroke-width="3"/>
+              <path d="M76 125h282l12 27H65Zm-23 53h328l14 31H40Zm-27 63h383l11 24q-202 23-404 0Z" fill="#c8da7b" opacity=".25"/>
+              <path d="M88 98h257l75 167q-202 23-404 0Z" fill="url(#play-grass-blades)" opacity=".73"/>
+              <g fill="none" stroke="#f5f5d7" stroke-width="2.7" stroke-linejoin="round">
+                <path d="M99 108h237l65 148q-181 17-366 0Z"/>
+                <path d="M70 173h296M157 108l-7 28h134l-7-28m-90 1-1 12h65l-1-12M134 262l13-39h145l13 39m-129 2 5-16h75l5 16"/>
+                <ellipse cx="219" cy="173" rx="43" ry="14"/>
+                <path d="M104 109q0 9-10 10m237-10q0 9 10 10M40 247q8 0 8 10m348-10q-8 0-8 10"/>
+              </g>
+              <circle cx="219" cy="173" r="2.8" fill="#fff8db"/>
+              <path d="M171 114h112l-21 9h-101Z" fill="#3b6340" opacity=".44"/>
+              <path d="M163 81h100l17 30H161Z" fill="url(#pitch-net)" stroke="#a5b9a4" stroke-width="2"/>
+              <path d="m164 79 12-14h99l8 46h-14l-6-30m12-14-12 14m11-14 6 44" fill="none" stroke="url(#pitch-post)" stroke-width="3.8" stroke-linejoin="round"/>
+              <path d="M162 113V79h101v35" fill="none" stroke="#607f6b" stroke-width="7" stroke-linejoin="round"/>
+              <path d="M162 111V78h101v34" fill="none" stroke="url(#pitch-post)" stroke-width="5" stroke-linejoin="round"/>
+              <path d="m163 80 14-13m6 13 11-13m10 13 9-13m12 13 5-13m15 13 2-13m20 32 8 9" fill="none" stroke="#eff5de" stroke-width=".8" opacity=".8"/>
+              <g transform="translate(112 0)">
+                <path d="M52 253q54 7 95 6l7 10q-46 2-112-7Z" fill="#294f32" opacity=".4"/>
+                <path d="m54 233 12-12 70 2 12 34-92-3Z" fill="url(#pitch-net)" stroke="#8fae88" stroke-width="1.5" opacity=".86"/>
+                <path d="m54 254 1-22 75 2 7 23m-82-25 12-11 69 2 12 34m-18-23 6-11" fill="none" stroke="#64846b" stroke-width="4.5" stroke-linejoin="round"/>
+                <path d="m54 253 1-21 75 2 7 22m-82-24 12-11 69 2 12 33m-18-22 6-11" fill="none" stroke="url(#pitch-post)" stroke-width="3" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(362 133) rotate(14) scale(.56)">
+                <use href="#play-bench"/>
+                <path d="m13 8 63-4 6 5-66 5Zm2 7 65-4 3 6-66 4Z" fill="#c86553"/>
+              </g>
+              <g transform="translate(381 166) rotate(14) scale(.54)">
+                <use href="#play-bench"/>
+                <path d="m13 8 63-4 6 5-66 5Zm2 7 65-4 3 6-66 4Z" fill="#4d8d91"/>
+              </g>
+              <g transform="translate(92 81) scale(.66)"><use href="#play-flag"/></g>
+              <g fill="none" stroke="url(#play-brass)" stroke-width="3" stroke-linecap="round">
+                <path d="M31 257v-34m371 34v-34m-60-114V86"/>
+              </g>
+              <path d="m32 224 17 5-17 7Z" fill="#df7961"/><path d="m401 224-17 5 17 7Z" fill="#efd176"/><path d="m343 86 11 3-11 6Z" fill="#df7961"/>
+              <ellipse cx="320" cy="264" rx="24" ry="6" fill="#28452f" opacity=".44"/>
+              <circle cx="314" cy="241" r="23" fill="url(#pitch-ball)" stroke="#586859" stroke-width="1.4"/>
+              <g clip-path="url(#pitch-ball-clip)" fill="#303a35" stroke="#566259" stroke-width=".8">
+                <path d="m311 229 10 6-3 10-11 1-4-10Zm13-13 11 6 3 12-8 2-5-9Zm-32 10 10-4 3 6-7 8-8-2Zm-2 23 10-5 6 8-3 10-11-3Zm30 6 10-8 8 3-4 12-11 5Z"/>
+                <path d="m305 228 6 1m10 6 9 1m-12 9 2 10m-13-9-1 6m-3-16-5 0" fill="none"/>
+              </g>
+              <path d="M303 225q5-4 11-4" stroke="#fff8e6" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+            </svg>
+            <h3 class="playground-sign" id="soccer-title">
+              <span class="lang-en" lang="en">Soccer Field</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">ملعب كرة القدم</span>
+            </h3>
+          </a>
+        </div>
+
+        <svg class="playground-pinwheel" viewBox="0 0 110 154" aria-hidden="true" focusable="false">
+          <g id="play-pinwheel">
+            <ellipse cx="48" cy="145" rx="25" ry="6" fill="#2a4c33" opacity=".3"/>
+            <path d="M48 145 55 59" stroke="#694932" stroke-width="6" stroke-linecap="round"/>
+            <path d="M47 142 54 60" stroke="url(#play-brass)" stroke-width="2"/>
+            <g class="play-pinwheel-blades">
+              <path d="M55 55C28 47 20 33 25 12c20 6 31 24 30 43Z" fill="#e65f61"/>
+              <path d="M55 55C63 28 77 20 98 25c-6 20-24 31-43 30Z" fill="#ecb347"/>
+              <path d="M55 55c27 8 35 22 30 43-20-6-31-24-30-43Z" fill="#3fa0a0"/>
+              <path d="M55 55C47 82 33 90 12 85c6-20 24-31 43-30Z" fill="#9c6fae"/>
+              <path d="M55 55 25 12q-9 31 30 43Zm0 0 43-30q-31-9-43 30Zm0 0 30 43q9-31-30-43Zm0 0L12 85q31 9 43-30Z" fill="#492841" opacity=".23"/>
+              <circle cx="55" cy="55" r="6.5" fill="url(#play-brass)" stroke="#86603a" stroke-width="1.5"/>
+            </g>
+          </g>
+        </svg>
+        <svg class="playground-pinwheel playground-pinwheel-extra" viewBox="0 0 110 154" aria-hidden="true" focusable="false">
+          <use href="#play-pinwheel"/>
         </svg>
       </div>
-    </section>
-    <a class="schoolhouse-back" href="../edu.html"><span class="recess-return-en" lang="en">← Back to the schoolhouse</span><span class="recess-return-ar" lang="ar" dir="rtl">العودة إلى المدرسة →</span></a>
-    <section class="recess-play" aria-labelledby="recess-play-title">
-      <h2 id="recess-play-title"><span lang="en">A little circus fun</span><span lang="ar" dir="rtl">بعض المرح مع السيرك</span></h2>
-<!-- Main Gift -->
-  <section class="gift-container">
-    <button id="giftImage" class="gift-trigger" type="button" aria-haspopup="dialog" aria-controls="popupOverlay" aria-label="Open the circus present / افتح هدية السيرك">
-    <img
-      class="gift-image"
-      src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/edu/edu1.png"
-      alt="Red gift box with green ribbon and Palestine flag tag"
-    >
-    </button>
-  </section>
 
-  <!-- Popup Overlay -->
-  <div
-    id="popupOverlay"
-    class="popup-overlay"
-    aria-hidden="true"
-  >
-
-    <div
-      class="popup"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="popupCaption"
-    >
-      <div class="balloon-cluster" aria-hidden="true">
-        <span class="balloon balloon-1"></span>
-        <span class="balloon balloon-2"></span>
-        <span class="balloon balloon-3"></span>
-        <span class="balloon balloon-4"></span>
-        <span class="balloon balloon-5"></span>
-        <span class="balloon balloon-6"></span>
-      </div>
-
-      <!-- Popup Images -->
-      <div class="popup-images">
-
-        <figure>
-          <a href="../circus.html#gazacircus">
-            <img
-              src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/edu/circus/gazacircus.jpg"
-              alt="Gaza Circus popup image"
-            >
+      <div class="playground-meadow">
+        <svg class="playground-meadow-art" viewBox="0 0 1100 800" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M0 80c197-74 338-70 517 4s338 79 583-24v740H0Z" fill="#9ab662" opacity=".32"/>
+          <path d="M0 376c183-88 380-68 545 14s381 59 555-47v457H0Z" fill="#496b37" opacity=".26"/>
+          <path d="M0 0h1100v800H0Z" fill="url(#play-grass-blades)" opacity=".68"/>
+          <path d="M588 154q-78 18-148 105m104 27q79 12 144-54" fill="none" stroke="url(#play-sand)" stroke-width="41" stroke-linecap="round"/>
+          <g class="playground-meadow-trail">
+            <use class="playground-meadow-trail-edge" href="#play-lower-trail" fill="url(#play-path-meadow-sand)" stroke="#81934d" stroke-width="7"/>
+            <use href="#play-lower-trail" fill="url(#play-meadow-sand-grains)"/>
+          </g>
+          <g opacity=".76">
+            <use href="#play-trail-paw" transform="translate(602 28) rotate(-15)"/>
+            <use href="#play-trail-paw" transform="translate(626 53) rotate(10)"/>
+            <use href="#play-trail-paw" transform="translate(607 79) rotate(-12)"/>
+            <use href="#play-trail-paw" transform="translate(631 104) rotate(14)"/>
+            <use href="#play-trail-paw" transform="translate(606 130) rotate(-10)"/>
+          </g>
+          <use href="#play-olive" x="60" y="77"/>
+          <use href="#play-olive" transform="translate(939 488) scale(.9)"/>
+          <use href="#play-bench" transform="translate(218 560) scale(1.15)"/>
+          <use href="#play-flag" transform="translate(303 100) scale(1.4)"/>
+          <use href="#play-path-verge" x="444" y="479"/>
+          <use href="#play-path-verge" x="659" y="680"/>
+          <use class="play-flowers" href="#play-daisies" x="353" y="128"/>
+          <use class="play-flowers" href="#play-daisies" x="715" y="652"/>
+          <use class="play-flowers" href="#play-flowers" transform="translate(93 556) scale(1.25)"/>
+          <g transform="translate(846 583)"><use class="play-butterfly" href="#play-butterfly-shape"/></g>
+          <use href="#play-pinwheel" transform="translate(733 468) scale(.78)"/>
+        </svg>
+        <section class="recess-animals" aria-labelledby="animals-title">
+          <h2 id="animals-title" class="animal-theater-heading">
+            <button id="animal-theater-toggle" class="animal-theater-toggle" type="button" aria-expanded="false"
+                    aria-controls="animal-theater-gallery" aria-labelledby="animal-theater-name">
+              <svg class="animal-theater-art" viewBox="0 0 640 365" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="theater-oak" x2=".85" y2="1">
+                    <stop stop-color="#e4ad6a"/><stop offset=".28" stop-color="#a86339"/><stop offset=".56" stop-color="#703927"/><stop offset=".79" stop-color="#aa6c42"/><stop offset="1" stop-color="#512d24"/>
+                  </linearGradient>
+                  <linearGradient id="theater-velvet">
+                    <stop stop-color="#501831"/><stop offset=".23" stop-color="#b33950"/><stop offset=".42" stop-color="#74203a"/><stop offset=".68" stop-color="#cd4c5d"/><stop offset="1" stop-color="#6b1d36"/>
+                  </linearGradient>
+                  <radialGradient id="theater-stage" cx=".5" cy=".62" r=".72">
+                    <stop stop-color="#edb16a"/><stop offset=".49" stop-color="#8f533d"/><stop offset="1" stop-color="#351c29"/>
+                  </radialGradient>
+                  <radialGradient id="theater-spot" cx=".5" cy=".72" r=".65">
+                    <stop stop-color="#fff4be" stop-opacity=".87"/><stop offset="1" stop-color="#ffca71" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="theater-pup-fur" cx=".38" cy=".25" r=".78">
+                    <stop stop-color="#ffdb9c"/><stop offset=".55" stop-color="#cb8c53"/><stop offset="1" stop-color="#9b5438"/>
+                  </radialGradient>
+                  <radialGradient id="theater-cat-fur" cx=".38" cy=".25" r=".8">
+                    <stop stop-color="#efe3dc"/><stop offset=".61" stop-color="#b6a5b8"/><stop offset="1" stop-color="#7f6b8b"/>
+                  </radialGradient>
+                  <radialGradient id="theater-monkey-fur" cx=".4" cy=".25" r=".82">
+                    <stop stop-color="#bb8051"/><stop offset=".6" stop-color="#87523b"/><stop offset="1" stop-color="#4e302a"/>
+                  </radialGradient>
+                  <radialGradient id="theater-duck-feather" cx=".35" cy=".24" r=".78">
+                    <stop stop-color="#fff9c0"/><stop offset=".61" stop-color="#f5cd6b"/><stop offset="1" stop-color="#ca8846"/>
+                  </radialGradient>
+                  <pattern id="theater-grain" width="135" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M0 4q24 5 54 0t81 1M0 13q27-5 53 0t82 0M35 20q42-6 70-1" fill="none" stroke="#4f2a23" stroke-width="1" opacity=".46"/>
+                    <path d="M8 8q27 3 42 0m30 8q24 2 45 0" fill="none" stroke="#edbb7e" opacity=".48"/>
+                  </pattern>
+                  <g id="theater-star" fill="#ffe5a0">
+                    <path d="M0-10Q1-1 9 0 1 2 0 10-2 2-9 0-2-2 0-10Z"/>
+                    <circle cx="12" cy="-8" r="1.5"/>
+                  </g>
+                  <g id="theater-puppy">
+                    <path d="M101 108q33-10 25-32 22 9 9 29-10 16-31 18Z" fill="#a76343" stroke="#693e32" stroke-width="2"/>
+                    <path d="M43 130q-13-30 15-51 25-10 45 13 12 17 5 42-10 12-54 5Z" fill="url(#theater-pup-fur)" stroke="#784633" stroke-width="2"/>
+                    <path d="M65 90q20-7 28 14 6 12-3 29l-35 2q-6-30 10-45Z" fill="#ffe4ba" opacity=".87"/>
+                    <path d="M47 127q13-6 24 3 4 13-16 14-21 0-17-10Zm44 1q12-5 23 3 6 13-13 13-17 0-17-8Z" fill="#eab980" stroke="#85513b" stroke-width="2"/>
+                    <g transform="rotate(-15 75 62)">
+                      <path d="M44 28q-24-9-31 16-9 30 7 41 13 5 20-19l12-27Zm61 2q22-9 31 16 8 23-3 35-13 9-24-15l-13-26Z" fill="url(#theater-monkey-fur)" stroke="#66372e" stroke-width="2"/>
+                      <path d="M36 59c-4-25 12-43 39-44 24-1 43 13 46 35 4 24-17 47-44 47-27 0-45-16-41-38Z" fill="url(#theater-pup-fur)" stroke="#7f4934" stroke-width="2"/>
+                      <path d="M83 18q33 2 37 31 1 17-18 14-13-2-15-16Z" fill="#946044"/>
+                      <path d="M52 77c-2-11 12-18 24-15 15-5 29 2 30 13 1 13-12 21-28 20-14 0-24-6-26-18Z" fill="#ffe4ba"/>
+                      <path d="M69 69q11-7 20 0-1 8-10 10-8-1-10-10Z" fill="#483035"/>
+                      <path d="M68 81q10 11 22 0-2 13-11 13-8 0-11-13Z" fill="#984757"/>
+                      <path d="M54 56q-1-11 6-11 8 0 7 11m23 0q0-11 7-11 7 0 7 11" fill="#473034" stroke="#473034" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M55 49h3m34 0h3m-21 20h6" stroke="#fff1d6" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                    <path d="M52 98q23 12 48-2" fill="none" stroke="#477b80" stroke-width="6"/>
+                    <circle cx="78" cy="106" r="5" fill="url(#play-brass)" stroke="#99613a"/>
+                  </g>
+                  <g id="theater-kitten">
+                    <path d="M106 126q25-1 31-20 3-11-8-13 13-12 19 4 9 32-33 42Z" fill="url(#theater-cat-fur)" stroke="#635270" stroke-width="2"/>
+                    <path d="M46 133q-7-37 23-51 30-8 44 21 7 17 0 34-38 13-67-4Z" fill="url(#theater-cat-fur)" stroke="#74617a" stroke-width="2"/>
+                    <path d="M60 130q0-25 17-26 15 3 19 31-21 4-36-5Z" fill="#f3e2de"/>
+                    <path d="M45 60q-15-12-12-42 13-3 36 19 14-5 29 0 17-18 31-19 6 19-8 45 4 37-38 39-41 0-43-29Z" fill="url(#theater-cat-fur)" stroke="#71617e" stroke-width="2"/>
+                    <path d="M41 27q12 2 20 15L47 52Zm81 1q-12 4-18 15l13 8Z" fill="#e4a0aa"/>
+                    <path d="m72 39 4 13m9-14 1 12m9-11-3 13M46 69l12 4m49-1 13-5" stroke="#8a728e" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M59 65q6-9 13 0-4 10-12 5Zm35 0q8-10 15 0-5 9-13 5Z" fill="#e4df8f" stroke="#596146"/>
+                    <path d="M65 63v7m36-7v7" stroke="#3d403c" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M74 80q9-6 17 0-3 6-9 7-6-1-8-7Z" fill="#946078"/>
+                    <path d="M82 86q-1 8-10 5m10-5q2 8 11 4m-41-8-25-4m25 10-24 4m83-11 26-5m-26 11 26 5" fill="none" stroke="#674f68" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M49 132q11-7 20-2 4 9-6 12H44Zm44 0q13-8 23 0l3 10H96q-10-1-3-10Z" fill="#d7c1ce" stroke="#74617a" stroke-width="1.8"/>
+                  </g>
+                  <g id="theater-monkey">
+                    <path d="M102 120q28 13 36-9 3-11-7-10-9 0-5 9" fill="none" stroke="#825039" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M48 137q-11-20 2-41 23-24 46-8 25 17 18 45-24 21-66 4Z" fill="url(#theater-monkey-fur)" stroke="#57362b" stroke-width="2"/>
+                    <path d="M62 104q17-12 33 4 8 13 2 27-21 10-39-1-5-15 4-30Z" fill="#d39b70"/>
+                    <path d="M48 39q-19-8-25 6-6 17 12 28l16-3Zm58 0q19-8 25 6 6 17-12 28l-16-3Z" fill="#ad724c" stroke="#673d30" stroke-width="2"/>
+                    <path d="M33 49q7-6 14 6m75-6q-7-6-14 6" fill="none" stroke="#e6aa7c" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M38 59c-2-25 12-44 35-46l8-8 2 9 12-4-3 8c19 5 29 23 26 43-2 26-17 39-40 39-26 0-40-16-40-41Z" fill="url(#theater-monkey-fur)" stroke="#5a362b" stroke-width="2"/>
+                    <path d="M46 55c-1-15 16-23 31-12 15-11 32-3 31 12-1 9-6 13-3 20 6 15-10 21-28 21-20 0-36-8-29-22 3-7-1-12-2-19Z" fill="#e8b27e"/>
+                    <path d="M59 57q7-8 13 0m12 0q6-8 13 0" fill="none" stroke="#56342c" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="m74 67 1 1m7-1 1 1" stroke="#6b4234" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M62 76q18 9 33-3-3 16-19 15-10 0-14-12Z" fill="#75394a"/>
+                    <path d="M66 78q15 6 25-2-4 6-13 6-7 0-12-4Z" fill="#fff2dc"/>
+                  </g>
+                  <g id="theater-duck">
+                    <path d="M47 103q-20-18-31-14 2 18 21 27 7 20 32 22 45 4 56-20 8-18-16-25l-23-8Z" fill="url(#theater-duck-feather)" stroke="#a9723b" stroke-width="2"/>
+                    <path d="M74 117q14 4 28-10 5 16-18 20-10 2-15-3Z" fill="#e2a94e" opacity=".77"/>
+                    <path d="M62 89q-15-14-10-35 4-17 24-25l-5-9 13 4 9-7 1 10q22-1 34 20 11 24-5 42-19 19-61 0Z" fill="url(#theater-duck-feather)" stroke="#a9723b" stroke-width="2"/>
+                    <path d="M112 67q23-11 35 2 7 10-10 18-17 7-32-2-9-8 7-18Z" fill="#ef9a47" stroke="#a35f38" stroke-width="2"/>
+                    <path d="M110 79q19 5 33-6" fill="none" stroke="#bc6c38" stroke-width="1.6"/>
+                    <ellipse cx="105" cy="58" rx="4" ry="6" fill="#50353a"/><circle cx="106" cy="56" r="1.6" fill="#fff7e8"/>
+                    <path d="M78 98q-18-12-20-4l3 15 18-5 17 8 5-15q-2-6-21 1Z" fill="#528995" stroke="#3f596a" stroke-width="1.6"/>
+                    <circle cx="79" cy="102" r="5" fill="#74acaf" stroke="#3f596a"/>
+                  </g>
+                  <g id="theater-mini-stage">
+                    <path d="M0 0h320v180H0Z" fill="url(#theater-stage)"/>
+                    <path d="M119 7h82l65 151H54Z" fill="url(#theater-spot)"/>
+                    <ellipse cx="160" cy="153" rx="96" ry="15" fill="#f1bf77" opacity=".33"/>
+                    <path d="M0 155q160-12 320 0v25H0Z" fill="url(#theater-oak)"/>
+                    <path d="M0 159q160-11 320 0m-320 5q160-10 320 0" fill="none" stroke="#e1ac70" stroke-opacity=".43"/>
+                    <use href="#theater-star" x="86" y="37"/><use href="#theater-star" x="226" y="52"/><use href="#theater-star" transform="translate(211 23) scale(.56)"/>
+                    <use href="#play-trail-paw" transform="translate(104 158) scale(.55) rotate(-22)" opacity=".72"/>
+                    <use href="#play-trail-paw" transform="translate(215 160) scale(.55) rotate(16)" opacity=".72"/>
+                  </g>
+                  <g id="theater-mini-curtain">
+                    <path d="M0 0h77Q50 55 39 85q-2 40 20 81l-59 7Z" fill="url(#theater-velvet)" stroke="#6a243b" stroke-width="2"/>
+                    <path d="M23 2q-6 53 12 83-17 34-9 82M49 1Q36 48 35 85q6 39 15 75" fill="none" stroke="#f07980" stroke-width="2.5" opacity=".47"/>
+                    <path d="M2 88q16 6 37-3m0 0q7 8 9 21" fill="none" stroke="url(#play-brass)" stroke-width="3"/>
+                    <path d="m48 103 5 10-7 2-3-9Z" fill="#efc270"/>
+                  </g>
+                </defs>
+                <path d="M78 296q73-41 159-6 80-20 180-4 95-30 151 19-21 34-109 33H153q-70-8-75-42Z" fill="#719451"/>
+                <ellipse cx="321" cy="316" rx="223" ry="26" fill="#355a36" opacity=".39"/>
+                <path d="M286 295h68l45 65H240Z" fill="url(#play-sand)"/>
+                <use href="#play-trail-paw" transform="translate(311 334) rotate(-14)" opacity=".65"/>
+                <use href="#play-trail-paw" transform="translate(333 349) rotate(15)" opacity=".65"/>
+                <path d="M144 115q176-36 352 0v192H144Z" fill="url(#theater-oak)" stroke="#643a2c" stroke-width="4"/>
+                <path d="M144 115q176-36 352 0v192H144Z" fill="url(#theater-grain)"/>
+                <path d="M199 275v-68c0-59 42-91 121-91s121 32 121 91v68Z" fill="url(#theater-stage)" stroke="url(#play-brass)" stroke-width="7"/>
+                <path d="M281 163h78l44 111H237Z" fill="url(#theater-spot)"/>
+                <ellipse cx="320" cy="272" rx="94" ry="14" fill="#ffe0a1" opacity=".39"/>
+                <path d="M196 171q38-43 92-46-14 55-58 90 4 38 28 64l-62 8Zm248 0q-38-43-92-46 14 55 58 90-4 38-28 64l62 8Z" fill="url(#theater-velvet)" stroke="#772840" stroke-width="2"/>
+                <path d="M226 151q-18 45 4 64-19 25-18 65m44-142q-12 48-26 77 9 39 18 55m166-119q18 45-4 64 19 25 18 65m-44-142q12 48 26 77-9 39-18 55" fill="none" stroke="#f17d83" stroke-width="3" opacity=".49"/>
+                <path d="M197 217q13 6 33-2 9 5 11 22m202-20q-13 6-33-2-9 5-11 22" fill="none" stroke="url(#play-brass)" stroke-width="4"/>
+                <path d="m241 233 7 13-10 3-3-14Zm158 0-7 13 10 3 3-14Z" fill="#efbf6c" stroke="#a96a35"/>
+                <use href="#theater-star" x="280" y="205"/><use href="#theater-star" x="364" y="212"/>
+                <path d="M151 288h338v19H151Z" fill="url(#theater-oak)" stroke="#603828" stroke-width="3"/>
+                <path d="M170 291h301m-301 8h301" stroke="#edba77" stroke-width="2" opacity=".66"/>
+                <path d="M164 141h20v137h-20Zm292 0h20v137h-20Z" fill="url(#theater-oak)" stroke="url(#play-brass)" stroke-width="3"/>
+                <path d="M116 120q31-43 83-52 121-31 242 0 52 9 83 52-68 16-110 7-94-18-188 0-50 9-110-7Z" fill="url(#theater-oak)" stroke="#643a2c" stroke-width="4"/>
+                <path d="M116 120q31-43 83-52 121-31 242 0 52 9 83 52-68 16-110 7-94-18-188 0-50 9-110-7Z" fill="url(#theater-grain)" stroke="url(#play-brass)" stroke-width="3"/>
+                <use href="#theater-monkey" transform="translate(267 1) scale(.68)"/>
+                <g class="animal-theater-lights" stroke="#794b37" stroke-width="1.2">
+                  <circle cx="155" cy="129" r="4.5" fill="#ef968f"/><circle cx="173" cy="110" r="4.5" fill="#fce293"/><circle cx="203" cy="101" r="4.5" fill="#9bd1b7"/>
+                  <circle cx="437" cy="101" r="4.5" fill="#f4acc3"/><circle cx="467" cy="110" r="4.5" fill="#fce293"/><circle cx="485" cy="129" r="4.5" fill="#8fcac3"/>
+                  <circle cx="165" cy="147" r="3.3" fill="#fbe0a0"/><circle cx="475" cy="147" r="3.3" fill="#fbe0a0"/>
+                </g>
+                <use href="#theater-puppy" transform="translate(71 209) scale(.72)"/>
+                <use href="#theater-kitten" transform="translate(455 212) scale(.72)"/>
+                <use class="play-flowers" href="#play-flowers" x="83" y="279"/>
+                <use class="play-flowers" href="#play-daisies" x="527" y="292"/>
+                <use href="#play-path-verge" x="178" y="310"/><use href="#play-path-verge" x="409" y="307"/>
+                <g transform="translate(117 171) scale(.55)"><use class="play-butterfly" href="#play-butterfly-shape"/></g>
+                <g transform="translate(533 188) scale(.52)"><use class="play-butterfly play-butterfly-delayed" href="#play-butterfly-shape"/></g>
+              </svg>
+              <span class="playground-sign animal-theater-marquee" id="animal-theater-name">
+                <span class="lang-en" lang="en">Funny Animal Theater</span>
+                <span class="lang-ar hidden" lang="ar" dir="rtl">مسرح الحيوانات المرحة</span>
+              </span>
+              <span class="animal-theater-chevron" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <div class="animal-theater-gallery" id="animal-theater-gallery" role="region" aria-labelledby="animals-title" inert>
+            <div class="animal-theater-gallery-inner">
+              <div class="animal-video-grid">
+                <div class="animal-video-card" role="group" aria-label="Animal video 1 / فيديو الحيوانات 1">
+                  <div class="video-container">
+                    <video controls playsinline preload="none" tabindex="-1" aria-label="Funny animals video 1 / فيديو حيوانات مرحة 1">
+                      <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_1.mp4" type="video/mp4">
+                      <span class="lang-en" lang="en">Your browser does not support video playback.</span>
+                      <span class="lang-ar hidden" lang="ar" dir="rtl">متصفحك لا يدعم تشغيل الفيديو.</span>
+                    </video>
+                    <svg class="animal-cover" viewBox="0 0 320 180" aria-hidden="true" focusable="false">
+                      <g class="animal-cover-stage">
+                        <use href="#theater-mini-stage"/>
+                        <use href="#theater-puppy" transform="translate(77 27) scale(.88)"/>
+                      </g>
+                      <g class="animal-curtain animal-curtain-left"><use href="#theater-mini-curtain"/></g>
+                      <g class="animal-curtain animal-curtain-right"><use href="#theater-mini-curtain" transform="translate(320 0) scale(-1 1)"/></g>
+                    </svg>
+                    <button class="initial-play-btn animal-medallion" type="button" aria-label="Play animal video 1 / شغّل فيديو الحيوانات 1">
+                      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 4 13 8-13 8Z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="video-overlay hidden">
+                      <button class="replay-btn animal-medallion" type="button" aria-label="Replay animal video 1 / أعد تشغيل فيديو الحيوانات 1">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 10a7.5 7.5 0 1 1 1 7m-1-7V4m0 6h6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="animal-video-card" role="group" aria-label="Animal video 2 / فيديو الحيوانات 2">
+                  <div class="video-container">
+                    <video controls playsinline preload="none" tabindex="-1" aria-label="Funny animals video 2 / فيديو حيوانات مرحة 2">
+                      <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_35.mp4" type="video/mp4">
+                      <span class="lang-en" lang="en">Your browser does not support video playback.</span>
+                      <span class="lang-ar hidden" lang="ar" dir="rtl">متصفحك لا يدعم تشغيل الفيديو.</span>
+                    </video>
+                    <svg class="animal-cover" viewBox="0 0 320 180" aria-hidden="true" focusable="false">
+                      <g class="animal-cover-stage">
+                        <use href="#theater-mini-stage"/>
+                        <use href="#theater-kitten" transform="translate(155 29) scale(.88)"/>
+                      </g>
+                      <g class="animal-curtain animal-curtain-left"><use href="#theater-mini-curtain"/></g>
+                      <g class="animal-curtain animal-curtain-right"><use href="#theater-mini-curtain" transform="translate(320 0) scale(-1 1)"/></g>
+                    </svg>
+                    <button class="initial-play-btn animal-medallion" type="button" aria-label="Play animal video 2 / شغّل فيديو الحيوانات 2">
+                      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 4 13 8-13 8Z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="video-overlay hidden">
+                      <button class="replay-btn animal-medallion" type="button" aria-label="Replay animal video 2 / أعد تشغيل فيديو الحيوانات 2">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 10a7.5 7.5 0 1 1 1 7m-1-7V4m0 6h6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="animal-video-card" role="group" aria-label="Animal video 3 / فيديو الحيوانات 3">
+                  <div class="video-container">
+                    <video controls playsinline preload="none" tabindex="-1" aria-label="Funny animals video 3 / فيديو حيوانات مرحة 3">
+                      <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_3.mp4" type="video/mp4">
+                      <span class="lang-en" lang="en">Your browser does not support video playback.</span>
+                      <span class="lang-ar hidden" lang="ar" dir="rtl">متصفحك لا يدعم تشغيل الفيديو.</span>
+                    </video>
+                    <svg class="animal-cover" viewBox="0 0 320 180" aria-hidden="true" focusable="false">
+                      <g class="animal-cover-stage">
+                        <use href="#theater-mini-stage"/>
+                        <path d="M61 26q37-10 88 0l44-11-31 15 18 8-24-2q-59 3-96-3Z" fill="url(#theater-oak)" stroke="#613b31" stroke-width="2"/>
+                      <use href="#theater-monkey" transform="translate(75 38) scale(.77)"/>
+                      <path d="M111 118Q82 104 96 46l6-16m48 91q14-34 2-74l-5-17" fill="none" stroke="#976344" stroke-width="7" stroke-linecap="round"/>
+                      <path d="M97 27q5-5 9 2m37-2q5-5 9 1" fill="none" stroke="#ecc18f" stroke-width="4" stroke-linecap="round"/>
+                      </g>
+                      <g class="animal-curtain animal-curtain-left"><use href="#theater-mini-curtain"/></g>
+                      <g class="animal-curtain animal-curtain-right"><use href="#theater-mini-curtain" transform="translate(320 0) scale(-1 1)"/></g>
+                    </svg>
+                    <button class="initial-play-btn animal-medallion" type="button" aria-label="Play animal video 3 / شغّل فيديو الحيوانات 3">
+                      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 4 13 8-13 8Z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="video-overlay hidden">
+                      <button class="replay-btn animal-medallion" type="button" aria-label="Replay animal video 3 / أعد تشغيل فيديو الحيوانات 3">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 10a7.5 7.5 0 1 1 1 7m-1-7V4m0 6h6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="animal-video-card" role="group" aria-label="Animal video 4 / فيديو الحيوانات 4">
+                  <div class="video-container">
+                    <video controls playsinline preload="none" tabindex="-1" aria-label="Funny animals video 4 / فيديو حيوانات مرحة 4">
+                      <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_2.mp4" type="video/mp4">
+                      <span class="lang-en" lang="en">Your browser does not support video playback.</span>
+                      <span class="lang-ar hidden" lang="ar" dir="rtl">متصفحك لا يدعم تشغيل الفيديو.</span>
+                    </video>
+                    <svg class="animal-cover" viewBox="0 0 320 180" aria-hidden="true" focusable="false">
+                      <g class="animal-cover-stage">
+                        <use href="#theater-mini-stage"/>
+                        <use href="#theater-duck" transform="translate(150 33) scale(.85)"/>
+                      </g>
+                      <g class="animal-curtain animal-curtain-left"><use href="#theater-mini-curtain"/></g>
+                      <g class="animal-curtain animal-curtain-right"><use href="#theater-mini-curtain" transform="translate(320 0) scale(-1 1)"/></g>
+                    </svg>
+                    <button class="initial-play-btn animal-medallion" type="button" aria-label="Play animal video 4 / شغّل فيديو الحيوانات 4">
+                      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 4 13 8-13 8Z" fill="currentColor"/></svg>
+                    </button>
+                    <div class="video-overlay hidden">
+                      <button class="replay-btn animal-medallion" type="button" aria-label="Replay animal video 4 / أعد تشغيل فيديو الحيوانات 4">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 10a7.5 7.5 0 1 1 1 7m-1-7V4m0 6h6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="playground-exit">
+          <a class="schoolhouse-back playground-sign" href="../edu.html">
+            <span class="lang-en" lang="en">← Back to the Schoolhouse</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى المدرسة →</span>
           </a>
-        </figure>
-
-        <figure>
-          <a href="../circus.html#tito">
-            <img
-              src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/edu/circus/tito.jpg"
-              alt="Circus Tito popup image"
-            >
-          </a>
-        </figure>
-
-        <figure>
-          <a href="../circus.html#aloosh">
-            <img
-              src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/edu/circus/Abood.jpg"
-              alt="Abrood popup image"
-            >
-          </a>
-        </figure>
-
-      </div>
-
-      <!-- Caption -->
-      <p id="popupCaption" class="popup-caption">
-
-        Click Me Again
-
-        <span class="arabic">
-          اضغط هنا مرة أخرى
-        </span>
-
-      </p>
-
-      <!-- Back Button -->
-      <button
-        id="backButton"
-        class="back-button"
-        type="button"
-      >
-        ← Back
-      </button>
-
-    </div>
-
-  </div>
-
-      <section class="recess-animals" aria-labelledby="animals-title">
-        <h2 id="animals-title"><span lang="en">Animals Are Too Funny!</span><span lang="ar" dir="rtl">الحيوانات مضحكة جدًا!</span></h2>
-        <p class="animals-intro"><span lang="en">Take a little break, watch some silly animals, and enjoy a good laugh!</span><span lang="ar" dir="rtl">خذوا استراحة قصيرة، وشاهدوا حيوانات مرحة، واستمتعوا بالضحك!</span></p>
-        <div class="animal-video-grid">
-          <div class="animal-video-card" role="group" aria-label="Animal video 1 / فيديو الحيوانات 1">
-            <div class="animal-card-decoration" aria-hidden="true"><svg class="animal-paw" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#729257"><ellipse cx="12" cy="15" rx="5" ry="7" transform="rotate(-25 12 15)"/><ellipse cx="23" cy="10" rx="5" ry="7"/><ellipse cx="35" cy="15" rx="5" ry="7" transform="rotate(25 35 15)"/><path d="M12 33q1-8 11-14 11 6 13 14 0 9-12 5-13 4-12-5Z"/></g></svg></div>
-            <div class="video-container">
-        <video controls preload="none" aria-label="Funny animals video 1 / فيديو حيوانات مرحة 1">
-          <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_1.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-overlay hidden">
-          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/0009.jpg" alt="" loading="lazy">
-          <button class="replay-btn" type="button" aria-label="Replay animal video 1 / أعد تشغيل فيديو الحيوانات 1">⟲</button>
         </div>
-        <button class="initial-play-btn" type="button" aria-label="Play animal video 1 / شغّل فيديو الحيوانات 1">▶</button>
       </div>
-          </div>
-          <div class="animal-video-card" role="group" aria-label="Animal video 2 / فيديو الحيوانات 2">
-            <div class="animal-card-decoration" aria-hidden="true"><svg class="animal-paw" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#729257"><ellipse cx="12" cy="15" rx="5" ry="7" transform="rotate(-25 12 15)"/><ellipse cx="23" cy="10" rx="5" ry="7"/><ellipse cx="35" cy="15" rx="5" ry="7" transform="rotate(25 35 15)"/><path d="M12 33q1-8 11-14 11 6 13 14 0 9-12 5-13 4-12-5Z"/></g></svg></div>
-            <div class="video-container">
-        <video controls preload="none" aria-label="Funny animals video 2 / فيديو حيوانات مرحة 2">
-          <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_35.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-overlay hidden">
-          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/0009.jpg" alt="" loading="lazy">
-          <button class="replay-btn" type="button" aria-label="Replay animal video 2 / أعد تشغيل فيديو الحيوانات 2">⟲</button>
-        </div>
-        <button class="initial-play-btn" type="button" aria-label="Play animal video 2 / شغّل فيديو الحيوانات 2">▶</button>
-      </div>
-          </div>
-          <div class="animal-video-card" role="group" aria-label="Animal video 3 / فيديو الحيوانات 3">
-            <div class="animal-card-decoration" aria-hidden="true"><svg class="animal-paw" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#729257"><ellipse cx="12" cy="15" rx="5" ry="7" transform="rotate(-25 12 15)"/><ellipse cx="23" cy="10" rx="5" ry="7"/><ellipse cx="35" cy="15" rx="5" ry="7" transform="rotate(25 35 15)"/><path d="M12 33q1-8 11-14 11 6 13 14 0 9-12 5-13 4-12-5Z"/></g></svg></div>
-            <div class="video-container">
-        <video controls preload="none" aria-label="Funny animals video 3 / فيديو حيوانات مرحة 3">
-          <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_3.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-overlay hidden">
-          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/0009.jpg" alt="" loading="lazy">
-          <button class="replay-btn" type="button" aria-label="Replay animal video 3 / أعد تشغيل فيديو الحيوانات 3">⟲</button>
-        </div>
-        <button class="initial-play-btn" type="button" aria-label="Play animal video 3 / شغّل فيديو الحيوانات 3">▶</button>
-      </div>
-          </div>
-          <div class="animal-video-card" role="group" aria-label="Animal video 4 / فيديو الحيوانات 4">
-            <div class="animal-card-decoration" aria-hidden="true"><svg class="animal-paw" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="#729257"><ellipse cx="12" cy="15" rx="5" ry="7" transform="rotate(-25 12 15)"/><ellipse cx="23" cy="10" rx="5" ry="7"/><ellipse cx="35" cy="15" rx="5" ry="7" transform="rotate(25 35 15)"/><path d="M12 33q1-8 11-14 11 6 13 14 0 9-12 5-13 4-12-5Z"/></g></svg></div>
-            <div class="video-container">
-        <video controls preload="none" aria-label="Funny animals video 4 / فيديو حيوانات مرحة 4">
-          <source src="https://raw.githubusercontent.com/american-nobody999/two-match-video/main/video2/20260216_2.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-overlay hidden">
-          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/0009.jpg" alt="" loading="lazy">
-          <button class="replay-btn" type="button" aria-label="Replay animal video 4 / أعد تشغيل فيديو الحيوانات 4">⟲</button>
-        </div>
-        <button class="initial-play-btn" type="button" aria-label="Play animal video 4 / شغّل فيديو الحيوانات 4">▶</button>
-      </div>
-          </div>
-        </div>
-      </section>
-      <a class="recess-circus-link" href="../circus.html" aria-labelledby="recess-circus-title">
-        <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/edu/circus/gazacircus.jpg" alt="Youth circus training in Gaza / تدريب الشباب على السيرك في غزة" loading="lazy">
-        <span id="recess-circus-title"><span lang="en">Visit the Circus →</span><span lang="ar" dir="rtl">اكتشف السيرك ←</span></span>
-      </a>
-    </section>
-    <!-- Add reviewed weekly materials to this section as they become available. -->
-    <section class="classroom-materials" aria-labelledby="materials-title">
-      <h3 id="materials-title"><span class="lang-en" lang="en">Room to grow</span><span class="lang-ar hidden" lang="ar" dir="rtl">مساحة للنمو</span></h3>
-      <p><span class="lang-en" lang="en">New learning materials will be added here over time.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ستُضاف هنا مواد تعليمية جديدة مع مرور الوقت.</span></p>
     </section>
   </main>
   <footer class="site-footer" data-global-chrome>
@@ -293,5 +712,6 @@
         </div>
   </footer>
   <script src="../js/main.js"></script>
+  <script src="../js/recess.js" defer></script>
 </body>
 </html>
