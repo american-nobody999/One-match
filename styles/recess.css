@@ -1,594 +1,517 @@
 /* Author: Leslie Brockman
- Date: 10-27-2026 */
-.edu-page.recess-classroom {
-    --classroom-accent: #826020;
-    --classroom-tint: #f3ebcf;
+ Date: 10-27-2026 
+ modified: 11-30-2026 */
+.recess-classroom.education-classroom .classroom-main {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    background: #58783e;
 }
 
-/* Exact landing-page olive background; shared chrome stays independently styled. */
-body.edu-page.recess-classroom {
-    background: radial-gradient(ellipse at 50% 100%, rgba(255, 238, 173, .72), transparent 72%),
-        linear-gradient(135deg, #b9bd69 0%, #a5a950 45%, #d7c77a 100%);
-}
-
-/* Recess welcome chalkboard: landing board/tray declarations adapted to local scope.
-   styles/edu.css is read only and landing selectors require .schoolhouse-page;
-   do not add that body class here or import its lesson-reversal behavior. */
-.recess-classroom .recess-welcome-board {
-    --school-cream: #fff6d9;
-    margin-bottom: 2.25rem;
-}
-.recess-classroom .weekly-board {
-    position: relative;
-    min-width: 0;
-    background-clip: padding-box;
+/* Full-width playground and shared attraction treatments */
+.recess-playground {
+    --play-brass-edge: #c18d49;
+    --play-rivet: radial-gradient(circle, #fff0b2 0 12%, #daa65b 26%, #8b5424 61%, transparent 69%);
+    --play-wood: repeating-linear-gradient(2deg, transparent 0 6px, rgb(86 39 14 / 22%) 7px 8px),
+        linear-gradient(150deg, #995830, #5c321d 52%, #824424);
     text-align: center;
+}
+
+.playground-scene {
+    position: relative;
     isolation: isolate;
-    padding: clamp(2.25rem, 5vw, 4rem);
-    border: 4px solid #5a2d12;
-    border-radius: 10px;
-    color: var(--school-cream);
-    background: repeating-linear-gradient(2deg, transparent 0 7px, rgba(65, 26, 6, .13) 8px 9px), linear-gradient(145deg, #d99a47 0%, #8a461b 18%, #b46d2c 42%, #67300e 75%, #e0a45a 100%);
-    box-shadow: inset 0 2px 3px #f2c17a, inset 0 -5px 8px #50270e, 0 12px 20px rgba(34, 38, 12, .35);
+    aspect-ratio: 1100 / 610;
+    overflow: hidden;
+    background: #58783e;
 }
 
-.recess-classroom .weekly-board::before {
-    content: "";
-    position: absolute;
-    inset: clamp(12px, 2vw, 22px);
-    z-index: -1;
-    border: 2px solid #522d17;
-    border-radius: 2px;
-    box-shadow: inset 0 0 30px rgba(0, 0, 0, .7), inset 0 0 3px rgba(255, 255, 255, .3);
-    pointer-events: none;
-    background: radial-gradient(ellipse at 50% 98%, rgba(247, 239, 198, .14), transparent 28%), radial-gradient(ellipse at 30% 35%, rgba(236, 255, 224, .10), transparent 50%), repeating-linear-gradient(174deg, transparent 0 8px, rgba(255, 255, 255, .022) 9px 10px), linear-gradient(125deg, #092d21, #15513a 48%, #08291f);
-}
-
-.recess-classroom .board-tray {
-    position: absolute;
-    inset-inline: -10px;
-    bottom: -14px;
-    height: 24px;
-    border: 2px solid #5a2d12;
-    border-top-color: #e3b16b;
-    border-radius: 3px 3px 6px 6px;
-    background: linear-gradient(#cf9146 0%, #a35e26 35%, #703711 45%, #98531f 100%);
-    pointer-events: none;
-    box-shadow: inset 0 3px 2px rgba(255, 224, 159, .35), 0 9px 11px rgba(34, 38, 12, .38);
-}
-
-.recess-classroom .tray-eraser {
-    position: absolute;
-    width: clamp(70px, 12vw, 120px);
-    height: auto;
-    right: 16%;
-    bottom: 8px;
-}
-
-.recess-classroom .tray-chalk {
-    position: absolute;
-    width: clamp(48px, 8vw, 85px);
-    height: auto;
-    left: 20%;
-    bottom: 9px;
-    transform: rotate(-5deg);
-}
-
-.recess-classroom .weekly-board::after {
-    content: "";
+.playground-landscape,
+.playground-mobile-path {
     position: absolute;
     inset: 0;
     z-index: -1;
+    display: block;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
-    background: radial-gradient(circle at 7px 7px, #382414 0 2px, #d29b57 2.5px 3.5px, transparent 4px), radial-gradient(circle at calc(100% - 7px) 7px, #382414 0 2px, #d29b57 2.5px 3.5px, transparent 4px), radial-gradient(circle at 7px calc(100% - 7px), #382414 0 2px, #d29b57 2.5px 3.5px, transparent 4px), radial-gradient(circle at calc(100% - 7px) calc(100% - 7px), #382414 0 2px, #d29b57 2.5px 3.5px, transparent 4px);
 }
 
-@media (max-width: 600px) {
-    .recess-classroom .weekly-board {
-            padding: 1.75rem 1.25rem;
-            border-width: 3px;
-        }
-}
+.playground-mobile-path { display: none; }
 
-@media (max-width: 600px) {
-    .recess-classroom .weekly-board::before {
-            inset: 8px;
-            border-width: 1px;
-        }
-}
-
-@media (max-width: 600px) {
-    .recess-classroom .board-tray {
-            inset-inline: 0;
-            height: 20px;
-            bottom: -12px;
-        }
-}
-
-/* Both welcome languages remain visible and equally prominent in all modes. */
-.recess-classroom .recess-welcome-board h2 {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: baseline;
-    gap: .4rem 1rem;
-    margin: 0 0 1rem;
-    color: #fff6d9;
-    font: 700 clamp(1.6rem, 4vw, 2.25rem)/1.6 "Chalkboard SE", "Comic Sans MS", cursive;
-}
-.recess-classroom .recess-welcome-board p {
-    margin: .6rem auto;
-    max-width: 45ch;
-    color: #fff6d9;
-    font: 400 clamp(1.05rem, 2.4vw, 1.3rem)/1.8 "Chalkboard SE", "Comic Sans MS", cursive;
-    text-indent: 0;
-    overflow-wrap: anywhere;
-}
-.recess-classroom .recess-welcome-board [lang="ar"],
-.recess-classroom .schoolhouse-back [lang="ar"] {
-    font-family: "Geeza Pro", "Noto Naskh Arabic", "Traditional Arabic", serif;
-}
-.recess-classroom .recess-welcome-board [lang="ar"] { color: #e7c15e; }
-/* Semantic return anchor: invitation treatment, without changing its destination. */
-.recess-classroom .schoolhouse-back {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: .35rem .9rem;
-    width: fit-content;
-    max-width: 100%;
-    min-height: 44px;
-    padding: .6rem 1rem;
-    border: 1px solid #b8a252;
-    border-radius: 999px;
-    background: linear-gradient(180deg, #e9efc4, #d2df9e);
-    color: #173b13;
-    font-weight: 700;
-    text-decoration: none;
-    box-shadow: 0 3px 0 rgba(69, 91, 35, .22);
-    transition: box-shadow 180ms ease, transform 180ms ease;
-}
-.recess-classroom .schoolhouse-back:hover,
-.recess-classroom .schoolhouse-back:focus-visible {
-    background: linear-gradient(180deg, #f4f6d8, #e0eaba);
-    color: #173b13;
-    box-shadow: 0 4px 0 rgba(69, 91, 35, .22);
-    transform: translateY(-2px);
-}
-.recess-classroom .schoolhouse-back:focus-visible {
-    outline: 3px solid #173b13;
-    outline-offset: 4px;
-}
-@media (prefers-reduced-motion: reduce) {
-    .recess-classroom .schoolhouse-back { transition: none; }
-    .recess-classroom .schoolhouse-back:hover,
-    .recess-classroom .schoolhouse-back:focus-visible { transform: none; }
-}
-
-
-/* Exact landing soccer artwork; local decorative chalkboard emblem. */
-.recess-classroom .recess-board-emblem { width: clamp(72px, 12vw, 100px); max-width: 100%; margin: 0 auto .85rem; pointer-events: none; }
-.recess-classroom .recess-board-emblem svg { display: block; width: 100%; height: auto; }
-/* Preserved Jiggling Present/popup styles; visual declarations retained. */
-/* 07. Circus gift, animation, popup and mobile layout */
-
-/* styles.css 5564–5569 */
-:where(.recess-classroom) .gift-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px;
-}
-
-/* styles.css 5571–5581 */
-:where(.recess-classroom) .gift-image {
-    width: 700px;
-    max-width: 90%;
-    cursor: pointer;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-
-    animation: recessGiftShake 0.35s infinite;
-    transform-origin: center;
-}
-
-/* styles.css 5588–5617 */
-@keyframes recessGiftShake {
-    0% {
-        transform: translateX(0) rotate(0deg);
-    }
-
-    15% {
-        transform: translateX(-8px) rotate(-1deg);
-    }
-
-    30% {
-        transform: translateX(8px) rotate(1deg);
-    }
-
-    45% {
-        transform: translateX(-7px) rotate(-1deg);
-    }
-
-    60% {
-        transform: translateX(7px) rotate(1deg);
-    }
-
-    75% {
-        transform: translateX(-4px) rotate(0deg);
-    }
-
-    100% {
-        transform: translateX(0) rotate(0deg);
-    }
-}
-
-/* styles.css 5622–5624 */
-:where(.recess-classroom) .gift-image.stopped {
-    animation: none;
-}
-
-/* styles.css 5631–5645 */
-:where(.recess-classroom) .popup-overlay {
-    display: none;
-
-    position: fixed;
-    inset: 0;
-
-    z-index: 1000;
-
-    justify-content: center;
-    align-items: center;
-
-    padding: 20px;
-
-    background: rgba(0, 0, 0, 0.75);
-}
-
-/* styles.css 5650–5652 */
-:where(.recess-classroom) .popup-overlay.show {
-    display: flex;
-}
-
-/* styles.css 5659–5676 */
-:where(.recess-classroom) .popup {
-    position: relative;
-    width: 900px;
-    max-width: 95%;
-    max-height: 90vh;
-
-    overflow-y: auto;
-
-    padding: 40px 30px 30px;
-
-    background: #fffdf6;
-    border: 4px solid var(--primary-green);
-    border-radius: 18px;
-
-    box-shadow: 0 8px 20px rgba(207, 17, 39, 0.45), 0 6px 0 var(--primary-green);
-
-    text-align: center;
-}
-
-/* styles.css 5678–5681 */
-:where(.recess-classroom) .popup > * {
+.playground-entrance {
     position: relative;
     z-index: 1;
+    width: fit-content;
+    max-width: calc(100% - 1.5rem);
+    margin: clamp(.55rem, 1.15vw, 1.25rem) auto 0;
 }
 
-/* styles.css 5683–5688 */
-:where(.recess-classroom) .balloon-cluster {
+.playground-sign {
+    position: relative;
+    z-index: 0;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: .4em 1.25em;
+    border: 2px solid var(--play-brass-edge);
+    border-radius: .65em;
+    background: var(--play-wood);
+    color: #fff3cf;
+    box-shadow: inset 0 0 0 2px #683e25, inset 0 0 0 3px #d49a59, 0 4px 0 #62391f, 0 8px 13px rgb(46 46 23 / 29%);
+    font: 700 clamp(1.05rem, 2.1vw, 1.55rem)/1.35 Georgia, serif;
+    text-align: center;
+    text-shadow: 0 2px 1px #4c2417;
+    overflow-wrap: anywhere;
+}
+
+.playground-sign::after {
     position: absolute;
     inset: 0;
-    pointer-events: none;
-    z-index: 0;
-}
-
-/* styles.css 5690–5697 */
-:where(.recess-classroom) .balloon {
-    position: absolute;
-    width: 24px;
-    height: 30px;
-    border: 2px solid var(--dark);
-    border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%;
-    box-shadow: inset -4px -6px 0 rgba(255, 255, 255, 0.2);
-}
-
-/* styles.css 5699–5708 */
-:where(.recess-classroom) .balloon::after {
+    background: var(--play-rivet) left .26em center / .43em .43em no-repeat,
+        var(--play-rivet) right .26em center / .43em .43em no-repeat;
     content: "";
+    pointer-events: none;
+}
+
+.playground-sign .lang-ar {
+    font-family: "Geeza Pro", "Noto Naskh Arabic", "Traditional Arabic", serif;
+    text-align: center;
+}
+
+.playground-sign-sprig {
+    display: block;
+    width: 2.5em;
+    height: .95em;
+    margin: 0 auto .12em;
+    pointer-events: none;
+}
+
+.playground-entrance .playground-sign {
+    font-size: clamp(1.12rem, 2.45vw, 1.68rem);
+}
+
+.playground-soccer::before,
+.playground-soccer::after {
+    position: absolute;
+    width: .64rem;
+    height: 14%;
+    top: 88%;
+    z-index: 1;
+    pointer-events: none;
+    border: 1px solid #603c26;
+    border-radius: 0 0 3px 3px;
+    background: linear-gradient(90deg, #774525, #c18b54 45%, #79492b);
+    content: "";
+}
+
+.playground-attractions {
+    position: absolute;
+    inset: 18% 5.75% auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+    gap: 4%;
+    direction: ltr;
+}
+
+.playground-attraction {
+    position: relative;
+    display: block;
+    min-width: 0;
+    border-radius: 2rem;
+    text-decoration: none;
+}
+
+.playground-attraction-art { display: block; width: 100%; height: auto; }
+
+.playground-attraction .playground-sign {
     position: absolute;
     left: 50%;
-    top: 100%;
-    width: 2px;
-    height: 18px;
-    background: rgba(17, 17, 17, 0.65);
+    max-width: 91%;
+    width: max-content;
     transform: translateX(-50%);
 }
 
-/* styles.css 5710–5710 */
-:where(.recess-classroom) .balloon-1 {
-    top: -8px; left: 8%; background: linear-gradient(135deg, #ff9a8b, #ff5f6d);
+.playground-big-top .playground-sign {
+    top: 56%;
+    background: linear-gradient(155deg, #9b5931, #602f23 48%, #824326);
+    border-color: #e1b466;
 }
 
-/* styles.css 5711–5711 */
-:where(.recess-classroom) .balloon-2 {
-    top: -10px; right: 12%; background: linear-gradient(135deg, #ffd86b, #f0c045);
+.playground-big-top:focus-visible {
+    outline: 3px solid #fff6c6;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 7px #493829;
 }
 
-/* styles.css 5712–5712 */
-:where(.recess-classroom) .balloon-3 {
-    top: 16%; left: 2%; background: linear-gradient(135deg, #7ce0b6, #009736);
+.tent-doorway,
+.tent-lamp-glow,
+.tent-fairy-lights { transition: filter .3s ease; }
+
+.tent-fairy-lights { filter: drop-shadow(0 0 2px #fbed9b); }
+
+.playground-big-top:is(:hover, :focus-visible) .tent-fairy-lights {
+    filter: drop-shadow(0 0 4px #fff0a0);
 }
 
-/* styles.css 5713–5713 */
-:where(.recess-classroom) .balloon-4 {
-    top: 16%; right: 2%; background: linear-gradient(135deg, #9ad7ff, #1f9df7);
+.playground-big-top:is(:hover, :focus-visible) .tent-doorway {
+    filter: drop-shadow(0 0 6px #ffd376);
 }
 
-/* styles.css 5714–5714 */
-:where(.recess-classroom) .balloon-5 {
-    bottom: 10%; left: 10%; background: linear-gradient(135deg, #ffb36c, #cf1127);
+.playground-big-top:is(:hover, :focus-visible) .tent-lamp-glow {
+    filter: brightness(1.28);
 }
 
-/* styles.css 5715–5715 */
-:where(.recess-classroom) .balloon-6 {
-    bottom: 8%; right: 12%; background: linear-gradient(135deg, #c7a6ff, #7d5ce0);
-}
+.playground-soccer { translate: 0 3%; }
+.playground-soccer .playground-sign { top: 84%; z-index: 2; }
+.playground-soccer::before { left: calc(50% - 2.45rem); }
+.playground-soccer::after { right: calc(50% - 2.45rem); }
 
-/* styles.css 5717–5736 */
-:where(.recess-classroom) .popup::before {
-    content: "";
+.playground-pinwheel {
     position: absolute;
-    inset: 10px 12px 10px 12px;
-    z-index: 0;
+    z-index: -1;
+    right: 29%;
+    bottom: 6%;
+    width: clamp(45px, 8.5%, 95px);
+    height: auto;
     pointer-events: none;
-    background:
-        radial-gradient(circle at 10% 20%, #f4d03f 0 4px, transparent 5px),
-        radial-gradient(circle at 25% 30%, #ef4444 0 4px, transparent 5px),
-        radial-gradient(circle at 40% 18%, #2ec27e 0 4px, transparent 5px),
-        radial-gradient(circle at 60% 22%, #f59e0b 0 4px, transparent 5px),
-        radial-gradient(circle at 78% 18%, #1d4ed8 0 4px, transparent 5px),
-        radial-gradient(circle at 90% 34%, #f472b6 0 4px, transparent 5px),
-        radial-gradient(circle at 14% 75%, #22c55e 0 4px, transparent 5px),
-        radial-gradient(circle at 30% 82%, #f59e0b 0 4px, transparent 5px),
-        radial-gradient(circle at 50% 78%, #8b5cf6 0 4px, transparent 5px),
-        radial-gradient(circle at 72% 86%, #ef4444 0 4px, transparent 5px),
-        radial-gradient(circle at 88% 70%, #2dd4bf 0 4px, transparent 5px);
-    opacity: 0.9;
 }
 
-/* styles.css 5742–5749 */
-:where(.recess-classroom) .popup-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 25px;
-    margin: 0 auto 20px;
-    max-width: 720px;
+.play-cloud { animation: play-cloud-drift 28s ease-in-out infinite alternate; }
+.play-cloud-delayed { animation-delay: -12s; }
+.playground-pinwheel-extra {
+    right: auto;
+    left: 17%;
+    bottom: 10%;
+    width: clamp(40px, 6.8%, 77px);
 }
 
-/* styles.css 5751–5757 */
-:where(.recess-classroom) .popup-images figure {
-    width: min(40%, 260px);
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.play-birds { animation: play-bird-flight 38s linear infinite; }
+.play-butterfly { animation: play-butterfly-flight 10s ease-in-out infinite; }
+.play-butterfly-delayed { animation-delay: -3s; }
+.play-flowers { transform-box: fill-box; transform-origin: center bottom; animation: play-sway 4.5s ease-in-out infinite alternate; }
+.play-flag-cloth { transform-box: fill-box; transform-origin: left center; animation: play-flag-wave 3.8s ease-in-out infinite alternate; }
+.play-pinwheel-blades { transform-origin: 55px 55px; animation: play-pinwheel-spin 13s linear infinite; }
+
+@keyframes play-cloud-drift {
+    from { transform: translateX(-8px); }
+    to { transform: translateX(22px); }
+}
+@keyframes play-bird-flight {
+    0% { transform: translate(-75px, 6px); opacity: 1; }
+    45% { transform: translate(128px, -15px); opacity: 1; }
+    78% { transform: translate(420px, 4px); opacity: 0; }
+    79% { transform: translate(-190px, 13px); opacity: 0; }
+    100% { transform: translate(-75px, 6px); opacity: 1; }
+}
+@keyframes play-butterfly-flight {
+    0%, 100% { transform: translate(-8px, 2px) rotate(-8deg); }
+    25% { transform: translate(10px, -14px) rotate(8deg); }
+    50% { transform: translate(25px, -3px) rotate(14deg); }
+    75% { transform: translate(6px, 12px) rotate(-12deg); }
+}
+@keyframes play-sway {
+    from { transform: rotate(-3deg); }
+    to { transform: rotate(6deg); }
+}
+@keyframes play-flag-wave {
+    from { transform: skewY(-4deg) scaleX(.94); }
+    to { transform: skewY(4deg) scaleX(1); }
+}
+@keyframes play-pinwheel-spin {
+    to { transform: rotate(360deg); }
 }
 
-/* styles.css 5759–5763 */
-:where(.recess-classroom) .popup-images figure a {
-    display: block;
+@media (max-width: 680px) {
+    .playground-scene {
+        display: grid;
+        align-content: start;
+        aspect-ratio: auto;
+        padding-bottom: clamp(2.5rem, 9vw, 4rem);
+        background:
+            repeating-linear-gradient(27deg, transparent 0 12px, rgb(212 230 144 / 9%) 13px, transparent 14px 23px),
+            linear-gradient(#6b944c, #87a657 43%, #58783e);
+    }
+
+    .playground-landscape {
+        z-index: -2;
+        height: clamp(260px, 72vw, 410px);
+        mask-image: linear-gradient(#000 0 75%, transparent);
+    }
+
+    .playground-desktop-path { display: none; }
+    .playground-mobile-path { display: block; }
+
+    /* Match the narrower 36-unit mobile path at the meadow join. */
+    .playground-meadow-trail {
+        transform-origin: 593px 0;
+        transform: scaleX(.659);
+    }
+    .playground-meadow-trail-edge { stroke-width: 21; }
+
+    .playground-attractions {
+        position: relative;
+        inset: auto;
+        grid-template-columns: minmax(0, 1fr);
+        gap: .45rem;
+        justify-items: center;
+        margin: 1.45rem auto 0;
+        width: min(92%, 440px);
+    }
+
+    .playground-attraction { width: 100%; }
+    .playground-soccer { translate: none; }
+    .playground-pinwheel { right: 7%; bottom: 2%; width: clamp(46px, 14vw, 72px); }
+    .playground-pinwheel-extra { right: auto; left: 6%; bottom: 26%; width: clamp(36px, 10vw, 58px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .play-cloud,
+    .play-birds,
+    .play-butterfly,
+    .play-flowers,
+    .play-flag-cloth,
+    .play-pinwheel-blades { animation: none; }
+
+    .tent-doorway,
+    .tent-lamp-glow,
+    .tent-fairy-lights { transition: none; }
+}
+
+/* Lower meadow, outdoor viewing stations and schoolhouse exit */
+.playground-meadow {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(#58783e, #71964f 34%, #648648 79%, #55783e);
+}
+
+.playground-meadow-art {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
     width: 100%;
-    text-align: center;
+    height: 100%;
+    pointer-events: none;
 }
 
-/* styles.css 5765–5776 */
-:where(.recess-classroom) .popup-images img {
+.recess-classroom .recess-animals {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: .65rem clamp(1rem, 5vw, 3.5rem) 0;
+}
+
+.playground-exit {
+    position: relative;
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    margin: clamp(2.75rem, 4.5vw, 5.5rem) auto 2.5rem;
+}
+
+.playground-exit::before {
+    position: absolute;
+    top: 70%;
+    left: calc(50% - .42rem);
+    width: .84rem;
+    height: 2.5rem;
+    border: 1px solid #633d26;
+    border-radius: 0 0 .2rem .2rem;
+    background: linear-gradient(90deg, #6d4328, #c68a51 44%, #744522);
+    content: "";
+}
+
+.playground-exit .schoolhouse-back {
+    display: grid;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 1.5em;
+    text-decoration: none;
+}
+
+.playground-exit .schoolhouse-back:is(:hover, :focus-visible) {
+    color: #fff8de;
+    border-color: #ffe3a1;
+}
+
+.playground-exit .schoolhouse-back:focus-visible {
+    outline: 3px solid #4b3421;
+    outline-offset: 4px;
+}
+
+/* Illustrated theater disclosure and its in-meadow gallery */
+.animal-theater-heading { margin: 0; }
+
+.animal-theater-toggle {
+    position: relative;
+    display: block;
+    width: min(100%, 640px);
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 1.25rem;
+    appearance: none;
+    background: none;
+    color: #fff1cc;
+    cursor: pointer;
+    font: 700 1rem/1.2 Georgia, serif;
+}
+
+.animal-theater-toggle:focus-visible {
+    outline: 3px solid #ffe3a1;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 7px #4e3827;
+}
+
+.animal-theater-art {
     display: block;
     width: 100%;
     height: auto;
-    max-height: 260px;
-    object-fit: cover;
-    border: 3px solid var(--primary-green);
-    border-radius: 12px;
-    cursor: pointer;
-    box-shadow: 0 8px 16px rgba(0, 151, 54, 0.25);
-    transition: transform 0.2s ease;
+    pointer-events: none;
 }
 
-/* styles.css 5778–5780 */
-:where(.recess-classroom) .popup-images img:hover {
-    transform: scale(1.03);
+.playground-sign.animal-theater-marquee {
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    width: max-content;
+    max-width: min(76%, 22rem);
+    transform: translate(-50%, -50%);
 }
 
-/* styles.css 5787–5793 */
-:where(.recess-classroom) .popup .popup-caption {
-    margin-top: 15px;
-    font-size: 1.4rem;
-    font-weight: bold;
-    line-height: 1.6;
-    text-align: center;
-}
-
-/* styles.css 5795–5799 */
-:where(.recess-classroom) .popup .popup-caption .arabic {
+.animal-theater-chevron {
     display: block;
-    direction: rtl;
-    font-family: Arial, sans-serif;
+    width: .65em;
+    height: .65em;
+    position: absolute;
+    top: 67%;
+    left: 50%;
+    border-right: .17em solid #ffe0a0;
+    border-bottom: .17em solid #ffe0a0;
+    transform: translate(-50%, -50%) rotate(45deg);
+    transition: transform .28s ease;
 }
 
-/* styles.css 5806–5819 */
-:where(.recess-classroom) .back-button {
-    display: block;
-    margin: 20px auto 0;
-    padding: 0.8rem 1.5rem;
-    border: 2px solid var(--dark);
-    border-radius: 6px;
-    background: var(--primary-green);
-    color: #000;
-    font-size: 1rem;
-    font-weight: 700;
-    box-shadow: 0 4px 0 var(--dark);
-    cursor: pointer;
-    transition: all 0.25s ease;
+.animal-theater-toggle[aria-expanded="true"] .animal-theater-chevron { transform: translate(-50%, -50%) rotate(225deg); }
+.animal-theater-lights { transition: filter .25s ease; }
+.animal-theater-toggle:is(:hover, :focus-visible) .animal-theater-lights {
+    filter: drop-shadow(0 0 4px #ffe5a2);
 }
 
-/* styles.css 5821–5826 */
-:where(.recess-classroom) .back-button:hover,
-:where(.recess-classroom) .back-button:focus-visible {
-    background: var(--accent-red);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 0 var(--primary-green);
+.animal-theater-gallery {
+    display: grid;
+    grid-template-rows: 1fr;
+    opacity: 1;
+    transition: grid-template-rows .36s ease, opacity .28s ease;
 }
 
-/* styles.css 5870–5872 */
-@media (max-width: 700px) {
-    :where(.recess-classroom) .gift-container {
-        padding: 20px;
-    }
+.animal-theater-gallery[inert] {
+    grid-template-rows: 0fr;
+    opacity: 0;
+    pointer-events: none;
 }
 
-/* styles.css 5874–5876 */
-@media (max-width: 700px) {
-    :where(.recess-classroom) .gift-image {
-        max-width: 100%;
-    }
-}
-
-/* styles.css 5878–5880 */
-@media (max-width: 700px) {
-    :where(.recess-classroom) .popup {
-        padding: 20px;
-    }
-}
-
-/* styles.css 5882–5884 */
-@media (max-width: 700px) {
-    :where(.recess-classroom) .popup-images {
-        flex-direction: column;
-    }
-}
-
-/* styles.css 5886–5888 */
-@media (max-width: 700px) {
-    :where(.recess-classroom) .popup-images figure {
-        width: 100%;
-    }
-}
-
-/* styles.css 5890–5892 */
-@media (max-width: 700px) {
-    :where(.recess-classroom) .popup .popup-caption {
-        font-size: 1.2rem;
-    }
-}
-
-
-/* Native keyboard trigger retains the existing main.js ID and stopped/show states. */
-.recess-classroom .gift-trigger { display: block; padding: 0; border: 0; background: transparent; max-width: 100%; cursor: pointer; }
-.recess-classroom .gift-trigger.stopped .gift-image { animation: none; }
-.recess-classroom .gift-trigger:focus-visible,
-.recess-classroom .popup a:focus-visible,
-.recess-classroom .recess-circus-link:focus-visible { outline: 3px solid #173b13; outline-offset: 5px; }
-/* Only the new play area is styled; the existing second section is untouched. */
-.recess-classroom .recess-play { margin: 2rem 0; text-align: center; }
-.recess-classroom .recess-play > h2 { color: #173b13; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1rem; }
-.recess-classroom .recess-circus-link { display: block; width: min(100%, 620px); margin: 1.5rem auto; padding: 1rem; border: 1px solid #c9a54b; border-radius: 18px; background: #fff6d9; box-shadow: 0 5px 14px rgba(69, 64, 25, .18); }
-.recess-classroom .recess-circus-link img { width: 100%; height: auto; border: 2px solid #c9a54b; border-radius: 12px; }
-.recess-classroom #recess-circus-title { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1rem; margin-top: 1rem; color: #173b13; font-weight: 700; }
-.recess-classroom .recess-circus-link:hover { box-shadow: 0 7px 18px rgba(69, 64, 25, .27); }
-@media (prefers-reduced-motion: reduce) {
-    .recess-classroom .gift-image { animation: none; }
-    .recess-classroom .popup-images img, .recess-classroom .back-button { transition: none; }
-    .recess-classroom .popup-images img:hover, .recess-classroom .back-button:hover, .recess-classroom .back-button:focus-visible { transform: none; }
-}
-/* Retain legacy image spacing/caps without importing generic main-image rules. */
-.recess-classroom .gift-image { margin-bottom: 2rem; }
-.recess-classroom .popup-images img { max-width: 300px; margin-bottom: 2rem; }
-.recess-classroom .popup .popup-caption { text-indent: 0; }
-
-/* Animals Are Too Funny: original playback hooks in a quiet schoolhouse corner. */
-.recess-classroom .recess-animals {
-    margin: 2rem 0;
-    padding: clamp(1rem, 3vw, 2rem);
-    border: 1px solid #c9a54b;
-    border-radius: 22px;
-    background: linear-gradient(145deg, #fff9e6, #f7edcf);
-    box-shadow: 0 3px 0 rgba(191, 161, 73, .14), 0 8px 20px rgba(73, 91, 44, .10);
-}
-.recess-classroom .recess-animals h2 {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: .35rem 1rem;
-    margin: 0 0 .75rem;
-    color: #173b13;
-    font-size: clamp(1.4rem, 3vw, 1.9rem);
-    line-height: 1.6;
-    text-shadow: 0 1px 0 #e8d497;
-    overflow-wrap: anywhere;
-}
-.recess-classroom .animals-intro {
-    display: flex;
-    flex-direction: column;
-    gap: .3rem;
-    max-width: 60ch;
-    margin: 0 auto 1.5rem;
-    color: #344628;
-    line-height: 1.8;
-    text-indent: 0;
-    overflow-wrap: anywhere;
-}
-.recess-classroom .recess-animals [lang="ar"] { font-family: "Geeza Pro", "Noto Naskh Arabic", "Traditional Arabic", serif; }
-.recess-classroom .animal-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-.recess-classroom .animal-video-card {
+.animal-theater-gallery-inner {
+    min-height: 0;
     min-width: 0;
-    padding: .65rem;
-    border: 1px solid #d2b872;
-    border-radius: 17px;
-    background: #fff8df;
-    box-shadow: 0 3px 10px rgba(100, 94, 45, .11);
-    transition: box-shadow 180ms ease;
+    overflow: hidden;
 }
-/* Decoration lives in its own strip, never over the media or its controls. */
-.recess-classroom .animal-card-decoration { display: flex; justify-content: flex-end; height: 26px; margin-bottom: .4rem; pointer-events: none; }
-.recess-classroom .animal-paw { display: block; width: 24px; height: 24px; transform: rotate(12deg); }
-.recess-classroom .recess-animals .video-container { position: relative; min-width: 0; overflow: hidden; border-radius: 11px; background: #1e2b1b; }
-.recess-classroom .recess-animals video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 11px; background: #142110; }
-.recess-classroom .recess-animals .initial-play-btn,
-.recess-classroom .recess-animals .replay-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
+
+.animal-video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 5vw, 4.5rem);
+    padding: 1.1rem .45rem 1rem;
+}
+
+.animal-video-card {
+    position: relative;
+    min-width: 0;
+    padding: clamp(.45rem, 1.3vw, .8rem);
+    border: 3px solid #744628;
+    border-radius: 1.15rem 1.15rem .7rem .7rem;
+    background: var(--play-rivet) left .15rem top .2rem / .55rem .55rem no-repeat,
+        var(--play-rivet) right .15rem top .2rem / .55rem .55rem no-repeat,
+        var(--play-rivet) left .15rem bottom .2rem / .55rem .55rem no-repeat,
+        var(--play-rivet) right .15rem bottom .2rem / .55rem .55rem no-repeat,
+        var(--play-wood);
+    box-shadow: inset 0 0 0 2px #cea264, 0 4px 0 #674126, 0 8px 13px rgb(41 49 24 / 32%);
+}
+
+.recess-animals .video-container {
+    position: relative;
+    isolation: isolate;
+    min-width: 0;
+    overflow: hidden;
+    border: 2px solid #d4a55e;
+    border-radius: .75rem .75rem .35rem .35rem;
+    background: #341e28;
+}
+
+.recess-animals video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #221923;
+}
+
+.recess-animals .video-container:not(.is-revealed) video { visibility: hidden; }
+
+.animal-cover,
+.recess-animals .video-overlay {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.animal-cover-stage { transition: opacity .32s ease; }
+.animal-curtain { transition: transform .37s ease-in-out, opacity .37s ease; }
+.is-revealed .animal-cover-stage { opacity: 0; }
+.is-revealed .animal-curtain { opacity: 0; }
+.is-revealed .animal-curtain-left { transform: translateX(-26%); }
+.is-revealed .animal-curtain-right { transform: translateX(26%); }
+
+.recess-animals .animal-medallion {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: clamp(48px, 6vw, 62px);
+    aspect-ratio: 1;
     padding: 0;
-    border: 1px solid #c9a54b;
+    transform: translate(-50%, -50%);
+    border: 2px solid #673e29;
     border-radius: 50%;
-    background: #28502b;
-    color: #fff8df;
-    font-size: 1.6rem;
+    background: radial-gradient(circle at 35% 25%, #fff3bc, #efc169 48%, #a76a36 90%);
+    color: #503020;
+    box-shadow: inset 0 0 0 2px #f7d882, inset 0 0 0 4px #ac7238, 0 3px 7px #23131b9e;
     cursor: pointer;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, .24);
+    pointer-events: auto;
 }
-.recess-classroom .recess-animals .initial-play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 1; }
-.recess-classroom .recess-animals .video-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #162310; }
-.recess-classroom .recess-animals .video-overlay img { position: absolute; inset: 0; display: block; width: 100%; max-width: 100%; height: 100%; margin: 0; border: 0; border-radius: 11px; object-fit: contain; }
-.recess-classroom .recess-animals .replay-btn { position: relative; z-index: 1; }
-.recess-classroom .recess-animals button:focus-visible,
-.recess-classroom .recess-animals video:focus-visible { outline: 3px solid #e7c15e; outline-offset: -4px; }
-.recess-classroom .animal-video-card:focus-within { box-shadow: 0 0 0 2px #6f854e, 0 5px 13px rgba(100, 94, 45, .16); }
-.recess-classroom .recess-animals button:hover { background: #37643a; }
-@media (hover: hover) and (pointer: fine) {
-    .recess-classroom .animal-video-card:hover { box-shadow: 0 5px 13px rgba(100, 94, 45, .18); }
-}
+
+.animal-medallion svg { display: block; width: 48%; height: 48%; pointer-events: none; }
+.recess-animals .animal-medallion:hover { filter: brightness(1.12); }
+.recess-animals .animal-medallion:focus-visible,
+.recess-animals video:focus-visible { outline: 3px solid #fff1b9; outline-offset: -5px; }
+
 @media (max-width: 700px) {
-    .recess-classroom .animal-video-grid { grid-template-columns: 1fr; }
+    .animal-video-grid {
+        width: min(100%, 430px);
+        grid-template-columns: minmax(0, 1fr);
+        margin-inline: auto;
+    }
 }
+
 @media (prefers-reduced-motion: reduce) {
-    .recess-classroom .animal-video-card { transition: none; }
+    .animal-theater-chevron,
+    .animal-theater-lights,
+    .animal-theater-gallery,
+    .animal-cover-stage,
+    .animal-curtain { transition: none; }
 }
