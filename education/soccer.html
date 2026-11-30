@@ -1,0 +1,498 @@
+
+<!-- Author: Leslie Brockman
+ Date: 11-30-2026-->  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="American Nobody999">
+    <meta name="description" content="Free soccer practice at the bilingual MPGA Soccer Academy.">
+    <title>MPGA Soccer Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles2.css">
+    <link rel="stylesheet" href="../styles/soccer.css">
+</head>
+<body class="edu-page soccer-page">
+  <header class="site-header" data-global-chrome>
+      <div class="header-container">
+
+  <!-- Existing  wordmark and decorative botanical SVGs. Do not touch the SVGS. EVER. -->
+        <div class="header-logo mpga-wordmark">
+          <svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg><span>MPGA</span><svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg></div>
+
+          <div class="header-center">
+              <h1 class="site-title state-title">
+                  <span class="lang-en">State of Palestine</span>
+                  <span class="lang-ar">دولة فلسطين</span>
+              </h1>
+              <nav id="edu-navigation" class="main-nav" aria-label="Main navigation">
+                <ul class="nav-menu">
+                  <li><a href="../index.html" class="nav-btn">
+                        <span class="lang-en">Home</span>
+                        <span class="lang-ar">الرئيسية</span>
+                  </a></li>
+                  <li><a href="../mpga.html" class="nav-btn">
+                          <span class="lang-en">MPGA</span>
+                          <span class="lang-ar">MPGA</span>
+                  </a></li>
+                  <li><a href="../about.html" class="nav-btn">
+                        <span class="lang-en">About Us</span>
+                        <span class="lang-ar">من نحن</span>
+                  </a></li>                 
+                </ul>
+              </nav>
+          </div>
+              <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                      English | العربية
+              </button>
+  <!-- Hamburger for Mobile--DO NOT TOUCH THIS!!!!!--EVER!-->
+              <button id="menu-toggle" aria-controls="edu-navigation" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                  ☰
+              </button>
+        </div>
+  </header>
+  <main class="academy">
+    <header class="academy-heading">
+      <h2><span class="lang-en" lang="en">MPGA Soccer Academy</span><span class="lang-ar hidden" lang="ar" dir="rtl">أكاديمية MPGA لكرة القدم</span></h2>
+    </header>
+
+    <section class="academy-stadium" aria-labelledby="academy-board-label">
+      <h3 id="academy-board-label" class="academy-visually-hidden"><span class="lang-en" lang="en">Stadium and scoreboard</span><span class="lang-ar hidden" lang="ar" dir="rtl">الملعب ولوحة النتائج</span></h3>
+      <div class="academy-board-frame">
+      <dl class="academy-scoreboard">
+        <div><dt><span class="lang-en" lang="en">Level</span><span class="lang-ar hidden" lang="ar" dir="rtl">المستوى</span></dt><dd id="academy-level">Practice</dd></div>
+        <div><dt><span id="academy-score-label">Player</span></dt><dd><output id="academy-player-score">00</output></dd></div>
+        <div data-practice-stat><dt id="academy-opponent-label">Opponent</dt><dd><output id="academy-opponent-score">00</output></dd></div>
+        <div data-practice-stat><dt><span class="lang-en" lang="en">Time</span><span class="lang-ar hidden" lang="ar" dir="rtl">الوقت</span></dt><dd><output id="academy-timer" role="timer" aria-live="off">00:00</output></dd></div>
+        <div id="academy-target-cell" hidden><dt><span class="lang-en" lang="en">Goal target</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأهداف المطلوبة</span></dt><dd><output id="academy-goal-target">2</output></dd></div>
+        <div id="academy-attempt-cell" hidden><dt><span class="lang-en" lang="en">Attempts left</span><span class="lang-ar hidden" lang="ar" dir="rtl">المحاولات المتبقية</span></dt><dd><output id="academy-attempts">5</output></dd></div>
+        <div><dt><span class="lang-en" lang="en">Stars</span><span class="lang-ar hidden" lang="ar" dir="rtl">النجوم</span></dt><dd><output id="academy-stars" aria-label="0 of 3 stars"><span aria-hidden="true" id="academy-star-icons">☆☆☆</span></output></dd></div>
+      </dl>
+      <div class="academy-overtime" id="academy-overtime" role="status" hidden>
+        <span class="lang-en" lang="en">Sudden death</span><span class="lang-ar hidden" lang="ar" dir="rtl">الوقت الإضافي · الهدف الذهبي</span>
+      </div>
+      </div>
+
+      <div class="academy-stage">
+      <svg class="academy-scene" viewBox="0 0 1000 558" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="academy-sky" x2="0" y2="1"><stop stop-color="#499bd2"/><stop offset="1" stop-color="#d9eff0"/></linearGradient>
+          <radialGradient id="academy-sun"><stop offset=".32" stop-color="#fff4b5"/><stop offset=".36" stop-color="#ffdb7d"/><stop offset="1" stop-color="#ffe391" stop-opacity="0"/></radialGradient>
+          <linearGradient id="academy-cloud" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#acd4e5"/></linearGradient>
+          <linearGradient id="academy-hills" x2="0" y2="1"><stop stop-color="#b9d593"/><stop offset="1" stop-color="#618d60"/></linearGradient>
+          <radialGradient id="academy-olive" cx=".32" cy=".2" r=".87"><stop stop-color="#c4cf85"/><stop offset=".52" stop-color="#78975d"/><stop offset="1" stop-color="#365d46"/></radialGradient>
+          <linearGradient id="academy-wood" x2=".16" y2="1"><stop stop-color="#d8aa70"/><stop offset=".45" stop-color="#92613e"/><stop offset="1" stop-color="#623e2b"/></linearGradient>
+          <linearGradient id="academy-brass" x2=".2" y2="1"><stop stop-color="#fff1b6"/><stop offset=".48" stop-color="#d9aa62"/><stop offset=".73" stop-color="#9a6034"/><stop offset="1" stop-color="#dfb76d"/></linearGradient>
+          <linearGradient id="academy-grass" x2=".08" y2="1"><stop stop-color="#8db65d"/><stop offset=".52" stop-color="#6b9c50"/><stop offset="1" stop-color="#48763d"/></linearGradient>
+          <linearGradient id="academy-post" x2=".6" y2="1"><stop stop-color="#fff8dc"/><stop offset=".4" stop-color="#e9ede0"/><stop offset=".65" stop-color="#8da397"/><stop offset="1" stop-color="#faf4d9"/></linearGradient>
+          <radialGradient id="academy-ball" cx=".3" cy=".22" r=".8"><stop stop-color="#fffef6"/><stop offset=".6" stop-color="#eee9d6"/><stop offset="1" stop-color="#8da08d"/></radialGradient>
+          <pattern id="academy-turf" width="42" height="24" patternUnits="userSpaceOnUse">
+            <path d="m3 19 4-4m18-9 3 3m5 11 4-3m-21-8 3-1" stroke="#e0ed9a" opacity=".34" stroke-linecap="round"/>
+            <path d="m8 9 2-4m11 14 3-3m14-7 2 2" stroke="#355e38" opacity=".38" stroke-linecap="round"/>
+          </pattern>
+          <pattern id="academy-net" width="8" height="8" patternUnits="userSpaceOnUse">
+            <path d="M0 8V0h8" fill="none" stroke="#eeefdb" stroke-width="1"/>
+          </pattern>
+          <g id="academy-cloud-shape">
+            <path d="M13 58c-19-5-13-24 5-28 0-13 18-23 36-15C72-10 104-2 116 20c24-7 40 4 41 17 21-5 32 16 21 23-17 11-138 9-165-2Z" fill="url(#academy-cloud)"/>
+            <path d="M20 33q11-18 37-11 24-25 50-4" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+          </g>
+          <g id="academy-tree">
+            <ellipse cx="50" cy="82" rx="41" ry="7" fill="#416145" opacity=".4"/>
+            <path d="M36 82q14-16 11-36L30 32l5-7 17 15 12-18 7 5-14 23q-3 15 10 34l-14-6-6 7Z" fill="url(#academy-wood)" stroke="#654c33" stroke-width="2"/>
+            <path d="M49 76q6-12 4-29" stroke="#deaf6f" stroke-width="2" fill="none"/>
+            <path d="M15 51C-3 43 5 27 15 24 12 12 31 6 42 11 49-3 68 0 78 11 94 6 105 17 101 28c17 9 8 26-6 27-10 13-25 10-33 3-12 10-25 7-32-2-6 2-13 0-15-5Z" fill="url(#academy-olive)"/>
+            <path d="m18 29 9-6m12 3 8-8m10-3 11 3m-28 25 11-4m22 1 11-6m-8 17 8-3" stroke="#dae3a2" opacity=".72" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="m23 35 2 3m31-6 2 3m34-14 1 3m-66 21 2 3m50-23 2 3" stroke="#333f37" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g id="academy-palestinian-flag">
+            <path d="M0 48V-3" stroke="url(#academy-brass)" stroke-width="3.5"/>
+            <circle cy="-3" r="3" fill="#ffe399"/>
+            <g class="academy-flag-cloth">
+              <path d="M1 0c18-6 29 7 49 0v10c-20 7-31-6-49 0Z" fill="#282d2c"/>
+              <path d="M1 10c18-6 29 7 49 0v10c-20 7-31-6-49 0Z" fill="#fff5e1"/>
+              <path d="M1 20c18-6 29 7 49 0v10c-20 7-31-6-49 0Z" fill="#18834d"/>
+              <path d="M1 0q10-3 23 13L1 30Z" fill="#ce3c4a"/>
+            </g>
+          </g>
+          <g id="academy-spectator">
+            <path d="M2 30Q4 15 15 15t13 15l-7 3H9Z" fill="var(--shirt, #bb4e57)" stroke="#523d37" stroke-width="1"/>
+            <path d="M7 26q-5-5-6-13m22 11 6-12" stroke="var(--skin, #d59465)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M8 9q0-7 7-7t8 7q0 9-8 10-7-1-7-10Z" fill="var(--skin, #d59465)" stroke="#633f36"/>
+            <path d="M7 9Q7 0 15 0q8 0 9 8l-6-3-5 3Z" fill="var(--hair, #443333)"/>
+            <path d="m12 10 0 1m6-1 0 1m-5 3q2 2 4 0" fill="none" stroke="#513638" stroke-linecap="round"/>
+          </g>
+          <g id="academy-crowd">
+            <use href="#academy-spectator" x="0" style="--shirt:#d16260"/>
+            <use class="academy-fan" href="#academy-spectator" x="32" y="-2" style="--shirt:#edbd69;--skin:#91604a"/>
+            <use href="#academy-spectator" x="64" y="2" style="--shirt:#5c9890;--skin:#f2ba89"/>
+            <use href="#academy-spectator" x="96" style="--shirt:#7d6da6;--skin:#c1865c"/>
+            <use class="academy-fan academy-fan-delay" href="#academy-spectator" x="128" y="-3" style="--shirt:#ca7c9b;--hair:#84543b"/>
+            <use href="#academy-spectator" x="160" style="--shirt:#799d62;--skin:#9f6749"/>
+          </g>
+          <g id="academy-floodlight">
+            <ellipse cx="26" cy="128" rx="27" ry="6" fill="#415e42" opacity=".35"/>
+            <path d="M24 126 27 38h7l2 88Z" fill="url(#academy-brass)" stroke="#6f5338" stroke-width="2"/>
+            <path d="m17 118 25 0 3 9H13Z" fill="url(#academy-wood)" stroke="#785437" stroke-width="2"/>
+            <path d="m15 39 1-24 49-10 4 26-8 9Z" fill="#5c5347" stroke="#463b35" stroke-width="2"/>
+            <path d="m8 10 52-7 3 30-52 6Z" fill="url(#academy-brass)" stroke="#765131" stroke-width="2"/>
+            <path d="m13 14 43-6 2 21-43 5Z" fill="#675549"/>
+            <g fill="#fff1b5" stroke="#a98958"><ellipse cx="22" cy="22" rx="5" ry="7"/><ellipse cx="35" cy="20" rx="5" ry="7"/><ellipse cx="48" cy="18" rx="5" ry="7"/></g>
+          </g>
+          <g id="academy-goal">
+            <path d="M0 0h-22l-15 15v83l15 16H0Z" fill="#243f39" opacity=".27"/>
+            <path d="M-33 15-15 2H1v111h-16l-18-15Z" fill="url(#academy-net)" stroke="#aab8a4" stroke-width="2"/>
+            <path d="M-33 15v83l18 15M-33 15-15 2H0M0 113h-15" fill="none" stroke="#6a8577" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M-33 15-15 2H0v111h-15l-18-15V15M-15 2v111" fill="none" stroke="url(#academy-post)" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M0 1v112" stroke="url(#academy-post)" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <g id="academy-ball-art">
+            <circle r="9" fill="url(#academy-ball)" stroke="#50614f"/>
+            <path d="m0-4 4 3-1 4h-5l-2-4Zm-7-2 3 0 1-2-3 1Zm13-1-2 3 4 2 1-2ZM-8 1l3 2-1 3-2-2Zm13 4 3-2-1 4-3 1Z" fill="#303936"/>
+            <path d="m0-4 0-4m4 7 4-1m-5 5 2 2m-7-2-3 0m1-4-2-2" stroke="#505d51" stroke-width=".65"/>
+            <path d="M-5-5q2-2 4-2" fill="none" stroke="#fff" stroke-linecap="round"/>
+          </g>
+          <g id="academy-leg">
+            <path d="M-5-20h10l-1 9h-8Z" fill="var(--skin, #c48859)" stroke="#624439" stroke-width="1"/>
+            <path d="M-4-12h8v9h-8Z" fill="var(--sock, #f6ead4)" stroke="#63483d" stroke-width="1"/>
+            <path d="M-4-11h8" stroke="var(--trim, #f6c965)" stroke-width="2"/>
+            <path d="M-4-4h8l4 3q1 3-3 3h-9Z" fill="#333633" stroke="#232a28" stroke-width="1"/>
+            <path d="M1-3h3m-6 6v1m5-1v1" stroke="#dbd6bd" stroke-linecap="round"/>
+          </g>
+          <g id="academy-kit">
+            <path d="M-13-40q-8 3-10 14-1 3 2 4 3 1 5-4l6-8m23-6q8 3 10 14 1 3-2 4-3 1-5-4l-6-8" fill="var(--skin, #c48859)" stroke="#69463c" stroke-width="1.4"/>
+            <path d="M-12-27h24l2 10-10 3-4-5-4 5-10-3Z" fill="var(--shorts, #21483e)" stroke="#34423a" stroke-width="1.2"/>
+            <path d="M-7-47-19-41l3 10 5-2v8q10 5 22 0v-8l5 2 3-10-12-6Z" fill="var(--jersey, #287d58)" stroke="#35473d" stroke-width="1.4"/>
+            <path d="M-6-46q6 6 12 0m-24 8 4 4m32-4-4 4m-23 7q9 3 18 0" fill="none" stroke="var(--trim, #f6c965)" stroke-width="2"/>
+            <path d="M5-39h4v5l-2 2-2-2Z" fill="var(--trim, #f6c965)"/>
+          </g>
+          <g id="academy-face">
+            <path d="M-4-50h8v6q-4 3-8 0Z" fill="var(--skin, #c48859)" stroke="#764e3c"/>
+            <path d="M-10-57q-4-3-5 1 0 4 4 5m21-6q4-3 5 1 0 4-4 5M-11-58q0-13 11-13t11 13q0 12-11 13-11-1-11-13Z" fill="var(--skin, #c48859)" stroke="#6a4739" stroke-width="1.2"/>
+            <path d="M-6-57v1m12-1v1m-9 4q3 3 6 0" fill="none" stroke="#4d3532" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="m-4-64 3-1m-6 10.5 2 .5m10 0 2-.5" stroke="#ffe6bc" stroke-opacity=".56" stroke-linecap="round"/>
+          </g>
+          <g id="academy-captain-head">
+            <use href="#academy-face"/>
+            <path d="M-12-57q-3-6 0-12 6-10 17-6l-1 3q11-2 10 12l-3 3-3-7q-8 6-17 2l-1 5Z" fill="#463131" stroke="#332828"/>
+            <path d="M-8-69q4-4 11-3" stroke="#9b694b" stroke-linecap="round"/>
+          </g>
+          <g id="academy-standing">
+            <ellipse cy="3" rx="19" ry="5" fill="#223d32" opacity=".38"/>
+            <use href="#academy-leg" x="-7"/><use href="#academy-leg" x="7"/><use href="#academy-kit"/>
+          </g>
+          <linearGradient id="academy-cone-orange"><stop stop-color="#f8b944"/><stop offset=".5" stop-color="#f18332"/><stop offset="1" stop-color="#ae452a"/></linearGradient>
+          <g id="academy-cone-art">
+            <ellipse cy="5" rx="18" ry="6" fill="#263c29" opacity=".36"/>
+            <path d="M-13 0Q0-7 13 0l4 5Q0 10-17 5Z" fill="#a34b2c" stroke="#623a29"/>
+            <path d="M-12 1-3-25q3-3 6 0L12 1Q0 6-12 1Z" fill="url(#academy-cone-orange)" stroke="#aa542d" stroke-width="1.4"/>
+            <path d="M-6-16Q0-14 6-16l2 6Q0-7-8-10Z" fill="#fff4db"/>
+            <path d="m-2-23-5 20" stroke="#ffde76" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <g id="academy-defender-head">
+            <use href="#academy-face"/>
+            <path d="M-13-60q-4-6 0-11 2-5 7-4 4-5 8-1 8-1 12 6l-2 9-5-5-3 3-4-4-5 4-4-3Z" fill="#563a32"/>
+          </g>
+        </defs>
+        <g class="academy-scenery">
+          <path d="M0 0h1000v300H0Z" fill="url(#academy-sky)"/>
+          <circle cx="813" cy="67" r="108" fill="url(#academy-sun)"/>
+          <g transform="translate(75 22)"><use class="academy-cloud-drift" href="#academy-cloud-shape"/></g>
+          <g transform="translate(423 10) scale(.69)"><use class="academy-cloud-drift academy-cloud-delay" href="#academy-cloud-shape"/></g>
+          <g transform="translate(899 56) scale(.62)"><use class="academy-cloud-drift" href="#academy-cloud-shape"/></g>
+          <path d="M0 126Q145 53 275 116t237 0q173-100 305-11t183 21v157H0Z" fill="url(#academy-hills)"/>
+          <path d="M0 152q144-53 276 1t245-9q112-56 233-9t246 1v146H0Z" fill="#769a61"/>
+          <use href="#academy-tree" transform="translate(38 64) scale(.78)"/><use href="#academy-tree" transform="translate(190 77) scale(.55)"/>
+          <use href="#academy-tree" transform="translate(717 89) scale(.42)"/><use href="#academy-tree" transform="translate(880 63) scale(.85)"/>
+          <path d="M37 152q250-30 463-18 214-12 463 18l22 99H15Z" fill="url(#academy-wood)" stroke="#634530" stroke-width="4"/>
+          <path d="M49 149q245-29 451-17 207-12 451 17l7 24q-230-30-458-19-227-11-458 19Z" fill="#e0b17b"/>
+          <path d="M38 179q237-25 462-18 226-7 462 18l8 21q-220-24-470-16-250-8-470 16Z" fill="#c99a69"/>
+          <path d="M29 208q230-20 471-13 241-7 471 13l7 23q-245-19-478-12-233-7-478 12Z" fill="#a9724d"/>
+          <use href="#academy-crowd" x="96" y="133"/><use href="#academy-crowd" x="302" y="122"/><use href="#academy-crowd" x="518" y="122"/><use href="#academy-crowd" x="718" y="133"/>
+          <path d="M37 174q244-21 463-14 219-7 463 14m-933 36q255-19 470-15 215-4 470 15" fill="none" stroke="#644733" stroke-width="3"/>
+          <use href="#academy-crowd" x="73" y="177"/><use href="#academy-crowd" x="290" y="165"/><use href="#academy-crowd" x="520" y="165"/><use href="#academy-crowd" x="733" y="177"/>
+          <path d="M24 215q254-20 476-14 222-6 476 14m-948 6q250-20 472-14 222-6 472 14M84 211v15m97-23v16m106-22v17m105-18v16m108-16v16m108-16v16m105-15v17m106-11v16m97-8v15" fill="none" stroke="url(#academy-brass)" stroke-width="3"/>
+          <use href="#academy-floodlight" transform="translate(12 65)"/><use href="#academy-floodlight" transform="translate(986 65) scale(-1 1)"/>
+          <use href="#academy-palestinian-flag" transform="translate(139 82)"/><use href="#academy-palestinian-flag" transform="translate(513 76) scale(.85)"/><use href="#academy-palestinian-flag" transform="translate(844 80)"/>
+          <path d="M302 111q56 31 109-6m192 0q56 37 109 6" fill="none" stroke="#705840" stroke-width="2"/>
+          <path d="m309 115 14 6-12 10Zm34 9 15 1-8 13Zm35-5 15-6-4 16Zm235-9 15 7-13 9Zm36 14 15 0-8 14Zm35-2 15-6-4 16Z" fill="#e4aa58"/>
+          <path d="m325 121 15 3-11 12Zm36 4 15-4-6 15Zm267-7 17 5-11 11Zm38 6 15-2-6 15Z" fill="#bb5b70"/>
+          <path d="M0 238q200-25 500-19 300-6 500 19v320H0Z" fill="url(#academy-grass)"/>
+          <path d="M0 252q250-17 500-16 250-1 500 16v306H0Z" fill="url(#academy-turf)"/>
+        </g>
+        <g class="academy-pitch" transform="translate(55 246)">
+          <path d="M-12-10h914v316H-12Z" fill="#335b37" opacity=".43"/>
+          <path d="M0 0h890v300H0Z" fill="url(#academy-grass)" stroke="#62944c" stroke-width="8"/>
+          <path d="M0 0h89v300H0Zm178 0h89v300h-89Zm178 0h89v300h-89Zm178 0h89v300h-89Zm178 0h89v300h-89Z" fill="#d8e888" opacity=".22"/>
+          <path d="M0 0h890v300H0Z" fill="url(#academy-turf)"/>
+          <g stroke="#f7f6d8" stroke-width="2.8" fill="none" stroke-linejoin="round">
+            <path d="M0 0h890v300H0ZM445 0v300M0 64h135v172H0m890-172H755v172h135M0 111h55v78H0m890-78h-55v78h55"/>
+            <circle cx="445" cy="150" r="55"/>
+            <path d="M135 111a48 48 0 0 1 0 78m620-78a48 48 0 0 0 0 78M14 0a14 14 0 0 1-14 14m876-14a14 14 0 0 0 14 14M0 286a14 14 0 0 1 14 14m862 0a14 14 0 0 1 14-14"/>
+          </g>
+          <g fill="#f7f6d8"><circle cx="445" cy="150" r="3"/><circle cx="99" cy="150" r="3"/><circle cx="775" cy="150" r="3"/></g>
+          <g transform="translate(0 94)"><use id="academy-left-net" href="#academy-goal"/></g><g transform="translate(890 94) scale(-1 1)"><use id="academy-right-net" href="#academy-goal"/></g>
+          <g stroke="#d6ab62" stroke-width="2.5" stroke-linecap="round"><path d="M0 0v-23m890 23v-23M0 300v-23m890 23v-23"/></g>
+          <path d="m1-23 15 5-15 5Zm890 0-15 5 15 5ZM1 277l15 5-15 5Zm890 0-15 5 15 5Z" fill="#c65458"/>
+        </g>
+        <g id="academy-active-layer" transform="translate(55 246)">
+          <g id="academy-course-cones" visibility="hidden"></g>
+          <g id="academy-course-defenders" visibility="hidden"></g>
+          <g id="academy-match-players" visibility="hidden"></g>
+          <ellipse id="academy-possession" visibility="hidden" rx="25" ry="9" fill="#244534" fill-opacity=".48" stroke="#fff1a3" stroke-width="3.6"/>
+          <g id="academy-keeper" visibility="hidden" transform="translate(64 166)" style="--jersey:#b28236;--trim:#f6efb3;--shorts:#353b49;--skin:#985f43">
+            <use href="#academy-standing"/><use href="#academy-face"/>
+            <path d="M-12-60q0-13 12-13 12 0 12 13l-8-4-11 2Z" fill="#413035"/><path d="M-22-28h5m34 0h5" stroke="#fff0b4" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g visibility="hidden" transform="translate(772 115)" style="--jersey:#9d4260;--trim:#f4b1c6;--shorts:#4f374d;--skin:#e3a774">
+            <use href="#academy-standing"/><use href="#academy-face"/>
+            <path d="M-13-60q-4-6 0-11 2-5 7-4 4-5 8-1 8-1 12 6l-2 9-5-5-3 3-4-4-5 4-4-3Z" fill="#6c4538"/>
+          </g>
+          <g visibility="hidden" transform="translate(708 233)" style="--jersey:#9d4260;--trim:#f4b1c6;--shorts:#4f374d;--skin:#a97151">
+            <use href="#academy-standing"/><use href="#academy-face"/>
+            <path d="M-12-59q-3-9 6-14 7-4 16 1l3 6-2 7-4-6-6 2-5-3-5 4Z" fill="#363137"/>
+          </g>
+          <g visibility="hidden" transform="translate(544 92)" style="--jersey:#3c4147;--trim:#e8e6d2;--shorts:#353b43;--skin:#b77e5e">
+            <use href="#academy-standing"/><use href="#academy-face"/>
+            <path d="M-12-62q-1-13 13-13 11 0 12 13l-13 1Z" fill="#364a52"/><path d="M-3-62h20" stroke="#8caaac" stroke-width="2"/>
+            <path d="M0-44v11h4" fill="none" stroke="#dfe6cf"/>
+          </g>
+          <g id="academy-penalty-guide" visibility="hidden" pointer-events="none">
+            <path id="academy-shot-guide" fill="none" stroke="#fff2b8" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
+            <circle id="academy-target" r="11" fill="#34513a" fill-opacity=".65" stroke="#fff5c4" stroke-width="3"/>
+          </g>
+          <g id="academy-footballer" class="academy-player" data-kit="olive" data-pose="stand" transform="translate(330 171)">
+            <ellipse cy="3" rx="20" ry="5" fill="#213c31" opacity=".42"/>
+            <path id="academy-aim" d="m26-5 8 5-8 5" fill="none" stroke="#fff0ae" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <g id="academy-facing">
+              <g class="academy-player-limb" transform="translate(-7 0)"><use class="academy-leg-back" href="#academy-leg"/></g>
+              <g class="academy-player-limb" transform="translate(7 0)"><use class="academy-leg-front" href="#academy-leg"/></g>
+              <use href="#academy-kit"/>
+              <use href="#academy-captain-head"/>
+            </g>
+          </g>
+          <rect id="academy-goal-aim-area" x="849" y="94" width="96" height="113" rx="4" fill="#fff1b6" visibility="hidden"/>
+          <g id="academy-soccer-ball" pointer-events="none" transform="translate(445 150)">
+            <ellipse cx="2" cy="5" rx="10" ry="4" fill="#233f2f" opacity=".42"/>
+            <use id="academy-ball-spin" href="#academy-ball-art"/>
+          </g>
+        </g>
+      </svg>
+      <div class="academy-celebration" id="academy-celebration" aria-hidden="true" hidden>
+        <i>✦</i><i>★</i><i>✧</i><i>★</i><i>✦</i>
+        <i class="academy-confetti"></i><i class="academy-confetti"></i><i class="academy-confetti"></i><i class="academy-confetti"></i>
+      </div>
+      <svg class="academy-whistle" id="academy-whistle" viewBox="0 0 54 42" aria-hidden="true" focusable="false" hidden="">
+        <path d="M6 20 25 13l23 2v8l-13 2c-2 11-18 15-25 6-3-3-5-7-4-11Z" fill="url(#academy-brass)" stroke="#553c2b" stroke-width="2.5"/>
+        <circle cx="18" cy="25" r="5" fill="none" stroke="#795335" stroke-width="2"/>
+        <path d="m34 10 3-6m5 7 6-4m-2 5 6-1" stroke="#fff3bd" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div class="academy-shot-feedback" id="academy-shot-feedback" role="status" aria-atomic="true"></div>
+    <section class="academy-setup academy-overlay" id="academy-setup" aria-labelledby="academy-setup-title">
+      <div class="academy-preview">
+        <svg viewBox="0 0 100 116" aria-hidden="true" focusable="false">
+          <ellipse cx="50" cy="100" rx="37" ry="10" fill="#233f37" opacity=".25"/>
+          <g id="academy-preview-player" class="academy-player" data-kit="olive" transform="translate(50 99) scale(1.1)">
+            <use href="#academy-standing"/><use href="#academy-captain-head"/>
+          </g>
+        </svg>
+      </div>
+      <form id="academy-form" autocomplete="off">
+        <button type="submit" hidden disabled></button>
+        <p class="academy-total-stars" id="academy-total-stars"></p>
+        <h3 id="academy-setup-title"><span class="lang-en" lang="en">Choose your colors. Let's play!</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر ألوانك. هيا نلعب!</span></h3>
+        <label class="academy-name" for="academy-name"><span class="lang-en" lang="en">Player name (optional)</span><span class="lang-ar hidden" lang="ar" dir="rtl">اسم اللاعب (اختياري)</span></label>
+        <input id="academy-name" maxlength="24" dir="auto" data-placeholder="captain" placeholder="Captain">
+        <fieldset>
+          <legend><span class="lang-en" lang="en">Jersey</span><span class="lang-ar hidden" lang="ar" dir="rtl">القميص</span></legend>
+          <div class="academy-kit-options">
+            <label class="academy-kit-choice"><input type="radio" name="kit" value="olive" checked>
+              <span class="academy-kit-swatch academy-player" data-kit="olive" aria-hidden="true"></span>
+              <span class="academy-visually-hidden"><span class="lang-en" lang="en">Olive and gold</span><span class="lang-ar hidden" lang="ar" dir="rtl">زيتوني وذهبي</span></span>
+            </label>
+            <label class="academy-kit-choice"><input type="radio" name="kit" value="poppy">
+              <span class="academy-kit-swatch academy-player" data-kit="poppy" aria-hidden="true"></span>
+              <span class="academy-visually-hidden"><span class="lang-en" lang="en">Poppy and cream</span><span class="lang-ar hidden" lang="ar" dir="rtl">أحمر خشخاشي وكريمي</span></span>
+            </label>
+            <label class="academy-kit-choice"><input type="radio" name="kit" value="sky">
+              <span class="academy-kit-swatch academy-player" data-kit="sky" aria-hidden="true"></span>
+              <span class="academy-visually-hidden"><span class="lang-en" lang="en">Sky and navy</span><span class="lang-ar hidden" lang="ar" dir="rtl">سماوي وكحلي</span></span>
+            </label>
+            <label class="academy-kit-choice"><input type="radio" name="kit" value="violet">
+              <span class="academy-kit-swatch academy-player" data-kit="violet" aria-hidden="true"></span>
+              <span class="academy-visually-hidden"><span class="lang-en" lang="en">Violet and mint</span><span class="lang-ar hidden" lang="ar" dir="rtl">بنفسجي ونعناعي</span></span>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="lang-en" lang="en">Difficulty</span><span class="lang-ar hidden" lang="ar" dir="rtl">مستوى الصعوبة</span></legend>
+          <div class="academy-difficulties">
+            <label><input type="radio" name="difficulty" value="rookie" checked><span><span class="lang-en" lang="en">Rookie</span><span class="lang-ar hidden" lang="ar" dir="rtl">مبتدئ</span></span></label>
+            <label><input type="radio" name="difficulty" value="pro"><span><span class="lang-en" lang="en">Pro</span><span class="lang-ar hidden" lang="ar" dir="rtl">محترف</span></span></label>
+            <label><input type="radio" name="difficulty" value="champion"><span><span class="lang-en" lang="en">Champion</span><span class="lang-ar hidden" lang="ar" dir="rtl">بطل</span></span></label>
+          </div>
+        </fieldset>
+        <button class="academy-start" type="button" data-start="free" disabled><span class="lang-en" lang="en">Free Practice</span><span class="lang-ar hidden" lang="ar" dir="rtl">تدريب حر</span></button>
+        <button class="academy-start" type="button" data-start="penalty" disabled><span class="lang-en" lang="en">Start Level 1</span><span class="lang-ar hidden" lang="ar" dir="rtl">ابدأ المستوى ١</span></button>
+        <button class="academy-start" type="button" data-start="course" id="academy-course-mode" hidden disabled><span class="lang-en" lang="en">Start Level 2</span><span class="lang-ar hidden" lang="ar" dir="rtl">ابدأ المستوى ٢</span></button>
+        <button class="academy-start" type="button" data-start="match" id="academy-match-mode" hidden disabled><span class="lang-en" lang="en">Start Level 3</span><span class="lang-ar hidden" lang="ar" dir="rtl">ابدأ المستوى ٣</span></button>
+      </form>
+    </section>
+      <section class="academy-overlay academy-results" id="academy-results" aria-labelledby="academy-results-title" hidden>
+        <svg id="academy-generic-trophy" viewBox="0 0 90 62" aria-hidden="true" focusable="false">
+          <path d="M30 8H11v9q0 15 21 15M60 8h19v9q0 15-21 15" fill="none" stroke="#daac65" stroke-width="5"/>
+          <path d="M26 5h38v13q0 18-15 23v10h10v7H31v-7h10V41q-15-5-15-23Z" fill="url(#academy-brass)" stroke="#754b32" stroke-width="2"/>
+          <path d="m45 12 3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1Z" fill="#fff4b3"/>
+        </svg>
+        <svg class="academy-trophy" id="academy-trophy" viewBox="0 0 224 148" aria-hidden="true" focusable="false" hidden="">
+          <defs>
+            <linearGradient id="academy-trophy-metal"><stop stop-color="#a8642e"/><stop offset=".19" stop-color="#ffe594"/><stop offset=".43" stop-color="#cf8c37"/><stop offset=".63" stop-color="#fff0a9"/><stop offset=".83" stop-color="#e7ac51"/><stop offset="1" stop-color="#985b29"/></linearGradient>
+            <linearGradient id="academy-trophy-base" x2="0" y2="1"><stop stop-color="#e6b674"/><stop offset=".6" stop-color="#895033"/><stop offset="1" stop-color="#5b382b"/></linearGradient>
+            <g id="academy-trophy-olive">
+              <path d="M91 115Q42 107 31 56" fill="none" stroke="#918651" stroke-width="2.3"/>
+              <path d="M36 70Q23 66 20 54q12 1 16 16Zm4 9q-1-11 5-19 8 10-5 19Zm5 9Q31 87 25 76q14-1 20 12Zm8 8q-1-13 8-18 4 11-8 18Zm9 8q-15 3-24-7 15-4 24 7Zm13 6q1-12 11-16 1 13-11 16Z" fill="#9eaa61" stroke="#596842"/>
+              <ellipse cx="46" cy="91" rx="3" ry="4" fill="#455443"/><ellipse cx="60" cy="101" rx="3" ry="4" fill="#455443"/>
+            </g>
+          </defs>
+          <ellipse cx="112" cy="138" rx="70" ry="7" fill="#3c261f" opacity=".36"/>
+          <use href="#academy-trophy-olive"/><use href="#academy-trophy-olive" transform="translate(224 0) scale(-1 1)"/>
+          <path d="M81 27C35 6 44 66 83 76m60-49c46-21 37 39-2 49" fill="none" stroke="#754725" stroke-width="12"/>
+          <path d="M81 27C35 6 44 66 83 76m60-49c46-21 37 39-2 49" fill="none" stroke="url(#academy-trophy-metal)" stroke-width="8"/>
+          <path d="M63 45q-3 25-17 53l11-4 2 8Q74 74 75 50Zm98 0q3 25 17 53l-11-4-2 8q-15-28-16-52Z" fill="#287b50" stroke="#473d31"/>
+          <path d="M65 46q-3 24-17 51l5-2q13-22 18-47Zm94 0q3 24 17 51l-5-2q-13-22-18-47Z" fill="#fff4d9"/>
+          <path d="M69 48q-5 24-15 46l4-1q10-23 15-43Zm86 0q5 24 15 46l-4-1q-10-23-15-43Z" fill="#252e2d"/>
+          <path d="m61 44 15 6-5 11Zm102 0-15 6 5 11Z" fill="#d04b4b"/>
+          <path d="M70 25h84c0 32-12 59-36 65l1 19 19 6v10H86v-10l19-6 1-19C83 85 70 61 70 25Z" fill="url(#academy-trophy-metal)" stroke="#743f24" stroke-width="2"/>
+          <ellipse cx="112" cy="26" rx="42" ry="7" fill="#a56530" stroke="#ffe193" stroke-width="3"/>
+          <path d="M81 38q3 28 19 40m24 33 13 5" fill="none" stroke="#fff0b4" stroke-width="3" stroke-linecap="round" opacity=".79"/>
+          <path d="m112 40 6 12 13 2-9 10 2 13-12-6-12 6 2-13-9-10 13-2Z" fill="#fff2b7" stroke="#a86a31" stroke-width="1.5"/>
+          <path d="M77 119h70l7 18H70Z" fill="url(#academy-trophy-base)" stroke="#5b3828" stroke-width="2"/>
+          <path d="M90 123h44l3 10H87Z" fill="url(#academy-trophy-metal)" stroke="#f7c975"/>
+          <path d="M101 128h22m-16 2h10" stroke="#81512b" stroke-linecap="round"/>
+        </svg>
+        <h3 id="academy-results-title" tabindex="-1">Penalty practice results</h3>
+        <p id="academy-result-name" dir="auto" hidden></p>
+        <p id="academy-result-goals"></p>
+        <p id="academy-result-time" hidden></p>
+        <p id="academy-result-stars"></p>
+        <p id="academy-result-message"></p>
+        <div class="academy-result-actions">
+          <button class="academy-start" type="button" data-start="retry"><span class="lang-en" lang="en">Play Again</span><span class="lang-ar hidden" lang="ar" dir="rtl">العب مجددًا</span></button>
+          <button class="academy-start" type="button" data-start="free"><span class="lang-en" lang="en">Free Practice</span><span class="lang-ar hidden" lang="ar" dir="rtl">تدريب حر</span></button>
+          <button class="academy-start" type="button" data-start="course" id="academy-course-next" hidden><span class="lang-en" lang="en">Continue to Level 2</span><span class="lang-ar hidden" lang="ar" dir="rtl">انتقل إلى المستوى ٢</span></button>
+          <button class="academy-start" type="button" data-start="match" id="academy-match-next" hidden><span class="lang-en" lang="en">Continue to Level 3</span><span class="lang-ar hidden" lang="ar" dir="rtl">انتقل إلى المستوى ٣</span></button>
+          <button class="academy-start" type="button" id="academy-return-mode"><span class="lang-en" lang="en">Return to Academy</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى الأكاديمية</span></button>
+        </div>
+      </section>
+      </div>
+    </section>
+
+    <section class="academy-controls" id="academy-controls" aria-labelledby="academy-control-title" tabindex="-1">
+      <h3 class="academy-visually-hidden" id="academy-control-title"><span class="lang-en" lang="en">Practice controls</span><span class="lang-ar hidden" lang="ar" dir="rtl">أدوات التحكم في التدريب</span></h3>
+      <div class="academy-control">
+        <div class="academy-joystick" id="academy-joystick" aria-hidden="true">
+          <span class="academy-stick-marks"><span>▲</span><span>▶</span><span>▼</span><span>◀</span></span>
+          <span class="academy-stick-handle"></span>
+        </div>
+        <span class="academy-control-label" aria-hidden="true"><span class="lang-en" lang="en">Move / Aim</span><span class="lang-ar hidden" lang="ar" dir="rtl">تحرّك / صوّب</span></span>
+      </div>
+      <div class="academy-action-controls">
+        <div class="academy-control">
+          <button class="academy-kick" id="academy-kick" type="button" disabled>
+            <svg class="academy-control-ball" viewBox="-10 -10 20 20" aria-hidden="true" focusable="false"><use href="#academy-ball-art"/></svg>
+            <span class="lang-en" lang="en">KICK!</span><span class="lang-ar hidden" lang="ar" dir="rtl">سدّد!</span>
+          </button>
+          <span class="academy-control-label" aria-hidden="true"><span class="lang-en" lang="en">Shoot</span><span class="lang-ar hidden" lang="ar" dir="rtl">تسديد</span></span>
+        </div>
+        <div class="academy-control">
+          <button class="academy-pause" type="button" data-pause data-label="pause" aria-label="Pause" disabled><span aria-hidden="true">Ⅱ</span></button>
+          <span class="academy-control-label" aria-hidden="true"><span class="lang-en" lang="en">Pause</span><span class="lang-ar hidden" lang="ar" dir="rtl">إيقاف مؤقت</span></span>
+        </div>
+      </div>
+      <div class="academy-control-info">
+        <p class="academy-status" role="status"><bdi id="academy-player-name" hidden></bdi> <span id="academy-status">Choose your colors. Let's play!</span></p>
+        <div class="academy-power" id="academy-power" hidden>
+          <span><span class="lang-en" lang="en">Shot power</span><span class="lang-ar hidden" lang="ar" dir="rtl">قوة التسديدة</span></span>
+          <progress id="academy-charge" max="1" value="0" data-label="power"></progress>
+        </div>
+      </div>
+    </section>
+
+    <details class="academy-help">
+      <summary><span class="lang-en" lang="en">How to Play</span><span class="lang-ar hidden" lang="ar" dir="rtl">طريقة اللعب</span> <span aria-hidden="true">⚽</span></summary>
+      <div class="academy-help-panel">
+        <section>
+          <h3><span aria-hidden="true">✥</span> <span class="lang-en" lang="en">Touchscreen</span><span class="lang-ar hidden" lang="ar" dir="rtl">شاشة اللمس</span></h3>
+          <ul>
+            <li><span class="lang-en" lang="en">Move the joystick.</span><span class="lang-ar hidden" lang="ar" dir="rtl">حرّك عصا التحكم.</span></li>
+            <li><span class="lang-en" lang="en">Tap Kick to shoot.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اضغط زر التسديد لتسدّد.</span></li>
+            <li><span class="lang-en" lang="en">Hold Kick for a stronger shot.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اضغط مطولًا على زر التسديد لتسديدة أقوى.</span></li>
+            <li><span class="lang-en" lang="en">In Level 1, tap the goal to aim.</span><span class="lang-ar hidden" lang="ar" dir="rtl">في المستوى ١، المس المرمى للتصويب.</span></li>
+          </ul>
+        </section>
+        <section>
+          <h3><span aria-hidden="true">⌨</span> <span class="lang-en" lang="en">Computer</span><span class="lang-ar hidden" lang="ar" dir="rtl">الكمبيوتر</span></h3>
+          <ul>
+            <li><span class="lang-en" lang="en"><kbd>↑ ↓ ← →</kbd> or <kbd>WASD</kbd> · Move and aim.</span><span class="lang-ar hidden" lang="ar" dir="rtl"><kbd>↑ ↓ ← →</kbd> أو <kbd>WASD</kbd> للتحرّك والتصويب.</span></li>
+            <li><span class="lang-en" lang="en"><kbd>Space</kbd> · Kick.</span><span class="lang-ar hidden" lang="ar" dir="rtl"><kbd>المسافة</kbd> للتسديد.</span></li>
+            <li><span class="lang-en" lang="en">Hold <kbd>Space</kbd> · Stronger kick.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اضغط مطولًا على <kbd>المسافة</kbd> لتسديدة أقوى.</span></li>
+            <li><span class="lang-en" lang="en"><kbd>Esc</kbd> · Pause.</span><span class="lang-ar hidden" lang="ar" dir="rtl"><kbd>Esc</kbd> للإيقاف المؤقت.</span></li>
+          </ul>
+        </section>
+      </div>
+    </details>
+    <div class="academy-return">
+      <a class="academy-link" href="recess.html"><span class="lang-en" lang="en">← Back to Playground</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى ساحة اللعب →</span></a>
+      <button class="academy-start" id="academy-modes" type="button" hidden><span class="lang-en" lang="en">Change mode</span><span class="lang-ar hidden" lang="ar" dir="rtl">غيّر وضع اللعب</span></button>
+    </div>
+  </main>
+  <footer class="site-footer" data-global-chrome>
+        <div class="footer-container">
+        <div class="footer-row">
+          <a href="../legal.html" class="footer-btn footer-btn-left">
+            <span class="lang-en">Legal</span>
+            <span class="lang-ar">قانوني</span>
+          </a>
+
+          <div class="footer-content">
+            <svg class="footer-flourish" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
+              <g fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                <g>
+                  <path d="M70 25Q38 27 10 9" fill="none"/>
+                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+                </g>
+                <g transform="translate(140 0) scale(-1 1)">
+                  <path d="M70 25Q38 27 10 9" fill="none"/>
+                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+                </g>
+              </g>
+            </svg>
+            <p class="footer-text">
+              <span class="lang-en">From the Ashes, A State rises</span>
+              <span class="lang-ar">من الرماد، تنهض دولة</span>
+            </p>
+            <p class="copyright">
+              <span class="lang-en">&copy; 2026 American Nobody999</span>
+              <span class="lang-ar">&copy; 2026 أمريكي Nobody999</span>
+            </p>
+          </div>
+          <a href="../contact.html" class="footer-btn footer-btn-right">
+            <span class="lang-en">Contact Us</span>
+            <span class="lang-ar">اتصل بنا</span>
+          </a>
+            </div>
+        </div>
+  </footer>
+  <script src="../js/main.js"></script>
+  <script src="../js/soccer.js" defer></script>
+</body>
+</html>
