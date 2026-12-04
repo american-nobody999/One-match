@@ -1,7 +1,7 @@
 /* 
    Author: Leslie Brockman
    Date: 10-17-2026
-   Date modified: 11/26/2026
+   Date modified: 12-04-2026
 */
 :where(.world-leaders-page) h2 {
 font-family: var(--font-ar);
@@ -424,6 +424,16 @@ html[lang="ar"] .world-leaders-section, html[lang="ar"] .world-leader-modal { di
 }
 
 .world-leaders-page #leader-1-modal .lang-ar { text-align: center; }
+
+.world-leaders-page .trump-minimal .trump-weekly-video {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 33rem;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    margin: .75rem auto 0;
+}
 
 /* Compact diplomatic letter, framed like an engraved parchment scroll. */
 .world-leaders-page .world-leaders-appeal {
