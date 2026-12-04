@@ -1,5 +1,5 @@
 // Author: Leslie Brockman
-//date modified: 2026-11-25
+//date modified: 2026-12-04
 // Portrait archive and one shared story viewer. Content lives in featured-data.js.Clean up. This is going to get annoying after a few months
 "use strict";
 (() => {
@@ -89,6 +89,24 @@
 
         const destination = gallery.dataset.featuredGallery;
         const entries = destination ? heroes.filter(hero => hero.gallery === destination) : heroes;
+        const societyStory = destination === 'authors' && root.querySelector('#gaza-poets-society-story');
+        if (societyStory) {
+            entries.unshift({
+                id: 'gaza-poets-society',
+                gallery: 'authors',
+                names: { en: 'Gaza Poets Society', ar: 'مجتمع شعراء غزة' },
+                cardSubtitle: { en: 'A People. A Culture. A Voice.', ar: 'شعب. ثقافة. صوت.' },
+                featuredDate: '2026-11-26',
+                dateLabels: { en: 'November 26, 2026', ar: '٢٦ نوفمبر ٢٠٢٦' },
+                portrait: {
+                    url: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/featured/gazap.jpg',
+                    alt: 'Featured image for Gaza Poets Society, a Palestinian literary collective / الصورة المميزة لمجتمع شعراء غزة، تجمع أدبي فلسطيني'
+                },
+                biography: [],
+                socialLinks: [],
+                storyTemplate: societyStory
+            });
+        }
         const standalone = root.matches('.featured-page');
         if (!viewer.id) viewer.id = `featured-exhibition-${index + 1}-story`;
         const headingId = `${viewer.id}-heading`;
@@ -130,10 +148,12 @@
             copy.append(heading);
             const featuredDate = date(hero);
             if (featuredDate) copy.append(featuredDate);
-            if (hero.storyHeading) copy.append(bilingual(element('h3'), hero.storyHeading));
+            const storyHeading = hero.storyHeading || hero.cardSubtitle;
+            if (storyHeading) copy.append(bilingual(element('h3'), storyHeading));
             header.append(image(hero.portrait, 'featured-story-portrait'), copy);
             content.append(header);
             const body = element('div', 'featured-story-body');
+            if (hero.storyTemplate) body.append(hero.storyTemplate.content.cloneNode(true));
             hero.biography.forEach(data => body.append(paragraph(data)));
             if (hero.artwork) body.append(image(hero.artwork, 'featured-card-portrait'));
             const socials = element('div', 'featured-socials');
@@ -192,6 +212,7 @@
             button.setAttribute('aria-expanded', 'false');
             button.setAttribute('aria-describedby', heading.id);
             card.append(image(hero.portrait, 'featured-card-portrait'), heading);
+            if (hero.cardSubtitle) card.append(bilingual(element('p', 'featured-date'), hero.cardSubtitle));
             const featuredDate = date(hero);
             if (featuredDate) card.append(featuredDate);
             card.append(button);
