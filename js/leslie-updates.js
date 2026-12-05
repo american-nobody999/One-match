@@ -1,6 +1,6 @@
 "use strict";
 // Author: Leslie Brockman
-// Date: 11/27/2026
+// Date: 12-04/2026
 const missionDefinitions = [
   {
     "page": "index.html",
@@ -2571,8 +2571,8 @@ const missionDefinitions = [
       "المدرسة الإلكترونية"
     ],
     "description": [
-      "Continue developing the Schoolhouse with interactive homework, recess activities, and weekly learning resources.",
-      "مواصلة تطوير المدرسة بالواجبات المنزلية التفاعلية وأنشطة الاستراحة والموارد التعليمية الأسبوعية."
+      "The Schoolhouse is nearly complete. History is the remaining development project.",
+      "أوشكت المدرسة على الاكتمال. التاريخ هو المشروع المتبقي قيد التطوير."
     ],
     "category": "planned",
     "weekly": false,
@@ -2582,24 +2582,8 @@ const missionDefinitions = [
     "tasks": [],
     "plannedTasks": [
       [
-        "Homework: Complete page-specific CSS and JavaScript.",
-        "الواجبات المنزلية: استكمال تنسيقات CSS وشيفرة JavaScript الخاصة بالصفحة."
-      ],
-      [
-        "Homework Games: Build and integrate remaining interactive learning games.",
-        "ألعاب الواجبات المنزلية: تطوير الألعاب التعليمية التفاعلية المتبقية ودمجها."
-      ],
-      [
-        "Recess: Complete page-specific CSS and JavaScript.",
-        "الاستراحة: استكمال تنسيقات CSS وشيفرة JavaScript الخاصة بالصفحة."
-      ],
-      [
-        "Recess Games: Develop remaining playground activities, including the planned soccer game.",
-        "ألعاب الاستراحة: تطوير أنشطة الملعب المتبقية، بما فيها لعبة كرة القدم المخططة."
-      ],
-      [
-        "Weekly Learning Board: Update current lessons, activities, and weekly learning information.",
-        "لوحة التعلّم الأسبوعية: تحديث الدروس والأنشطة الحالية ومعلومات التعلّم الأسبوعية."
+        "Complete the History curriculum and remaining chapter activities.",
+        "إكمال منهج التاريخ وأنشطة الفصول المتبقية."
       ]
     ],
     "referencePage": "edu.html"
@@ -2726,6 +2710,46 @@ const missionDefinitions = [
       ]
     ],
     "referencePage": "education/recess.html"
+  },
+  {
+    "page": null,
+    "id": "planned-gaza-independent-reporting",
+    "title": [
+      "Gaza Independent Reporting",
+      "التغطية المستقلة في غزة"
+    ],
+    "description": [
+      "Develop independent, community-level reporting documenting the communities within the Gaza Strip.",
+      "تطوير تغطية صحفية مستقلة على مستوى المجتمعات المحلية لتوثيق أحوال المجتمعات داخل قطاع غزة."
+    ],
+    "category": "planned",
+    "weekly": false,
+    "group": [
+      "planned"
+    ],
+    "tasks": [],
+    "plannedTasks": [
+      [
+        "Research and organize communities throughout the Gaza Strip.",
+        "البحث عن المجتمعات المحلية في قطاع غزة وتنظيمها."
+      ],
+      [
+        "Establish reliable Palestinian reporting sources.",
+        "تحديد مصادر صحفية فلسطينية موثوقة."
+      ],
+      [
+        "Develop a bilingual community reporting structure.",
+        "تطوير هيكل ثنائي اللغة للتغطية المحلية."
+      ],
+      [
+        "Establish a dated reporting and archive system.",
+        "إنشاء نظام للتقارير المؤرخة والأرشفة."
+      ],
+      [
+        "Document sources and verify reports before publication.",
+        "توثيق المصادر والتحقق من التقارير قبل النشر."
+      ]
+    ]
   },
   {
     "page": null,
@@ -6571,6 +6595,7 @@ const dependencyDefinitions = [
         updateSummary();
     }
     missionDefinitions.forEach(mission => {
+        if (!mission.page && (mission.id === 'planned-homework' || mission.id === 'planned-recess')) return;
         const card = document.createElement('article');
         card.className = 'mission-card';
         const missionId = mission.page || mission.id;
