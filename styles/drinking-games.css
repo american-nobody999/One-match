@@ -2,6 +2,7 @@
 /*
    Author: Leslie Brockman
    Date: 11-25-2026
+   Modified: 12-04-2026
 */
 /* Drinking Games shell and Weekly Song Dedication. */
 :where(.drinking-games-page) main {
@@ -846,6 +847,41 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
     43.4% { transform: translateY(0) rotate(368deg); animation-timing-function: ease-out; }
     50.7% { transform: translateY(-7px) rotate(354deg); animation-timing-function: ease-in; }
     61.1%, 100% { transform: translateY(0) rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .drinking-games-page #wheel-surprise .wheel-wild-art :is(.wheel-water-ripple, .wheel-water-ring, .wheel-water-splash, .wheel-water-drops) {
+        transform-box: view-box;
+        transform-origin: 50% 75.4%;
+    }
+    /* Use the table's cycle and time the landing ring to its 43.4% impact. */
+    .drinking-games-page #wheel-surprise .wheel-wild-art .wheel-water-ripple { animation: wheel-water-rest 3.6s ease-in-out infinite; }
+    .drinking-games-page #wheel-surprise .wheel-wild-art .wheel-water-splash { animation: wheel-water-splash 3.6s infinite; }
+    .drinking-games-page #wheel-surprise .wheel-wild-art .wheel-water-drops { animation: wheel-water-drops 3.6s infinite; }
+    .drinking-games-page #wheel-surprise .wheel-wild-art .wheel-water-ring { animation: wheel-water-ring 3.6s ease-out infinite; }
+}
+
+@keyframes wheel-water-rest {
+    0%, 100% { transform: scaleX(.94); opacity: .35; }
+    50% { transform: scaleX(1.04); opacity: .65; }
+}
+
+@keyframes wheel-water-splash {
+    0%, 16.5%, 61.1%, 100% { transform: scale(.72, .08); opacity: 0; }
+    28.1% { transform: scale(1.08, 1.3); opacity: .92; }
+    43.4% { transform: scale(1, .85); opacity: .42; }
+}
+
+@keyframes wheel-water-drops {
+    0%, 16.5%, 61.1%, 100% { transform: translateY(24px) scaleX(.72); opacity: 0; }
+    31% { transform: translateY(-67px) scaleX(1.17); opacity: .95; animation-timing-function: ease-in; }
+    50.7% { transform: translateY(9px) scaleX(1.23); opacity: .55; }
+}
+
+@keyframes wheel-water-ring {
+    0%, 43.3% { transform: scale(.65); opacity: 0; }
+    43.4% { transform: scale(.7); opacity: .9; }
+    76%, 100% { transform: scale(1.43, 1.65); opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
