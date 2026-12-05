@@ -1,6 +1,6 @@
 "use strict";
 //Author: Leslie Brockman
-//Date: 11-25-2026
+//Date: 12-04-2026
 // The lounge owns its dialogs and wheel; main.js owns language and navigation.
 (() => {
     const page = document.querySelector('.drinking-games-page');
@@ -76,13 +76,17 @@
     // Weekly edits belong here. Null mediaUrl means a complete text-only surprise.
     // Supported content types: text, image, video, embed (approved URLs only).
     const surprises = [
-        { sectionId: 1, id: 'bonus-song', titleEn: 'Bonus Song', titleAr: 'أغنية إضافية', type: 'embed', descriptionEn: '', descriptionAr: '', mediaUrl: 'https://www.youtube-nocookie.com/embed/BD9QqlrjSgU', mediaTitleEn: 'Bonus Song — YouTube video', mediaTitleAr: 'أغنية إضافية — فيديو يوتيوب' },
+        { sectionId: 1, id: 'bonus-song', titleEn: 'Bonus Song', titleAr: 'أغنية إضافية', type: 'embed', descriptionEn: 'We will be gone long before the last tree goes. Earth has reset itself before, and it will do so again.', descriptionAr: 'سنرحل قبل وقت طويل من اختفاء آخر شجرة. لقد أعادت الأرض تشكيل نفسها من قبل، وستفعل ذلك مجددًا.', mediaUrl: 'https://www.youtube-nocookie.com/embed/rdKfuwy6LUM', mediaTitleEn: 'Bonus Song — YouTube video', mediaTitleAr: 'أغنية إضافية — فيديو يوتيوب' },
         {
             sectionId: 2, id: 'meme-madness', titleEn: 'Meme Madness', titleAr: 'جنون الميمات', type: 'image',
-            descriptionEn: '', descriptionAr: '',
-            mediaUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/mass.png',
-            mediaTitleEn: 'Office cubicle illustration with a bilingual sticky-note message: Creator moves us where we need to be, and always gives us everything we need for the next step.',
-            mediaTitleAr: 'رسم لمقصورة مكتبية مع رسالة باللغتين على ورقة لاصقة: ينقلنا الخالق إلى حيث ينبغي أن نكون، ويمنحنا دائمًا كل ما نحتاج إليه للخطوة التالية.'
+            descriptionEn: 'Operation Bubble Wrap.',
+            descriptionAr: 'عملية التغليف بالفقاعات.',
+            mediaUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/12-1.png',
+            mediaTitleEn: 'AI-generated political satire featuring David the robot, an American eagle journalist, and a bubble-wrapped figure representing Iran.',
+            mediaTitleAr: 'عمل ساخر سياسي مولّد بالذكاء الاصطناعي يظهر الروبوت ديفيد ونسرًا أمريكيًا صحفيًا وشخصية ترمز إلى إيران ملفوفة بغلاف فقاعي.',
+            disclaimerCommentEn: "MPGA does not currently have any Iranian diplomats or officials in the closet and has no intention of kidnapping them. We're just making that clear. 😉",
+            disclaimerCommentAr: 'لا تحتجز MPGA حاليًا أي دبلوماسيين أو مسؤولين إيرانيين في الخزانة، وليس لديها أي نية لاختطافهم. أردنا فقط توضيح ذلك. 😉',
+            satire: true
         },
         {
             sectionId: 3, id: 'surprise-video', type: 'text', mediaUrl: null,
@@ -90,36 +94,44 @@
             titleAr: 'كلمات مهمة وكبيرة يجب معرفتها',
             numberAr: '٣',
             descriptionEn: [
-                'cease·fire\n/ˈsiːs.faɪər/ — noun',
-                '1. An agreement between opposing parties to temporarily or permanently stop fighting.',
-                '2. Political dialect, sarcastic: A word that apparently requires a committee, seventeen press conferences, and a refresher course in its own definition.',
-                'Usage: "We announced a ceasefire. Now comes the difficult part: ceasing fire."'
+                'Pariah State\n/pəˈraɪ.ə steɪt/\nnoun',
+                'A political term describing a state that faces widespread international isolation, condemnation, or exclusion because of its conduct or perceived violations of international norms.',
+                'Sounding it out: puh-RYE-uh stayt.',
+                "Today's educational commentary:",
+                "Apparently, international relations come with a group chat. If enough countries stop inviting you to dinner, perhaps it's time to review your table manners.",
+                'And no, flipping the table is not a foreign policy. 😉',
+                'The term is a political characterization, not a formal legal designation.'
             ].join('\n\n'),
             descriptionAr: [
-                'وقف إطلاق النار\n\u2066/ˈsiːs.faɪər/\u2069 — اسم',
-                '١. اتفاق بين أطراف متنازعة على وقف القتال مؤقتًا أو نهائيًا.',
-                '٢. في اللغة السياسية، على سبيل السخرية: كلمة يبدو أنها تتطلّب لجنة وسبعة عشر مؤتمرًا صحفيًا ودورة تنشيطية في تعريفها هي نفسها.',
-                'مثال على الاستعمال: «أعلنّا وقف إطلاق النار. والآن يأتي الجزء الصعب: وقف إطلاق النار فعليًا».'
+                'دولة منبوذة\nاسم',
+                'مصطلح سياسي يصف دولة تواجه عزلة دولية واسعة أو إدانة أو استبعادًا بسبب سلوكها أو ما يُنظر إليه على أنه انتهاك للأعراف الدولية.',
+                'طريقة النطق: بَرايَا ستيت.',
+                'تعليق اليوم التعليمي:',
+                'يبدو أن العلاقات الدولية لديها مجموعة دردشة خاصة بها. إذا توقّف عدد كافٍ من الدول عن دعوتك إلى العشاء، فربما حان الوقت لمراجعة آداب المائدة.',
+                'ولا، قلب الطاولة ليس سياسة خارجية. 😉',
+                'هذا المصطلح توصيف سياسي وليس تصنيفًا قانونيًا رسميًا.'
             ].join('\n\n')
         },
         {
-            sectionId: 4, id: 'mystery-box', type: 'embed',
+            sectionId: 4, id: 'mystery-box', type: 'image',
             titleEn: 'Breaking News: Reality Has Entered the Chat',
             titleAr: 'خبر عاجل: الواقع انضمّ إلى الدردشة',
-            descriptionEn: 'Please remain calm. This may be unfamiliar territory.',
-            descriptionAr: 'يرجى التزام الهدوء. قد يكون هذا أمرًا غير مألوف لكم.',
-            mediaUrl: 'https://www.youtube-nocookie.com/embed/i4Doe-IiF8k',
-            mediaTitleEn: 'Breaking News: Reality Has Entered the Chat — YouTube video',
-            mediaTitleAr: 'خبر عاجل: الواقع انضمّ إلى الدردشة — فيديو يوتيوب',
-            mediaLoading: 'lazy'
+            descriptionEn: 'Open the Gates.',
+            descriptionAr: 'افتحوا البوابات.',
+            mediaUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/12-3.png',
+            mediaTitleEn: 'AI-generated political satire depicting humanitarian aid trucks and peaceful protesters waiting at a raised drawbridge.',
+            mediaTitleAr: 'عمل ساخر سياسي مولّد بالذكاء الاصطناعي يصوّر شاحنات المساعدات الإنسانية ومتظاهرين سلميين ينتظرون أمام جسر متحرك مرفوع.',
+            disclaimerCommentEn: 'Are you happy now? Does everyone in the room know I used an AI tool for this? Can you see it in the back? 😉',
+            disclaimerCommentAr: 'هل أنتم سعداء الآن؟ هل يعرف الجميع في القاعة أنني استخدمت أداة ذكاء اصطناعي لهذا؟ هل ترون ذلك في الصفوف الخلفية؟ 😉',
+            satire: true
         },
         {
-            sectionId: 5, id: 'ridiculous-challenge', titleEn: 'Ridiculous Challenge', titleAr: 'تحدٍّ طريف', type: 'image',
-            descriptionEn: 'Apparently, the ceasefire came with a tank warranty.',
-            descriptionAr: 'يبدو أن وقف إطلاق النار جاء مع ضمان للدبابات.',
-            mediaUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/report.png',
-            mediaTitleEn: 'Political satire about a ceasefire and a warranty for tanks',
-            mediaTitleAr: 'عمل ساخر سياسي عن وقف إطلاق النار وضمان للدبابات'
+            sectionId: 5, id: 'ridiculous-challenge', titleEn: 'Ridiculous Challenge', titleAr: 'تحدٍّ طريف', type: 'embed',
+            descriptionEn: "I don't know, I like this song, and this is my website. All the good real talent supports Palestine, so that's a plus too. 😉",
+            descriptionAr: 'لا أدري، تعجبني هذه الأغنية، وهذا موقعي الإلكتروني. كل أصحاب المواهب الحقيقية يدعمون فلسطين، وهذه نقطة إضافية أيضًا. 😉',
+            mediaUrl: 'https://www.youtube-nocookie.com/embed/NxxjLD2pmlk',
+            mediaTitleEn: 'Ridiculous Challenge — YouTube video',
+            mediaTitleAr: 'تحدٍّ طريف — فيديو يوتيوب'
         },
         {
             sectionId: 6, id: 'wild-card', titleEn: 'Wild Card', titleAr: 'المفاجأة الحرة', type: 'text',
@@ -127,6 +139,8 @@
             descriptionAr: 'قلتُ إنني سأقلب هذا العالم رأسًا على عقب من أجل فلسطين.',
             emphasisEn: 'I MEANT THAT.',
             emphasisAr: 'وكنتُ أعني ما قلتُه تمامًا.',
+            afterwordEn: "Apparently, flipping tables wasn't enough. Now we're making waves. 🌊🇵🇸",
+            afterwordAr: 'يبدو أن قلب الطاولات لم يكن كافيًا. والآن نُحدث الأمواج. 🌊🇵🇸',
             mediaUrl: null
         }
     ];
@@ -245,6 +259,25 @@
             description.classList.toggle('wheel-result-statement', surprise.sectionId === 6);
             const descriptionText = surprise[ar ? 'descriptionAr' : 'descriptionEn'];
             description.textContent = descriptionText;
+            if (surprise.sectionId === 3) {
+                const [headword, ...paragraphs] = descriptionText.split('\n\n');
+                const [term, ...pronunciationAndPart] = headword.split('\n');
+                const part = pronunciationAndPart.pop();
+                const name = document.createElement('strong');
+                name.textContent = term;
+                const grammar = document.createElement('em');
+                grammar.textContent = part;
+                description.replaceChildren(name, '\n', ...pronunciationAndPart.map(line => line + '\n'), grammar);
+                paragraphs.forEach((text, index) => {
+                    description.append('\n\n');
+                    if (index === 1 || index === 2) {
+                        const label = document.createElement('strong');
+                        const labelEnd = text.indexOf(':') + 1;
+                        label.textContent = text.slice(0, labelEnd);
+                        description.append(label, text.slice(labelEnd));
+                    } else description.append(text);
+                });
+            }
             const emphasisText = surprise[ar ? 'emphasisAr' : 'emphasisEn'];
             if (emphasisText) {
                 const lead = document.createElement('span');
@@ -253,10 +286,23 @@
                 emphasis.textContent = emphasisText;
                 description.replaceChildren(lead, ' ', emphasis);
             }
+            if (surprise.afterwordEn) {
+                const afterword = document.createElement('small');
+                afterword.textContent = surprise[ar ? 'afterwordAr' : 'afterwordEn'];
+                description.append(afterword);
+            }
             description.hidden = surprise.type !== 'text' && !descriptionText;
             surpriseView.dataset.sectionId = String(surprise.sectionId);
             const image = media.querySelector('img');
             if (image) image.alt = surprise[ar ? 'mediaTitleAr' : 'mediaTitleEn'] || surprise[ar ? 'titleAr' : 'titleEn'];
+            const disclaimer = media.querySelector('small');
+            if (disclaimer) {
+                disclaimer.textContent = ar
+                    ? 'عمل ساخر سياسي مولّد بالذكاء الاصطناعي. مشهد خيالي.'
+                    : 'AI-generated political satire. Fictional scene.';
+                const comment = surprise[ar ? 'disclaimerCommentAr' : 'disclaimerCommentEn'];
+                if (comment) disclaimer.append(document.createElement('br'), comment);
+            }
             const frame = media.querySelector('iframe');
             if (frame) frame.title = surprise[ar ? 'mediaTitleAr' : 'mediaTitleEn'] || surprise[ar ? 'titleAr' : 'titleEn'];
         }
@@ -288,6 +334,7 @@
             element.referrerPolicy = 'strict-origin-when-cross-origin';
         }
         media.append(element);
+        if (surprise.satire) media.append(document.createElement('small'));
     }
     function resetWheelView(moveFocus = false) {
         clearSurpriseMedia();
@@ -498,6 +545,10 @@
         nameEn: 'Israel Katz',
         nameAr: 'يسرائيل كاتس',
         awardDate: '2026-11-27',
+        repeatAward: {
+            heading: { en: 'Winner Two Weeks in a Row 🏆🏆', ar: 'الفائز لأسبوعين على التوالي 🏆🏆' },
+            dates: { en: 'Awarded: Nov 27, 2026 & Dec 4, 2026', ar: 'تاريخ التكريم: 27 نوفمبر 2026 و4 ديسمبر 2026' }
+        },
         frontHeading: { en: 'Israel Katz', ar: 'يسرائيل كاتس' },
         frontCopy: [
             { en: 'Israeli Defense Minister', ar: 'وزير الدفاع الإسرائيلي' }
@@ -674,8 +725,11 @@
             front.id = `loser-${winner.id}-front`;
             front.className = 'loser-week-face';
             front.dataset.loserFace = 'front';
+            const repeatAward = winner === currentLoser ? winner.repeatAward : null;
+            if (repeatAward) front.append(element('h3', repeatAward.heading.en, repeatAward.heading.ar));
             front.append(element('h3', winner.frontHeading?.en ?? winner.nameEn, winner.frontHeading?.ar ?? winner.nameAr));
-            front.append(element('p', dateLabel(winner, 'en'), dateLabel(winner, 'ar')));
+            front.append(element('p', repeatAward?.dates.en ?? dateLabel(winner, 'en'),
+                repeatAward?.dates.ar ?? dateLabel(winner, 'ar')));
             winner.frontCopy?.forEach(copy => {
                 const paragraph = document.createElement('p');
                 paragraph.append(element(copy.strong ? 'strong' : 'span', copy.en, copy.ar));
