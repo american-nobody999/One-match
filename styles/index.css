@@ -1,7 +1,7 @@
 /* 
    Author: Leslie Brockman
    Date: 10-19-2026
-   Date modified: 11/27/2026
+   Date modified: 12-04/2026
 */
 
 /* ===================================== */
@@ -765,6 +765,31 @@ html[lang="ar"] .weekly-dispatch-info, html[lang="ar"] .weekly-dispatch-empty { 
 .home-page .weekly-dispatch-headline { margin: .4rem 0; color: #F4E8C9; font-family: Georgia, serif; font-size: 1.35rem; line-height: 1.3; text-shadow: 0 2px 3px #101713; }
 .home-page .weekly-dispatch .weekly-dispatch-organization { color: #F2CF80; font-weight: 700; }
 .home-page .weekly-dispatch-description { white-space: pre-line; }
+.home-page .weekly-dispatch .weekly-dispatch-healthcare-callout {
+    margin: .4rem 0;
+    color: #FF2929;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    text-align: center;
+    text-shadow: 0 0 .45rem rgb(255 41 41 / .48);
+}
+.home-page .weekly-dispatch .weekly-dispatch-healthcare-callout > :is(.lang-en, .lang-ar) {
+    color: #FF2929;
+    text-align: center;
+}
+.home-page .weekly-dispatch .weekly-dispatch-hero-archive-note:not([hidden]) {
+    display: block;
+    margin-block-start: .5rem;
+    text-align: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .home-page .weekly-dispatch .weekly-dispatch-healthcare-callout:not([hidden]) {
+        animation: weekly-dispatch-healthcare-pulse 4s ease-in-out infinite;
+    }
+}
+@keyframes weekly-dispatch-healthcare-pulse {
+    50% { opacity: .58; }
+}
 .home-page .weekly-dispatch-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .45rem; }
 .home-page .weekly-dispatch-link { display: inline-flex; align-items: center; min-height: 44px; padding: .45rem .7rem; border: 1px solid #B88A38; border-radius: 7px; background: linear-gradient(#24583B, #102A20); color: #F4E8C9; font-size: .85rem; text-decoration: none; font-weight: 700; box-shadow: inset 0 0 0 1px rgba(244, 232, 201, .18), inset 0 1px rgba(244, 232, 201, .22), 0 2px 0 #A71E32, 0 4px 7px rgba(0, 0, 0, .4); }
 .home-page .weekly-dispatch-link:hover { border-color: #F2CF80; color: #fff; box-shadow: inset 0 0 0 1px rgba(244, 232, 201, .2), 0 2px 0 #A71E32, 0 0 9px rgba(101, 229, 138, .45); transform: translateY(-2px); }
