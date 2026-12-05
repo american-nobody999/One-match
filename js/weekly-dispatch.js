@@ -37,8 +37,8 @@ document.addEventListener('DOMContentLoaded', () => {
             headline: { en: 'NO BABY GOES COLD THIS WINTER!', ar: 'لن يبرد أي طفل هذا الشتاء!' },
             organization: { en: 'Ele Elna Elak | إلنا إلك', ar: 'إلنا إلك | Ele Elna Elak' },
             description: {
-                en: "Ele Elna Elak filled 1,000 winter kits last week for children in Gaza. This week, they're calling for 2,000 more.\n\nPffft! We can do better than that.\n\n5,000 WINTER KITS. THAT'S OUR CHALLENGE.\n\nGet your debit cards out!",
-                ar: 'جهّزت إلنا إلك ١٬٠٠٠ حزمة شتوية الأسبوع الماضي لأطفال غزة. وهذا الأسبوع تدعو إلى تجهيز ٢٬٠٠٠ حزمة إضافية.\n\nأفف! نستطيع أن نفعل أفضل من ذلك.\n\n٥٬٠٠٠ حزمة شتوية. هذا هو تحدّينا نحن.\n\nأخرجوا بطاقات الدفع!'
+                en: "Ele Elna Elak has increased the challenge to 10,000 winter kits. Let's keep going!\n\nEverything is wet in Palestine right now. Everyone is in need of warm, dry clothes.\n\n10,000 WINTER KITS.\n\nTHAT'S OUR CHALLENGE.\n\nLet's keep backing them. Get your debit cards out! ❤️ 🇵🇸",
+                ar: 'رفعت مبادرة إلي إلنا إلك التحدي إلى 10,000 حقيبة شتوية. فلنواصل!\n\nكل شيء مبتلّ في فلسطين الآن، والجميع بحاجة إلى ملابس دافئة وجافة.\n\n10,000 حقيبة شتوية.\n\nهذا هو تحدّينا!\n\nفلنواصل دعمهم. أخرجوا بطاقاتكم المصرفية! ❤️ 🇵🇸'
             },
             imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/united/ele1.jpg',
             imageAlt: { en: 'Ele Elna Elak Palestinian humanitarian campaign logo.', ar: 'شعار إلنا إلك، الحملة الإنسانية الفلسطينية.' },
@@ -68,17 +68,18 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             slot: 'Feature slot 3 — Featured Hero of the Week', active: true,
             alignment: 'featured-hero',
-            category: { en: 'FEATURED HERO OF THE WEEK', ar: 'بطل الأسبوع المميز' },
-            headline: { en: 'Gaza Poets Society', ar: 'جمعية شعراء غزة' },
+            category: { en: 'FEATURED HERO OF THE WEEK', ar: 'بطل الأسبوع' },
+            headline: { en: 'Abu Tony', ar: 'أبو توني' },
+            organization: { en: 'Lead Chef at White Hands', ar: 'رئيس الطهاة في مبادرة الأيادي البيضاء' },
             description: {
-                en: "Meet this week's Featured Hero. Discover their story, their work, and why we're celebrating them.",
-                ar: 'تعرّفوا إلى بطل هذا الأسبوع المميز، واكتشفوا قصته وعمله وسبب احتفائنا به.'
+                en: "Meet this week's Featured Hero. Discover his story, his work, and why we're celebrating him.",
+                ar: 'تعرّفوا على بطل هذا الأسبوع، واكتشفوا قصته وعمله ولماذا نحتفي به.'
             },
-            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/featured/gazap.jpg',
-            imageAlt: { en: 'Gaza Poets Society.', ar: 'جمعية شعراء غزة.' },
+            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/12-05/tony.jpg',
+            imageAlt: { en: 'Abu Tony with the White Hands Team.', ar: 'أبو توني مع فريق الأيادي البيضاء.' },
             destinationUrl: 'featured-hero.html',
             destinationLabel: { en: 'Meet Our Featured Hero', ar: 'تعرّفوا إلى بطلنا المميز' },
-            week: { en: 'Friday, November 27, 2026', ar: 'الجمعة، ٢٧ نوفمبر ٢٠٢٦' }
+            week: { en: 'Friday, December 4, 2026', ar: 'الجمعة، ٤ ديسمبر ٢٠٢٦' }
         },
         {
             slot: 'Feature slot 4 — West Bank This Week', active: true,
