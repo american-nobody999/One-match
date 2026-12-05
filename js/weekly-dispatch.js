@@ -111,6 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             slot: 'Feature slot 6 — Dr. Hussam Abu Safiya', active: true,
+            alignment: 'healthcare-workers',
             category: { en: 'HEALTHCARE WORKERS', ar: 'العاملون في الرعاية الصحية' },
             headline: { en: 'Dr. Hussam Abu Safiya — Bring Him Home!', ar: 'الدكتور حسام أبو صفية — أعيدوه إلى بيته!' },
             description: {
@@ -141,6 +142,8 @@ document.addEventListener('DOMContentLoaded', () => {
     let motionOverride = false;
     const find = selector => banner.querySelector(selector);
     const feature = find('.weekly-dispatch-feature');
+    const healthcareCallout = find('.weekly-dispatch-healthcare-callout');
+    const heroArchiveNote = find('.weekly-dispatch-hero-archive-note');
     const image = find('.weekly-dispatch-image');
     const indicator = find('.weekly-dispatch-indicator');
     const pauseButton = find('[data-dispatch-action="pause"]');
@@ -178,6 +181,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (banner.dir !== direction) banner.dir = direction;
         const empty = find('.weekly-dispatch-empty');
         const hasFeatures = activeFeatures.length > 0;
+        const dispatchCard = activeFeatures[currentIndex]?.alignment || '';
+        if (healthcareCallout) healthcareCallout.hidden = dispatchCard !== 'healthcare-workers';
+        if (heroArchiveNote) heroArchiveNote.hidden = dispatchCard !== 'featured-hero';
         const pauseDisabled = activeFeatures.length < 2;
         if (pauseButton.disabled !== pauseDisabled) pauseButton.disabled = pauseDisabled;
         if (feature.hidden === hasFeatures) feature.hidden = !hasFeatures;
@@ -186,7 +192,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (indicator.textContent !== indicatorText) indicator.textContent = indicatorText;
         if (activeFeatures.length) {
             const item = activeFeatures[currentIndex];
-            const dispatchCard = item.alignment || '';
             if (feature.dataset.dispatchCard !== dispatchCard) feature.dataset.dispatchCard = dispatchCard;
             ['category', 'headline'].forEach(key => {
                 const element = find(`.weekly-dispatch-${key}`);
