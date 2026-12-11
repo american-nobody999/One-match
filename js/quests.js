@@ -1,5 +1,6 @@
 //Author: Leslie Brockman
 //Date modified: 11/17/2026
+//Date last modified: 2026-12-11
 // Modern Quest Board: one reusable, non-modal detail panel.
 (() => {
     'use strict';
@@ -64,9 +65,10 @@
 
             resourceArea.replaceChildren();
             const destination = source.querySelector('a[href]');
+            const labeledDestinations = source.querySelectorAll('.mq-destination > a[href]');
             resourceArea.hidden = !destination;
-            if (card.id === 'quest-5' && destination) {
-                source.querySelectorAll('.mq-destination a[href]').forEach(destinationLink => {
+            if (labeledDestinations.length) {
+                labeledDestinations.forEach(destinationLink => {
                     const row = document.createElement('p');
                     const link = destinationLink.cloneNode(true);
                     link.classList.add('mq-detail-link');
