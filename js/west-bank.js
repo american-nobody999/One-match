@@ -1,7 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date:11-01-2026
-//Date modified: 11-18-2026
+//Date modified: 12-11-2026
 // Explorer only: main.js remains responsible for shared language and navigation.
 (() => {
     const explorer = document.querySelector('.west-bank-page .community-explorer');
@@ -15,7 +15,9 @@
         { id: 'nablus', en: 'Nablus', ar: 'نابلس' },
         { id: 'ramallah', en: 'Ramallah', ar: 'رام الله' },
         { id: 'jericho-jordan-valley', en: 'Jericho & Jordan Valley', ar: 'أريحا والأغوار' },
-        { id: 'other-areas', en: 'Other Areas', ar: 'مناطق أخرى' }
+        { id: 'other-areas', en: 'Other Areas', ar: 'مناطق أخرى' },
+        { id: 'jerusalem', en: 'Jerusalem', ar: 'القدس' },
+        { id: 'qalqilya', en: 'Qalqilya', ar: 'قلقيلية' }
     ];
     const regionRoot = document.getElementById('region-buttons');
     const communityRoot = document.getElementById('community-buttons');
@@ -91,7 +93,7 @@
 
         const history = Array.isArray(community.previousReports) ? [...community.previousReports] : [];
         if (stagedCurrent && current && !currentReady && !history.includes(current)) history.push(current);
-        if (!history.length && ['jericho', 'aqabat-jaber', 'al-auja', 'fasayil', 'al-jiftlik'].includes(community.id)) return;
+        if (!history.length && ['jericho', 'aqabat-jaber', 'al-auja', 'fasayil', 'al-jiftlik', 'east-jerusalem'].includes(community.id)) return;
         history.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
         const section = document.createElement('section');
         section.className = 'community-report-archive';
