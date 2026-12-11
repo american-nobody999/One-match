@@ -1,5 +1,7 @@
 /* Author: Leslie Brockman */
-/* Date: 11-18-2026 */
+/* Date: 11-18-2026 
+   Date modified: 12-11-2026
+*/
 .west-bank-page #your-famous .hero-gallery-block,
 .west-bank-page #your-famous .hero-gallery-block :is(.scrollable-gallery, .gallery-card, figure, img) {
 border-color: transparent;
@@ -819,7 +821,11 @@ body.west-bank-page {
 }
 .west-bank-page .community-current-report h4 { margin-top: 0; }
 .west-bank-page .community-report-archive { margin-block: 1.5rem; }
-.west-bank-page .report-tile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+.west-bank-page .report-tile-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem;
+    /* Let the next calendar fill its row when an inline report starts immediately after a tile. */
+    grid-auto-flow: row dense; align-items: start;
+}
 .west-bank-page .report-date-tile {
     display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: .35rem .6rem;
     min-width: 0; min-height: 60px; padding: .6rem .7rem; border: 3px ridge #b99151; border-radius: .55rem;
@@ -836,7 +842,9 @@ body.west-bank-page {
 .west-bank-page .report-date-tile:hover { box-shadow: inset 0 2px #f5d99a88, 0 3px #795637, 0 0 9px #c49a5188; }
 .west-bank-page .report-date-tile:focus-visible { outline: 3px solid #81362f; outline-offset: 4px; }
 .west-bank-page .report-tile-panel[hidden] { display: none; }
+.west-bank-page .report-tile-grid > .report-tile-panel { grid-column: 1 / -1; }
 .west-bank-page .report-tile-panel {
+    min-width: 0; overflow-wrap: anywhere;
     margin-top: 1rem; padding: clamp(.85rem, 2vw, 1.25rem); border: 2px solid #b99151; border-radius: .5rem;
     background: repeating-linear-gradient(0deg, #77543408 0 1px, transparent 1px 7px), linear-gradient(145deg, #fff9e9, #f1e5c8);
     box-shadow: inset 0 0 0 3px #fff8e466, 0 4px 8px #303d2926; animation: report-panel-appear .2s ease-out;
