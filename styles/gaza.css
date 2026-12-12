@@ -1,0 +1,396 @@
+
+/* Author: Leslie Brockman
+   Date modified: 12-11-2026 */
+/* Gaza Community Explorer */
+:where(.gaza-page).ok-page .ok-main {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin-inline: auto;
+    padding: 1.5rem .75rem;
+    color: var(--gaza-ink);
+}
+
+:where(.gaza-page).ok-page .ok-content {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin-inline: auto;
+    padding: clamp(1rem, 3vw, 3rem);
+    overflow-wrap: anywhere;
+}
+
+:where(.gaza-page).ok-page .ok-content p {
+    width: 100%;
+    max-width: 42rem;
+    margin: 0 auto;
+    font-size: clamp(1.05rem, 1rem + .25vw, 1.25rem);
+    line-height: 1.85;
+    text-align: start;
+}
+
+:where(.gaza-page).ok-page .ok-content .lang-ar {
+    font-family: var(--font-ar);
+    direction: rtl;
+    text-align: right;
+    display: block;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    letter-spacing: normal;
+}
+
+:where(.gaza-page).ok-page .ok-content:lang(ar) {
+    direction: rtl;
+}
+
+@media (min-width: 48rem) {
+    :where(.gaza-page).ok-page .ok-main {
+        padding: 2.5rem 1.5rem;
+    }
+}
+
+@media (min-width: 64rem) {
+    :where(.gaza-page).ok-page .ok-main {
+        padding: 3rem 2rem;
+    }
+}
+
+@media (min-width: 90rem) {
+    :where(.gaza-page).ok-page .ok-main {
+        padding-block: 4rem;
+    }
+}
+
+@media (min-width: 120rem) {
+    :where(.gaza-page).ok-page .ok-main {
+        padding-block: 5rem;
+    }
+}
+
+.gaza-page .gaza-content {
+    max-width: 78rem;
+}
+
+@media (max-width: 768px) {
+    .gaza-page .site-header[data-global-chrome] .menu-toggle {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+@media (max-width: 575px) {
+    .gaza-page.ok-page .ok-main {
+        padding: 1.5rem .75rem;
+    }
+
+    .gaza-page.ok-page .ok-content {
+        padding: 1rem;
+    }
+}
+
+/* Introductory panel */
+.gaza-page .hub-intro {
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border-radius: 1rem;
+    color: var(--gaza-sand);
+}
+.gaza-page .hub-intro h2 { color: var(--gaza-gold); line-height: 1.3; padding: 0; margin-top: 0; }
+.gaza-page.ok-page .hub-intro p,
+.gaza-page.ok-page .hub-intro p .lang-ar { text-align: center; }
+.gaza-page #gaza-hub-intro-heading,
+.gaza-page #gaza-hub-intro-heading > :is(.lang-en, .lang-ar) {
+    text-align: center;
+}
+
+/* Compact Community Explorer; the shared chrome is activated by body.mpga-page. */
+.gaza-page .community-explorer { margin-block: 2rem; min-width: 0; }
+.gaza-page #gaza-explorer-controls[hidden] { display: none; }
+.gaza-page .region-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .65rem; margin-block: 1.5rem; }
+.gaza-page :is(.region-choice, .community-choice) { box-sizing: border-box; min-width: 0; max-width: 100%; min-height: 48px; padding: .65rem 1rem; border-radius: .5rem; font: inherit; font-weight: 700; white-space: normal; overflow-wrap: anywhere; cursor: pointer; }
+.gaza-page .community-explorer :is(button, a):focus-visible { outline: 3px solid var(--gaza-deep); outline-offset: 4px; }
+.gaza-page .explorer-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.gaza-page :is(.community-selector, .community-profile) { min-width: 0; }
+.gaza-page .community-selector h3 { font-size: 1.3rem; text-align: center; color: var(--gaza-ink); }
+.gaza-page.ok-page :is(#gaza-explorer-heading, #gaza-community-selector-heading),
+.gaza-page.ok-page :is(#gaza-explorer-heading, #gaza-community-selector-heading) .lang-ar { text-align: center; }
+.gaza-page #gaza-community-buttons { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; justify-content: center; gap: .65rem; }
+.gaza-page .community-choice {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.gaza-page .community-choice > .lang-ar { text-align: inherit; }
+.gaza-page .community-profile { padding: clamp(1rem, 3vw, 2rem); overflow-wrap: anywhere; text-align: start; }
+.gaza-page .community-profile h3 { color: var(--gaza-deep); font-size: 1.6rem; line-height: 1.4; }
+.gaza-page .community-profile h4 { margin-block: 1.5rem .5rem; font-size: 1.15rem; }
+.gaza-page.ok-page .community-profile p { font-size: 1.05rem; line-height: 1.7; margin-block: .75rem; text-indent: 0; }
+.gaza-page .profile-area { font-weight: 700; }
+.gaza-page .research-pending { padding: .75rem; background: var(--gaza-glass); border-radius: .4rem; }
+.gaza-page .community-profile time { direction: ltr; unicode-bidi: isolate; }
+.gaza-page .community-profile a { color: var(--gaza-deep); text-decoration: underline; text-underline-offset: .2em; }
+.gaza-page .community-profile img { display: block; width: 100%; height: auto; margin: 1rem auto; }
+@media (max-width: 768px) {
+    .gaza-page .region-choice { flex: 1 1 8rem; }
+}
+
+/* Community controls stay above the full-width profile at every breakpoint. */
+@media (min-width: 651px) {
+    .gaza-page #gaza-community-buttons { grid-template-columns: repeat(auto-fit, minmax(0, calc((100% - .65rem) / 2))); }
+}
+@media (min-width: 769px) {
+    .gaza-page #gaza-community-buttons { grid-template-columns: repeat(auto-fit, minmax(0, calc((100% - 1.3rem) / 3))); }
+}
+@media (min-width: 1001px) {
+    .gaza-page #gaza-community-buttons { grid-template-columns: repeat(auto-fit, minmax(0, calc((100% - 1.95rem) / 4))); }
+}
+
+/* Reuse the featured heading treatment only inside the active profile heading. */
+.gaza-page .community-profile .profile-community-heading {
+    margin: 0 0 1.5rem;
+    padding: clamp(.85rem, 3vw, 2rem);
+    border-radius: 18px;
+    text-align: center;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-alert {
+    display: block;
+}
+
+.gaza-page .community-profile .profile-community-heading .lang-en {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 700;
+}
+
+.gaza-page .community-profile .profile-community-heading .lang-ar {
+    font-family: var(--font-ar);
+    direction: rtl;
+    text-align: center;
+    letter-spacing: normal;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-alert {
+    color: #FFF5DF;
+    font-weight: 700;
+    text-shadow: 0 2px 4px #243b4280;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-place {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(.4rem, 2vw, 1rem);
+    margin-top: .5rem;
+    color: var(--gaza-gold);
+    font-weight: 700;
+    text-shadow: 0 0 .4rem #e9d09b33,
+        0 3px 5px #243b4280;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-place > span {
+    min-width: 0;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-place .lang-en {
+    letter-spacing: .04em;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-place::before,
+.gaza-page .community-profile .profile-community-heading .profile-heading-place::after {
+    content: "";
+    flex: 0 1 3rem;
+    height: 1px;
+    background: var(--gaza-gold);
+    opacity: .7;
+}
+
+.gaza-page .community-profile .profile-community-heading .profile-heading-decoration {
+    display: block;
+    box-sizing: border-box;
+    padding: .75rem .5rem 0;
+    border-radius: 0;
+    color: #FFF5DF;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    line-height: 1.5;
+    text-align: center;
+    white-space: nowrap;
+    word-spacing: .35em;
+    direction: ltr;
+}
+
+@media (max-width: 480px) {
+    .gaza-page .community-profile .profile-community-heading .profile-heading-place::before,
+    .gaza-page .community-profile .profile-community-heading .profile-heading-place::after {
+        display: none;
+    }
+}
+
+/* The embedded community map keeps OpenStreetMap's own interactive attribution visible. */
+.gaza-page .community-profile .community-location-map { box-sizing: border-box; width: 100%; max-width: 600px; min-width: 0; margin: 1rem auto; text-align: center; }
+.gaza-page .community-profile .community-location-map iframe { display: block; box-sizing: border-box; width: 100%; max-width: 100%; height: 300px; border: 2px solid var(--gaza-brass); border-radius: .5rem; }
+.gaza-page .community-profile .community-location-map figcaption { margin-block: .5rem; font-size: .95rem; line-height: 1.5; }
+.gaza-page .community-profile .community-location-map > a { display: inline-flex; align-items: center; min-height: 44px; font-size: .95rem; }
+@media (min-width: 769px) and (max-width: 1024px) {
+    .gaza-page .community-profile .community-location-map iframe { height: 240px; }
+}
+@media (max-width: 768px) {
+    .gaza-page .community-profile .community-location-map iframe { height: 190px; }
+}
+
+/* Reusable map-link button; other profile links and map dimensions stay unchanged. */
+.gaza-page .community-profile .community-map-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 44px;
+    margin: .65rem auto 0;
+    padding: .6rem .9rem;
+    border: 1px solid var(--gaza-brass);
+    border-radius: 10px;
+    background: var(--gaza-deep);
+    color: var(--gaza-sand);
+    font-size: .95rem;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.gaza-page .community-profile .community-map-button-icon { flex: 0 0 auto; color: var(--gaza-gold); }
+.gaza-page .community-profile .community-map-button:hover { box-shadow: 0 0 .75rem rgba(201, 170, 101, .4); color: var(--gaza-gold); }
+.gaza-page .community-profile .community-map-button:focus-visible { outline: 3px solid var(--gaza-brass); outline-offset: 4px; }
+
+body.gaza-page {
+    --gaza-deep: #304F59;
+    --gaza-sea: #779FA8;
+    --gaza-glass: #C4DDE0;
+    --gaza-sand: #F5E8D5;
+    --gaza-brass: #C49A51;
+    --gaza-report: #EDF7FC;
+    --gaza-ink: #243B42;
+    --gaza-gold: #E9D09B;
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 8% 18%, #c49a5133, transparent 30%),
+        radial-gradient(ellipse at 90% 72%, #779fa833, transparent 32%),
+        repeating-linear-gradient(45deg, transparent 0 45px, #3b606a10 46px 47px, transparent 48px 90px),
+        linear-gradient(145deg, var(--gaza-glass), var(--gaza-sand) 48%, var(--gaza-sea));
+    color: var(--gaza-ink);
+}
+.gaza-page.ok-page .gaza-content {
+    background:
+        radial-gradient(circle at 4% 4%, #c49a512b, transparent 25%),
+        radial-gradient(circle at 96% 60%, #779fa825, transparent 27%),
+        linear-gradient(135deg, var(--gaza-glass), var(--gaza-sand) 48%, var(--gaza-glass));
+    border: 3px double var(--gaza-brass); border-radius: 12px;
+    box-shadow: inset 0 1px #f7edcf99, 0 10px 24px #304f5929;
+}
+.gaza-page .hub-intro {
+    position: relative; margin-block: 1rem 2rem; border: 4px double var(--gaza-brass);
+    background: radial-gradient(ellipse at 50% 0, #779fa866, transparent 60%), linear-gradient(145deg, var(--gaza-deep), #3b606a 50%, var(--gaza-deep));
+    box-shadow: inset 0 0 0 3px #243b4255, inset 0 4px 15px #243b4255, 0 6px 15px #304f592b;
+}
+.gaza-page .hub-intro::before, .gaza-page .hub-intro::after {
+    content: '✧'; position: absolute; top: .65rem; color: var(--gaza-gold); font-size: 1rem; pointer-events: none;
+}
+.gaza-page .hub-intro::before { left: .85rem; }
+.gaza-page .hub-intro::after { right: .85rem; }
+.gaza-page .hub-intro h2 { color: var(--gaza-gold); font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.6rem, 3.5vw, 2.6rem); text-shadow: 0 2px var(--gaza-deep); }
+.gaza-page.ok-page .hub-intro p { color: #fff7e6; }
+.gaza-page .gaza-divider { display: block; width: min(100%, 320px); height: auto; margin: 1.1rem auto 0; pointer-events: none; filter: drop-shadow(0 2px 2px #243b4277); }
+.gaza-page.ok-page :is(#gaza-explorer-heading, #gaza-community-selector-heading) { color: var(--gaza-deep); font-family: 'Cormorant Garamond', Georgia, serif; }
+.gaza-page .region-buttons .region-choice {
+    color: #fff6de; border: 2px solid var(--gaza-brass); border-radius: 9px;
+    background: linear-gradient(#3b606a, var(--gaza-deep) 70%); box-shadow: inset 0 2px #e0c18055, 0 3px #705033, 0 5px 8px #304f5926;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.gaza-page .region-buttons .region-choice:hover { color: #fff8e9; background: linear-gradient(#41646d, #335761); transform: translateY(-2px); }
+.gaza-page .region-buttons .region-choice[aria-pressed="true"] { color: #fff9e9; border-color: var(--gaza-gold); background: linear-gradient(#426974, var(--gaza-deep) 65%); box-shadow: inset 0 0 0 1px #f1dfae77, 0 3px #705033, 0 0 9px #c49a5177; }
+.gaza-page .community-selector .community-choice {
+    border: 2px solid var(--gaza-brass); background: linear-gradient(#fff8e7, var(--gaza-sand)); color: var(--gaza-deep);
+    box-shadow: inset 0 1px #fff9ed, 0 3px #9a794d, 0 5px 7px #304f591f;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.gaza-page .community-selector .community-choice::before { content: '✧'; color: var(--gaza-deep); margin-inline-end: .4em; }
+.gaza-page .community-selector .community-choice:hover { transform: translateY(-2px); background: #fff8e8; }
+.gaza-page .community-selector .community-choice[aria-pressed="true"] { background: linear-gradient(#3b606a, var(--gaza-deep)); color: #fff6df; border-color: var(--gaza-gold); box-shadow: inset 0 2px #d8b87566, 0 3px #705033; }
+.gaza-page .community-selector .community-choice[aria-pressed="true"]::before { color: var(--gaza-gold); }
+.gaza-page .community-profile {
+    border: 3px double var(--gaza-brass); border-radius: 12px; color: var(--gaza-ink);
+    background: radial-gradient(ellipse at 15% 0, #fff9e8, transparent 45%), linear-gradient(145deg, var(--gaza-sand), #eadab9);
+    box-shadow: inset 0 2px #fffaf0, 0 7px 16px #304f5926;
+}
+.gaza-page .community-profile .profile-community-heading { border: 2px solid var(--gaza-brass); background: linear-gradient(145deg, var(--gaza-deep), #3b606a); box-shadow: inset 0 0 0 3px #243b4255, 0 4px 9px #304f5926; }
+.gaza-page .community-profile .profile-community-heading .profile-heading-alert { font-size: clamp(1.45rem, 3vw, 2.35rem); }
+.gaza-page .community-profile .profile-community-heading .profile-heading-place { font-size: clamp(1.8rem, 4vw, 3rem); }
+.gaza-page .community-profile h4, .gaza-page .community-profile h5 { color: var(--gaza-deep); font-family: 'Cormorant Garamond', Georgia, serif; }
+.gaza-page .community-profile .research-pending { background: var(--gaza-glass); border-inline-start: 3px solid var(--gaza-brass); }
+.gaza-page .community-profile .community-location-map { padding: .5rem; border: 3px ridge var(--gaza-brass); border-radius: .7rem; background: #3b606a; box-shadow: inset 0 2px 6px #243b4255, 0 4px 8px #304f5926; }
+.gaza-page .community-profile .community-location-map figcaption { color: #fff8e8; }
+
+@media (max-width: 575px) {
+    .gaza-page .hub-intro { padding: 1.15rem; }
+    .gaza-page .region-buttons { gap: .5rem; }
+    .gaza-page .community-profile .community-location-map { padding: .3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .gaza-page :is(.region-choice, .community-choice) { transition: none; }
+    .gaza-page :is(.region-choice, .community-choice):hover { transform: none; }
+}
+
+/* Individual weekly archive tiles. */
+.gaza-page .community-current-report {
+    margin-block: 1.4rem; padding: 1rem; border-radius: .7rem;
+}
+.gaza-page .community-current-report h4 { margin-top: 0; }
+.gaza-page .community-report-archive { margin-block: 1.5rem; }
+.gaza-page .report-tile-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem;
+    /* Let the next calendar fill its row when an inline report starts immediately after a tile. */
+    grid-auto-flow: row dense; align-items: start;
+}
+.gaza-page .report-date-tile {
+    display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: .35rem .6rem;
+    min-width: 0; min-height: 60px; padding: .6rem .7rem; border: 3px ridge var(--gaza-brass); border-radius: .55rem;
+    background: linear-gradient(145deg, #3b606a, var(--gaza-deep) 70%); color: #fff4d6; text-align: start;
+    font: inherit; cursor: pointer; box-shadow: inset 0 2px #f5d99a55, 0 3px #795637, 0 5px 8px #304f5926;
+    transition: box-shadow .18s ease, background .18s ease;
+}
+.gaza-page .report-date-tile svg { grid-row: span 2; width: 32px; height: 32px; pointer-events: none; }
+.gaza-page .report-tile-date { min-width: 0; font-weight: 700; overflow-wrap: anywhere; }
+.gaza-page .report-tile-action { grid-column: 2; color: var(--gaza-gold); font-size: .82rem; }
+.gaza-page .report-tile-chevron { grid-column: 3; grid-row: 1 / span 2; color: var(--gaza-gold); font-size: 1.4rem; transition: transform .2s ease; }
+.gaza-page .report-date-tile[aria-expanded="true"] { background: linear-gradient(#426974, var(--gaza-deep)); box-shadow: inset 0 0 0 1px #f3d79888, 0 3px #795637, 0 0 9px #c49a5177; }
+.gaza-page .report-date-tile[aria-expanded="true"] .report-tile-chevron { transform: rotate(180deg); }
+.gaza-page .report-date-tile:hover { box-shadow: inset 0 2px #f5d99a88, 0 3px #795637, 0 0 9px #c49a5188; }
+.gaza-page .report-date-tile:focus-visible { outline: 3px solid var(--gaza-deep); outline-offset: 4px; }
+.gaza-page .report-tile-panel[hidden] { display: none; }
+.gaza-page .report-tile-grid > .report-tile-panel { grid-column: 1 / -1; }
+.gaza-page .report-tile-panel {
+    min-width: 0; overflow-wrap: anywhere;
+    margin-top: 1rem; padding: clamp(.85rem, 2vw, 1.25rem); border: 2px solid var(--gaza-brass); border-radius: .5rem;
+    background: repeating-linear-gradient(0deg, #77543408 0 1px, transparent 1px 7px), linear-gradient(145deg, #fff9e9, var(--gaza-sand));
+    box-shadow: inset 0 0 0 3px #fff8e466, 0 4px 8px #304f591f; animation: gaza-report-panel-appear .2s ease-out;
+}
+.gaza-page .report-tile-panel h5:first-child { margin-top: 0; color: var(--gaza-deep); font-size: 1.2rem; }
+@keyframes gaza-report-panel-appear { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 575px) { .gaza-page .report-tile-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) {
+    .gaza-page :is(.report-date-tile, .report-tile-chevron) { transition: none; }
+    .gaza-page .report-tile-panel { animation: none; }
+}
+
+/* Shared pale-blue current reporting panel for every community. */
+.gaza-page .community-profile .community-current-report {
+    border: 2px solid var(--gaza-brass); border-inline-start: 6px solid var(--gaza-sea);
+    background: linear-gradient(145deg, var(--gaza-report), var(--gaza-glass)); color: var(--gaza-ink);
+    box-shadow: inset 0 2px #fff, 0 4px 9px #304f5926;
+}
+.gaza-page .community-profile .community-current-report h4,
+.gaza-page .community-profile .community-current-report h5 { color: var(--gaza-deep); }
+.gaza-page .community-profile .community-current-report .research-pending { background: var(--gaza-report); border-inline-start-color: var(--gaza-sea); }
