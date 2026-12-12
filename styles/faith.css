@@ -1,5 +1,5 @@
 /* Author: Leslie Brockman
-   Date modified: 11/19/2026 */
+   Date modified: 12/11/2026 */
 :where(.faith-page) main {
 display: flex;
     flex-direction: column;
@@ -376,7 +376,7 @@ body.faith-page {
     .faith-page .faith-prayer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.faith-page .section.prayer-section {
+.faith-page .section:is(.prayer-section, .faith-rose-entrance) {
     --prayer-brass: #b48552;
     --prayer-copper: #885843;
     --prayer-rose: repeating-radial-gradient(ellipse at 43% 38%, #e28c88 0 5%, #ab475c 10% 15%, #582739 20% 25%, #a84b5d 26% 31%, #61263e 35% 46%, transparent 52%);
@@ -400,8 +400,8 @@ body.faith-page {
         0 .45rem 1.1rem #21151f70;
 }
 
-.faith-page .section.prayer-section::before,
-.faith-page .section.prayer-section::after {
+.faith-page .section:is(.prayer-section, .faith-rose-entrance)::before,
+.faith-page .section:is(.prayer-section, .faith-rose-entrance)::after {
     --rose-size: clamp(1rem, 3.5vw, 1.9rem);
     content: "";
     position: absolute;
@@ -418,8 +418,8 @@ body.faith-page {
     pointer-events: none;
 }
 
-.faith-page .section.prayer-section::before { inset-block-start: .15rem; }
-.faith-page .section.prayer-section::after {
+.faith-page .section:is(.prayer-section, .faith-rose-entrance)::before { inset-block-start: .15rem; }
+.faith-page .section:is(.prayer-section, .faith-rose-entrance)::after {
     --rose-size: clamp(.8rem, 2vw, 1.3rem);
     inset-block-end: .15rem;
 }
@@ -455,7 +455,8 @@ body.faith-page {
 
 /* Native prayer disclosures and their garden controls. */
 .faith-page .prayer-letter > .prayer-invitation,
-.faith-page .prayer-return {
+.faith-page .prayer-return,
+.faith-page .faith-rose-entrance .faith-rose-link {
     box-sizing: border-box;
     display: flex;
     align-items: center;
@@ -487,7 +488,8 @@ body.faith-page {
     font: 700 clamp(1.45rem, 2.4vw, 2rem)/1.3 'Amiri', serif;
 }
 
-.faith-page :is(.prayer-invitation, .prayer-return)::before {
+.faith-page :is(.prayer-invitation, .prayer-return)::before,
+.faith-page .faith-rose-entrance .faith-rose-link::before {
     content: "";
     inline-size: .85rem;
     aspect-ratio: 1;
@@ -504,12 +506,47 @@ body.faith-page {
 
 .faith-page .prayer-return .lang-ar { font-family: 'Amiri', serif; }
 
-.faith-page :is(.prayer-invitation, .prayer-return):hover {
+.faith-page :is(.prayer-invitation, .prayer-return):hover,
+.faith-page .faith-rose-entrance .faith-rose-link:hover {
     border-color: #72263c;
     background: #ffedda;
 }
 
-.faith-page :is(.prayer-invitation, .prayer-return):focus-visible {
+.faith-page :is(.prayer-invitation, .prayer-return):focus-visible,
+.faith-page .faith-rose-entrance .faith-rose-link:focus-visible {
     outline: 3px solid #72263c;
     outline-offset: 3px;
+}
+
+.faith-page .section.faith-rose-entrance {
+    width: min(calc(100% - 1.25rem), 32rem);
+    margin-block-start: clamp(1.5rem, 3vw, 2rem);
+    padding-block: clamp(1.65rem, 4vw, 2.5rem);
+    background-color: #e5bfc2;
+    background-image: linear-gradient(135deg, #dcb0b6, #f2dfbd 53%, #f5dce0);
+    color: #72263c;
+    text-align: center;
+}
+
+.faith-page .faith-rose-entrance h2 {
+    margin: 0 auto .85rem;
+    padding: 0;
+    color: inherit;
+    font: 700 clamp(1.55rem, 4vw, 2rem)/1.2 'Cormorant Garamond', Georgia, serif;
+}
+
+.faith-page .faith-rose-entrance img {
+    display: block;
+    width: min(100%, 16rem);
+    height: auto;
+    margin: 0 auto .85rem;
+}
+
+.faith-page .faith-rose-entrance .faith-rose-link {
+    font: 700 1.1rem/1.35 'Cormorant Garamond', Georgia, serif;
+    text-decoration: none;
+}
+
+.faith-page .faith-rose-entrance .lang-ar {
+    font-family: 'Amiri', serif;
 }
