@@ -1,7 +1,7 @@
 /* 
    Author: Leslie Brockman
    Date: 10-17-2026
-   Date modified: 1/16/2026
+   Date modified: 12-11-2026
 */
 body.test-quests-page[data-quest-design] {
     --tq-deep: #354A2F;
@@ -672,4 +672,24 @@ body.quests-page .site-footer.mq-footer .copyright {
     .quests-page .site-footer.mq-footer .footer-content { grid-column: 1 / -1; grid-row: 1; }
     .quests-page .site-footer.mq-footer .footer-btn-left { grid-column: 1; grid-row: 2; }
     .quests-page .site-footer.mq-footer .footer-btn-right { grid-column: 2; grid-row: 2; }
+}
+
+/* Quest 01 content is cloned into the shared detail panel. */
+.quests-page .mq-detail-description .mq-flotilla img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto 0;
+    object-fit: contain;
+}
+.quests-page .mq-detail-resource > p:has(> .mq-boat-link) {
+    margin: 0;
+    text-indent: 0;
+    text-align: center;
+}
+
+.quests-page .mq-detail-resource > p:has(> .mq-healthcare-link) {
+    text-align: center;
+    text-indent: 0;
 }
