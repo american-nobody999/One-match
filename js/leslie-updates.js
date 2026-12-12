@@ -1,6 +1,6 @@
 "use strict";
 // Author: Leslie Brockman
-// Date: 12-04/2026
+// Date: 12-11-2026
 const missionDefinitions = [
   {
     "page": "index.html",
@@ -2713,14 +2713,14 @@ const missionDefinitions = [
   },
   {
     "page": null,
-    "id": "planned-gaza-independent-reporting",
+    "id": "planned-command-center-redesign",
     "title": [
-      "Gaza Independent Reporting",
-      "التغطية المستقلة في غزة"
+      "Command Center Redesign",
+      "إعادة تصميم مركز القيادة"
     ],
     "description": [
-      "Develop independent, community-level reporting documenting the communities within the Gaza Strip.",
-      "تطوير تغطية صحفية مستقلة على مستوى المجتمعات المحلية لتوثيق أحوال المجتمعات داخل قطاع غزة."
+      "Redesign the Command Center.",
+      "إعادة تصميم مركز القيادة."
     ],
     "category": "planned",
     "weekly": false,
@@ -2728,73 +2728,7 @@ const missionDefinitions = [
       "planned"
     ],
     "tasks": [],
-    "plannedTasks": [
-      [
-        "Research and organize communities throughout the Gaza Strip.",
-        "البحث عن المجتمعات المحلية في قطاع غزة وتنظيمها."
-      ],
-      [
-        "Establish reliable Palestinian reporting sources.",
-        "تحديد مصادر صحفية فلسطينية موثوقة."
-      ],
-      [
-        "Develop a bilingual community reporting structure.",
-        "تطوير هيكل ثنائي اللغة للتغطية المحلية."
-      ],
-      [
-        "Establish a dated reporting and archive system.",
-        "إنشاء نظام للتقارير المؤرخة والأرشفة."
-      ],
-      [
-        "Document sources and verify reports before publication.",
-        "توثيق المصادر والتحقق من التقارير قبل النشر."
-      ]
-    ]
-  },
-  {
-    "page": null,
-    "id": "planned-schoolhouse-maintenance",
-    "title": [
-      "Schoolhouse Maintenance",
-      "صيانة المدرسة"
-    ],
-    "description": [
-      "Maintain existing subject games and plan future activities.",
-      "صيانة ألعاب المواد الحالية والتخطيط لأنشطة مستقبلية."
-    ],
-    "category": "planned",
-    "weekly": false,
-    "group": [
-      "planned"
-    ],
-    "tasks": [],
-    "plannedTasks": [
-      [
-        "Maintain existing Math games.",
-        "صيانة ألعاب الرياضيات الحالية."
-      ],
-      [
-        "Maintain existing Science games.",
-        "صيانة ألعاب العلوم الحالية."
-      ],
-      [
-        "Maintain existing History games.",
-        "صيانة ألعاب التاريخ الحالية."
-      ],
-      [
-        "Add future educational activities.",
-        "إضافة أنشطة تعليمية مستقبلية."
-      ],
-      [
-        "Keep bilingual gameplay and accessibility consistent.",
-        "الحفاظ على اتساق تجربة اللعب باللغتين وسهولة الوصول."
-      ]
-    ],
-    "referencePages": [
-      "education/math.html",
-      "education/science.html",
-      "education/history.html"
-    ]
+    "plannedTasks": []
   },
   {
     "page": null,
