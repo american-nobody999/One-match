@@ -1,7 +1,7 @@
 <!--
 MPGA:Home page
 Leslie Brockman
-Date last modified: 2026-12-04
+Date last modified: 2026-12-11
 These are my rocks, can you dig it?
 Can you hear me yet?
 Palestine State Recognized
@@ -22,7 +22,7 @@ Still here. I am not going Anywhere. Reference above comments.
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Amiri:wght@700&amp;family=Cinzel+Decorative:wght@700&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;600;700&amp;family=Orbitron:wght@400;700;900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Amiri:wght@700&amp;family=Cinzel+Decorative:wght@700&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;600;700&amp;family=Uncial+Antiqua&amp;family=Orbitron:wght@400;700;900&amp;display=swap" rel="stylesheet">
     <link rel="preload" as="image" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/united/ele1.jpg" fetchpriority="high">
 
    <link rel="stylesheet" href="styles/styles2.css">
@@ -70,43 +70,30 @@ Still here. I am not going Anywhere. Reference above comments.
         </div>
   </header>
 
-  <main class="home-main">
-
-
-<!-- Section 1: Explore:  -->
-
-    <section class="section explore-section" id="links">
-      <div class="explore-heading">
-        <svg class="explore-flag" viewBox="0 0 60 30" aria-hidden="true" focusable="false"><path fill="#151515" d="M0 0h60v10H0z"/><path fill="#fff" d="M0 10h60v10H0z"/><path fill="#007a3d" d="M0 20h60v10H0z"/><path fill="#ce1126" d="M0 0l30 15L0 30z"/></svg>
-        <h3 class="section-title">
-          <span class="lang-en">Explore</span>
-          <span class="lang-ar hidden">استكشف</span>
-        </h3>
-        <p class="explore-kicker">
-          <span class="lang-en">PALESTINE <span aria-hidden="true">•</span> PEOPLE <span aria-hidden="true">•</span> TRUTH <span aria-hidden="true">•</span> HUMANITY</span>
-          <span class="lang-ar hidden">فلسطين <span aria-hidden="true">•</span> الناس <span aria-hidden="true">•</span> الحقيقة <span aria-hidden="true">•</span> الإنسانية</span>
-        </p>
-        <p class="explore-intro">
-          <span class="lang-en">A closer look at a more humane world.</span>
-          <span class="lang-ar hidden">نظرة أقرب إلى عالم أكثر إنسانية.</span>
-        </p>
-      </div>
-
-      <section class="weekly-dispatch" aria-labelledby="weekly-dispatch-title" aria-roledescription="carousel">
-        <h4 id="weekly-dispatch-title"><span class="weekly-dispatch-peace" aria-hidden="true">☮</span> <span class="lang-en">The Weekly Dispatch</span><span class="lang-ar hidden">النشرة الأسبوعية</span> <span class="weekly-dispatch-peace" aria-hidden="true">☮</span></h4>
+  <main class="home-main headquarters" id="links">
+    <svg width="0" height="0" aria-hidden="true" class="blueprint">
+      <defs>
+        <linearGradient id="hq-alloy" x2="0" y2="1">
+          <stop stop-color="#ffedb1"/><stop offset=".45" stop-color="#c28439"/><stop offset=".65" stop-color="#76411c"/><stop offset="1" stop-color="#edbf68"/>
+        </linearGradient>
+        <g id="hq-gear" fill="none" stroke="url(#hq-alloy)">
+          <circle cx="32" cy="32" r="26" stroke-width="11" stroke-dasharray="7 6.61"/>
+          <circle cx="32" cy="32" r="20" stroke-width="6"/>
+          <path d="M12 32h40M22 15l20 34M22 49l20-34" stroke-width="5"/>
+          <circle cx="32" cy="32" r="7" stroke-width="5" fill="#21160e"/>
+        </g>
+      </defs>
+    </svg>
+    <section class="weekly-dispatch housing" aria-labelledby="weekly-dispatch-title" dir="ltr">
+        <h2 id="weekly-dispatch-title" class="plate"><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg><span class="lang-en" lang="en" dir="ltr">Fresh Off the Press</span><span class="lang-ar hidden" lang="ar" dir="rtl">آخر الأخبار</span><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg></h2>
         <div class="weekly-dispatch-layout">
         <div class="weekly-dispatch-feature" hidden>
           <div class="weekly-dispatch-media">
             <img class="weekly-dispatch-image" alt="" loading="eager" decoding="async" fetchpriority="high">
-            <button type="button" class="weekly-dispatch-pause" data-dispatch-action="pause" aria-label="Pause automatic rotation" disabled><span aria-hidden="true">❚❚</span> Pause</button>
           </div>
           <div class="weekly-dispatch-info">
             <p class="weekly-dispatch-category"></p>
             <p class="weekly-dispatch-week" hidden></p>
-            <h5 class="weekly-dispatch-healthcare-callout">
-              <span class="lang-en" lang="en" dir="ltr">GIVE HIM BACK NOW!</span>
-              <span class="lang-ar hidden" lang="ar" dir="rtl">أعيدوه إلينا الآن!</span>
-            </h5>
             <h5 class="weekly-dispatch-headline"></h5>
             <p class="weekly-dispatch-organization" hidden></p>
             <p class="weekly-dispatch-description"></p>
@@ -114,294 +101,245 @@ Still here. I am not going Anywhere. Reference above comments.
               <a class="weekly-dispatch-link"></a>
               <a class="weekly-dispatch-link weekly-dispatch-link-secondary" target="_blank" rel="noopener noreferrer" hidden></a>
             </div>
-            <small class="weekly-dispatch-hero-archive-note">
-              <span class="lang-en" lang="en" dir="ltr">(Past Featured Heroes can be found by exploring our Palestinian Collections.)</span>
-              <span class="lang-ar hidden" lang="ar" dir="rtl">(يمكنكم التعرّف على أبطال الأسابيع السابقة من خلال استكشاف مجموعاتنا الفلسطينية.)</span>
-            </small>
           </div>
         </div>
         <p class="weekly-dispatch-empty"><span class="lang-en">Weekly features are being prepared.</span><span class="lang-ar hidden">يجري إعداد مختارات الأسبوع.</span></p>
         </div>
+        <div class="dispatch-controls">
+          <div class="dispatch-meter" dir="ltr" aria-hidden="true" hidden>
+            <span class="dispatch-count"></span>
+            <span class="dispatch-lights"></span>
+          </div>
+          <button type="button" data-dispatch-action="previous"><span class="lang-en" lang="en" dir="ltr">Previous</span><span class="lang-ar hidden" lang="ar" dir="rtl">السابق</span></button>
+          <button type="button" class="weekly-dispatch-pause" data-dispatch-action="pause" aria-label="Pause automatic rotation" disabled><span aria-hidden="true">❚❚</span> Pause</button>
+          <button type="button" data-dispatch-action="next"><span class="lang-en" lang="en" dir="ltr">Next</span><span class="lang-ar hidden" lang="ar" dir="rtl">التالي</span></button>
+        </div>
         <span class="weekly-dispatch-indicator" role="status" aria-live="off"></span>
       </section>
-
-      <div class="explore-grid">
-        <article class="explore-card explore-card-mission">
-          <a href="leslie-updates.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/mission.png" alt="Mission Control artwork / تصميم مركز التحكم" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Mission Control</span><span class="lang-ar hidden">مركز التحكم</span></h4>
-          <a href="leslie-updates.html" class="site-button explore-button"><span class="lang-en">See the Madness</span><span class="lang-ar hidden">شاهد الجنون</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card explore-card-feature">
-          <a href="ok-palestine.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/okp.png" alt="OK Palestine / فلسطين بخير" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">OK Palestine</span><span class="lang-ar hidden">فلسطين بخير</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Weekly update for Palestine.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تحديث أسبوعي عن فلسطين.</span>
-          </p>
-          <a href="ok-palestine.html" class="site-button explore-button"><span class="lang-en">Read Palestine</span><span class="lang-ar hidden">اقرأ عن فلسطين</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="ok-humanity.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/humanity.png" alt="OK Humanity artwork / عمل فني" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">OK Humanity</span><span class="lang-ar hidden">حسنًا، يا إنسانية</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">A closer look at humanity, compassion, and our shared responsibilities.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">نظرة أعمق إلى الإنسانية والرحمة ومسؤولياتنا المشتركة.</span>
-          </p>
-          <a href="ok-humanity.html" class="site-button explore-button"><span class="lang-en">Explore Humanity</span><span class="lang-ar hidden">استكشف الإنسانية</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="ok-america.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/mindyourown.png" alt="OK America artwork / عمل فني" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">OK America</span><span class="lang-ar hidden">حسنًا، يا أمريكا</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Conversations and reflections with America, its people, and its responsibilities.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">حوارات وتأملات مع أمريكا وشعبها حول مسؤولياتها.</span>
-          </p>
-          <a href="ok-america.html" class="site-button explore-button"><span class="lang-en">Join the Conversation</span><span class="lang-ar hidden">شارك في الحوار</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <!-- PLACEHOLDER ARTWORK: replace images/placeholders/ok-israelis.svg when final artwork is ready. -->
-          <a href="ok-israelis.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/I001.png" alt="OK Israelis artwork placeholder / صورة مؤقتة" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">OK Israelis</span><span class="lang-ar hidden">حسنًا، يا إسرائيليين</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">A conversation with Israeli citizens about leadership, accountability, and peace.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">حوار مع المواطنين الإسرائيليين حول القيادة والمساءلة والسلام.</span>
-          </p>
-          <a href="ok-israelis.html" class="site-button explore-button"><span class="lang-en">Join the Conversation</span><span class="lang-ar hidden">شارك في الحوار</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="united.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/united.png" alt="United community artwork / أعمال فنية للمجتمع المتحد" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">United</span><span class="lang-ar hidden">متحدون</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Palestinian grassroots connections.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">روابط بين المبادرات الشعبية الفلسطينية.</span>
-          </p>
-          <a href="united.html" class="site-button explore-button"><span class="lang-en">Discover the People</span><span class="lang-ar hidden">تعرّف إلى الأشخاص</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="world_leader.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/5647.jpg" alt="Explore World Leaders" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">World Leaders</span><span class="lang-ar hidden">قادة العالم</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Explore messages and conversations addressed to world leaders.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">اطّلع على رسائل وحوارات موجّهة إلى قادة العالم.</span>
-          </p>
-          <a href="world_leader.html" class="site-button explore-button"><span class="lang-en">Read the Messages</span><span class="lang-ar hidden">اقرأ الرسائل</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="featured-hero.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/fhero.png" alt="Featured Hero artwork / عمل فني للبطل المميز" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Featured Hero</span><span class="lang-ar hidden">البطل المميز</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Meet individuals whose actions and voices deserve recognition.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تعرّف إلى أشخاص تستحق أفعالهم وأصواتهم التقدير.</span>
-          </p>
-          <a href="featured-hero.html" class="site-button explore-button"><span class="lang-en">Meet the Hero</span><span class="lang-ar hidden">تعرّف إلى البطل</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10008.jpg" alt="Explore Online School" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">Online School</span><span class="lang-ar hidden">المدرسة الإلكترونية</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Explore educational activities and opportunities to learn.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">استكشف الأنشطة التعليمية وفرص التعلّم.</span>
-          </p>
-          <a href="edu.html" target="_blank" class="site-button explore-button"><span class="lang-en">Start Learning</span><span class="lang-ar hidden">ابدأ التعلّم</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10004.jpg" alt="Explore Heroes" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">Palestinian Heroes</span><span class="lang-ar hidden">أبطال فلسطينيون</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Discover Palestinian journalists and other voices sharing their stories.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تعرّف إلى صحفيين فلسطينيين وأصوات أخرى تروي قصصها.</span>
-          </p>
-          <a href="hero.html" target="_blank" class="site-button explore-button"><span class="lang-en">Meet the Heroes</span><span class="lang-ar hidden">تعرّف إلى الأبطال</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10003.jpg" alt="Explore Influencers" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">Palestinian Influencers</span><span class="lang-ar hidden">المؤثرون الفلسطينيون</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Meet Palestinian creators and discover their work and platforms.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تعرّف إلى صانعي المحتوى الفلسطينيين واكتشف أعمالهم ومنصاتهم.</span>
-          </p>
-          <a href="link.html" target="_blank" class="site-button explore-button"><span class="lang-en">Meet the Creators</span><span class="lang-ar hidden">تعرّف إلى المبدعين</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10005.jpg" alt="Explore Speak" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">Palestine Speak</span><span class="lang-ar hidden">صوت فلسطين</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Hear Palestinian perspectives, experiences, and personal stories.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">استمع إلى وجهات نظر الفلسطينيين وتجاربهم وقصصهم الشخصية.</span>
-          </p>
-          <a href="face.html" target="_blank" class="site-button explore-button"><span class="lang-en">Hear Their Voices</span><span class="lang-ar hidden">استمع إلى أصواتهم</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10009.jpg" alt="Explore Art" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">Art of Palestine</span><span class="lang-ar hidden">فن فلسطين</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Discover creativity and artistic expression inspired by Palestine.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">اكتشف الإبداع والتعبير الفني المستوحى من فلسطين.</span>
-          </p>
-          <a href="art.html" target="_blank" class="site-button explore-button"><span class="lang-en">Explore the Art</span><span class="lang-ar hidden">استكشف الفن</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10006.jpg" alt="Explore Faith" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">Palestine Faith</span><span class="lang-ar hidden">إيمان فلسطين</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Explore faith, traditions, and the spiritual heritage of Palestine.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">استكشف الإيمان والتقاليد والتراث الروحي لفلسطين.</span>
-          </p>
-          <a href="faith.html" target="_blank" class="site-button explore-button"><span class="lang-en">Explore Faith</span><span class="lang-ar hidden">استكشف الإيمان</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="archives/index.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/american.png" alt="American Nobody Archives artwork / صورة أرشيف أمريكان نوبودي" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">American Nobody Archives</span><span class="lang-ar hidden" lang="ar" dir="rtl">أرشيف أمريكان نوبودي</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Explore the American Nobody archives. Our stories, messages, and weekly records, preserved through time.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">استكشف أرشيف أمريكان نوبودي، حيث تُحفظ قصصنا ورسائلنا وسجلاتنا الأسبوعية عبر الزمن.</span>
-          </p>
-          <a href="archives/index.html" class="site-button explore-button"><span class="lang-en">Explore the Archives</span><span class="lang-ar hidden" lang="ar" dir="rtl">استكشف الأرشيف</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="https://LeslieMBrock.github.io/Biosite" target="_blank" rel="noopener noreferrer" class="explore-image-frame">
-            <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/14.png"
-                 alt="Palestine Flag"
-                 class="div-img"
-                 loading="lazy"
-                 decoding="async">
-          </a>
-          <h4 class="explore-card-title">
-            <a href="docs.html" target="_blank" rel="noopener noreferrer">
-              <span class="lang-en">Release the Healthcare Hostages</span>
-              <span class="lang-ar hidden">أطلقوا سراح الرهائن من العاملين في الرعاية الصحية</span>
-            </a>
-          </h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Learn about detained healthcare workers and calls for their release.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تعرّف إلى العاملين في الرعاية الصحية المحتجزين والمطالبات بالإفراج عنهم.</span>
-          </p>
-          <a href="docs.html" target="_blank" rel="noopener noreferrer" class="site-button explore-button"><span class="lang-en">Learn Their Stories</span><span class="lang-ar hidden">تعرّف إلى قصصهم</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="ticket.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/thisway.jpg" alt="Golden Ticket: this way to Palestine / التذكرة الذهبية إلى فلسطين" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Golden Ticket</span><span class="lang-ar hidden">التذكرة الذهبية</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Follow the journeys, missions, and people standing with Palestine.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تابع الرحلات والمهمات والأشخاص المتضامنين مع فلسطين.</span>
-          </p>
-          <a href="ticket.html" class="site-button explore-button"><span class="lang-en">Follow the Journey</span><span class="lang-ar hidden">تابع الرحلة</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card explore-card-feature">
-          <div class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/One-match/main/images/rose3.png" alt="Enter The Rose Garden, a garden of remembrance" loading="lazy" decoding="async"></div>
-          <h4 class="explore-card-title"><span class="lang-en">The Rose Garden</span><span class="lang-ar hidden">حديقة الورود</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Enter a peaceful place of remembrance, reflection, and love.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">ادخل مكانًا هادئًا للذكرى والتأمل والمحبة.</span>
-          </p>
-          <a href="rose.html" class="site-button explore-button"><span class="lang-en">Enter the Garden</span><span class="lang-ar hidden">ادخل الحديقة</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="quests.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/quest.png" alt="Leslie’s Quests artwork / أعمال فنية لمهام ليزلي" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Leslie's Quests</span><span class="lang-ar hidden">مهام ليزلي</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Pick a quest. There's something you can help with.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">اختر مهمة. هناك شيء يمكنك المساعدة فيه.</span>
-          </p>
-          <a href="quests.html" class="site-button explore-button"><span class="lang-en">Explore the Quests</span><span class="lang-ar hidden">استكشف المهام</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="arcade.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/aracade.png" alt="Ahmed Myuz of the Myuz Center for Psychological Support in Gaza" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Leslie's Arcade</span><span class="lang-ar hidden">صالة ألعاب ليزلي</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">I'm better at this than you are.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">أنا أفضل منك في هذا.</span>
-          </p>
-          <a href="arcade.html" class="site-button explore-button"><span class="lang-en">Enter the Arcade</span><span class="lang-ar hidden">ادخل صالة الألعاب</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="drinking-games.html" class="explore-image-frame drinking-games-image"><img
-                        src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/shots.png"
-                        alt="Drinking Games / ألعاب الشرب"
-                        class="interactive-wiggle"
-                        loading="lazy"
-                        decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Drinking Games</span><span class="lang-ar hidden">ألعاب الشرب</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">A playful corner of the site with a little humor and mischief for the humanitarians.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">ركن مرح من الموقع يجمع بين الفكاهة والمشاكسة من أجل العاملين في المجال الإنساني.</span>
-          </p>
-          <a href="drinking-games.html" class="site-button explore-button"><span class="lang-en">Join the Fun</span><span class="lang-ar hidden">انضم إلى المرح</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card leslie-explore-card">
-          <a href="leslie.html" class="explore-image-frame"><img
-                        src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1019/leslie.png"
-                        alt="Leslie / ليزلي"
-                        loading="lazy"
-                        decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Leslie</span><span class="lang-ar hidden">ليزلي</span></h4>
-          <p class="explore-card-description leslie-description">
-            <span class="lang-en">My website, my page. Get to know the person behind American Nobody.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">موقعي، وصفحتي. تعرّف إلى الشخصية وراء أمريكان نوبودي.</span>
-          </p>
-          <a href="leslie.html" class="site-button explore-button"><span class="lang-en">Meet Leslie</span><span class="lang-ar hidden">تعرّف إلى ليزلي</span><span aria-hidden="true">→</span></a>
-        </article>
-
-
-        <article class="explore-card explore-card-feature">
-          <a href="reddoor.html" target="_blank" rel="noopener" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/legal/2128.jpg" alt="Open the Red Door Security Repository" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Red Door Security Repository</span><span class="lang-ar hidden">مستودع أمن الباب الأحمر</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Coming Soon</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">قريبًا</span>
-          </p>
-          <a href="reddoor.html" target="_blank" rel="noopener" class="site-button explore-button"><span class="lang-en">Proceed with Caution</span><span class="lang-ar hidden">تابع بحذر</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="west-bank.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/wb.png" alt="West Bank community explorer artwork / صورة مستكشف مجتمعات الضفة الغربية" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">The West Bank</span><span class="lang-ar hidden">الضفة الغربية</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">Explore West Bank communities, their backgrounds, and selected weekly updates.</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">تعرّف على مجتمعات الضفة الغربية وخلفياتها واطّلع على تحديثات أسبوعية مختارة.</span>
-          </p>
-          <a href="west-bank.html" class="site-button explore-button"><span class="lang-en">Go West</span><span class="lang-ar hidden">إلى الغرب</span><span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="explore-card">
-          <a href="circus.html" class="explore-image-frame"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/gcs.png" alt="Gaza Circus School artwork / لوحة مدرسة سيرك غزة" loading="lazy" decoding="async"></a>
-          <h4 class="explore-card-title"><span class="lang-en">Big Top</span><span class="lang-ar hidden">السيرك الكبير</span></h4>
-          <p class="explore-card-description">
-            <span class="lang-en">😊 Enjoy the Show</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">😊 استمتعوا بالعرض</span>
-          </p>
-          <a href="circus.html" class="site-button explore-button big-top-button">
-            <span class="big-top-invitation"><span class="big-top-sparkle" aria-hidden="true">✦</span><span class="lang-en">CLICK ME!</span><span class="lang-ar hidden" lang="ar" dir="rtl">اضغط هنا!</span><span class="big-top-sparkle" aria-hidden="true">✦</span></span>
-            <span aria-hidden="true">→</span>
-          </a>
-        </article>
+    <section class="housing mission">
+      <div class="mission-instruments" aria-hidden="true">
+        <span class="pressure-dial"></span>
+        <svg class="explore-flag" viewBox="0 0 60 30" aria-hidden="true" focusable="false"><path fill="#151515" d="M0 0h60v10H0z"/><path fill="#fff" d="M0 10h60v10H0z"/><path fill="#007a3d" d="M0 20h60v10H0z"/><path fill="#ce1126" d="M0 0l30 15L0 30z"/></svg>
+      </div>
+      <div class="mission-display">
+        <h2><span class="lang-en" lang="en" dir="ltr">Mission Control</span><span class="lang-ar hidden" lang="ar" dir="rtl">مركز التحكم</span></h2>
+        <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/mission.png" alt="Mission Control artwork / تصميم مركز التحكم" loading="lazy" decoding="async">
+      </div>
+      <div class="mission-entry">
+        <a class="lever" href="leslie-updates.html"><span class="lang-en" lang="en" dir="ltr">Enter</span><span class="lang-ar hidden" lang="ar" dir="rtl">دخول</span></a>
       </div>
     </section>
 
+    <section class="housing press">
+      <h2 class="plate"><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg><span class="lang-en" lang="en" dir="ltr">The Printing Press</span><span class="lang-ar hidden" lang="ar" dir="rtl">المطبعة</span><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg></h2>
+      <div class="press-bed">
+        <a class="paper" href="gaza.html">
+          <span class="roller" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false"><use href="#hq-gear"/></svg>
+            <svg viewBox="0 0 64 64" focusable="false"><use href="#hq-gear"/></svg>
+          </span>
+          <div class="newsprint">
+            <h3><span class="lang-en" lang="en" dir="ltr">Gaza Explorer</span><span class="lang-ar hidden" lang="ar" dir="rtl">قطاع غزة</span></h3>
+            <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/gaza.png" alt="" loading="lazy" decoding="async">
+            <span class="press-nav">
+              <strong><span class="lang-en" lang="en" dir="ltr">Explore the Communities</span><span class="lang-ar hidden" lang="ar" dir="rtl">استكشف المجتمعات</span></strong>
+              <small><span class="lang-en" lang="en" dir="ltr">ENGAGE THE PRESS</span><span class="lang-ar hidden" lang="ar" dir="rtl">شغّل المطبعة</span></small>
+              <span class="press-arm" aria-hidden="true"></span>
+            </span>
+          </div>
+        </a>
+        <a class="paper" href="west-bank.html">
+          <span class="roller" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false"><use href="#hq-gear"/></svg>
+            <svg viewBox="0 0 64 64" focusable="false"><use href="#hq-gear"/></svg>
+          </span>
+          <div class="newsprint">
+            <h3><span class="lang-en" lang="en" dir="ltr">West Bank Explorer</span><span class="lang-ar hidden" lang="ar" dir="rtl">الضفة الغربية</span></h3>
+            <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/wb.png" alt="" loading="lazy" decoding="async">
+            <span class="press-nav">
+              <strong><span class="lang-en" lang="en" dir="ltr">Explore the Communities</span><span class="lang-ar hidden" lang="ar" dir="rtl">استكشف المجتمعات</span></strong>
+              <small><span class="lang-en" lang="en" dir="ltr">ENGAGE THE PRESS</span><span class="lang-ar hidden" lang="ar" dir="rtl">شغّل المطبعة</span></small>
+              <span class="press-arm" aria-hidden="true"></span>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
 
+    <section class="housing telegraph">
+      <h2 class="plate"><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg><span class="lang-en" lang="en" dir="ltr">Priority Telegraph</span><span class="lang-ar hidden" lang="ar" dir="rtl">برقية عاجلة</span><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg></h2>
+      <div class="telegram">
+        <h3><i aria-hidden="true"></i><span class="lang-en" lang="en" dir="ltr">Urgent message</span><span class="lang-ar hidden" lang="ar" dir="rtl">رسالة عاجلة</span></h3>
+        <img class="telegram-poster" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/biosite/01.jpg" alt="Poster with a portrait of Dr. Hussam Abu Safiya. / ملصق يحمل صورة الدكتور حسام أبو صفية." loading="lazy" decoding="async">
+        <h4 class="telegram-headline"><span class="lang-en" lang="en" dir="ltr">Dr. Hussam Abu Safiya</span><span class="lang-ar hidden" lang="ar" dir="rtl">الدكتور حسام أبو صفية</span></h4>
+        <details class="telegram-report">
+          <summary>
+            <span class="report-arm" aria-hidden="true"></span>
+            <span class="lang-en" lang="en" dir="ltr">Bring Him Home!</span><span class="lang-ar hidden" lang="ar" dir="rtl">أعيدوه إلى بيته!</span>
+          </summary>
+          <div class="telegram-sheet">
+            <div class="telegram-category"><span class="lang-en" lang="en" dir="ltr">HEALTHCARE WORKERS</span><span class="lang-ar hidden" lang="ar" dir="rtl">العاملون في الرعاية الصحية</span></div>
+            <h4 class="telegram-callout"><span class="lang-en" lang="en" dir="ltr">GIVE HIM BACK NOW!</span>
+                  <span class="lang-ar hidden" lang="ar" dir="rtl">أعيدوه إلينا الآن!</span></h4>
+            <p><span class="lang-en" lang="en" dir="ltr">On November 18, 2026, an Israeli court extended Dr. Hussam Abu Safiya's detention for another six months, without charges or trial, citing an alleged threat to Israel's security.</span><span class="lang-ar hidden" lang="ar" dir="rtl">في ١٨ نوفمبر ٢٠٢٦، مدّدت محكمة إسرائيلية احتجاز الدكتور حسام أبو صفية ستة أشهر أخرى، من دون توجيه تهم إليه أو محاكمته، بدعوى أنه يشكّل تهديدًا لأمن إسرائيل.</span></p>
+            <p><span class="lang-en" lang="en" dir="ltr">The Palestinian pediatrician and director of Gaza's Kamal Adwan Hospital has been detained since December 2024.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ويُحتجز طبيب الأطفال الفلسطيني ومدير مستشفى كمال عدوان في غزة منذ ديسمبر ٢٠٢٤.</span></p>
+            <p><span class="lang-en" lang="en" dir="ltr">Meanwhile, his humanitarian service continues to receive international recognition, including the <strong>2026 Arab Doctor Award</strong> and the <strong>2026 Gianni Rufini Award</strong>.</span><span class="lang-ar hidden" lang="ar" dir="rtl">وفي الوقت نفسه، يواصل عمله الإنساني نيل التقدير الدولي، بما في ذلك <strong>جائزة الطبيب العربي لعام ٢٠٢٦</strong> و<strong>جائزة جياني روفيني لعام ٢٠٢٦</strong>.</span></p>
+          </div>
+        </details>
+        <p class="telegram-release"><strong><span class="lang-en" lang="en" dir="ltr">The United Nations has called for his immediate release.</span><span class="lang-ar hidden" lang="ar" dir="rtl">وقد دعت الأمم المتحدة إلى الإفراج الفوري عنه.</span></strong></p>
+        <a class="lever" href="quests.html#quest-22"><span class="lang-en" lang="en" dir="ltr">Give Us Back Our Dolly</span><span class="lang-ar hidden" lang="ar" dir="rtl">أعيدوا إلينا دُميتنا</span></a>
+      </div>
+      <svg class="key" viewBox="0 0 340 118" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="telegraph-walnut" x2="0" y2="1">
+            <stop stop-color="#af673a"/><stop offset=".45" stop-color="#68311b"/>
+            <stop offset=".54" stop-color="#39180d"/><stop offset="1" stop-color="#71391e"/>
+          </linearGradient>
+          <linearGradient id="telegraph-grip" x2="0" y2="1">
+            <stop stop-color="#17100e"/><stop offset=".24" stop-color="#54473e"/>
+            <stop offset=".5" stop-color="#211c19"/><stop offset="1" stop-color="#080706"/>
+          </linearGradient>
+          <g id="telegraph-screw">
+            <circle r="4" fill="url(#hq-alloy)" stroke="#211308"/>
+            <path d="M-2 2l4-4" stroke="#281509" stroke-width="1.5"/>
+          </g>
+        </defs>
+        <g stroke="#201108" stroke-width="2" fill="url(#hq-alloy)">
+          <!-- Walnut plinth, brass shoe and binding posts -->
+          <rect x="12" y="104" width="316" height="10" rx="4"/>
+          <path d="M21 76h298l15 16v15H6V92z" fill="url(#telegraph-walnut)"/>
+          <path d="M7 93h326" stroke="#cd8650"/>
+          <path d="M24 98q65 5 125 0t160 1M45 103q71-3 116 0t133-1" fill="none" stroke="#38160c"/>
+          <rect x="31" y="74" width="278" height="12" rx="4"/>
+          <path d="M47 74V50h14v24m188 0V62h14v12"/>
+          <rect x="43" y="47" width="22" height="6" rx="2"/>
+          <rect x="245" y="60" width="22" height="6" rx="2"/>
+          <path d="M47 61C5 58 8 90 34 89h42m187-19c55-14 70 18 38 19h-50" fill="none" stroke="#ce7843" stroke-width="4"/>
+          <path d="M97 74l14-34h26l14 34z"/>
+          <path d="M175 49l-8 4 16 4-16 4 16 4-16 4 8 5" fill="none" stroke="#e0985a" stroke-width="3"/>
+          <g class="key-arm">
+            <rect x="37" y="37" width="230" height="12" rx="4"/>
+            <path d="M249 20h14v31h-14z"/>
+            <rect x="218" y="6" width="76" height="18" rx="9" fill="url(#telegraph-grip)" stroke="#c89a58"/>
+            <path d="M230 10h48" stroke="#b6a48a" stroke-linecap="round"/>
+          </g>
+          <circle cx="124" cy="43" r="16"/>
+          <circle cx="124" cy="43" r="9" fill="#31261c"/>
+        </g>
+        <use href="#telegraph-screw" x="124" y="43"/>
+        <use href="#telegraph-screw" x="39" y="80"/>
+        <use href="#telegraph-screw" x="301" y="80"/>
+        <use href="#telegraph-screw" x="17" y="100"/>
+        <use href="#telegraph-screw" x="323" y="100"/>
+      </svg>
+    </section>
 
+    <section class="housing portrait">
+      <svg class="honor-corners" aria-hidden="true" focusable="false" width="100%" height="100%">
+        <defs>
+          <g id="honor-scroll" fill="none" stroke="url(#hq-alloy)" stroke-width="1.6">
+            <path d="M6 58V6h52M12 42Q12 12 42 12M12 31c18 1 24-14 14-14-7 0-6 9-1 6"/>
+            <path d="M12 16Q9 9 16 12L20 20Z" fill="#d6a65c"/>
+            <circle cx="6" cy="6" r="4" fill="url(#hq-alloy)"/>
+            <path d="M4 8l4-4" stroke="#452608"/>
+          </g>
+        </defs>
+        <use href="#honor-scroll"/>
+        <use href="#honor-scroll" x="-100%" transform="scale(-1 1)"/>
+        <use href="#honor-scroll" y="-100%" transform="scale(1 -1)"/>
+        <use href="#honor-scroll" x="-100%" y="-100%" transform="scale(-1 -1)"/>
+      </svg>
+      <h2 class="plate"><span class="lang-en" lang="en" dir="ltr">Featured Hero</span><span class="lang-ar hidden" lang="ar" dir="rtl">البطل المميز</span></h2>
+      <div class="hero-story">
+        <div class="cameo"><img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/link/ed.jpg" alt="El-Hayek Mohammed / محمد الحايك" loading="lazy" decoding="async"></div>
+        <div>
+          <h3><span class="lang-en" lang="en" dir="ltr">El-Hayek Mohammed</span><span class="lang-ar hidden" lang="ar" dir="rtl">محمد الحايك</span></h3>
+          <strong><span class="lang-en" lang="en" dir="ltr">Growing Hope, One Act of Kindness at a Time</span><span class="lang-ar hidden" lang="ar" dir="rtl">ننمي الأمل، بفعل خير تلو الآخر</span></strong>
+          <p><span class="lang-en" lang="en" dir="ltr">Meet Mo, a Palestinian creator whose personal journey and community humanitarian efforts remind us of the importance of caring for one another.<br><br>Every loaf matters. Every family matters. Every dream matters.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تعرّفوا إلى مو، صانع محتوى فلسطيني تذكّرنا مسيرته الشخصية وجهوده الإنسانية المجتمعية بأهمية أن نعتني بعضنا ببعض.<br><br>لكل رغيف أهميته. ولكل عائلة أهميتها. ولكل حلم أهميته.</span></p>
+          <div class="hero-action">
+            <a class="lever" href="featured-hero.html"><span class="lang-en" lang="en" dir="ltr">Meet the Hero</span><span class="lang-ar hidden" lang="ar" dir="rtl">تعرّف إلى البطل</span></a>
+            <small class="collections-note">
+              <span class="lang-en" lang="en" dir="ltr">(Past heroes can be found in our Palestinian collections.)</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">(يمكنكم العثور على أبطالنا السابقين في مجموعاتنا الفلسطينية.)</span>
+            </small>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <section class="housing desk">
+      <h2 class="plate"><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg><span class="lang-en" lang="en" dir="ltr">Correspondence Station</span><span class="lang-ar hidden" lang="ar" dir="rtl">محطة المراسلات</span><svg class="cog" aria-hidden="true" viewBox="0 0 64 64"><use href="#hq-gear"/></svg></h2>
+      <div class="mail">
+        <a href="ok-palestine.html">
+          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/okp.png" alt="OK Palestine / فلسطين بخير" loading="lazy" decoding="async">
+          <strong><span class="lang-en" lang="en" dir="ltr">OK Palestine</span><span class="lang-ar hidden" lang="ar" dir="rtl">حسنًا، يا فلسطين</span></strong>
+        </a>
+        <a href="ok-humanity.html">
+          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/humanity.png" alt="OK Humanity artwork / عمل فني" loading="lazy" decoding="async">
+          <strong><span class="lang-en" lang="en" dir="ltr">OK Humanity</span><span class="lang-ar hidden" lang="ar" dir="rtl">حسنًا، يا إنسانية</span></strong>
+        </a>
+        <a href="ok-america.html">
+          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/mindyourown.png" alt="OK America artwork / عمل فني" loading="lazy" decoding="async">
+          <strong><span class="lang-en" lang="en" dir="ltr">OK America</span><span class="lang-ar hidden" lang="ar" dir="rtl">حسنًا، يا أمريكا</span></strong>
+        </a>
+        <a href="ok-israelis.html">
+          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/I001.png" alt="OK Israelis artwork / رسم حسنًا، أيها الإسرائيليون" loading="lazy" decoding="async">
+          <strong><span class="lang-en" lang="en" dir="ltr">OK Israelis</span><span class="lang-ar hidden" lang="ar" dir="rtl">حسنًا، أيها الإسرائيليون</span></strong>
+        </a>
+        <a href="world_leader.html">
+          <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/5647.jpg" alt="Explore World Leaders" loading="lazy" decoding="async">
+          <strong><span class="lang-en" lang="en" dir="ltr">World Leaders</span><span class="lang-ar hidden" lang="ar" dir="rtl">قادة العالم</span></strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="housing cabinet">
+      <svg class="cog" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#hq-gear"/></svg>
+      <h2><button type="button" class="handle" aria-controls="destinations" aria-expanded="false">
+        <span class="drawer-title"><span class="lang-en" lang="en" dir="ltr">Destination Shelf</span><span class="lang-ar hidden" lang="ar" dir="rtl">رف الوجهات</span></span>
+        <span class="grip" aria-hidden="true"></span>
+        <span class="open-label"><span class="lang-en" lang="en" dir="ltr">Open</span><span class="lang-ar hidden" lang="ar" dir="rtl">فتح</span></span><span class="close-label"><span class="lang-en" lang="en" dir="ltr">Close</span><span class="lang-ar hidden" lang="ar" dir="rtl">إغلاق</span></span>
+      </button></h2>
+      <svg class="cog" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#hq-gear"/></svg>
+      <div id="destinations" hidden>
+        <a href="edu.html" aria-labelledby="shelf-edu">
+          <img alt="Explore Online School" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10008.jpg" loading="lazy" decoding="async">
+          <strong id="shelf-edu"><span class="lang-en" lang="en" dir="ltr">Online School</span><span class="lang-ar hidden" lang="ar" dir="rtl">المدرسة الإلكترونية</span></strong>
+        </a>
+        <a href="link.html" aria-labelledby="shelf-link">
+          <img alt="Explore Influencers" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10003.jpg" loading="lazy" decoding="async">
+          <strong id="shelf-link"><span class="lang-en" lang="en" dir="ltr">Influencers</span><span class="lang-ar hidden" lang="ar" dir="rtl">المؤثرون</span></strong>
+        </a>
+        <a href="face.html" aria-labelledby="shelf-face">
+          <img alt="Explore Speak" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10005.jpg" loading="lazy" decoding="async">
+          <strong id="shelf-face"><span class="lang-en" lang="en" dir="ltr">Keep Speaking</span><span class="lang-ar hidden" lang="ar" dir="rtl">واصلوا الحديث</span></strong>
+        </a>
+        <a href="art.html" aria-labelledby="shelf-art">
+          <img alt="Explore Art" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10009.jpg" loading="lazy" decoding="async">
+          <strong id="shelf-art"><span class="lang-en" lang="en" dir="ltr">Art Museum</span><span class="lang-ar hidden" lang="ar" dir="rtl">متحف الفن</span></strong>
+        </a>
+        <a href="faith.html" aria-labelledby="shelf-faith">
+          <img alt="Explore Faith" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/maint/10006.jpg" loading="lazy" decoding="async">
+          <strong id="shelf-faith"><span class="lang-en" lang="en" dir="ltr">Faith</span><span class="lang-ar hidden" lang="ar" dir="rtl">الإيمان</span></strong>
+        </a>
+        <a href="archives/index.html" aria-labelledby="shelf-archives-index">
+          <img alt="American Nobody Archives artwork / صورة أرشيف أمريكان نوبودي" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/american.png" loading="lazy" decoding="async">
+          <strong id="shelf-archives-index"><span class="lang-en" lang="en" dir="ltr">Nobody Archives</span><span class="lang-ar hidden" lang="ar" dir="rtl">أرشيف نوبودي</span></strong>
+        </a>
+        <a href="quests.html" aria-labelledby="shelf-quests">
+          <img alt="Leslie’s Quests artwork / أعمال فنية لمهام ليزلي" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/quest.png" loading="lazy" decoding="async">
+          <strong id="shelf-quests"><span class="lang-en" lang="en" dir="ltr">Leslie’s Quests</span><span class="lang-ar hidden" lang="ar" dir="rtl">مهام ليزلي</span></strong>
+        </a>
+        <a href="arcade.html" aria-labelledby="shelf-arcade">
+          <img alt="Arcade artwork / رسم صالة الألعاب" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/aracade.png" loading="lazy" decoding="async">
+          <strong id="shelf-arcade"><span class="lang-en" lang="en" dir="ltr">Arcade</span><span class="lang-ar hidden" lang="ar" dir="rtl">صالة الألعاب</span></strong>
+        </a>
+        <a href="leslie.html" aria-labelledby="shelf-leslie">
+          <img alt="Leslie / ليزلي" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1019/leslie.png" loading="lazy" decoding="async">
+          <strong id="shelf-leslie"><span class="lang-en" lang="en" dir="ltr">Leslie</span><span class="lang-ar hidden" lang="ar" dir="rtl">ليزلي</span></strong>
+        </a>
+      </div>
+    </section>
 
 <!--This will stay here. It is no ones elses business. I was shown kindness when there was no reson for them to give it. I will return it as I see fit.-->
 
@@ -457,6 +395,7 @@ Still here. I am not going Anywhere. Reference above comments.
 
   <script src="js/main.js"></script>
   <script src="js/weekly-dispatch.js"></script>
+  <script src="js/index.js"></script>
 
 </body>
 </html>
