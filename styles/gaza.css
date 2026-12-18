@@ -343,47 +343,57 @@ body.gaza-page {
     .gaza-page :is(.region-choice, .community-choice):hover { transform: none; }
 }
 
-/* Individual weekly archive tiles. */
+/* Current weekly report. */
 .gaza-page .community-current-report {
     margin-block: 1.4rem; padding: 1rem; border-radius: .7rem;
 }
 .gaza-page .community-current-report h4 { margin-top: 0; }
-.gaza-page .community-report-archive { margin-block: 1.5rem; }
-.gaza-page .report-tile-grid {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem;
-    /* Let the next calendar fill its row when an inline report starts immediately after a tile. */
-    grid-auto-flow: row dense; align-items: start;
+/* Community archive link below community sources. */
+.gaza-page .community-profile .community-history-link {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: .65rem;
+    box-sizing: border-box;
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    margin: 1rem auto 0;
+    padding: .55rem clamp(.65rem, 3vw, 1.35rem);
+    border: 2px solid var(--gaza-brass);
+    border-radius: .45rem;
+    background: var(--gaza-deep);
+    color: var(--gaza-sand);
+    box-shadow: inset 0 0 0 2px var(--gaza-ink), 0 3px 5px #30270f35;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    overflow-wrap: anywhere;
+    text-decoration: none;
 }
-.gaza-page .report-date-tile {
-    display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: .35rem .6rem;
-    min-width: 0; min-height: 60px; padding: .6rem .7rem; border: 3px ridge var(--gaza-brass); border-radius: .55rem;
-    background: linear-gradient(145deg, #3b606a, var(--gaza-deep) 70%); color: #fff4d6; text-align: start;
-    font: inherit; cursor: pointer; box-shadow: inset 0 2px #f5d99a55, 0 3px #795637, 0 5px 8px #304f5926;
-    transition: box-shadow .18s ease, background .18s ease;
+.gaza-page .community-profile .community-history-link::before {
+    content: "";
+    grid-row: 1 / 3;
+    grid-column: 1;
+    width: 1rem;
+    height: .8rem;
+    border: 2px solid var(--gaza-gold);
+    border-top: 5px double var(--gaza-gold);
+    border-radius: 2px;
+    background: linear-gradient(var(--gaza-gold), var(--gaza-gold)) center 30% / 45% 2px no-repeat;
 }
-.gaza-page .report-date-tile svg { grid-row: span 2; width: 32px; height: 32px; pointer-events: none; }
-.gaza-page .report-tile-date { min-width: 0; font-weight: 700; overflow-wrap: anywhere; }
-.gaza-page .report-tile-action { grid-column: 2; color: var(--gaza-gold); font-size: .82rem; }
-.gaza-page .report-tile-chevron { grid-column: 3; grid-row: 1 / span 2; color: var(--gaza-gold); font-size: 1.4rem; transition: transform .2s ease; }
-.gaza-page .report-date-tile[aria-expanded="true"] { background: linear-gradient(#426974, var(--gaza-deep)); box-shadow: inset 0 0 0 1px #f3d79888, 0 3px #795637, 0 0 9px #c49a5177; }
-.gaza-page .report-date-tile[aria-expanded="true"] .report-tile-chevron { transform: rotate(180deg); }
-.gaza-page .report-date-tile:hover { box-shadow: inset 0 2px #f5d99a88, 0 3px #795637, 0 0 9px #c49a5188; }
-.gaza-page .report-date-tile:focus-visible { outline: 3px solid var(--gaza-deep); outline-offset: 4px; }
-.gaza-page .report-tile-panel[hidden] { display: none; }
-.gaza-page .report-tile-grid > .report-tile-panel { grid-column: 1 / -1; }
-.gaza-page .report-tile-panel {
-    min-width: 0; overflow-wrap: anywhere;
-    margin-top: 1rem; padding: clamp(.85rem, 2vw, 1.25rem); border: 2px solid var(--gaza-brass); border-radius: .5rem;
-    background: repeating-linear-gradient(0deg, #77543408 0 1px, transparent 1px 7px), linear-gradient(145deg, #fff9e9, var(--gaza-sand));
-    box-shadow: inset 0 0 0 3px #fff8e466, 0 4px 8px #304f591f; animation: gaza-report-panel-appear .2s ease-out;
+.gaza-page .community-history-link small {
+    color: var(--gaza-gold);
+    font-size: .85em;
 }
-.gaza-page .report-tile-panel h5:first-child { margin-top: 0; color: var(--gaza-deep); font-size: 1.2rem; }
-@keyframes gaza-report-panel-appear { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
-@media (max-width: 575px) { .gaza-page .report-tile-grid { grid-template-columns: minmax(0, 1fr); } }
-@media (prefers-reduced-motion: reduce) {
-    .gaza-page :is(.report-date-tile, .report-tile-chevron) { transition: none; }
-    .gaza-page .report-tile-panel { animation: none; }
+.gaza-page .community-profile .community-history-link:any-link {
+    text-decoration: none;
 }
+.gaza-page .community-profile .community-history-link:hover {
+    background: #3b616d;
+    box-shadow: inset 0 0 0 2px var(--gaza-ink), 0 3px 8px #80591d55;
+}
+.gaza-page .community-history-link:focus-visible { outline: 3px solid var(--gaza-ink); outline-offset: 3px; }
 
 /* Shared pale-blue current reporting panel for every community. */
 .gaza-page .community-profile .community-current-report {
