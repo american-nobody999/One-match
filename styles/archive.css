@@ -1,5 +1,5 @@
 /* Author: Leslie Brockman
-   Date modified: 11/11/2026 */
+   Date modified: 12-18-2026 */
 
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=DM+Serif+Display&family=Nunito:wght@400;600;700&display=swap');
 
@@ -424,7 +424,26 @@ body:has(> p > #archive-destination) > p {
 }
 
 /* Main landing-page collection labels; retain Arabic typography and card geometry. */
+#collections .archive-series-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 769px) {
+    #collections .archive-series-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    #collections .archive-series-grid > li {
+        grid-column: span 2;
+    }
+
+    #collections .archive-series-grid > li:last-child {
+        grid-column: 2 / span 2;
+    }
+}
+
 #collections .archive-series-card {
+    box-sizing: border-box;
     align-items: center;
     justify-content: center;
     text-align: center;
