@@ -1,0 +1,648 @@
+
+/* Author: Leslie Brockman */
+/* Date Modified: 12-18-2026 */
+/* Only opted-in archive readers receive the shared letter layout. */
+.archive-dialog[data-letter-series="ok-america"] {
+    --letter-paper-size: 100% auto;
+    --letter-plate: #A5B9CB;
+    --letter-rule: #C98F92;
+    --letter-paper: #FCF6E9;
+    --letter-metal: #D8C4A1;
+    --letter-frame: #E2D5C1;
+    --letter-ink: #45413B;
+    --letter-accent: #A05259;
+}
+
+.archive-dialog[data-letter-series="ok-humanity"] {
+    --letter-plate: #B6D0CA;
+    --letter-rule: #D9CBDD;
+    --letter-paper: #FFF8ED;
+    --letter-metal: #E0BDA6;
+    --letter-frame: #E9CBB9;
+    --letter-ink: #302D27;
+    --letter-accent: #486862;
+    --letter-pin: var(--letter-accent);
+}
+
+/* Paired leaves flank the nameplate and clasp without entering the text flow. */
+[data-letter-series="ok-humanity"] :is(.archive-dialog-header h2, .archive-dialog-close) {
+    position: relative;
+    padding-inline: 2.25rem;
+    border-color: var(--letter-accent);
+}
+
+[data-letter-series="ok-humanity"] :is(.archive-dialog-header h2, .archive-dialog-close)::before,
+[data-letter-series="ok-humanity"] :is(.archive-dialog-header h2, .archive-dialog-close)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: .72rem;
+    height: .4rem;
+    border: 1px solid var(--letter-accent);
+    border-radius: 100% 0;
+    background: linear-gradient(150deg, transparent 44%, var(--letter-accent) 46% 54%, transparent 56%);
+    pointer-events: none;
+}
+
+[data-letter-series="ok-humanity"] :is(.archive-dialog-header h2, .archive-dialog-close)::before {
+    left: 1.15rem;
+    transform: translateY(-50%) rotate(-12deg);
+}
+
+[data-letter-series="ok-humanity"] :is(.archive-dialog-header h2, .archive-dialog-close)::after {
+    right: 1.15rem;
+    transform: translateY(-50%) scaleX(-1) rotate(-12deg);
+}
+
+.archive-dialog[data-letter-series] {
+    --letter-rivet: radial-gradient(circle, var(--letter-ink) 1px, var(--letter-metal) 2px 3px, transparent 4px);
+    box-sizing: border-box;
+    padding: .35rem;
+    background: var(--letter-frame);
+    border: 3px double var(--letter-metal);
+    color: var(--letter-ink);
+    font-family: "Special Elite", "Courier Prime", "Courier New", Courier, monospace;
+    overscroll-behavior: contain;
+}
+
+.archive-dialog[data-letter-series]::backdrop { background: rgb(69 65 59 / 42%); }
+
+/* Keep the header, writing and clasp in one scrolling document. */
+[data-letter-series] .archive-dialog-panel {
+    display: block;
+    flex: none;
+    box-sizing: border-box;
+    max-height: none;
+    padding: clamp(.75rem, 2vw, 1.25rem);
+    border: 1px solid var(--letter-metal);
+    background:
+        var(--letter-rivet) left top / 16px 16px no-repeat,
+        var(--letter-rivet) right top / 16px 16px no-repeat,
+        var(--letter-rivet) left bottom / 16px 16px no-repeat,
+        var(--letter-rivet) right bottom / 16px 16px no-repeat,
+        linear-gradient(135deg, var(--letter-metal) 1.15rem, transparent 1.2rem),
+        linear-gradient(225deg, var(--letter-metal) 1.15rem, transparent 1.2rem),
+        linear-gradient(45deg, var(--letter-metal) 1.15rem, transparent 1.2rem),
+        linear-gradient(315deg, var(--letter-metal) 1.15rem, transparent 1.2rem),
+        var(--letter-paper);
+}
+
+[data-letter-series] .archive-dialog-header h2,
+[data-letter-series] .archive-dialog-close {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    padding: .4rem clamp(1.4rem, 5vw, 3rem);
+    background:
+        var(--letter-rivet) left .4rem center / 10px 10px no-repeat,
+        var(--letter-rivet) right .4rem center / 10px 10px no-repeat,
+        var(--letter-plate);
+    border: 3px double var(--letter-ink);
+    border-radius: .45rem;
+    color: var(--letter-ink);
+    font-family: inherit;
+    box-shadow: inset 0 0 0 1px var(--letter-paper);
+}
+
+[data-letter-series] .archive-dialog-header p {
+    text-indent: 0;
+    width: fit-content;
+    margin: .45rem auto 0;
+    padding: .2rem .55rem;
+    border-block: 1px dashed var(--letter-rule);
+    color: var(--letter-accent);
+    line-height: 1.5;
+}
+
+[data-letter-series] .archive-dialog-writing {
+    overflow: visible;
+    scrollbar-gutter: auto;
+    margin-top: .65rem;
+    padding: clamp(.75rem, 3vw, 2rem);
+    border: 3px double var(--letter-metal);
+    box-shadow: none;
+    /* Retain the shared crumpled paper image at a consistent scale. */
+    background-color: var(--letter-paper);
+    background-size: var(--letter-paper-size, cover);
+    color: inherit;
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    line-height: 1.75;
+}
+
+[data-letter-series] .archive-dialog-writing :is(h2, h3, h4, h5, h6) {
+    color: var(--letter-accent);
+    font-family: inherit;
+}
+[data-letter-series] .archive-dialog-writing :is(h2, h3, h4):first-child { margin-top: 0; }
+[data-letter-series] .archive-dialog-writing p { margin-block: 0 1.15em; }
+[data-letter-series] .archive-dialog-writing a { color: inherit; text-decoration-color: var(--letter-accent); }
+[data-letter-series] .archive-dialog-writing blockquote { border-color: var(--letter-metal); }
+[data-letter-series] .archive-dialog-writing :is(img, video, iframe) { max-width: 100%; }
+[data-letter-series] .archive-dialog-writing :is(img, video) { height: auto; }
+
+[data-letter-series] .archive-dialog-close {
+    display: flex;
+    margin-top: 1rem;
+    background-color: var(--letter-metal);
+    border-color: var(--letter-accent);
+    font-weight: bold;
+}
+[data-letter-series] .archive-dialog-close:is(:hover, :focus-visible) {
+    background-color: var(--letter-frame);
+    transform: none;
+}
+[data-letter-series] :is(.archive-dialog-close, .archive-dialog-writing, h2):focus-visible {
+    outline: 2px solid var(--letter-accent);
+    outline-offset: 3px;
+}
+
+/* Shared correspondence. Prefer typewriter faces with bold variants. */
+[data-letter-series] .archive-dialog-writing {
+    --letter-ink: #302D27;
+    color: var(--letter-ink);
+    font-weight: 600;
+    text-shadow: none;
+}
+
+[data-letter-series] .archive-dialog-writing > .lang-en {
+    font-family: "Courier Prime", "Courier New", Courier, monospace;
+}
+
+/* Document slips. Empty pseudo-elements keep the seal out of the link name. */
+[data-letter-series] .archive-dialog-writing a.site-button {
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    width: min(100%, 32rem);
+    margin: .85rem auto;
+    padding: .85rem 1rem;
+    padding-inline-start: 3.65rem;
+    background: var(--letter-paper);
+    border: 3px double var(--letter-metal);
+    border-radius: .2rem;
+    box-shadow: inset 0 0 0 2px var(--letter-frame);
+    color: var(--letter-ink);
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    transform: none;
+}
+
+[data-letter-series] a.site-button::before,
+[data-letter-series] a.site-button::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+[data-letter-series] a.site-button::before {
+    inset-inline-start: .75rem;
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 48% 52% 45% 55% / 54% 47% 53% 46%;
+    background: var(--letter-accent);
+    box-shadow: inset 0 0 0 3px var(--letter-accent), inset 0 0 0 4px var(--letter-rule),
+                0 2px var(--letter-metal);
+}
+
+[data-letter-series] a.site-button::after {
+    inset-inline-start: 1.175rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-color: var(--letter-rule);
+    background-image: repeating-conic-gradient(var(--letter-rule) 0deg 36deg, color-mix(in srgb, var(--letter-rule), var(--letter-accent)) 36deg 72deg);
+    clip-path: polygon(50% 0, 62% 35%, 100% 36%, 70% 59%, 81% 96%,
+                       50% 74%, 19% 96%, 30% 59%, 0 36%, 38% 35%);
+    box-shadow: inset 0 2px var(--letter-metal);
+}
+
+[data-letter-series] .archive-dialog-writing a.site-button:is(:hover, :focus-visible) {
+    border-color: var(--letter-accent);
+    background: var(--letter-frame);
+}
+[data-letter-series] a.site-button:focus-visible {
+    outline: 3px solid var(--letter-accent);
+    outline-offset: 3px;
+}
+
+[data-letter-series] .weekly-song {
+    margin-block: 1.75rem 1rem;
+}
+
+[data-letter-series] .archive-dialog-writing .weekly-song > :is(h2, h3) {
+    text-align: center;
+    font-weight: 700;
+    color: var(--letter-accent);
+    border-block: 1px solid var(--letter-metal);
+    padding-block: .4rem;
+    margin-block: 0 1rem;
+}
+
+/* Keep the 16:9 content box separate from the 10px frame on each side. */
+[data-letter-series] .archive-dialog-writing .weekly-song-video {
+    --frame-pin: radial-gradient(circle, var(--letter-pin, var(--letter-ink)) 1px, var(--letter-metal) 1.5px 3px, transparent 3.5px);
+    box-sizing: content-box;
+    width: 83%;
+    max-width: min(560px, 100% - 20px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-inline: auto;
+    padding: 7px;
+    border: 3px double var(--letter-metal);
+    border-radius: .3rem;
+    background:
+        var(--frame-pin) left top / 8px 8px no-repeat,
+        var(--frame-pin) right top / 8px 8px no-repeat,
+        var(--frame-pin) left bottom / 8px 8px no-repeat,
+        var(--frame-pin) right bottom / 8px 8px no-repeat,
+        var(--letter-paper);
+    box-shadow: inset 0 0 0 1px var(--letter-frame);
+}
+
+@media (max-width: 40rem) {
+    [data-letter-series] .archive-dialog-writing .weekly-song-video {
+        width: calc(100% - 20px);
+    }
+}
+
+/* Size each collection against the available letter column. */
+[data-letter-series="ok-america"] .ok-america-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, max(10rem, 31%)), 1fr));
+    display: grid;
+    gap: .6rem;
+    margin: .75rem auto 1.25rem;
+    padding: .85rem;
+    overflow: visible;
+    border: 1px solid var(--letter-metal);
+    border-radius: .35rem;
+    box-shadow: none;
+    background:
+        var(--letter-rivet) left top / 12px 12px no-repeat,
+        var(--letter-rivet) right top / 12px 12px no-repeat,
+        var(--letter-rivet) left bottom / 12px 12px no-repeat,
+        var(--letter-rivet) right bottom / 12px 12px no-repeat,
+        var(--letter-frame);
+}
+
+[data-letter-series="ok-america"] .archive-dialog-writing .ok-america-gallery .gallery-card {
+    width: auto;
+    overflow: visible;
+    border: 1px solid var(--letter-metal);
+    border-radius: .15rem;
+    background: var(--letter-paper);
+}
+
+[data-letter-series] .archive-dialog-writing .archive-photo-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .35rem;
+    padding: .4rem;
+    font-size: .875rem;
+    line-height: 1.45;
+    text-decoration: none;
+}
+
+[data-letter-series] .archive-photo-link > span {
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+}
+
+[data-letter-series="ok-america"] .archive-dialog-writing .gallery-card .archive-photo-link img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: center;
+}
+
+[data-letter-series] .archive-photo-link:is(:hover, :focus-visible) {
+    outline: 2px solid var(--letter-accent);
+    outline-offset: 1px;
+}
+
+/* Vintage Blue Porcelain */
+.archive-dialog[data-letter-series="ok-israelis"] {
+    --letter-plate: #C5D3E5;
+    --letter-paper: #FAF7F0;
+    --letter-metal: #C7CDD4;
+    --letter-rule: #D8D2E3;
+    --letter-frame: #A6B0BF;
+    --letter-accent: #405775;
+    --letter-ink: #302D27;
+    --letter-pin: var(--letter-accent);
+    --letter-rivet: radial-gradient(circle, var(--letter-accent) 1px, var(--letter-metal) 2px 3px, transparent 4px);
+}
+
+[data-letter-series="ok-israelis"] :is(.archive-dialog-header h2, .archive-dialog-close) {
+    border-color: var(--letter-accent);
+    box-shadow: inset 0 0 0 1px var(--letter-paper), inset 0 0 0 3px var(--letter-plate);
+}
+
+[data-letter-series="ok-israelis"] .archive-dialog-close:is(:hover, :focus-visible) {
+    background-color: var(--letter-plate);
+}
+
+[data-letter-series="ok-israelis"] .archive-dialog-writing .israelis-feature-panel {
+    margin-block: 1rem;
+    padding: clamp(.65rem, 2vw, 1.25rem);
+    border: 1px solid var(--letter-metal);
+    background: transparent;
+    color: inherit;
+    box-shadow: none;
+}
+
+[data-letter-series="ok-israelis"] .israelis-feature-panel h2 {
+    color: var(--letter-accent);
+}
+
+[data-letter-series="ok-israelis"] .archive-dialog-writing .weekly-song-video {
+    box-shadow: inset 0 0 0 1px var(--letter-plate);
+}
+
+[data-letter-series="ok-israelis"] .archive-dialog-writing a.site-button {
+    --letter-rule: var(--letter-metal);
+    --letter-accent: color-mix(in srgb, #405775 75%, var(--letter-frame));
+}
+
+[data-letter-series="ok-israelis"] .archive-dialog-header p::before,
+[data-letter-series="ok-israelis"] .archive-dialog-header p::after {
+    content: "";
+    display: inline-block;
+    width: .35rem;
+    height: .35rem;
+    margin-inline: .5rem;
+    border: 1px solid var(--letter-accent);
+    background: var(--letter-rule);
+    transform: rotate(45deg);
+    vertical-align: middle;
+}
+
+/* Paired quarter-circle engravings sit inside the silver mount. */
+[data-letter-series="ok-israelis"] .archive-dialog-writing .israelis-feature-portrait {
+    width: 100%;
+    margin: 1rem auto;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+[data-letter-series="ok-israelis"] .archive-dialog-writing .archive-photo-link {
+    --engraving: transparent 3px, var(--letter-accent) 3px 4px, transparent 4px 6px,
+                 var(--letter-accent) 6px 7px, transparent 7px;
+    box-sizing: border-box;
+    width: min(78%, 480px);
+    margin-inline: auto;
+    padding: .65rem;
+    border: 3px double var(--letter-metal);
+    background:
+        radial-gradient(circle at top left, var(--engraving)),
+        radial-gradient(circle at top right, var(--engraving)),
+        radial-gradient(circle at bottom left, var(--engraving)),
+        radial-gradient(circle at bottom right, var(--engraving)),
+        var(--letter-paper);
+}
+
+[data-letter-series="ok-israelis"] .archive-photo-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Retain the original focusable, horizontally scrolling collection. */
+[data-letter-series="ok-israelis"] .israelis-gallery {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: auto;
+    gap: .65rem;
+    padding: .55rem;
+    margin: 1rem auto;
+    background: var(--letter-paper);
+    border: 1px solid var(--letter-metal);
+    border-radius: .25rem;
+    box-shadow: none;
+    scrollbar-color: var(--letter-accent) var(--letter-plate);
+}
+
+[data-letter-series="ok-israelis"] .israelis-gallery::-webkit-scrollbar-thumb { background: var(--letter-accent); }
+[data-letter-series="ok-israelis"] .israelis-gallery::-webkit-scrollbar-track { background: var(--letter-plate); }
+[data-letter-series="ok-israelis"] .israelis-gallery:focus-visible {
+    outline: 2px solid var(--letter-accent);
+    outline-offset: 2px;
+}
+
+[data-letter-series="ok-israelis"] .israelis-gallery-item {
+    flex: 0 0 min(100%, 12rem);
+    min-width: 0;
+    margin: 0;
+}
+
+[data-letter-series="ok-israelis"] .israelis-gallery-item .archive-photo-link {
+    width: 100%;
+}
+
+[data-letter-series="ok-israelis"] .israelis-gallery-item .archive-photo-link img {
+    aspect-ratio: 4 / 3;
+}
+
+@media (max-width: 40rem) {
+    [data-letter-series="ok-israelis"] .archive-dialog-writing .archive-photo-link {
+        width: min(100%, 480px);
+    }
+}
+
+/* Mediterranean Heritage */
+.archive-dialog[data-letter-series="ok-palestine"] {
+    --letter-plate: #B8C6AA;
+    --letter-rule: #CB9290;
+    --letter-paper: #FBF5E6;
+    --letter-metal: #D6C6A0;
+    --letter-frame: #DDB39B;
+    --letter-accent: #526748;
+    --letter-ink: #302D27;
+    --letter-pin: var(--letter-accent);
+    --olive-sprig:
+        radial-gradient(ellipse 14% 23% at 19% 32%, var(--letter-accent) 90%, transparent),
+        radial-gradient(ellipse 14% 23% at 45% 70%, var(--letter-accent) 90%, transparent),
+        radial-gradient(ellipse 14% 23% at 67% 32%, var(--letter-accent) 90%, transparent),
+        linear-gradient(var(--letter-accent), var(--letter-accent)) center / 90% 1px no-repeat;
+}
+
+[data-letter-series="ok-palestine"] :is(.archive-dialog-header, .archive-dialog-writing) :is(h2,h3,h4,h5,h6),
+[data-letter-series="ok-palestine"] #archive-entry-date,
+[data-letter-series="ok-palestine"] .archive-dialog-writing :is(h2,h3,h4,h5,h6) span,
+[data-letter-series="ok-palestine"] .quote-of-day :is(p,cite,span),
+[data-letter-series="ok-palestine"] .day-counter > span:lang(ar) {
+    text-align: center;
+    text-indent: 0;
+}
+
+[data-letter-series="ok-palestine"] .archive-dialog-writing .section-title {
+    font-size: clamp(1.3rem, 4vw, 1.8rem);
+    padding-bottom: .4rem;
+    border-bottom: 3px double var(--letter-metal);
+    margin-bottom: 1rem;
+}
+
+[data-letter-series="ok-palestine"] .quote-of-day {
+    padding: clamp(.75rem, 3vw, 1.4rem);
+    background: var(--letter-paper);
+    border: 1px solid var(--letter-metal);
+    border-radius: .4rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+[data-letter-series="ok-palestine"] .quote-of-day .quote-text {
+    margin-block: .5rem;
+}
+
+[data-letter-series="ok-palestine"] .quote-text:lang(en) { font-style: italic; }
+[data-letter-series="ok-palestine"] .quote-of-day cite { display: block; }
+[data-letter-series="ok-palestine"] .quote-of-day cite:lang(ar) { font-style: normal; }
+[data-letter-series="ok-palestine"] .quote-of-day .quote-source { margin: .6rem 0 0; }
+
+[data-letter-series="ok-palestine"] .day-counter {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    margin: 1rem auto 1.4rem;
+    padding: .45rem 1rem;
+    text-align: center;
+    border: 3px double var(--letter-accent);
+    border-radius: .7rem;
+    background:
+        var(--letter-rivet) left top / 14px 14px no-repeat,
+        var(--letter-rivet) right top / 14px 14px no-repeat,
+        var(--letter-rivet) left bottom / 14px 14px no-repeat,
+        var(--letter-rivet) right bottom / 14px 14px no-repeat,
+        var(--letter-metal);
+    box-shadow: inset 0 0 0 1px var(--letter-paper);
+}
+
+/* The number remains a single text node for assistive technology and copying. */
+[data-letter-series="ok-palestine"] .archive-count-original {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+[data-letter-series="ok-palestine"] .archive-count-plates {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .2rem;
+    margin: .2rem auto;
+}
+
+[data-letter-series="ok-palestine"] .archive-count-plates > span::before {
+    content: attr(data-digit);
+    display: grid;
+    place-items: center;
+    width: 1em;
+    height: 1.25em;
+    font: bold clamp(1.55rem, 6vw, 2.2rem)/1 "Courier New", monospace;
+    color: var(--letter-accent);
+    background: var(--letter-paper);
+    border: 1px solid var(--letter-accent);
+    border-radius: .15rem;
+    box-shadow: inset 0 2px var(--letter-frame);
+}
+
+[data-letter-series="ok-palestine"] :is(.day-counter,.quote-of-day,.weekly-song)::after {
+    content: "";
+    display: block;
+    width: 2.6rem;
+    height: .7rem;
+    margin: .5rem auto 0;
+    background: var(--olive-sprig);
+}
+
+[data-letter-series="ok-palestine"] .weekly-song {
+    padding-top: .75rem;
+    border-top: 3px double var(--letter-metal);
+}
+
+[data-letter-series="ok-palestine"] .weekly-song .weekly-song-video {
+    box-shadow: inset 0 0 0 1px var(--letter-plate);
+}
+
+[data-letter-series="ok-palestine"] .archive-dialog-writing a.site-button {
+    --letter-accent: #CB9290;
+    --letter-rule: var(--letter-metal);
+}
+
+[data-letter-series="ok-palestine"] .archive-dialog-writing a.site-button:focus-visible {
+    outline-color: #526748;
+}
+
+[data-letter-series="ok-palestine"] .archive-dialog-close {
+    background-color: var(--letter-plate);
+    border-color: var(--letter-metal);
+    box-shadow: inset 0 0 0 1px var(--letter-accent);
+}
+
+[data-letter-series="ok-palestine"] .archive-dialog-close::before,
+[data-letter-series="ok-palestine"] .archive-dialog-close::after {
+    content: "";
+    width: 1.2rem;
+    height: .65rem;
+    background: var(--olive-sprig);
+}
+
+[data-letter-series="ok-palestine"] .archive-dialog-close::after { transform: scaleX(-1); }
+
+/* Mounts are created only for existing unlinked photographs. */
+[data-letter-series="ok-palestine"] .archive-dialog-writing .archive-photo-link {
+    box-sizing: border-box;
+    width: min(78%, 480px);
+    margin: 1rem auto;
+    border: 3px double var(--letter-metal);
+    padding: .75rem;
+    background:
+        linear-gradient(135deg, var(--letter-plate) .7rem, transparent .75rem),
+        linear-gradient(315deg, var(--letter-plate) .7rem, transparent .75rem),
+        var(--letter-paper);
+}
+
+[data-letter-series="ok-palestine"] .archive-photo-link img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+[data-letter-series="ok-palestine"] .scrollable-gallery {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: auto;
+    gap: .6rem;
+    padding: .5rem;
+    border: 1px solid var(--letter-metal);
+    box-shadow: none;
+    scrollbar-color: var(--letter-accent) var(--letter-paper);
+}
+
+[data-letter-series="ok-palestine"] .scrollable-gallery > * {
+    flex: 0 0 min(100%, 12rem);
+    min-width: 0;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+[data-letter-series="ok-palestine"] .scrollable-gallery .archive-photo-link {
+    width: 100%;
+    margin: 0;
+}
+
+[data-letter-series="ok-palestine"] .scrollable-gallery img { aspect-ratio: 4 / 3; }
