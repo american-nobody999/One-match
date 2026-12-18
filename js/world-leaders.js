@@ -1,5 +1,5 @@
 //Author: Leslie Brockman
-//Date modified: 11/11/2026
+//Date modified: 12/18/2026
 'use strict';
 
 // Native dialogs provide background inertness, keyboard containment, and Escape handling.
