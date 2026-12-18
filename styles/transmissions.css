@@ -1,0 +1,152 @@
+/* Author: Leslie Brockman */
+/* Date Modified: 12-18-2026 */
+/* Code review tasked: 12-18-2026 */
+.tx-page .tx-main {
+    --brass: linear-gradient(115deg, #81512d, #edc77f 19%, #a36533 41%, #f5d998 67%, #96512c 91%, #dba668);
+    --lamp: radial-gradient(circle at 36% 24%, #edffdc, #76ff8e 25%, #13893c 75%);
+    width: min(66rem, 94%);
+    color: #fae7b9;
+    overflow-wrap: anywhere;
+}
+
+.tx-main *, .tx-main *::before, .tx-main *::after { box-sizing: border-box; }
+.tx-main p { text-indent: 0; }
+.tx-main [hidden] { display: none !important; }
+.tx-main :is(button, a, .tx-screen):focus-visible { outline: 3px solid #fff1a6; outline-offset: 3px; }
+.tx-back { margin-bottom: 1rem; }
+.tx-back a, .tx-connect {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    max-width: 100%;
+    min-height: 44px;
+    padding: .55rem 1.1rem;
+    background: #211b16;
+    color: #ffe4a9;
+    border: 1px solid #d6a062;
+    border-radius: .4rem;
+    text-decoration: none;
+    font-weight: 700;
+}
+.tx-back a:hover, .tx-connect:hover { filter: brightness(1.2); text-decoration: underline; }
+
+.tx-frame {
+    padding: .55rem;
+    border: 2px solid #452613;
+    border-radius: 1rem;
+    background: var(--brass);
+    box-shadow: inset 0 1px 2px #fff0bc, 0 .7rem 2rem #130904aa;
+}
+.tx-face {
+    --rivet: radial-gradient(circle, #fff1bd 0 1px, #bc8247 2px, #663818 4px, #110c08 5px, transparent 6px);
+    background:
+        var(--rivet) top left / 2rem 2rem no-repeat,
+        var(--rivet) top right / 2rem 2rem no-repeat,
+        var(--rivet) bottom left / 2rem 2rem no-repeat,
+        var(--rivet) bottom right / 2rem 2rem no-repeat,
+        linear-gradient(145deg, #38322a, #191915 65%, #33261f);
+    border-radius: .6rem;
+    padding: clamp(1rem, 3vw, 2rem);
+    box-shadow: inset 0 0 0 2px #160e07, inset 0 0 0 4px #94603c;
+}
+.tx-main:has(.tx-card) { max-width: 35rem; }
+.tx-card .tx-face { text-align: center; padding: clamp(1.8rem, 5vw, 3.25rem); }
+.tx-main h2 { color: #ffe2a1; font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.3; margin: 0; }
+.tx-card p { margin: 1rem auto 1.6rem; max-width: 36ch; font-size: 1.1rem; color: #f7efd9; }
+.tx-card .tx-connect {
+    background: linear-gradient(#ffdf97, #cf9650);
+    color: #211408;
+    border: 2px solid #ffdb92;
+    box-shadow: inset 0 -3px #79461e, 0 3px 5px #100a04;
+}
+.tx-radio, .tx-radio i { display: grid; place-items: center; }
+.tx-radio {
+    margin: 0 auto 1.25rem;
+    width: 5rem;
+    height: 5rem;
+    background: var(--brass);
+    border-radius: 50%;
+    box-shadow: 0 3px 6px #000;
+}
+.tx-radio i {
+    width: 88%;
+    height: 88%;
+    border-radius: inherit;
+    background: repeating-radial-gradient(#181813 0 7px, #d4a567 8px 9px, #181813 10px 11px);
+    border: 2px solid #241409;
+}
+.tx-radio i::after, .tx-light, .tx-keys button::before {
+    content: "";
+    width: .7rem;
+    height: .7rem;
+    flex: none;
+    border-radius: 50%;
+    background: var(--lamp);
+    box-shadow: 0 0 0 2px #0e100c, 0 0 9px #6bff8999;
+}
+.tx-bar { display: flex; gap: 1rem; align-items: center; margin: .4rem .5rem 1.2rem; }
+.tx-bar::after {
+    content: "";
+    flex: 1;
+    height: .45rem;
+    border-block: 1px solid #bd8750;
+}
+.tx-layout { display: grid; gap: 1.2rem; grid-template-columns: minmax(0, 1fr); }
+.tx-layout:has(.tx-directory:not([hidden])) { grid-template-columns: 13rem minmax(0, 1fr); }
+.tx-directory h3 { margin: 0 0 .65rem; font-size: 1.15rem; color: #f6cf8f; }
+.tx-keys { display: grid; gap: .45rem; direction: ltr; }
+.tx-keys button {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    padding: .7rem;
+    min-height: 44px;
+    border-radius: .35rem;
+    border: 1px solid #946d48;
+    background: linear-gradient(#44372b, #211b17);
+    box-shadow: inset 0 1px #ffffff25, 0 2px #100d0b;
+    color: #ffe0a1;
+    font: bold 1rem monospace;
+    cursor: pointer;
+}
+.tx-keys time { margin-inline-start: auto; font: .8rem monospace; color: #f2e3cc; }
+.tx-keys button:not([aria-pressed="true"])::before { background: #11150f; box-shadow: 0 0 0 1px #907353; }
+.tx-keys button:hover { border-color: #f4ce83; }
+.tx-keys button[aria-pressed="true"] { background: #152b1e; color: #98ffac; border-color: #86ce8a; }
+
+.tx-screen {
+    min-width: 0;
+    max-height: clamp(24rem, 60vh, 42rem);
+    overflow: auto;
+    scrollbar-color: #608967 #061009;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: repeating-linear-gradient(transparent 0 3px, #8effad08 3px 4px), #030906;
+    border: 3px solid #905d37;
+    border-radius: .85rem;
+    box-shadow: inset 0 0 1.6rem #000, 0 0 0 3px #110e0b;
+    color: #a3efb3;
+    font: 1rem/1.65 Menlo, Consolas, monospace;
+}
+.tx-page .tx-screen :is(.lang-en, p, li, time, h3, h4, strong) { font-family: inherit; color: inherit; }
+.tx-screen p, .tx-screen ul { margin: 0 0 .8rem; }
+.tx-screen ul { padding-inline-start: 1.4rem; }
+.tx-screen li { margin-block: .5rem; }
+.tx-page .tx-screen :is(h3, h4) { color: #c0ffca; font-size: 1.12em; margin: 1.2rem 0 .5rem; }
+.tx-screen > article > h3:first-child { margin-top: 0; padding-bottom: .5rem; border-bottom: 1px dashed #488057; }
+.tx-screen > article > p br { display: none; }
+.tx-screen > article:not([hidden]) + article:not([hidden]) { margin-block-start: 2rem; }
+html[lang="ar"] .tx-page :is(.tx-screen, .tx-directory h3, .tx-bar, .tx-back) { direction: rtl; }
+html[lang="ar"] .tx-page .tx-screen { font: 1.25rem/1.8 'Amiri', serif; }
+html[lang="ar"] .tx-back a > [aria-hidden] { transform: scaleX(-1); }
+
+@media (max-width: 760px) {
+    .tx-layout:has(.tx-directory:not([hidden])) { grid-template-columns: minmax(0, 1fr); }
+    .tx-keys { grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.8rem), 1fr)); }
+    .tx-keys button { flex-wrap: wrap; justify-content: center; gap: .35rem; padding: .45rem .1rem; }
+    .tx-keys time { flex-basis: 100%; font-size: .7rem; }
+    .tx-screen { max-height: none; }
+}
+@media (scripting: none) {
+    .tx-main .lang-ar.hidden { display: block !important; }
+    .tx-screen { max-height: none; }
+}
