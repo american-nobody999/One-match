@@ -1,0 +1,227 @@
+
+/* Author: Leslie Brockman */
+/* Date Modified: 12-18-2026 */
+/* Code review tasked: 12-18-2026 */
+/* Only the new West Bank archive collection; shared chrome remains unchanged throughout the mweekly migrations--manual removal. Code review tasked: 12-18-2026 */
+.west-bank-archive-page .archive-shell { overflow-wrap: anywhere; min-width: 0; }
+.west-bank-archive-page .reporting-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-block: 1.5rem; }
+.west-bank-archive-page .reporting-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1.5rem; }
+.west-bank-archive-page .reporting-filters[hidden] { display: none; }
+.west-bank-archive-page .reporting-filters label { display: flex; flex-direction: column; gap: .5rem; min-width: 0; font-weight: 700; }
+.west-bank-archive-page select { width: 100%; max-width: 100%; min-width: 0; min-height: 48px; padding: .6rem; font: inherit; border: 1px solid #987044; border-radius: .4rem; background: #fff5df; color: #252a20; }
+.west-bank-archive-page .report-list { display: grid; gap: 1.5rem; }
+.west-bank-archive-page .reporting-entry { min-width: 0; padding: clamp(1rem, 3vw, 2rem); border: 1px solid #987044; border-radius: .75rem; background: #fff5df; }
+.west-bank-archive-page .reporting-entry h3 { color: #81362f; font-size: clamp(1.2rem, 3vw, 1.6rem); }
+.west-bank-archive-page .archive-main p { text-indent: 0; }
+.west-bank-archive-page .archive-main .lang-ar { direction: rtl; text-align: right; }
+.west-bank-archive-page .archive-main a { display: inline-block; min-height: 44px; color: #753027; text-decoration: underline; text-underline-offset: .2em; }
+.west-bank-archive-page .archive-main :is(a, select):focus-visible { outline: 3px solid #81362f; outline-offset: 4px; }
+.west-bank-archive-page .reporting-entry time { direction: ltr; unicode-bidi: isolate; }
+.west-bank-archive-page .reporting-research { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid #987044; }
+@media (max-width: 768px) {
+    .west-bank-archive-page .reporting-filters { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Records Room only. Keep the original monthly page rules above. */
+[data-records-room] { margin-block: clamp(1rem, 2.5vw, 2rem); }
+.wb-room {
+    --brass: #c7a569;
+    --line: #796142;
+    --cream: #f5ead3;
+    background: #211f1c;
+    color: var(--cream);
+    padding: clamp(.95rem, 3vw, 2rem);
+    border: 1px solid var(--brass);
+    border-radius: .6rem;
+    box-shadow: inset 0 0 0 4px #171512, inset 0 0 0 5px #59452e, 0 8px 18px #100c0899;
+}
+.wb-room, .wb-room * { box-sizing: border-box; min-width: 0; }
+.wb-room [hidden] { display: none !important; }
+.wb-room :is(h2,h3,h4,h5,p) { margin: 0; }
+.wb-room #archive-title {
+    font-size: clamp(1.55rem, 3vw, 2.15rem);
+    color: #e5c17e;
+    line-height: 1.3;
+    text-align: center;
+    text-wrap: balance;
+    margin-bottom: .7rem;
+}
+.wb-room #archive-title > .lang-en {
+    font-family: "Uncial Antiqua", "DM Serif Display", Georgia, serif;
+}
+.wb-room #archive-title::after {
+    content: "";
+    display: block;
+    width: min(12rem, 65%);
+    height: 3px;
+    margin: .55rem auto 0;
+    border-radius: 2px;
+    background: linear-gradient(to right, #aa4640 25%, #090908 25% 50%, #f4ead6 50% 75%, #467b5c 75%);
+}
+.wb-room button, #wb-search, .wb-room select {
+    max-width: 100%;
+    font: inherit;
+    line-height: 1.35;
+    border-radius: .28rem;
+    overflow-wrap: anywhere;
+}
+.wb-room button, .wb-room summary { cursor: pointer; }
+.wb-room button {
+    background: #302c26;
+    color: var(--cream);
+    padding: .45rem .7rem;
+    border: 1px solid var(--line);
+    font-weight: 700;
+}
+.wb-room button:hover { border-color: #f1d7a3; background: #443b30; }
+.west-bank-archive-page .wb-room :is(button, input, select, summary, a, [tabindex]):focus-visible {
+    outline: 3px solid #ffda84;
+    outline-offset: 2px;
+}
+.wb-room label, #wb-matches, #wb-status { font-size: .93rem; color: #dfc99f; }
+#wb-search {
+    display: block;
+    width: 100%;
+    min-height: 42px;
+    margin: .2rem 0 1rem;
+    padding: .55rem .8rem;
+    border: 1px solid var(--line);
+    color: var(--cream);
+    background: #121210;
+}
+#wb-regions, #wb-files {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: .55rem;
+}
+#wb-regions button, #wb-files button {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    min-height: 46px;
+    text-align: start;
+}
+#wb-regions button {
+    background: linear-gradient(#3d3931, #292721);
+    box-shadow: inset 0 1px #ffffff1c, 0 2px #100f0d;
+    border-block-start: 2px solid var(--brass);
+}
+#wb-regions button::before {
+    content: "";
+    width: 1rem;
+    height: .48rem;
+    flex: none;
+    border: 2px solid var(--brass);
+    border-top-width: 3px;
+    border-radius: 1px 1px 4px 4px;
+    box-shadow: 0 2px #15110c;
+}
+.wb-room b { margin-inline-start: auto; color: #ecc989; font-variant-numeric: tabular-nums; }
+#wb-matches, #wb-status { margin: .75rem 0 .45rem; }
+#wb-files { gap: .85rem .55rem; padding-top: .45rem; }
+#wb-files button { position: relative; background: #332b22; }
+#wb-files button::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: .5rem;
+    top: -.38rem;
+    width: 2.6rem;
+    height: .36rem;
+    border-radius: .2rem .2rem 0 0;
+    background: #ae814c;
+}
+#wb-files button::after { content: "+"; }
+#wb-files button[aria-expanded="true"]::after { content: "−"; }
+#wb-regions button[aria-expanded="true"], #wb-files button[aria-expanded="true"],
+.wb-controls button[aria-pressed="true"] {
+    color: #fff6dc;
+    border-color: #e0ba75;
+    background: #284536;
+    box-shadow: inset 0 -3px #c7a569;
+}
+#wb-regions button:hover, #wb-files button:hover { border-color: #ffe1a3; }
+#wb-reader { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+#wb-name { font-size: 1.5rem; line-height: 1.4; margin-bottom: .6rem; scroll-margin-top: 5rem; }
+#wb-back { float: inline-end; margin-inline-start: .5rem; font-size: .9rem; }
+.wb-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: .9rem; clear: both; }
+.wb-controls b { margin-inline-start: .55rem; }
+#wb-records > h4, #wb-records .wb-older > h4 { color: #ecc989; margin-top: 1rem; font-size: 1.1rem; }
+#wb-records details { border-bottom: 1px solid #544937; }
+#wb-records .wb-older > summary { font-weight: 700; color: #ecc989; }
+#wb-records summary { padding: .65rem .3rem; }
+#wb-records summary::marker { color: var(--brass); }
+#wb-records summary time { font-weight: 700; margin-inline-end: .85rem; }
+#wb-records summary > span { color: #ddc8a6; font-size: .93rem; }
+#wb-records summary strong { display: block; }
+#wb-records summary:hover, .wb-research summary:hover { color: #ffe0a4; }
+#wb-records article {
+    padding: clamp(.85rem, 3vw, 1.65rem);
+    border: 0;
+    border-radius: .2rem;
+    background: #f3e7ce;
+    color: #2e2218;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+#wb-records article :is(h4,h5) { font-size: 1.15rem; color: #672e1d; }
+#wb-records article p { margin-block: .55rem; white-space: pre-line; }
+#wb-records article ul { padding-inline-start: 1.4rem; margin: .35rem 0; }
+#wb-records article a { max-width: 100%; min-height: 0; padding-block: .2rem; }
+#wb-records article a:focus-visible { outline-color: #703018; }
+#wb-records .wb-more { margin-top: .8rem; }
+[data-records-room] .wb-room > .reporting-links {
+    justify-content: center;
+    gap: .65rem;
+    margin: 1rem 0 0;
+    padding-block: .8rem .4rem;
+    border-top: 1px solid var(--line);
+}
+[data-records-room] .wb-room > :is(.reporting-links, .wb-research) > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    padding: .4rem .85rem;
+    border: 1px solid #a68a58;
+    border-radius: .3rem;
+    background: #39291d;
+    box-shadow: inset 0 1px #ffffff12, 0 2px #17130f;
+    color: #edd19a;
+    text-align: center;
+    text-decoration: none;
+    font-size: .95rem;
+}
+[data-records-room] .wb-room > :is(.reporting-links, .wb-research) > a:hover {
+    border-color: #e2bf80;
+    color: #ffe6b4;
+}
+[data-records-room] .wb-research > a { margin-top: .55rem; }
+.wb-research { font-size: .95rem; }
+.wb-research > summary {
+    list-style: none;
+    padding-block: .35rem;
+    font-style: italic;
+}
+.wb-research > summary::-webkit-details-marker { display: none; }
+.wb-research > summary::before {
+    content: "☮";
+    content: "☮" / "";
+    display: inline-block;
+    margin-inline-end: .45em;
+    color: var(--brass);
+    font: normal 1.25em/1 "Apple Symbols", "Segoe UI Symbol", sans-serif;
+    vertical-align: middle;
+}
+.wb-research[open] > summary::before { color: #ebca88; }
+.wb-room:dir(rtl) { font-family: var(--font-ar); }
+@media (max-width: 650px) {
+    #wb-regions, #wb-files { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #wb-regions button, #wb-files button { padding: .45rem; gap: .3rem; font-size: .93rem; }
+    #wb-regions button::before { display: none; }
+    #wb-back { float: none; margin: 0 0 .5rem; }
+    .wb-controls button { flex: auto; min-height: 44px; }
+    #wb-records summary > span { display: block; }
+}
+@media (max-width: 375px) {
+    #wb-regions, #wb-files { grid-template-columns: minmax(0, 1fr); }
+}
