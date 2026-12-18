@@ -1,6 +1,7 @@
 /*
 Author: Leslie Brockman
 Date: 10-21-2026
+Date Modified: 12-18-2026
 */
 /* Preserve original entry fragment links on static monthly compatibility pages. */
 "use strict";
