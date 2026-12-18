@@ -1,6 +1,7 @@
 
 <!-- Author: Leslie Brockman
-     Date: 12-11/2026 -->
+     Date: 12-18-2026
+     Code review tasked: 12-18-2026 -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -50,52 +51,92 @@
         </div>
   </header>
 <main class="command-center" id="command-center">
-<div class="command-welcome">
-  <div class="command-emblem" aria-hidden="true">
-    <svg class="hero-emblem-art" viewBox="0 0 400 100" width="400" height="100" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="command-hero-gold" x1="0" y1="0" x2="0.8" y2="1">
-          <stop offset="0" stop-color="#f0d58d"/><stop offset=".5" stop-color="#d8b35f"/><stop offset="1" stop-color="#a47e35"/>
-        </linearGradient>
-        <g id="command-hero-branch">
-        <path d="M24 70 Q85 87 151 36" fill="none" stroke="#a58e55" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M41 74 Q20 66 24 47 Q43 52 41 74Z" fill="#82966c"/>
-        <path d="M54 75 Q38 91 25 85 Q34 70 54 75Z" fill="#a6b58b"/>
-        <path d="M66 73 Q45 58 53 41 Q73 50 66 73Z" fill="#71865c"/>
-        <path d="M80 68 Q65 91 48 87 Q56 70 80 68Z" fill="#8fa27b"/>
-        <path d="M91 63 Q73 44 83 30 Q101 42 91 63Z" fill="#a6b58b"/>
-        <path d="M106 56 Q97 80 79 79 Q85 60 106 56Z" fill="#71865c"/>
-        <path d="M119 48 Q106 29 118 18 Q133 32 119 48Z" fill="#8fa27b"/>
-        <path d="M133 42 Q132 64 113 68 Q115 49 133 42Z" fill="#a6b58b"/>
-        <path d="M141 38 Q137 20 152 15 Q160 29 141 38Z" fill="#a58e55"/>
+<div class="instrument-bank">
+<div class="command-welcome" dir="ltr">
+  <svg class="mast-coil" viewBox="0 0 112 78" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="mast-steel">
+        <stop stop-color="var(--mp-gunmetal)"/><stop offset=".23" stop-color="var(--mp-steel)"/>
+        <stop offset=".58" stop-color="var(--mp-iron)"/><stop offset=".88" stop-color="var(--mp-steel)"/>
+        <stop offset="1" stop-color="var(--mp-gunmetal)"/>
+      </linearGradient>
+      <linearGradient id="mast-wire">
+        <stop stop-color="var(--mp-copper)"/><stop offset=".3" stop-color="var(--mp-ivory)"/>
+        <stop offset=".65" stop-color="var(--mp-copper)"/><stop offset="1" stop-color="var(--mp-brass)"/>
+      </linearGradient>
+      <path id="mast-turn" d="M42 27q10 3 20 -1" stroke="url(#mast-wire)" stroke-width="2.5" fill="none"/>
+      <g id="mast-winding">
+        <use href="#mast-turn"/><use href="#mast-turn" y="3"/><use href="#mast-turn" y="6"/>
+      </g>
+    </defs>
+    <g id="mast-transformer">
+      <g fill="none" stroke-linejoin="round">
+        <path stroke="var(--mp-cyan)" stroke-width="1.6" d="M34 15 22 7l3 8L6 11l9 10-12 7m22-13-6 13 3 5"/>
+        <path stroke="var(--mp-violet)" stroke-width="2" d="M68 14 82 5l-3 10 25-6-14 11 16 7M90 20l-7 8 5 9"/>
+        <path stroke="var(--mp-copper)" stroke-width="2" d="M42 47C6 37 38 68 8 68H0M62 31C96 31 60 67 99 67h13"/>
+        <path stroke="var(--mp-crimson)" d="M33 69C1 46 34 28 42 37"/>
+      </g>
+      <rect x="44" y="17" width="16" height="48" rx="3" fill="var(--mp-carbon)" stroke="var(--mp-steel)"/>
+      <path stroke="var(--mp-gunmetal)" stroke-width="4" stroke-linecap="round" d="M40 22h24M40 56h24M38 61h28"/>
+      <use href="#mast-winding"/><use href="#mast-winding" y="9"/><use href="#mast-winding" y="18"/>
+      <ellipse cx="52" cy="14" rx="22" ry="8" fill="url(#mast-steel)" stroke="var(--mp-steel)"/>
+      <ellipse cx="52" cy="11" rx="11" ry="2.5" fill="var(--mp-carbon)" stroke="var(--mp-steel)"/>
+      <path d="M24 74v-6h10l4-5h28l4 5h10v6Z" fill="url(#mast-wire)" stroke="var(--mp-brass)"/>
+      <path stroke="var(--mp-iron)" d="M35 69h34M35 71h34"/>
+      <circle fill="var(--mp-amber)" cx="29" cy="71" r="2.5"/><circle fill="var(--mp-amber)" cx="75" cy="71" r="2.5"/>
+      <path stroke="var(--mp-steel)" d="M28 72l2-2m44 0 2 2"/>
+    </g>
+  </svg>
+  <div class="mast-plate">
+    <div class="command-emblem" aria-hidden="true">
+      <svg class="hero-emblem-art" viewBox="0 0 400 100" width="400" height="100" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="command-hero-gold" x1="0" y1="0" x2="0.8" y2="1">
+            <stop offset="0" stop-color="#f0d58d"/><stop offset=".5" stop-color="#d8b35f"/><stop offset="1" stop-color="#a47e35"/>
+          </linearGradient>
+          <g id="command-hero-branch">
+          <path d="M24 70 Q85 87 151 36" fill="none" stroke="#a58e55" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M41 74 Q20 66 24 47 Q43 52 41 74Z" fill="#82966c"/>
+          <path d="M54 75 Q38 91 25 85 Q34 70 54 75Z" fill="#a6b58b"/>
+          <path d="M66 73 Q45 58 53 41 Q73 50 66 73Z" fill="#71865c"/>
+          <path d="M80 68 Q65 91 48 87 Q56 70 80 68Z" fill="#8fa27b"/>
+          <path d="M91 63 Q73 44 83 30 Q101 42 91 63Z" fill="#a6b58b"/>
+          <path d="M106 56 Q97 80 79 79 Q85 60 106 56Z" fill="#71865c"/>
+          <path d="M119 48 Q106 29 118 18 Q133 32 119 48Z" fill="#8fa27b"/>
+          <path d="M133 42 Q132 64 113 68 Q115 49 133 42Z" fill="#a6b58b"/>
+          <path d="M141 38 Q137 20 152 15 Q160 29 141 38Z" fill="#a58e55"/>
+          </g>
+        </defs>
+        <use href="#command-hero-branch"/>
+        <use href="#command-hero-branch" transform="translate(400 0) scale(-1 1)"/>
+        <g fill="none" stroke="#171b10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="200" cy="50" r="32"/><path d="M200 18V82 M200 50L177.4 72.6 M200 50L222.6 72.6"/>
         </g>
-      </defs>
-      <use href="#command-hero-branch"/>
-      <use href="#command-hero-branch" transform="translate(400 0) scale(-1 1)"/>
-      <g fill="none" stroke="#171b10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="200" cy="50" r="32"/><path d="M200 18V82 M200 50L177.4 72.6 M200 50L222.6 72.6"/>
-      </g>
-      <g fill="none" stroke="url(#command-hero-gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="200" cy="50" r="32"/><path d="M200 18V82 M200 50L177.4 72.6 M200 50L222.6 72.6"/>
-      </g>
-    </svg>
+        <g fill="none" stroke="url(#command-hero-gold)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="200" cy="50" r="32"/><path d="M200 18V82 M200 50L177.4 72.6 M200 50L222.6 72.6"/>
+        </g>
+      </svg>
+    </div>
+    <h2 class="command-hero-title">
+      <span class="lang-en" lang="en" dir="ltr"><span class="hero-brand"><span class="hero-american">AMERICAN</span> <span class="hero-nobody">NOBODY</span></span><span class="hero-command">MPGA Command Center</span></span>
+      <span class="lang-ar hidden" lang="ar" dir="rtl"><span class="hero-brand"><span class="hero-american">أمريكي</span> <span class="hero-nobody">نوبودي</span></span><span class="hero-command">مركز قيادة <bdi dir="ltr">MPGA</bdi></span></span>
+    </h2>
+    <div class="hero-divider" aria-hidden="true">
+      <svg class="divider-flourish" viewBox="0 0 48 28" width="48" height="28" aria-hidden="true" focusable="false"><path d="M3 23Q25 23 44 5" fill="none" stroke="#ac975f" stroke-width="1.5"/><path d="M12 22Q4 14 10 7Q19 13 12 22Z" fill="#82966c"/><path d="M20 19Q23 27 33 22Q29 15 20 19Z" fill="#ac975f"/><path d="M29 15Q21 6 28 2Q37 7 29 15Z" fill="#a6b58b"/><path d="M36 11Q40 18 46 12Q42 7 36 11Z" fill="#82966c"/></svg>
+      <svg class="hero-flag" viewBox="0 0 120 64" width="60" height="32" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="command-flag-fabric"><stop offset="0" stop-color="#000000" stop-opacity=".04"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".10"/><stop offset="1" stop-color="#000000" stop-opacity=".08"/></linearGradient></defs>
+        <path d="M4 4Q32 0 60 4T116 4V22.67Q88 26.67 60 22.67T4 22.67Z" fill="#000000"/>
+        <path d="M4 22.67Q32 18.67 60 22.67T116 22.67V41.33Q88 45.33 60 41.33T4 41.33Z" fill="#ffffff"/>
+        <path d="M4 41.33Q32 37.33 60 41.33T116 41.33V60Q88 64 60 60T4 60Z" fill="#007a3d"/>
+        <path d="M4 4L60 32L4 60Z" fill="#ce1126"/>
+        <path d="M4 4Q32 0 60 4T116 4V60Q88 64 60 60T4 60Z" fill="url(#command-flag-fabric)"/>
+      </svg>
+      <svg class="divider-flourish divider-flourish-mirror" viewBox="0 0 48 28" width="48" height="28" aria-hidden="true" focusable="false"><path d="M3 23Q25 23 44 5" fill="none" stroke="#ac975f" stroke-width="1.5"/><path d="M12 22Q4 14 10 7Q19 13 12 22Z" fill="#82966c"/><path d="M20 19Q23 27 33 22Q29 15 20 19Z" fill="#ac975f"/><path d="M29 15Q21 6 28 2Q37 7 29 15Z" fill="#a6b58b"/><path d="M36 11Q40 18 46 12Q42 7 36 11Z" fill="#82966c"/></svg>
+    </div>
   </div>
-  <h2 class="command-hero-title">
-    <span class="lang-en" lang="en" dir="ltr"><span class="hero-brand"><span class="hero-american">AMERICAN</span> <span class="hero-nobody">NOBODY</span></span><span class="hero-command">COMMAND CENTER</span></span>
-    <span class="lang-ar hidden" lang="ar" dir="rtl"><span class="hero-brand"><span class="hero-american">أمريكي</span> <span class="hero-nobody">نوبودي</span></span><span class="hero-command">مركز القيادة</span></span>
-  </h2>
-  <div class="hero-divider" aria-hidden="true">
-    <svg class="divider-flourish" viewBox="0 0 48 28" width="48" height="28" aria-hidden="true" focusable="false"><path d="M3 23Q25 23 44 5" fill="none" stroke="#ac975f" stroke-width="1.5"/><path d="M12 22Q4 14 10 7Q19 13 12 22Z" fill="#82966c"/><path d="M20 19Q23 27 33 22Q29 15 20 19Z" fill="#ac975f"/><path d="M29 15Q21 6 28 2Q37 7 29 15Z" fill="#a6b58b"/><path d="M36 11Q40 18 46 12Q42 7 36 11Z" fill="#82966c"/></svg>
-    <svg class="hero-flag" viewBox="0 0 120 64" width="60" height="32" aria-hidden="true" focusable="false">
-      <defs><linearGradient id="command-flag-fabric"><stop offset="0" stop-color="#000000" stop-opacity=".04"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".10"/><stop offset="1" stop-color="#000000" stop-opacity=".08"/></linearGradient></defs>
-      <path d="M4 4Q32 0 60 4T116 4V22.67Q88 26.67 60 22.67T4 22.67Z" fill="#000000"/>
-      <path d="M4 22.67Q32 18.67 60 22.67T116 22.67V41.33Q88 45.33 60 41.33T4 41.33Z" fill="#ffffff"/>
-      <path d="M4 41.33Q32 37.33 60 41.33T116 41.33V60Q88 64 60 60T4 60Z" fill="#007a3d"/>
-      <path d="M4 4L60 32L4 60Z" fill="#ce1126"/>
-      <path d="M4 4Q32 0 60 4T116 4V60Q88 64 60 60T4 60Z" fill="url(#command-flag-fabric)"/>
-    </svg>
-    <svg class="divider-flourish divider-flourish-mirror" viewBox="0 0 48 28" width="48" height="28" aria-hidden="true" focusable="false"><path d="M3 23Q25 23 44 5" fill="none" stroke="#ac975f" stroke-width="1.5"/><path d="M12 22Q4 14 10 7Q19 13 12 22Z" fill="#82966c"/><path d="M20 19Q23 27 33 22Q29 15 20 19Z" fill="#ac975f"/><path d="M29 15Q21 6 28 2Q37 7 29 15Z" fill="#a6b58b"/><path d="M36 11Q40 18 46 12Q42 7 36 11Z" fill="#82966c"/></svg>
-  </div>
+  <svg class="mast-coil" viewBox="0 0 112 78" aria-hidden="true" focusable="false">
+    <use href="#mast-transformer"/>
+  </svg>
 </div>
 <section class="terminal-panel world-clockwork" aria-labelledby="clockwork-title">
   <h2 id="clockwork-title"><span class="lang-en" lang="en" dir="ltr">The World Clockwork</span><span class="lang-ar hidden" lang="ar" dir="rtl">ساعات العالم</span></h2>
@@ -154,10 +195,99 @@
     <p><span class="lang-en" lang="en" dir="ltr">It's not secret code. It's a clock with hands. It tells the time.</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذه ليست شيفرة سرّية. إنّها ساعة بعقارب. تُخبرك بالوقت.</span></p>
   </div>
 </section>
-<section class="terminal-panel" aria-labelledby="transmissions-title"><h2 id="transmissions-title"><span class="lang-en" lang="en" dir="ltr">Weekly Transmissions</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسائل الأسبوعية</span></h2>
+</div>
+<div id="switchboard" role="group" aria-labelledby="missions-title">
+  <h2 id="missions-title"><span class="lang-en" lang="en" dir="ltr">Mission Control</span><span class="lang-ar hidden" lang="ar" dir="rtl">مركز التحكم</span></h2>
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <defs>
+      <g id="switch-mount">
+        <rect x="3" y="2" width="32" height="46" rx="6" fill="var(--mp-gunmetal)" stroke="var(--mp-copper)" stroke-width="2"/>
+        <path d="M8 8h4m14 0h4M8 42h4m14 0h4" stroke="var(--mp-brass)" stroke-width="3"/>
+        <path d="M9 20l10-6 10 6v11l-10 6-10-6Z" fill="var(--mp-brass)" stroke="var(--mp-copper)"/>
+        <circle cx="19" cy="25" r="8" fill="var(--mp-carbon)"/>
+      </g>
+      <g id="switch-arm">
+        <path d="M19 25v11" stroke="var(--mp-steel)" stroke-width="6" stroke-linecap="round"/>
+        <rect x="13" y="32" width="12" height="10" rx="3" fill="var(--mp-copper)" stroke="var(--mp-brass)"/>
+        <path d="M15 35h8m-8 3h8" stroke="var(--mp-iron)"/>
+      </g>
+    </defs>
+  </svg>
+  <button type="button" id="switch-operations" aria-controls="operations" aria-pressed="true">
+    <svg viewBox="0 0 38 50" aria-hidden="true" focusable="false">
+      <use href="#switch-mount"/><use class="lever" href="#switch-arm"/>
+      <circle cx="19" cy="25" r="4" stroke="var(--mp-steel)" fill="currentColor"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Weekly Operations</span><span class="lang-ar hidden" lang="ar" dir="rtl">العمليات الأسبوعية</span>
+  </button>
+  <button type="button" id="switch-active-development" aria-controls="active-development" aria-pressed="false">
+    <svg viewBox="0 0 38 50" aria-hidden="true" focusable="false">
+      <use href="#switch-mount"/><use class="lever" href="#switch-arm"/>
+      <circle cx="19" cy="25" r="4" stroke="var(--mp-steel)" fill="currentColor"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Active Development</span><span class="lang-ar hidden" lang="ar" dir="rtl">التطوير الجاري</span>
+  </button>
+  <button type="button" id="switch-planned-workstation" aria-controls="planned-workstation" aria-pressed="false">
+    <svg viewBox="0 0 38 50" aria-hidden="true" focusable="false">
+      <use href="#switch-mount"/><use class="lever" href="#switch-arm"/>
+      <circle cx="19" cy="25" r="4" stroke="var(--mp-steel)" fill="currentColor"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Planned Pages</span><span class="lang-ar hidden" lang="ar" dir="rtl">صفحات مخططة</span>
+  </button>
+  <button type="button" id="switch-mission-board" aria-controls="mission-board" aria-pressed="false">
+    <svg viewBox="0 0 38 50" aria-hidden="true" focusable="false">
+      <use href="#switch-mount"/><use class="lever" href="#switch-arm"/>
+      <circle cx="19" cy="25" r="4" stroke="var(--mp-steel)" fill="currentColor"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Site Inventory</span><span class="lang-ar hidden" lang="ar" dir="rtl">جرد الموقع</span>
+  </button>
+  <button type="button" id="switch-system-dependencies" aria-controls="system-dependencies" aria-pressed="false">
+    <svg viewBox="0 0 38 50" aria-hidden="true" focusable="false">
+      <use href="#switch-mount"/><use class="lever" href="#switch-arm"/>
+      <circle cx="19" cy="25" r="4" stroke="var(--mp-steel)" fill="currentColor"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">System Dependencies</span><span class="lang-ar hidden" lang="ar" dir="rtl">اعتماديات النظام</span>
+  </button>
+  <button type="button" id="switch-weekly-transmission" aria-controls="weekly-transmission" aria-pressed="false">
+    <svg viewBox="0 0 38 50" aria-hidden="true" focusable="false">
+      <use href="#switch-mount"/><use class="lever" href="#switch-arm"/>
+      <circle cx="19" cy="25" r="4" stroke="var(--mp-steel)" fill="currentColor"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Transmissions</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسائل</span>
+  </button>
+</div>
+<div id="storage-status" role="alert" aria-atomic="true" hidden></div>
+<section id="operations" class="terminal-panel" aria-labelledby="switch-operations">
+    <div id="mission-message" role="status"></div>
+    <div class="operation-filters" role="group" aria-labelledby="switch-operations">
+      <button type="button" data-period="weekly" aria-controls="operation-grid" aria-pressed="true"><span class="lang-en" lang="en" dir="ltr">Weekly</span><span class="lang-ar hidden" lang="ar" dir="rtl">أسبوعيًا</span></button>
+      <button type="button" data-period="monthly" aria-controls="operation-grid" aria-pressed="false"><span class="lang-en" lang="en" dir="ltr">Monthly &amp; As Needed</span><span class="lang-ar hidden" lang="ar" dir="rtl">شهريًا وعند الحاجة</span></button>
+    </div>
+    <div id="operation-grid"></div>
+</section>
+<section id="mission-board" class="terminal-panel" aria-labelledby="inventory-title" hidden>
+  <h3 id="inventory-title"><span class="lang-en" lang="en" dir="ltr">Site Inventory</span><span class="lang-ar hidden" lang="ar" dir="rtl">جرد الموقع</span></h3>
+  <div class="directory-tools">
+    <label for="inventory-search"><span class="lang-en" lang="en" dir="ltr">Search</span><span class="lang-ar hidden" lang="ar" dir="rtl">بحث</span></label>
+    <input type="search" id="inventory-search" dir="auto" disabled aria-controls="inventory-results">
+    <label for="inventory-category"><span class="lang-en" lang="en" dir="ltr">Category</span><span class="lang-ar hidden" lang="ar" dir="rtl">الفئة</span></label>
+    <select id="inventory-category" disabled aria-controls="inventory-results"></select>
+  </div>
+  <p id="inventory-status" role="status"><span class="lang-en" lang="en" dir="ltr">Loading inventory…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل الجرد…</span></p>
+  <div id="inventory-results"></div>
+  <details id="inventory-legacy">
+    <summary><span class="lang-en" lang="en" dir="ltr">Retained tasks for review</span><span class="lang-ar hidden" lang="ar" dir="rtl">المهام المحفوظة للمراجعة</span></summary>
+  </details>
+</section>
+<noscript><span class="lang-en" lang="en" dir="ltr">Enable JavaScript to use the checklist and dependency explorer.</span><span class="lang-ar hidden" lang="ar" dir="rtl">فعّل جافاسكريبت لاستخدام قائمة المهام ومستكشف الاعتماديات.</span></noscript>
+<section id="weekly-transmission" hidden aria-labelledby="transmissions-title">
+<h2 id="transmissions-title"><span class="lang-en" lang="en" dir="ltr">Weekly Transmission</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة الأسبوعية</span></h2>
+<div class="receiver-screen">
 <!-- WEEKLY EDIT: fill transmission-date-value (use a dated time element when publishing) and transmission-number-value; update panel bodies in both languages. -->
+<div class="transmission-meta">
 <p id="publication-date"><span id="transmission-date-label"><span class="lang-en" lang="en" dir="ltr">Transmission Date:</span><span class="lang-ar hidden" lang="ar" dir="rtl">تاريخ الرسالة:</span></span> <br><span id="transmission-date-value" aria-labelledby="transmission-date-label"><time datetime="2026-12-11"><span class="lang-en" lang="en" dir="ltr">December 11, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">١١ ديسمبر ٢٠٢٦</span></time></span></p>
 <p id="transmission-number"><span id="transmission-number-label"><span class="lang-en" lang="en" dir="ltr">Transmission #:</span><span class="lang-ar hidden" lang="ar" dir="rtl">رقم الرسالة:</span></span> <br><span id="transmission-number-value" aria-labelledby="transmission-number-label">007</span></p>
+</div>
 <div class="transmissions">
 <article><h3><span class="lang-en" lang="en" dir="ltr">This Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع</span></h3><p><span class="lang-en" lang="en" dir="ltr">This week, we completed the redesign of our homepage, transforming it into the new American Nobody Headquarters.</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع، أكملنا إعادة تصميم صفحتنا الرئيسية وحوّلناها إلى المقرّ الجديد لأمريكان نوبودي.</span></p>
 <p><span class="lang-en" lang="en" dir="ltr">We added our new Gaza page, expanded our West Bank coverage, added more quests and influencers, and published our weekly content updates.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أضفنا صفحتنا الجديدة عن غزة، ووسّعنا تغطيتنا للضفة الغربية، وأضفنا المزيد من المهام والمؤثّرين، ونشرنا تحديثات المحتوى الأسبوعية.</span></p>
@@ -169,96 +299,97 @@
 <p><span class="lang-en" lang="en" dir="ltr">Code cleanup and optimization.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تنظيف الشيفرة البرمجية وتحسين أدائها.</span></p>
 <p><span class="lang-en" lang="en" dir="ltr">We keep building. We keep moving. 🇵🇸</span><span class="lang-ar hidden" lang="ar" dir="rtl">نواصل البناء. ونواصل المسير. 🇵🇸</span></p></article>
 </div>
-<details id="week-2026-12-04" class="weekly-change-record">
-<summary><span class="lang-en" lang="en" dir="ltr">Transmission 006</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة 006</span></summary>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission Date:</span><span class="lang-ar hidden" lang="ar" dir="rtl">تاريخ الرسالة:</span></span> <br><span><time datetime="2026-12-04"><span class="lang-en" lang="en" dir="ltr">December 4, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">٤ ديسمبر ٢٠٢٦</span></time></span></p>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission #:</span><span class="lang-ar hidden" lang="ar" dir="rtl">رقم الرسالة:</span></span> <br><span>006</span></p>
-<div class="transmissions">
-<article><h3><span class="lang-en" lang="en" dir="ltr">This Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع</span></h3><p><span class="lang-en" lang="en" dir="ltr">We completed the Schoolhouse Playground, launched our soccer game, and updated our weekly content.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أكملنا ساحة اللعب المدرسية، وأطلقنا لعبة كرة القدم، وحدّثنا محتوانا الأسبوعي.</span></p></article>
-<article><h3><span class="lang-en" lang="en" dir="ltr">Next Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأسبوع القادم</span></h3><p><span class="lang-en" lang="en" dir="ltr">Complete the Art Museum — Phases 2 through 4.</span><span class="lang-ar hidden" lang="ar" dir="rtl">إكمال المتحف الفني — المراحل من الثانية إلى الرابعة.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">Add more quests.</span><span class="lang-ar hidden" lang="ar" dir="rtl">إضافة المزيد من المهام.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">Dolly — Phases 2 through 4.</span><span class="lang-ar hidden" lang="ar" dir="rtl">دولي — المراحل من الثانية إلى الرابعة.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We keep building. We keep moving. 🇵🇸</span><span class="lang-ar hidden" lang="ar" dir="rtl">نواصل البناء. ونواصل المسير. 🇵🇸</span></p></article>
 </div>
-</details>
-<details id="week-2026-11-27" class="weekly-change-record">
-<summary><span class="lang-en" lang="en" dir="ltr">Transmission 005</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة 005</span></summary>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission Date:</span><span class="lang-ar hidden" lang="ar" dir="rtl">تاريخ الرسالة:</span></span> <br><span><time datetime="2026-11-27"><span class="lang-en" lang="en" dir="ltr">November 27, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">٢٧ نوفمبر ٢٠٢٦</span></time></span></p>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission #:</span><span class="lang-ar hidden" lang="ar" dir="rtl">رقم الرسالة:</span></span> <br><span>005</span></p>
-<div class="transmissions">
-<article><h3><span class="lang-en" lang="en" dir="ltr">This Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع</span></h3><p><span class="lang-en" lang="en" dir="ltr">We completed the Big Top to help rebuild the Gaza Circus.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أكملنا الخيمة الكبرى للمساهمة في إعادة بناء سيرك غزة.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We created the foundation for our Art Museum, completed the MPGA Quarters, launched Sailing to Gaza, and published our weekly updates.</span><span class="lang-ar hidden" lang="ar" dir="rtl">وضعنا الأساس لمتحفنا الفني، وأكملنا مقرّ MPGA، وأطلقنا لعبة الإبحار إلى غزة، ونشرنا تحديثاتنا الأسبوعية.</span></p></article>
-<article><h3><span class="lang-en" lang="en" dir="ltr">Next Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأسبوع القادم</span></h3><p><span class="lang-en" lang="en" dir="ltr">Art Museum — Phases 2 through 4.</span><span class="lang-ar hidden" lang="ar" dir="rtl">المتحف الفني — المراحل من الثانية إلى الرابعة.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">More quests, more creators, and more educational activities.</span><span class="lang-ar hidden" lang="ar" dir="rtl">مزيد من المهام، ومزيد من صنّاع المحتوى، ومزيد من الأنشطة التعليمية.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We keep building. We keep moving. 🇵🇸</span><span class="lang-ar hidden" lang="ar" dir="rtl">نواصل البناء. ونواصل المسير. 🇵🇸</span></p></article>
+<div class="receiver-hardware" aria-hidden="true">
+  <svg viewBox="0 0 100 114" fill="none" focusable="false">
+    <!-- Copper leads and pilot lamps -->
+    <g stroke="var(--mp-copper)" stroke-width="1.5">
+      <path d="M0 4h16l9 9h50l9-9h16M0 10h12l10 10h56l10-10h12"/>
+      <circle cx="30" cy="13" r="7" fill="var(--mp-carbon)"/>
+      <circle cx="70" cy="13" r="7" fill="var(--mp-carbon)"/>
+    </g>
+    <circle cx="30" cy="13" r="4" fill="var(--mp-green)"/>
+    <circle cx="70" cy="13" r="4" fill="var(--mp-amber)"/>
+    <!-- Recessed analog scale with a stationary needle -->
+    <path d="M5 78V47Q50 8 95 47V78Z" fill="var(--mp-carbon)" stroke="var(--mp-copper)" stroke-width="3"/>
+    <path d="M10 73V49Q50 16 90 49V73Z" fill="var(--mp-ivory)"/>
+    <path d="M16 56Q50 22 84 56" stroke="var(--mp-iron)" stroke-width="6" stroke-dasharray="1 2"/>
+    <path d="M16 56l6 5m10-16 3 7m15-11v8m18-4-3 7m19 4-6 5" stroke="var(--mp-carbon)" stroke-width="2"/>
+    <path d="M23 62Q50 38 77 62" stroke="var(--mp-copper)"/>
+    <path d="M47 73 72 43 51 73Z" fill="var(--mp-crimson)"/>
+    <path d="M42 73a8 8 0 0 1 16 0" fill="var(--mp-iron)" stroke="var(--mp-brass)"/>
+    <g stroke="var(--mp-brass)">
+      <path d="M4 94h16l10 10h40l10-10h16M4 100h13l10 10h46l10-10h13"/>
+      <circle cx="50" cy="94" r="4"/><path d="M48 96l4-4"/>
+    </g>
+  </svg>
 </div>
-</details>
-<details id="week-2026-11-20" class="weekly-change-record">
-<summary><span class="lang-en" lang="en" dir="ltr">Transmission 004</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة 004</span></summary>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission Date:</span><span class="lang-ar hidden" lang="ar" dir="rtl">تاريخ الرسالة:</span></span> <br><span><time datetime="2026-11-20"><span class="lang-en" lang="en" dir="ltr">November 20, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">٢٠ نوفمبر ٢٠٢٦</span></time></span></p>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission #:</span><span class="lang-ar hidden" lang="ar" dir="rtl">رقم الرسالة:</span></span> <br><span>004</span></p>
-<div class="transmissions">
-<article><h3><span class="lang-en" lang="en" dir="ltr">This Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع</span></h3><p><span class="lang-en" lang="en" dir="ltr">We completed Phase 3 of the Gaza Circus Big Top, bringing four games into the Main Ring.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أكملنا المرحلة الثالثة من الخيمة الكبرى لسيرك غزة، وأضفنا أربع ألعاب إلى الحلبة الرئيسية.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We added ABC/123 learning activities, refined the homepage banner, and published our weekly updates.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أضفنا أنشطة تعليمية للحروف والأرقام، وحسّنّا شريط الصفحة الرئيسية، ونشرنا تحديثاتنا الأسبوعية.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We'll continue annoying the adults in the room until we get results. 😉</span><span class="lang-ar hidden" lang="ar" dir="rtl">سنواصل إزعاج الكبار في الغرفة حتى نرى نتائج. 😉</span></p></article>
-<article><h3><span class="lang-en" lang="en" dir="ltr">Next Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأسبوع القادم</span></h3><p><span class="lang-en" lang="en" dir="ltr">Next up: Gaza Circus Phases 4 and 5 — charities and performers.</span><span class="lang-ar hidden" lang="ar" dir="rtl">القادم: المرحلتان الرابعة والخامسة من سيرك غزة — الجمعيات الخيرية والفنّانون.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">More weekly updates, more people joining our network, and more Online School development.</span><span class="lang-ar hidden" lang="ar" dir="rtl">مزيد من التحديثات الأسبوعية، ومزيد من المنضمّين إلى شبكتنا، ومزيد من العمل على تطوير المدرسة الإلكترونية.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">More games. More stories. More Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">مزيد من الألعاب. مزيد من القصص. مزيد من فلسطين.</span></p></article>
-</div>
-</details>
-<details id="week-2026-11-13" class="weekly-change-record">
-<summary><span class="lang-en" lang="en" dir="ltr">Transmission 003</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة 003</span></summary>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission Date:</span><span class="lang-ar hidden" lang="ar" dir="rtl">تاريخ الرسالة:</span></span> <br><span><time datetime="2026-11-13"><span class="lang-en" lang="en" dir="ltr">November 13, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">١٣ نوفمبر ٢٠٢٦</span></time></span></p>
-<p><span><span class="lang-en" lang="en" dir="ltr">Transmission #:</span><span class="lang-ar hidden" lang="ar" dir="rtl">رقم الرسالة:</span></span> <br><span>003</span></p>
-<div class="transmissions">
-<article><h3><span class="lang-en" lang="en" dir="ltr">This Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع</span></h3><p><span class="lang-en" lang="en" dir="ltr">This week, we completed Phase 2 of the Gaza Circus School, continued expanding our Schoolhouse History activities, organized the November archives, and updated our featured content and weekly collections.</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع، أكملنا المرحلة الثانية من مدرسة سيرك غزة، وواصلنا توسيع أنشطة التاريخ في مدرستنا، ونظّمنا أرشيف نوفمبر، وحدّثنا محتوانا المميّز ومجموعاتنا الأسبوعية.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We refreshed our Friday Prayers and continued documenting Palestine while supporting humanitarian advocacy.</span><span class="lang-ar hidden" lang="ar" dir="rtl">جدّدنا أدعية الجمعة، وواصلنا توثيق فلسطين ودعم المناصرة الإنسانية.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We also began transforming Mission Control into a practical project-management system by organizing page tasks, correcting dependency records, and expanding our development roadmap.</span><span class="lang-ar hidden" lang="ar" dir="rtl">وبدأنا أيضًا تحويل مركز التحكم إلى نظام عملي لإدارة المشاريع، من خلال تنظيم مهام الصفحات وتصحيح سجلات الاعتماديات وتوسيع خارطة طريق التطوير.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">Our mission continues to bring together education, creativity, documentation, and solidarity with Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تواصل مهمتنا الجمع بين التعليم والإبداع والتوثيق والتضامن مع فلسطين.</span></p></article>
-<article><h3><span class="lang-en" lang="en" dir="ltr">Next Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأسبوع القادم</span></h3><p><span class="lang-en" lang="en" dir="ltr">Next week, we'll continue building Gaza Circus Phases 3 through 5, expand the Schoolhouse with more lessons and games, and welcome more journalists and creators into our network.</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأسبوع القادم، سنواصل بناء المراحل من الثالثة إلى الخامسة من سيرك غزة، ونوسّع المدرسة بمزيد من الدروس والألعاب، ونرحّب بمزيد من الصحفيين وصنّاع المحتوى في شبكتنا.</span></p>
-<p><span class="lang-en" lang="en" dir="ltr">We'll also update the Ticket page, continue improving Mission Control, and carry forward our documentation and humanitarian mission for Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">وسنحدّث أيضًا صفحة التذكرة، ونواصل تحسين مركز التحكم، ونمضي قدمًا في مهمتنا التوثيقية والإنسانية من أجل فلسطين.</span></p></article>
-</div>
-</details>
-<details id="week-2026-11-06" class="weekly-change-record">
-<summary><span class="lang-en" lang="en" dir="ltr">Transmission 002</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة 002</span></summary>
-<p><span class="lang-en" lang="en" dir="ltr">Transmission Date:</span><span class="lang-ar hidden" lang="ar" dir="rtl">تاريخ الرسالة:</span> <time datetime="2026-11-06"><span class="lang-en" lang="en" dir="ltr">November 6, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">٦ نوفمبر ٢٠٢٦</span></time></p>
-<p><span class="lang-en" lang="en" dir="ltr">Transmission #:</span><span class="lang-ar hidden" lang="ar" dir="rtl">رقم الرسالة:</span> 002</p>
-<div class="transmissions">
-<article><h3><span class="lang-en" lang="en" dir="ltr">This Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا الأسبوع</span></h3><p><span class="lang-en" lang="en" dir="ltr">We completed Phase 1 of our Gaza Circus, expanded our coverage of the West Bank, and published our weekly content updates. Our work continues to bring together education, creativity, documentation, and solidarity with Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أكملنا المرحلة الأولى من بناء سيرك غزة، ووسّعنا تغطيتنا للضفة الغربية، ونشرنا تحديثات المحتوى الأسبوعية. ونواصل عملنا للجمع بين التعليم والإبداع والتوثيق والتضامن مع فلسطين.</span></p></article>
-<article><h3><span class="lang-en" lang="en" dir="ltr">Next Week</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأسبوع القادم</span></h3><p><span class="lang-en" lang="en" dir="ltr">We'll continue constructing the circus, welcome more influencers and journalists into our network, and carry forward our mission for Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">سنواصل بناء السيرك، ونرحّب بالمزيد من المؤثرين والصحفيين ضمن شبكتنا، ونمضي قدمًا في مهمتنا من أجل فلسطين.</span></p></article>
-</div>
-</details>
-<details id="week-2026-10-30" class="weekly-change-record">
-<summary><span class="lang-en" lang="en" dir="ltr">Transmission 001</span><span class="lang-ar hidden" lang="ar" dir="rtl">الرسالة 001</span></summary>
-<p><span class="lang-en" lang="en" dir="ltr">Week ending:</span><span class="lang-ar hidden" lang="ar" dir="rtl">نهاية الأسبوع:</span> <time datetime="2026-10-30">2026-10-30</time></p>
-<h4><span class="lang-en" lang="en" dir="ltr">Heroes — hero.html</span><span class="lang-ar hidden" lang="ar" dir="rtl">صفحة الأبطال — hero.html</span></h4>
-<ul>
-<li><span class="lang-en" lang="en" dir="ltr">Redesigned the Journalist Directory for one-card navigation, dropdown selection, Previous/Next controls and counters; reordered the page to introduction, journalists, research sources, then memorials.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أُعيد تصميم دليل الصحفيين لعرض بطاقة واحدة مع قائمة اختيار وأزرار السابق والتالي والعدادات؛ ورُتبت الأقسام: المقدمة ثم الصحفيون ثم مصادر البحث ثم التأبين.</span></li>
-<li><span class="lang-en" lang="en" dir="ltr">Refined typography, backgrounds, borders, portraits and image shadows; improved Research Sources navigation/styling and the Their Voices Remain gallery while preserving its photographs.</span><span class="lang-ar hidden" lang="ar" dir="rtl">حُسنت الخطوط والخلفيات والحدود والصور وظلالها، وتنقل مصادر البحث ومظهرها ومعرض أصواتهم باقية مع الحفاظ على صوره.</span></li>
-<li><span class="lang-en" lang="en" dir="ltr">Added five journalist profiles: Sam Stein, The Gaza, Adele Shoko, Infinite Jaz, and Ali Al-Jafarawi. Added two research-source cards: The Times of Palestine and Al Mayadeen. These are content additions within hero.html, not new pages.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أُضيفت ملفات سام ستاين وغزة وأديل شوكو وإنفينيت جاز وعلي الجعفراوي، وبطاقتا تايمز أوف فلسطين والميادين كمحتوى داخل hero.html وليس كصفحات جديدة.</span></li>
-<li><span class="lang-en" lang="en" dir="ltr">Audited journalist accounts, website and support links; removed identified dead/duplicate links and corrected selected image paths. External availability remains Pending Verification in manual browser QA.</span><span class="lang-ar hidden" lang="ar" dir="rtl">رُوجعت حسابات الصحفيين وروابط المواقع والدعم وأُزيلت روابط مكررة أو معطلة محددة وصُححت مسارات صور. توافر الوجهات الخارجية قيد التحقق ضمن الفحص اليدوي.</span></li>
-</ul>
-<h4><span class="lang-en" lang="en" dir="ltr">New page-specific script — js/hero.js</span><span class="lang-ar hidden" lang="ar" dir="rtl">برنامج جديد خاص بالصفحة — js/hero.js</span></h4>
-<ul>
-<li><span class="lang-en" lang="en" dir="ltr">Created this week in the local implementation: one shared initializer independently controls journalists, research sources and memorials, dropdowns, Previous/Next, counters, profile-hash reveal and bilingual directory labels.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أُنشئ ضمن تنفيذ هذا الأسبوع: مُهيئ مشترك يدير أدلة الصحفيين ومصادر البحث والتأبين باستقلالية، مع قوائم الاختيار والسابق والتالي والعدادات وروابط الملفات المباشرة وتسميات الدليل باللغتين.</span></li>
-</ul>
-<h4><span class="lang-en" lang="en" dir="ltr">Homepage — index.html</span><span class="lang-ar hidden" lang="ar" dir="rtl">الصفحة الرئيسية — index.html</span></h4>
-<ul>
-<li><span class="lang-en" lang="en" dir="ltr">Moved Mission Control first into a centered dedicated row with See the Madness on its button; renamed What’s Happening NOW to Big Top and paired it beside West Bank. Updated Coming Soon and Don’t Click Me Yet labels and responsive grid alignment.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نُقل مركز التحكم إلى الصف الأول المستقل في المنتصف بزر شاهد الجنون؛ وأُعيدت تسمية بطاقة ما يحدث الآن إلى Big Top ووُضعت بجانب الضفة الغربية، مع تحديث عبارات قريبًا ولا تضغط عليّ بعد ومحاذاة الشبكة المتجاوبة.</span></li>
-</ul>
-<h4><span class="lang-en" lang="en" dir="ltr">Mission Control — leslie-updates.html</span><span class="lang-ar hidden" lang="ar" dir="rtl">مركز التحكم — leslie-updates.html</span></h4>
-<ul>
-<li><span class="lang-en" lang="en" dir="ltr">Created and developed the local dashboard this week: bilingual transmissions, grouped All Pages inventory, flat Weekly Updates, stable browser-local tasks, confirmed reset, planned-project references and a verified local dependency explorer. This record documents published project changes independently of visitor checkmarks.</span><span class="lang-ar hidden" lang="ar" dir="rtl">أُنشئت وطُورت اللوحة المحلية هذا الأسبوع: رسائل باللغتين وجرد مجمع لجميع الصفحات وعرض أسبوعي مسطح ومهام محلية ثابتة وإعادة بدء مؤكدة ومراجع المشاريع المخططة ومستكشف الاعتماديات المحلية. يوثق هذا السجل تغييرات المشروع باستقلال عن علامات الزائر.</span></li>
-<li><span class="lang-en" lang="en" dir="ltr">Reconciled all 75 existing HTML pages, including education, archives and bioSite. Their creation dates are not established by this inventory; no newly discovered page is claimed as created this week.</span><span class="lang-ar hidden" lang="ar" dir="rtl">طُوبق الجرد مع جميع صفحات HTML الموجودة وعددها 75، بما فيها التعليم والأرشيف والموقع الشخصي. لا يثبت الجرد تواريخ إنشائها ولا تُنسب صفحة مكتشفة حديثًا إلى إنشاء هذا الأسبوع.</span></li>
-</ul>
-</details>
+<a class="archive-plate" href="archives/other-communications/transmissions.html">
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false">
+    <path d="M2 4h20v5H2zM4 9v11h16V9M9 13h6"/>
+  </svg>
+  <span class="lang-en" lang="en" dir="ltr">American Nobody Archives — Transmissions</span><span class="lang-ar hidden" lang="ar" dir="rtl">أرشيف أمريكان نوبودي — الرسائل</span>
+</a>
 </section>
-<section class="terminal-panel" aria-labelledby="planned-pages-title">
-  <h2 id="planned-pages-title"><span class="lang-en" lang="en" dir="ltr">Planned Pages</span><span class="lang-ar hidden" lang="ar" dir="rtl">صفحات مخططة</span></h2>
-  <div id="planned-pages" class="mission-grid"></div>
+<section id="development-console" class="terminal-panel development-console" hidden>
+  <p id="project-status" role="status"><span class="lang-en" lang="en" dir="ltr">Loading projects…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل المشاريع…</span></p>
+  <div id="active-development" role="region" aria-labelledby="active-projects-title" hidden>
+  <h2 id="active-projects-title" tabindex="-1">
+    <svg viewBox="0 0 88 44" aria-hidden="true" focusable="false">
+      <rect x="1" y="1" width="86" height="42" rx="5" fill="var(--mp-iron)" stroke="var(--mp-copper)" stroke-width="2"/>
+      <g stroke="var(--mp-copper)" stroke-width="2" fill="none">
+        <path d="M8 8h12l8 8h35l7-7h10M8 22h72M8 36h12l8-8h35l7 7h10"/>
+        <path d="M38 5v34m6 0V5m6 0v34" stroke="var(--mp-brass)"/>
+      </g>
+      <rect x="32" y="10" width="24" height="24" rx="3" fill="var(--mp-carbon)" stroke="var(--mp-violet)" stroke-width="2"/>
+      <path d="M46 12l-9 12h6l-1 8 9-13h-6Z" fill="var(--mp-violet)"/>
+      <g fill="var(--mp-cyan)">
+        <circle cx="8" cy="8" r="3"/><circle cx="8" cy="22" r="3"/><circle cx="8" cy="36" r="3"/>
+        <circle cx="80" cy="9" r="3"/><circle cx="80" cy="22" r="3"/><circle cx="80" cy="35" r="3"/>
+      </g>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Active Development</span><span class="lang-ar hidden" lang="ar" dir="rtl">التطوير الجاري</span>
+  </h2>
+  <div id="active-projects" class="circuit-grid"></div>
+  </div>
+  <div id="planned-workstation" role="region" aria-labelledby="planned-pages-title" hidden>
+  <h2 id="planned-pages-title" tabindex="-1">
+    <svg viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+      <path d="M2 15h12l8 8h19l9-9h12M3 33h9l6-6h28l6 6h9" fill="none" stroke="var(--mp-copper)" stroke-width="2"/>
+      <path d="M9 28Q30 46 55 26" stroke="var(--mp-violet)" stroke-width="2" fill="none" stroke-dasharray="3 2"/>
+      <path d="M32 2v8M15 44l17-33 17 33M20 24h24" stroke="var(--mp-brass)" stroke-width="4" fill="none"/>
+      <circle cx="32" cy="11" r="6" fill="var(--mp-iron)" stroke="var(--mp-copper)" stroke-width="3"/>
+      <circle cx="32" cy="11" r="2" fill="var(--mp-violet)"/>
+      <path d="M14 47l3-6m33 6-3-6" stroke="var(--mp-steel)" stroke-width="2"/>
+    </svg>
+    <span class="lang-en" lang="en" dir="ltr">Planned Pages</span><span class="lang-ar hidden" lang="ar" dir="rtl">صفحات مخططة</span>
+    <svg viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+      <rect x="5" y="5" width="54" height="38" rx="3" fill="var(--mp-iron)" stroke="var(--mp-copper)" stroke-width="2"/>
+      <path d="M15 6v36m11-36v36M37 6v36M48 6v36M6 15h52M6 25h52M6 35h52" stroke="var(--mp-gunmetal)"/>
+      <path d="M2 14h12l8 9h18l9-9h13M2 34h13l6-6h21l7 6h13" fill="none" stroke="var(--mp-violet)" stroke-width="2"/>
+      <circle cx="32" cy="25" r="9" stroke="var(--mp-brass)" fill="none" stroke-width="2"/>
+      <path d="M9 6h46M9 42h46" stroke="var(--mp-brass)" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  </h2>
+  <div id="planned-pages" class="circuit-grid"></div>
+  </div>
 </section>
-<section class="terminal-panel" aria-labelledby="missions-title"><h2 id="missions-title"><span class="lang-en" lang="en" dir="ltr">Permanent Mission Board</span><span class="lang-ar hidden" lang="ar" dir="rtl">لوحة المهام الدائمة</span></h2><div id="mission-summary" role="status"></div><div id="mission-message" role="status"></div><button id="restart-mission" type="button" disabled><span class="lang-en" lang="en" dir="ltr">Restart Mission</span><span class="lang-ar hidden" lang="ar" dir="rtl">إعادة بدء المهمة</span></button><p id="storage-status" role="status"></p><p class="inventory-transparency"><span class="lang-en" lang="en" dir="ltr">Page information describes the published project. Checkmarks are your browser-local notes, not the website’s published development status.</span><span class="lang-ar hidden" lang="ar" dir="rtl">معلومات الصفحات تصف المشروع المنشور. علامات الإنجاز ملاحظات محلية في متصفحك، وليست حالة تطوير الموقع المنشورة.</span></p><div class="inventory-views" role="group" aria-label="Inventory view / عرض جرد الصفحات"><button type="button" id="view-all" aria-pressed="true"><span class="lang-en" lang="en" dir="ltr">All Pages</span><span class="lang-ar hidden" lang="ar" dir="rtl">جميع الصفحات</span></button><button type="button" id="view-weekly" aria-pressed="false"><span class="lang-en" lang="en" dir="ltr">Weekly Updates</span><span class="lang-ar hidden" lang="ar" dir="rtl">التحديثات الأسبوعية</span></button></div><div id="mission-board"></div><noscript><span class="lang-en" lang="en" dir="ltr">Enable JavaScript to use the checklist and dependency explorer.</span><span class="lang-ar hidden" lang="ar" dir="rtl">فعّل جافاسكريبت لاستخدام قائمة المهام ومستكشف الاعتماديات.</span></noscript></section>
-<section class="terminal-panel" aria-labelledby="dependencies-title"><h2 id="dependencies-title"><span class="lang-en" lang="en" dir="ltr">System Dependencies</span><span class="lang-ar hidden" lang="ar" dir="rtl">اعتماديات النظام</span></h2><p><span class="lang-en" lang="en" dir="ltr">Select a page to explore its local styles, scripts, navigation links, images, and JSON/data dependencies, including data loaded by scripts. Shared files are marked.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر صفحة لاستكشاف ملفات التنسيق والبرامج وروابط التنقل المحلية والصور واعتماديات JSON/البيانات، بما فيها البيانات المحمّلة عبر البرامج. الملفات المشتركة محددة.</span></p><label for="dependency-page"><span class="lang-en" lang="en" dir="ltr">Choose a page</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر صفحة</span></label><select id="dependency-page"></select><div id="dependency-map" class="dependency-map"></div><div id="dependency-details" aria-live="polite"></div></section>
+<section id="system-dependencies" hidden class="terminal-panel" aria-labelledby="dependencies-title"><h2 id="dependencies-title"><span class="lang-en" lang="en" dir="ltr">System Dependencies</span><span class="lang-ar hidden" lang="ar" dir="rtl">اعتماديات النظام</span></h2>
+  <div id="dependency-mode" role="group" aria-labelledby="dependencies-title">
+    <button type="button" id="dependency-forward" aria-pressed="true" disabled><span class="lang-en" lang="en" dir="ltr">Page dependencies</span><span class="lang-ar hidden" lang="ar" dir="rtl">اعتماديات الصفحة</span></button>
+    <button type="button" id="dependency-reverse" aria-pressed="false" disabled><span class="lang-en" lang="en" dir="ltr">Resource consumers</span><span class="lang-ar hidden" lang="ar" dir="rtl">مستخدمو المورد</span></button>
+  </div>
+  <div class="dependency-tools">
+    <div id="consumer-search" hidden>
+      <label for="dependency-search"><span class="lang-en" lang="en" dir="ltr">Search paths</span><span class="lang-ar hidden" lang="ar" dir="rtl">بحث في المسارات</span></label>
+      <input id="dependency-search" type="search" dir="auto" autocomplete="off" aria-controls="dependency-page" disabled>
+    </div>
+    <label for="dependency-page"><span class="lang-en" lang="en" dir="ltr">Select file</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر ملفًا</span></label>
+    <select id="dependency-page" dir="ltr" disabled></select>
+  </div>
+  <div id="dependency-map" role="status" tabindex="-1"><span class="lang-en" lang="en" dir="ltr">Loading snapshot…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل اللقطة…</span></div>
+  <div id="dependency-details"></div>
+</section>
 </main>
 <footer class="site-footer" data-global-chrome>
         <div class="footer-container">
