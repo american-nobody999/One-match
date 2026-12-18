@@ -2,6 +2,7 @@
    Archive page for the American Nobody project.
    Author: Leslie Brockman
    Date: 10-19-2026
+   Date modified: 12-18-2026
 -->
 
 <!DOCTYPE html>
@@ -14,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../styles/styles2.css">
   <link rel="stylesheet" href="../../styles/archive.css">
+  <link rel="stylesheet" href="../../styles/love-letters-archive.css">
   <!-- Shared chrome first, then archive-specific navigation and content loading. -->
   <script src="../../js/main.js" defer></script>
   <script src="../../js/archive.js" defer></script>
@@ -64,25 +66,81 @@
       <div class="archive-body">
         <nav class="archive-breadcrumb" aria-label="Archives"><a class="site-button" href="../index.html"><span class="lang-en" lang="en">All collections</span><span class="lang-ar hidden" lang="ar" dir="rtl">جميع المجموعات</span></a></nav>
         <section class="archive-intro" aria-labelledby="archive-title">
-          <h2 id="archive-title"><span class="lang-en" lang="en">Love Letters for Palestine</span><span class="lang-ar hidden" lang="ar" dir="rtl">رسائل حب لفلسطين</span></h2>
+          <svg class="letter-crest" viewBox="0 0 320 50" aria-hidden="true" focusable="false">
+            <defs>
+              <path id="letter-heart" d="M0 13C-5 7-17 1-14-8C-12-15-4-15 0-9C4-15 12-15 14-8C17 1 5 7 0 13Z"/>
+              <g id="letter-rose" stroke="#783B49" stroke-width=".9">
+                <path fill="#DCC6C9" d="M-15 1Q-22-11-10-13Q-3-23 8-15Q21-15 17-3Q24 9 10 13Q4 22-7 15Q-20 14-15 1Z"/>
+                <path fill="#B77D87" d="M-14-5Q-8-17 5-10Q18-10 13 3Q7 16-6 9Q-13 6-14-5Z"/>
+                <path fill="none" d="M-15 1Q9 16 10-2Q10-12-2-9Q-11-7-6 1Q0 7 5 1Q8-6 0-5Q-5-4-1 0M-10-13Q-15-6-6 1M8-15Q16-11 10-2M-7 15Q2 18 9 6"/>
+              </g>
+              <g id="letter-spray">
+                <path stroke="#A78C65" fill="none" stroke-width="1.5" d="M2 68Q34 37 116 48M26 56Q7 34 22 21Q38 10 44 24Q47 35 35 32Q30 29 34 26M64 48Q86 56 78 73Q70 85 59 76Q51 68 62 66"/>
+                <path stroke="#778568" fill="#B9C4AD" d="M13 60Q-1 52 3 32Q18 39 13 60M29 55Q41 64 29 82Q19 69 29 55M62 49Q62 22 83 14Q85 32 62 49M81 48Q101 47 107 67Q89 65 81 48M86 46Q96 27 114 29Q104 45 86 46"/>
+                <path stroke="#778568" fill="none" d="M64 46L78 22M87 52L101 62M11 55L6 41M89 45L108 32"/>
+                <use href="#letter-rose" transform="translate(47 45) rotate(-18) scale(1.23)"/>
+                <use href="#letter-rose" transform="translate(85 31) scale(.55)"/>
+              </g>
+              <pattern id="letter-stitches" width="32" height="18" patternUnits="userSpaceOnUse">
+                <path fill="#783B49" d="M0 7h4V4h4V1h4v3h4v3h4v4h-4v3h-4v3H8v-3H4v-3H0ZM6 7v4h8V7Z" fill-rule="evenodd"/>
+                <path stroke="#B77D87" stroke-width="2" d="M22 5l8 8m0-8-8 8"/>
+                <path fill="#B9C4AD" d="M24 0h4v3h-4zm0 15h4v3h-4z"/>
+              </pattern>
+              <g id="letter-bracket" fill="none" stroke="#A78C65">
+                <path fill="#D5B98C" d="M1 1H42L30 6H16Q6 6 6 16V30L1 42Z"/>
+                <path d="M10 25Q31 22 23 12Q16 6 14 15Q16 20 19 15M10 31Q33 25 31 9"/>
+                <circle cx="5" cy="5" r="2.5" fill="#FCF3E4"/>
+              </g>
+            </defs>
+            <g fill="none" stroke="#A78C65" stroke-width="1.3">
+              <path d="M2 26H99Q130 25 118 14Q108 6 104 18Q103 30 139 30M318 26H221Q190 25 202 14Q212 6 216 18Q217 30 181 30"/>
+              <path d="M160 3L186 25L160 47L134 25Z"/>
+            </g>
+            <use href="#letter-heart" transform="translate(160 25) scale(.84)" fill="#783B49" stroke="#D5B98C"/>
+          </svg>
+          <div class="letter-masthead">
+            <svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><use href="#letter-spray"/></svg>
+            <h2 id="archive-title"><span class="lang-en" lang="en">Love Letters for Palestine</span><span class="lang-ar hidden" lang="ar" dir="rtl">رسائل حب لفلسطين</span></h2>
+            <svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><use href="#letter-spray" transform="translate(120 0) scale(-1 1)"/></svg>
+          </div>
+          <svg class="letter-band" viewBox="0 0 372 18" aria-hidden="true" focusable="false"><rect width="372" height="18" fill="url(#letter-stitches)"/></svg>
           <p id="archive-phase-note" class="archive-phase-note" role="status" aria-live="polite" aria-atomic="true"><span class="lang-en" lang="en">Loading the archive index…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل فهرس الأرشيف…</span></p>
           <noscript><p>JavaScript is required to browse archive entries. / يلزم تفعيل JavaScript لتصفّح إدخالات الأرشيف.</p></noscript>
         </section>
 
-        <section id="archive-series" class="archive-section archive-section--series" aria-labelledby="archive-series-title">
+        <section hidden id="archive-series" class="archive-section archive-section--series" aria-labelledby="archive-series-title">
           <h2 id="archive-series-title"><span class="lang-en" lang="en">Select a series</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر سلسلة</span></h2>
           <ul class="archive-series-grid archive-card-list"></ul>
         </section>
 
-        <section id="archive-months" class="archive-section archive-section--months" aria-labelledby="archive-months-title">
+        <section hidden id="archive-months" class="archive-section archive-section--months" aria-labelledby="archive-months-title">
           <h2 id="archive-months-title"><span class="lang-en" lang="en">Select a month</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر شهرًا</span></h2>
           <p id="archive-month-note"><span class="lang-en" lang="en">Available months, newest first.</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأشهر المتاحة، من الأحدث إلى الأقدم.</span></p>
           <ul class="archive-month-grid archive-card-list"></ul>
         </section>
 
-        <section id="archive-entries" class="archive-section archive-section--entries" aria-labelledby="archive-entries-title">
-          <h2 id="archive-entries-title"><span class="lang-en" lang="en">Select an entry</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر إدخالًا</span></h2>
-          <p id="archive-demo-note"><span class="lang-en" lang="en">Choose a month to view its entries.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر شهرًا لعرض إدخالاته.</span></p>
+        <template id="letter-envelope">
+          <svg class="envelope-folds" viewBox="0 0 400 250" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M0 0L200 150L400 0V250H0Z" fill="#F3E2C8"/>
+            <path d="M0 249L171 110Q200 86 229 110L400 249" fill="#F9EBD5" stroke="#D5B98C" stroke-width="2"/>
+            <path d="M0 4L181 138Q200 152 219 138L400 4" fill="#D5B98C"/>
+            <path d="M0 0L181 132Q200 146 219 132L400 0" fill="#FCF3E4" stroke="#A78C65" stroke-width="1.5"/>
+            <path d="M12 0L183 125Q200 138 217 125L388 0" fill="none" stroke="#D5B98C" stroke-dasharray="3 3"/>
+            <rect x="78" y="224" width="244" height="18" fill="url(#letter-stitches)" opacity=".7"/>
+            <use href="#letter-bracket"/><use href="#letter-bracket" transform="translate(400 0) scale(-1 1)"/>
+            <use href="#letter-bracket" transform="translate(0 250) scale(1 -1)"/><use href="#letter-bracket" transform="translate(400 250) scale(-1 -1)"/>
+          </svg>
+          <svg class="letter-seal" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path fill="#632E3C" stroke="#783B49" stroke-width="2" d="M49 4Q61 0 72 10Q91 14 90 31Q102 44 94 57Q95 74 80 81Q70 99 55 94Q41 100 27 90Q10 87 10 70Q-1 57 6 43Q3 29 18 19Q25 4 38 7Z"/>
+            <circle cx="50" cy="49" r="40" fill="#783B49" stroke="#B77D87" stroke-width="2"/>
+            <circle cx="50" cy="49" r="34" fill="none" stroke="#542833" stroke-width="4"/>
+            <circle cx="50" cy="48" r="33" fill="none" stroke="#D5B98C" stroke-width="1.4" stroke-dasharray="2 3"/>
+            <circle cx="50" cy="49" r="28" fill="none" stroke="#B77D87"/>
+            <use href="#letter-heart" transform="translate(50 51) scale(1.29)" fill="#542833"/>
+            <use href="#letter-heart" transform="translate(50 48) scale(1.25)" fill="#B77D87" stroke="#D5B98C" stroke-width=".85"/>
+          </svg>
+        </template>
+        <section id="archive-entries" class="archive-section archive-section--entries" aria-labelledby="archive-title">
           <ul class="archive-entry-list archive-card-list" aria-busy="false"></ul>
         </section>
       </div>
