@@ -1,0 +1,991 @@
+{
+  "version": 1,
+  "shared": [
+    "styles/styles2.css",
+    "js/main.js"
+  ],
+  "projects": [
+    {
+      "id": "planned-art",
+      "page": "art.html",
+      "label": [
+        "Palestinian Art Museum",
+        "متحف الفن الفلسطيني"
+      ],
+      "status": "active",
+      "phases": [
+        {
+          "id": "planned-art-layout",
+          "label": [
+            "Museum layout",
+            "تخطيط المتحف"
+          ],
+          "tasks": [
+            {
+              "id": "planned-art:layout",
+              "label": [
+                "Review and restructure the existing art.html layout.",
+                "مراجعة تخطيط صفحة art.html الحالية وإعادة تنظيمه."
+              ]
+            },
+            {
+              "id": "planned-art:style",
+              "label": [
+                "Refine gallery layouts and room styling in styles/art.css.",
+                "نسّق تخطيط المعارض والقاعات في styles/art.css."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-art-galleries",
+          "label": [
+            "Gallery navigation",
+            "التنقل بين القاعات"
+          ],
+          "tasks": [
+            {
+              "id": "planned-art:navigation",
+              "label": [
+                "Connect the six gallery doors to their rooms and return controls.",
+                "اربط أبواب المعارض الستة بقاعاتها وأدوات العودة منها."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-art-artists",
+          "label": [
+            "Artists and works",
+            "الفنانون والأعمال"
+          ],
+          "tasks": [
+            {
+              "id": "planned-art:artists",
+              "label": [
+                "Add more artists and their artwork.",
+                "إضافة مزيد من الفنّانين وأعمالهم الفنية."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "styles/art.css",
+          "js/art.js"
+        ],
+        "shared": [
+          "featured.html",
+          "styles/featured.css",
+          "js/featured-data.js",
+          "js/featured.js"
+        ],
+        "planned": []
+      },
+      "note": [
+        "Continue from the six existing gallery rooms.",
+        "تابع من قاعات العرض الست القائمة."
+      ],
+      "final": {
+        "id": "planned-art-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "planned-art:credits",
+            "label": [
+              "Preserve artist attribution, image credits, and source links.",
+              "الحفاظ على نسب الأعمال والصور إلى أصحابها وروابط المصادر."
+            ]
+          },
+          {
+            "id": "planned-art:access",
+            "label": [
+              "Maintain English and Arabic accessibility.",
+              "الحفاظ على سهولة الوصول بالإنجليزية والعربية."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "planned-history",
+      "page": "edu.html",
+      "label": [
+        "Schoolhouse",
+        "المدرسة"
+      ],
+      "status": "active",
+      "phases": [
+        {
+          "id": "planned-history-chapter2",
+          "label": [
+            "2 · Detective investigation",
+            "2 · تحقيق المحقق"
+          ],
+          "tasks": [
+            {
+              "id": "planned-history:chapter2",
+              "label": [
+                "Finish Chapter 2 and its detective investigation activity",
+                "أكمل الفصل 2 ونشاط تحقيق المحقق"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-history-chapter3",
+          "label": [
+            "3 · Mosaic workshop",
+            "3 · ورشة الفسيفساء"
+          ],
+          "tasks": [
+            {
+              "id": "planned-history:chapter3",
+              "label": [
+                "Finish Chapter 3 and its mosaic workshop activity",
+                "أكمل الفصل 3 ونشاط ورشة الفسيفساء"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-history-chapter4",
+          "label": [
+            "4 · Ottoman marketplace",
+            "4 · السوق العثمانية"
+          ],
+          "tasks": [
+            {
+              "id": "planned-history:chapter4",
+              "label": [
+                "Finish Chapter 4 and its ottoman marketplace activity",
+                "أكمل الفصل 4 ونشاط السوق العثمانية"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-history-chapter5",
+          "label": [
+            "5 · History album",
+            "5 · ألبوم التاريخ"
+          ],
+          "tasks": [
+            {
+              "id": "planned-history:chapter5",
+              "label": [
+                "Finish Chapter 5 and its history album activity",
+                "أكمل الفصل 5 ونشاط ألبوم التاريخ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-history-chapter6",
+          "label": [
+            "6 · Living museum",
+            "6 · المتحف الحي"
+          ],
+          "tasks": [
+            {
+              "id": "planned-history:chapter6",
+              "label": [
+                "Finish Chapter 6 and its living museum activity",
+                "أكمل الفصل 6 ونشاط المتحف الحي"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-history-game",
+          "label": [
+            "Additional game",
+            "لعبة إضافية"
+          ],
+          "tasks": [
+            {
+              "id": "planned-history:game",
+              "label": [
+                "Create one additional history game.",
+                "إنشاء لعبة تاريخ إضافية واحدة."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "education/history.html",
+          "education/book-shelf.html",
+          "education/history-chapter1.html",
+          "education/history-chapter2.html",
+          "education/history-chapter3.html",
+          "education/history-chapter4.html",
+          "education/history-chapter5.html",
+          "education/history-chapter6.html",
+          "js/book-shelf.js",
+          "js/history-excavation.js",
+          "js/history-chapter2.js",
+          "js/history-chapter2-map.js"
+        ],
+        "shared": [
+          "flip.html",
+          "styles/edu.css",
+          "styles/history.css",
+          "styles/history-game.css",
+          "js/history-game.js",
+          "js/history-data.js"
+        ],
+        "planned": []
+      },
+      "note": [
+        "Preserve Chapter 1. Chapters 2–6 have existing activities.",
+        "احتفظ بالفصل الأول. توجد أنشطة للفصول من الثاني إلى السادس."
+      ],
+      "final": {
+        "id": "planned-history-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "planned-history:curriculum",
+            "label": [
+              "Integrate the remaining chapter activities into the Schoolhouse history curriculum.",
+              "ادمج أنشطة الفصول المتبقية في منهج التاريخ بالمدرسة."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "planned-archives",
+      "page": "archives/index.html",
+      "label": [
+        "Archive expansion",
+        "توسيع الأرشيف"
+      ],
+      "status": "needs-review",
+      "phases": [
+        {
+          "id": "planned-archives-backfill",
+          "label": [
+            "Historical coverage",
+            "التغطية التاريخية"
+          ],
+          "tasks": [
+            {
+              "id": "planned-archives:months",
+              "label": [
+                "Add older months to the archives.",
+                "إضافة الأشهر السابقة إلى الأرشيف."
+              ]
+            },
+            {
+              "id": "planned-archives:west",
+              "label": [
+                "Fill remaining gaps in West Bank archive coverage",
+                "استكمل الفجوات المتبقية في أرشيف الضفة الغربية"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-archives-migration",
+          "label": [
+            "Archive migration",
+            "ترحيل الأرشيف"
+          ],
+          "tasks": [
+            {
+              "id": "planned-archives:utility",
+              "label": [
+                "Consolidate archive migration into the planned common Python utility",
+                "وحّد ترحيل الأرشيف في أداة بايثون المشتركة المخططة"
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "styles/archive-landing.css",
+          "archives/west-bank/index.html",
+          "archives/gaza/index.html",
+          "archives/ok-series/index.html",
+          "archives/world-leaders/index.html",
+          "archives/friday-prayers/index.html",
+          "archives/love-letters-palestine/index.html",
+          "archives/other-communications/index.html",
+          "archives/west-bank/history.js",
+          "archives/west-bank/migrate_history.py",
+          "archives/gaza/migrate_history.py",
+          "styles/west-bank-archive.css",
+          "js/west-bank-archive.js",
+          "js/gaza-archive.js",
+          "archives/gaza/history.js"
+        ],
+        "shared": [
+          "styles/archive.css",
+          "js/archive.js",
+          "archives/manifest.json"
+        ],
+        "planned": []
+      },
+      "note": [
+        "West Bank and Gaza readers exist. Confirm remaining historical coverage.",
+        "قارئا الضفة وغزة موجودان. حدّد الفترات التاريخية المتبقية."
+      ],
+      "final": {
+        "id": "planned-archives-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "planned-archives:index",
+            "label": [
+              "Connect recovered months to their collection indexes",
+              "اربط الشهور المستعادة بفهارس مجموعاتها"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "arcade-cabinets",
+      "page": "arcade.html",
+      "label": [
+        "Arcade",
+        "صالة الألعاب"
+      ],
+      "status": "needs-review",
+      "phases": [
+        {
+          "id": "arcade-architecture",
+          "label": [
+            "Phase 1 · Arcade architecture",
+            "المرحلة 1 · بنية صالة الألعاب"
+          ],
+          "tasks": [
+            {
+              "id": "arcade:games",
+              "label": [
+                "Review existing games and gaming categories.",
+                "استعرض الألعاب الموجودة وفئات الألعاب."
+              ]
+            },
+            {
+              "id": "arcade:navigation",
+              "label": [
+                "Review navigation and supporting file relationships.",
+                "استعرض الملاحة والعلاقات بين الملفات المساعدة."
+              ]
+            },
+            {
+              "id": "arcade:structure",
+              "label": [
+                "Establish the redesigned Arcade structure.",
+                "أنشئ بنية صالة الألعاب المُعادة تصميمها."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arcade-visual",
+          "label": [
+            "Phase 2 · Arcade visual redesign",
+            "المرحلة 2 · إعادة التصميم البصري لصالة الألعاب"
+          ],
+          "tasks": [
+            {
+              "id": "arcade:entrance",
+              "label": [
+                "Redesign the main Arcade entrance.",
+                "أعد تصميم المدخل الرئيسي لصالة الألعاب."
+              ]
+            },
+            {
+              "id": "arcade:aesthetic",
+              "label": [
+                "Develop the steampunk amusement arcade aesthetic.",
+                "طوّر جماليات صالة الألعاب البخارية."
+              ]
+            },
+            {
+              "id": "arcade:cabinets",
+              "label": [
+                "Introduce mechanical gaming cabinets, neon signage, and compact game selection.",
+                "قدّم خزائن الألعاب الميكانيكية والعلامات النيون وتحديد الألعاب المضغوط."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arcade-integration",
+          "label": [
+            "Phase 3 · Game integration",
+            "المرحلة 3 · دمج الألعاب"
+          ],
+          "tasks": [
+            {
+              "id": "arcade:integrate",
+              "label": [
+                "Integrate existing games into the redesigned Arcade.",
+                "دمج الألعاب الموجودة في صالة الألعاب المُعادة تصميمها."
+              ]
+            },
+            {
+              "id": "arcade:functionality",
+              "label": [
+                "Preserve existing gameplay functionality.",
+                "احتفظ بوظائف اللعب الموجودة."
+              ]
+            },
+            {
+              "id": "arcade:resources",
+              "label": [
+                "Review game navigation and supporting resources.",
+                "استعرض ملاحة اللعب والموارد المساعدة."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arcade-responsive",
+          "label": [
+            "Phase 4 · Responsive gameplay",
+            "المرحلة 4 · اللعب المستجيب"
+          ],
+          "tasks": [
+            {
+              "id": "arcade:desktop",
+              "label": [
+                "Review desktop and mobile game presentation.",
+                "استعرض عرض اللعب على سطح المكتب والجوّال."
+              ]
+            },
+            {
+              "id": "arcade:touch",
+              "label": [
+                "Review touch controls and responsive sizing.",
+                "استعرض عناصر التحكم بلمسة والأحجام المستجيبة."
+              ]
+            },
+            {
+              "id": "arcade:bilingual",
+              "label": [
+                "Review bilingual presentation and accessibility.",
+                "استعرض العرض ثنائي اللغة والإمكانية الوصول."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "styles/arcade.css"
+        ],
+        "shared": [
+          "flip.html",
+          "rocks.html",
+          "cosmic-oracle.html",
+          "sailing-gaza.html",
+          "drinking-games.html"
+        ],
+        "planned": []
+      },
+      "note": [
+        "Five cabinets are connected. No further cabinet brief is confirmed.",
+        "خمس ألعاب مرتبطة. لم تُحدّد متطلبات ألعاب إضافية."
+      ],
+      "final": {
+        "id": "arcade-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "arcade:dependencies",
+            "label": [
+              "Reconcile supporting dependencies.",
+              "طابق الاعتماديات المساعدة."
+            ]
+          },
+          {
+            "id": "arcade:cleanup",
+            "label": [
+              "Identify obsolete code and files for Code Clean Up.",
+              "حدّد الأكواد والملفات القديمة لتنظيف الشيفرة."
+            ]
+          },
+          {
+            "id": "arcade:publication",
+            "label": [
+              "Complete final integration and publication preparation.",
+              "أكمل الدمج النهائي والتحضير للنشر."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "index",
+      "page": "index.html",
+      "label": [
+        "Headquarters",
+        "المقر الرئيسي"
+      ],
+      "status": "needs-review",
+      "phases": [
+        {
+          "id": "index-cards",
+          "label": [
+            "Homepage cards",
+            "بطاقات الصفحة الرئيسية"
+          ],
+          "tasks": [
+            {
+              "id": "index:card-reorganization",
+              "label": [
+                "Card reorganization",
+                "إعادة تنظيم البطاقات"
+              ],
+              "inventory": true
+            },
+            {
+              "id": "index:card-replacement",
+              "label": [
+                "Card replacement",
+                "استبدال البطاقات"
+              ],
+              "inventory": true
+            },
+            {
+              "id": "index:big-top-phase-5-completion",
+              "label": [
+                "Update Big Top card through Phase 5 completion",
+                "تحديث بطاقة الخيمة الكبرى حتى اكتمال المرحلة الخامسة"
+              ],
+              "inventory": true
+            }
+          ]
+        },
+        {
+          "id": "index-chrome",
+          "label": [
+            "Header and footer",
+            "الترويسة والتذييل"
+          ],
+          "tasks": [
+            {
+              "id": "index:header-redesign",
+              "label": [
+                "Header redesign",
+                "إعادة تصميم رأس الصفحة"
+              ],
+              "inventory": true
+            },
+            {
+              "id": "index:footer-redesign",
+              "label": [
+                "Footer redesign",
+                "إعادة تصميم تذييل الصفحة"
+              ],
+              "inventory": true
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "styles/index.css",
+          "js/index.js",
+          "js/weekly-dispatch.js"
+        ],
+        "shared": [
+          "circus.html"
+        ],
+        "planned": []
+      },
+      "note": [
+        "Earlier requirements need reconciliation with the current layout.",
+        "تحتاج المتطلبات السابقة إلى مطابقة مع التصميم الحالي."
+      ],
+      "final": {
+        "id": "index-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "index:double-check-completed-changes",
+            "label": [
+              "Reconcile the finished homepage changes with the revised layout",
+              "طابق تغييرات الصفحة الرئيسية المنجزة مع التصميم المحدّث"
+            ],
+            "inventory": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "world_leader",
+      "page": "world_leader.html",
+      "label": [
+        "World Leaders",
+        "قادة العالم"
+      ],
+      "status": "needs-review",
+      "phases": [
+        {
+          "id": "world_leader-next-three",
+          "label": [
+            "Phase 1 · Next three correspondence destinations",
+            "المرحلة 1 · وجهات المراسلات الثلاث التالية"
+          ],
+          "tasks": [
+            {
+              "id": "world_leader:palestine",
+              "label": [
+                "Palestine",
+                "فلسطين"
+              ]
+            },
+            {
+              "id": "world_leader:qatar",
+              "label": [
+                "Qatar",
+                "قطر"
+              ]
+            },
+            {
+              "id": "world_leader:turkey",
+              "label": [
+                "Türkiye",
+                "تركيا"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world_leader-visual",
+          "label": [
+            "Phase 2 · Visual redesign",
+            "المرحلة 2 · إعادة التصميم البصري"
+          ],
+          "tasks": [
+            {
+              "id": "world_leader:css-redesign-rethink",
+              "inventory": true,
+              "label": [
+                "Redesign the live World Leaders page.",
+                "أعد تصميم صفحة قادة العالم الحية."
+              ]
+            },
+            {
+              "id": "world_leader:network",
+              "label": [
+                "Establish an electroshock steampunk International Communications Network.",
+                "أنشئ شبكة اتصالات دولية بخارية بصدمات كهربائية."
+              ]
+            },
+            {
+              "id": "world_leader:interface",
+              "label": [
+                "Develop a compact correspondence selection interface.",
+                "طوّر واجهة اختيار مراسلات مضغوطة."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "world_leader-correspondence",
+          "label": [
+            "Phase 3 · Correspondence integration",
+            "المرحلة 3 · دمج المراسلات"
+          ],
+          "tasks": [
+            {
+              "id": "world_leader:add-world-leaders",
+              "inventory": true,
+              "label": [
+                "Integrate the three new correspondence destinations.",
+                "دمج وجهات المراسلات الثلاث الجديدة."
+              ]
+            },
+            {
+              "id": "world_leader:existing",
+              "label": [
+                "Preserve existing American, Iranian, and Vatican correspondence.",
+                "احتفظ بالمراسلات الأمريكية والإيرانية والفاتيكانية الموجودة."
+              ]
+            },
+            {
+              "id": "world_leader:languages",
+              "label": [
+                "Integrate English and Arabic presentation.",
+                "دمج العرض باللغتين الإنجليزية والعربية."
+              ]
+            },
+            {
+              "id": "world_leader:navigation",
+              "label": [
+                "Review navigation and archive relationships.",
+                "استعرض الملاحة والعلاقات مع الأرشيف."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "styles/world-leaders.css",
+          "js/world-leaders.js"
+        ],
+        "shared": [
+          "archives/world-leaders/index.html"
+        ],
+        "planned": []
+      },
+      "note": [
+        "Earlier requirements need reconciliation with the current layout.",
+        "تحتاج المتطلبات السابقة إلى مطابقة مع التصميم الحالي."
+      ],
+      "final": {
+        "id": "world_leader-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "world_leader:responsive",
+            "label": [
+              "Review responsive presentation.",
+              "استعرض العرض المستجيب."
+            ]
+          },
+          {
+            "id": "world_leader:functionality",
+            "label": [
+              "Verify correspondence functionality.",
+              "تحقّق من وظائف المراسلات."
+            ]
+          },
+          {
+            "id": "world_leader:dependencies",
+            "label": [
+              "Reconcile supporting file relationships.",
+              "طابق علاقات الملفات المساعدة."
+            ]
+          },
+          {
+            "id": "world_leader:publication",
+            "label": [
+              "Prepare the completed project for publication.",
+              "جهّز المشروع المكتمل للنشر."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "planned-dolly",
+      "page": "dolly.html",
+      "label": [
+        "Bring Dolly Home",
+        "أعيدوا دولي إلى الديار"
+      ],
+      "status": "planned",
+      "phases": [
+        {
+          "id": "planned-dolly-foundation",
+          "label": [
+            "Page structure",
+            "بنية الصفحة"
+          ],
+          "tasks": [
+            {
+              "id": "planned-dolly:page",
+              "label": [
+                "Create dolly.html with the existing American Nobody header, footer, and bilingual structure.",
+                "إنشاء صفحة dolly.html باستخدام ترويسة موقع أمريكان نوبودي وتذييله وبنيته القائمة باللغتين."
+              ]
+            },
+            {
+              "id": "planned-dolly:css",
+              "label": [
+                "Create a dedicated styles/dolly.css stylesheet.",
+                "إنشاء ملف تنسيق مخصّص باسم styles/dolly.css."
+              ]
+            },
+            {
+              "id": "planned-dolly:script",
+              "label": [
+                "Create a dedicated js/dolly.js script.",
+                "إنشاء ملف جافاسكريبت مخصّص باسم js/dolly.js."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-dolly-message",
+          "label": [
+            "Humanitarian message",
+            "الرسالة الإنسانية"
+          ],
+          "tasks": [
+            {
+              "id": "planned-dolly:intro",
+              "label": [
+                "Develop the page's introduction, purpose, and humanitarian message.",
+                "صياغة مقدّمة الصفحة وهدفها ورسالتها الإنسانية."
+              ]
+            },
+            {
+              "id": "planned-dolly:sources",
+              "label": [
+                "Add verified information and appropriate sources before publishing individual hostage profiles or claims.",
+                "إضافة معلومات موثّقة ومصادر مناسبة قبل نشر ملفات عن رهائن بأعيانهم أو أي ادّعاءات."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-dolly-support",
+          "label": [
+            "Advocacy resources",
+            "موارد المناصرة"
+          ],
+          "tasks": [
+            {
+              "id": "planned-dolly:support",
+              "label": [
+                "Include peaceful advocacy resources and relevant support links.",
+                "إدراج موارد للمناصرة السلمية وروابط دعم ذات صلة."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [],
+        "shared": [
+          "quests.html"
+        ],
+        "planned": [
+          "dolly.html",
+          "styles/dolly.css",
+          "js/dolly.js"
+        ]
+      },
+      "note": [
+        "The existing quest supports safe release and families. The dedicated page is planned.",
+        "تدعم المهمة الحالية الإفراج الآمن ومساندة العائلات. الصفحة المستقلة مخططة."
+      ],
+      "final": {
+        "id": "planned-dolly-final",
+        "label": [
+          "Final integration",
+          "الدمج النهائي"
+        ],
+        "tasks": [
+          {
+            "id": "planned-dolly:layout",
+            "label": [
+              "Design an accessible, responsive layout consistent with the website.",
+              "تصميم تخطيط متجاوب وسهل الوصول يتّسق مع الموقع."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "planned-code-cleanup",
+      "page": null,
+      "label": [
+        "Code Clean Up",
+        "تنظيف الشيفرة البرمجية"
+      ],
+      "status": "planned",
+      "phases": [
+        {
+          "id": "planned-code-cleanup-cleanup",
+          "label": [
+            "Code and notes",
+            "الشيفرة والملاحظات"
+          ],
+          "tasks": [
+            {
+              "id": "planned-code-cleanup:redundancy",
+              "label": [
+                "Clean up redundant code.",
+                "تنظيف الشيفرة البرمجية الزائدة أو المكررة."
+              ]
+            },
+            {
+              "id": "planned-code-cleanup:notes",
+              "label": [
+                "Review, organize, and clean up existing code notes.",
+                "مراجعة الملاحظات الموجودة في الشيفرة وتنظيمها وتنظيفها."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "planned-code-cleanup-repository-architecture",
+          "label": [
+            "Repository Architecture",
+            "بنية المستودع"
+          ],
+          "tasks": [
+            {
+              "id": "planned-code-cleanup:html-directory-migration",
+              "label": [
+                "HTML directory migration — Plan and create html/ for applicable root-level HTML pages. Before moving pages, identify hosting requirements, entry points, relative paths, navigation links, archive references and catalog dependencies.",
+                "نقل صفحات HTML — خطّط لإنشاء مجلد ⁦html/⁩ مخصّص لصفحات HTML المناسبة في جذر المستودع وأنشئه. قبل نقل الصفحات، حدّد متطلبات الاستضافة ونقاط الدخول والمسارات النسبية وروابط التنقل ومراجع الأرشيف واعتماديات الفهارس."
+              ]
+            },
+            {
+              "id": "planned-code-cleanup:javascript-directory-migration",
+              "label": [
+                "JavaScript directory migration — Plan the move from js/ to script/. Before migration, identify all script references, imports, dynamic paths, references in Python utilities and catalog dependencies.",
+                "نقل ملفات JavaScript — خطّط لنقل الملفات من ⁦js/⁩ إلى ⁦script/⁩. قبل النقل، حدّد جميع مراجع ملفات JavaScript وعمليات الاستيراد والمسارات الديناميكية والمراجع في أدوات Python واعتماديات الفهارس."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [],
+        "shared": [],
+        "planned": []
+      },
+      "final": {
+        "id": "planned-code-cleanup-final",
+        "label": [
+          "Final · Arabic comments",
+          "الختام · التعليقات العربية"
+        ],
+        "tasks": [
+          {
+            "id": "planned-code-cleanup:arabic",
+            "label": [
+              "Translate code comments and notes into Arabic.",
+              "ترجمة التعليقات والملاحظات داخل الشيفرة إلى العربية."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
