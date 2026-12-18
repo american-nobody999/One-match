@@ -56,33 +56,28 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Umm al-Khair continues to face concerns surrounding settlement expansion, freedom of movement, access to essential services and the protection of Palestinian homes and livelihoods.\n\nOn November 16, WAFA reported that Israeli forces ordered the Hebron governor and a visiting European delegation to leave the village during a visit intended to assess conditions facing its residents.\n\nRegional humanitarian concerns remain significant. In its December 3 situation report, UN OCHA documented restrictions preventing emergency water deliveries to ten communities within the Israeli-designated Firing Zone 918 in Masafer Yatta. More than 1,500 Palestinians in those communities have depended on emergency water deliveries since late April.\n\nOn December 10, WAFA reported further damage to Palestinian agricultural livelihoods near Yatta, including the destruction of more than 60 fruit-bearing trees. The report also documented construction of water infrastructure serving a settlement outpost in Khirbet Aqawis.\n\nAlthough these recent incidents concern neighboring communities rather than Umm al-Khair itself, they provide important context for the continuing humanitarian pressures across southern Hebron.\n\nNo new incident specifically within Umm al-Khair was independently verified in the sources reviewed for the November 27–December 10 reporting period.\n\nProtection of civilian homes, agricultural land, water infrastructure and residents' access to essential services remains a priority.",
-            "textAr": "لا تزال أم الخير تواجه تحديات تتعلق بالتوسع الاستيطاني وحرية التنقل والوصول إلى الخدمات الأساسية وحماية منازل الفلسطينيين وسبل عيشهم.\n\nفي ١٦ نوفمبر، أفادت وكالة «وفا» بأن القوات الإسرائيلية أمرت محافظ الخليل ووفدًا أوروبيًا زائرًا بمغادرة القرية خلال زيارة هدفت إلى الاطلاع على الأوضاع التي يواجهها سكانها.\n\nلا تزال المخاوف الإنسانية في المنطقة كبيرة. ففي تقريره عن الوضع الإنساني المؤرخ في ٣ ديسمبر، وثّق مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) قيودًا منعت إيصال المياه الطارئة إلى عشرة تجمعات داخل منطقة إطلاق النار ٩١٨، التي حدّدتها إسرائيل في مسافر يطا. ويعتمد أكثر من ١٬٥٠٠ فلسطيني في تلك التجمعات على إمدادات المياه الطارئة منذ أواخر أبريل.\n\nفي ١٠ ديسمبر، أفادت وكالة «وفا» بوقوع أضرار إضافية طالت سبل العيش الزراعية للفلسطينيين قرب يطا، منها تدمير أكثر من ٦٠ شجرة مثمرة. كما وثّق التقرير أعمال إنشاء بنية تحتية للمياه تخدم بؤرة استيطانية في خربة أقواويس.\n\nومع أن هذه الوقائع الأخيرة تتعلق بتجمعات مجاورة، فإنها توفّر سياقًا مهمًا لفهم الضغوط الإنسانية المستمرة في جنوب الخليل.\n\nلم يُتحقق بصورة مستقلة من وقوع أي حادث جديد داخل أم الخير نفسها في المصادر التي جرت مراجعتها للفترة من ٢٧ نوفمبر إلى ١٠ ديسمبر.\n\nوتظل حماية منازل المدنيين والأراضي الزراعية والبنية التحتية للمياه وضمان وصول السكان إلى الخدمات الأساسية أولوية.",
+            "textEn": "On December 16, Israeli settlers reportedly assaulted Palestinian shepherds in Umm al-Khair and attempted to steal their livestock. Israeli forces subsequently detained four Palestinian residents.\n\nThe community continues to face threats to its homes, livelihoods and access to essential services. Restrictions on movement and recurring settler violence remain significant humanitarian concerns.\n\nProtection for residents, safe access to grazing lands, reliable water supplies and access to emergency healthcare remain priorities.",
+            "textAr": "في ١٦ ديسمبر، أفادت تقارير بأن مستوطنين إسرائيليين اعتدوا على رعاة فلسطينيين في أم الخير وحاولوا سرقة مواشيهم. واحتجزت القوات الإسرائيلية لاحقًا أربعة من السكان الفلسطينيين.\n\nلا يزال التجمع يواجه تهديدات تطال منازله وسبل عيش سكانه وقدرتهم على الوصول إلى الخدمات الأساسية. ولا تزال القيود المفروضة على الحركة وأعمال العنف المتكررة من جانب المستوطنين تثير قلقًا إنسانيًا بالغًا.\n\nتظل حماية السكان وضمان وصولهم الآمن إلى المراعي وتأمين إمدادات مياه موثوقة وإتاحة الرعاية الصحية الطارئة من الأولويات.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — November 16, 2026: Hebron governor and European delegation visit to Umm al-Khair",
-                    "labelAr": "وفا — ١٦ نوفمبر ٢٠٢٦: زيارة محافظ الخليل ووفد أوروبي إلى أم الخير",
-                    "url": "https://english.wafa.ps/Pages/Details/176989"
+                    "labelEn": "WAFA — December 16, 2026: Settler attacks and detentions in Masafer Yatta",
+                    "labelAr": "وفا — ١٦ ديسمبر ٢٠٢٦: اعتداءات المستوطنين والاحتجاز في مسافر يطا",
+                    "url": "https://english.wafa.ps/Pages/Details/177888"
                 },
                 {
-                    "labelEn": "WAFA — November 25, 2026: Displacement pressures and geographic context",
-                    "labelAr": "وفا — ٢٥ نوفمبر ٢٠٢٦: ضغوط التهجير والسياق الجغرافي",
-                    "url": "https://english.wafa.ps/Pages/Details/177311"
+                    "labelEn": "Sawa — December 16, 2026: Raids and arrests across the West Bank",
+                    "labelAr": "سوا — ١٦ ديسمبر ٢٠٢٦: مداهمات واعتقالات في أنحاء الضفة الغربية",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/16/israeli-forces-launch-widespread-raids-and-arrests-across-the-west-bank"
                 },
                 {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report and regional water access restrictions",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني والقيود على الوصول إلى المياه في المنطقة",
+                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian background",
+                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: خلفية عن الوضع الإنساني",
                     "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "WAFA — December 10, 2026: Agricultural damage and settlement infrastructure near Yatta",
-                    "labelAr": "وفا — ١٠ ديسمبر ٢٠٢٦: أضرار زراعية وبنية تحتية استيطانية قرب يطا",
-                    "url": "https://english.wafa.ps/Pages/Details/177722"
                 }
             ]
         },
@@ -231,43 +226,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Access to water, housing and agricultural land remains a serious humanitarian concern for Palestinian communities throughout Masafer Yatta.\n\nThe December 3 UN OCHA report documented the displacement of 50 Palestinians, including 34 children, following demolitions on November 24 and 25 in Khallet ath Thab'a, Mghayir al Abeed and Khirbet al Fakhit. These incidents preceded the current reporting period but were documented in the newly published report.\n\nAccording to OCHA, restrictions blocked emergency water trucks from reaching ten communities within Firing Zone 918 between November 24 and 30. More than 1,500 residents have relied on trucked water following damage to their supply network. Whether deliveries resumed after November 30 remains unconfirmed in the sources reviewed.\n\nUNICEF's December winter assessment also highlighted the increased vulnerability of displaced children and herding communities to cold weather, rainfall and disruptions to essential services.\n\nOn December 10, WAFA reported that Israeli settlers destroyed more than 60 fruit-bearing trees in Hawwara, east of Yatta. The same report described the installation of water pipes serving a settlement outpost in Khirbet Aqawis, within Masafer Yatta.\n\nOn December 9, WAFA reported, citing local activist Osama Makhamra, that Israeli forces searched several homes in Khirbet Hariba al-Nabi in Masafer Yatta and detained two residents.\n\nOn December 9, the Palestinian Prisoners’ Club reported that Israeli forces detained at least 50 Palestinians in a coordinated campaign across Ramallah and Al-Bireh, Nablus, Jenin and Hebron governorates.\n\nReliable water supplies, adequate winter shelter, access to education and healthcare, and the protection of agricultural livelihoods remain pressing humanitarian priorities.",
-            "textAr": "لا يزال الوصول إلى المياه والسكن والأراضي الزراعية مصدر قلق إنساني بالغ للتجمعات الفلسطينية في أنحاء مسافر يطا.\n\nوثّق تقرير مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) المؤرخ في ٣ ديسمبر نزوح ٥٠ فلسطينيًا، بينهم ٣٤ طفلًا، إثر عمليات هدم في ٢٤ و٢٥ نوفمبر في خلة الضبع ومغاير العبيد وخربة الفخيت. وسبقت هذه الوقائع فترة التقرير الحالي، لكن التقرير المنشور حديثًا وثّقها.\n\nبحسب أوتشا، منعت القيود صهاريج المياه المخصّصة للطوارئ من الوصول إلى عشرة تجمعات داخل منطقة إطلاق النار ٩١٨ بين ٢٤ و٣٠ نوفمبر. وقد اعتمد أكثر من ١٬٥٠٠ من السكان على المياه المنقولة بالصهاريج بعد تضرّر شبكة إمدادهم بالمياه. ولم تؤكّد المصادر التي جرت مراجعتها ما إذا كانت عمليات الإيصال قد استؤنفت بعد ٣٠ نوفمبر.\n\nوسلّط تقييم اليونيسف لأوضاع الشتاء في ديسمبر الضوء أيضًا على ازدياد تعرّض الأطفال النازحين وتجمّعات الرعاة لمخاطر البرد والأمطار وتعطّل الخدمات الأساسية.\n\nفي ١٠ ديسمبر، أفادت وكالة «وفا» بأن مستوطنين إسرائيليين دمّروا أكثر من ٦٠ شجرة مثمرة في هوّارة، شرق يطا. وتناول التقرير نفسه مدّ أنابيب مياه تخدم بؤرة استيطانية في خربة أقواويس داخل مسافر يطا.\n\nفي ٩ ديسمبر، أفادت وكالة «وفا»، نقلًا عن الناشط المحلي أسامة مخامرة، بأن القوات الإسرائيلية فتّشت عدة منازل في خربة حريبة النبي بمسافر يطا واحتجزت اثنين من سكانها.\n\nفي ٩ ديسمبر، أفاد نادي الأسير الفلسطيني بأن القوات الإسرائيلية احتجزت ما لا يقل عن ٥٠ فلسطينيًا خلال حملة منسّقة في محافظات رام الله والبيرة ونابلس وجنين والخليل.\n\nويظل توفير إمدادات مياه موثوقة ومأوى ملائم للشتاء، وضمان الوصول إلى التعليم والرعاية الصحية، وحماية سبل العيش الزراعية، من الأولويات الإنسانية الملحّة.",
+            "textEn": "On December 15, Israeli forces reportedly raided homes in Khirbet Maghayir al-Abid, detaining and assaulting members of the Makhamreh family.\n\nOn December 16, residents of Khirbet al-Fakhit successfully recovered a stolen flock of sheep. In the Zarit area, a Palestinian home and international solidarity activists were reportedly targeted by a settler.\n\nCommunities throughout Masafer Yatta continue to face threats of displacement, demolitions and violence.\n\nThe protection of families, homes, livestock, grazing lands and essential water infrastructure remains an urgent humanitarian priority.",
+            "textAr": "في ١٥ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية داهمت منازل في خربة مغاير العبيد واحتجزت أفرادًا من عائلة المخامرة واعتدت عليهم.\n\nفي ١٦ ديسمبر، تمكّن سكان خربة الفخيت من استعادة قطيع أغنام مسروق. وفي منطقة زريت، أفادت تقارير بأن مستوطنًا استهدف منزلًا فلسطينيًا ومتضامنين دوليين.\n\nلا تزال التجمعات في مختلف أنحاء مسافر يطا تواجه تهديدات بالتهجير والهدم والعنف.\n\nتظل حماية الأسر والمنازل والمواشي والمراعي والبنية التحتية الأساسية للمياه أولوية إنسانية عاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report on demolitions, displacement and emergency water access",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني بشأن الهدم والنزوح والوصول إلى المياه الطارئة",
+                    "labelEn": "WAFA — December 15, 2026: Raid in Khirbet Maghayir al-Abid",
+                    "labelAr": "وفا — ١٥ ديسمبر ٢٠٢٦: اقتحام خربة مغاير العبيد",
+                    "url": "https://english.wafa.ps/Pages/Details/177862"
+                },
+                {
+                    "labelEn": "WAFA — December 16, 2026: Settler attacks and detentions in Masafer Yatta",
+                    "labelAr": "وفا — ١٦ ديسمبر ٢٠٢٦: اعتداءات المستوطنين والاحتجاز في مسافر يطا",
+                    "url": "https://english.wafa.ps/Pages/Details/177888"
+                },
+                {
+                    "labelEn": "Sawa — December 16, 2026: Raids and arrests across the West Bank",
+                    "labelAr": "سوا — ١٦ ديسمبر ٢٠٢٦: مداهمات واعتقالات في أنحاء الضفة الغربية",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/16/israeli-forces-launch-widespread-raids-and-arrests-across-the-west-bank"
+                },
+                {
+                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian background",
+                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: خلفية عن الوضع الإنساني",
                     "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "UNICEF — December 2026: Gaza Strip and West Bank Winter Situation Update and Humanitarian Response",
-                    "labelAr": "اليونيسف — ديسمبر ٢٠٢٦: مستجدات أوضاع الشتاء والاستجابة الإنسانية في قطاع غزة والضفة الغربية",
-                    "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response"
-                },
-                {
-                    "labelEn": "WAFA — December 10, 2026: Agricultural damage near Yatta and settlement infrastructure in Khirbet Aqawis",
-                    "labelAr": "وفا — ١٠ ديسمبر ٢٠٢٦: أضرار زراعية قرب يطا وبنية تحتية استيطانية في خربة أقواويس",
-                    "url": "https://english.wafa.ps/Pages/Details/177722"
-                },
-                {
-                    "labelEn": "Xinhua — December 10, 2026: Prisoners’ Club account of December 9 arrests",
-                    "labelAr": "شينخوا — ١٠ ديسمبر ٢٠٢٦: إفادة نادي الأسير بشأن اعتقالات ٩ ديسمبر",
-                    "url": "https://www.chinadailyasia.com/hk/article/644051"
-                },
-                {
-                    "labelEn": "Ahram Online — December 9, 2026: West Bank arrest campaign",
-                    "labelAr": "الأهرام أونلاين — ٩ ديسمبر ٢٠٢٦: حملة الاعتقالات في الضفة الغربية",
-                    "url": "https://english.ahram.org.eg/NewsContentP/58/585494/War-on-Gaza/Israel-detains-dozens-of-Palestinians%2C-including-f.aspx"
-                },
-                {
-                    "labelEn": "WAFA — December 9, 2026: Detentions in Khirbet Hariba al-Nabi",
-                    "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: احتجاز فلسطينيين في خربة حريبة النبي",
-                    "url": "https://english.wafa.ps/Pages/Details/177711"
                 }
             ]
         },
@@ -420,43 +405,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Palestinian residents of Hebron's Old City continue to experience movement restrictions affecting their access to homes, education, employment and essential services.\n\nOn December 8, WAFA reported that Israeli forces closed the Al-Shuhada Street checkpoint in central Hebron. The closure prevented students and teachers from reaching Cordoba Mixed Elementary School and obstructed residents' access to their homes in Tel Rumeida and along Al-Shuhada Street.\n\nThe checkpoint remained closed at the time of publication. Its subsequent reopening has not been confirmed in the sources reviewed.\n\nAl Shorouk also reported restrictions affecting movement throughout the Old City, including residential neighborhoods, commercial areas and access to schools.\n\nThe humanitarian consequences of earlier military operations remain important context. In its November 26 report, UN OCHA documented psychological first aid provided to approximately 5,000 students in displacement-affected communities in Hebron City between November 15 and 22.\n\nOCHA's December 3 situation report documented continued humanitarian shelter assistance across several West Bank governorates, including Hebron. These regional assistance figures should not be interpreted as specific to Hebron City.\n\nOn December 9, the Palestinian Prisoners’ Club reported that Israeli forces detained at least 50 Palestinians in a coordinated campaign across Ramallah and Al-Bireh, Nablus, Jenin and Hebron governorates. The sources reviewed give no separate count for Hebron City.\n\nSafe access to education, residential properties, healthcare and commercial areas remains an important concern for Palestinian residents.",
-            "textAr": "لا يزال السكان الفلسطينيون في البلدة القديمة من الخليل يواجهون قيودًا على الحركة تؤثّر في وصولهم إلى منازلهم والتعليم والعمل والخدمات الأساسية.\n\nفي ٨ ديسمبر، أفادت وكالة «وفا» بأن القوات الإسرائيلية أغلقت حاجز شارع الشهداء وسط الخليل. ومنع الإغلاق الطلاب والمعلمين من الوصول إلى مدرسة قرطبة الأساسية المختلطة، وأعاق وصول السكان إلى منازلهم في تل الرميدة وعلى امتداد شارع الشهداء.\n\nظل الحاجز مغلقًا وقت نشر الخبر. ولم تؤكّد المصادر التي جرت مراجعتها إعادة فتحه لاحقًا.\n\nوأفادت «الشروق» أيضًا بوجود قيود على الحركة في أنحاء البلدة القديمة، شملت الأحياء السكنية والمناطق التجارية والوصول إلى المدارس.\n\nوتظل الآثار الإنسانية للعمليات العسكرية السابقة جزءًا مهمًا من السياق. ففي تقريره المؤرخ في ٢٦ نوفمبر، وثّق مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) تقديم الإسعاف النفسي الأولي لنحو ٥٬٠٠٠ طالب في تجمعات متأثرة بالنزوح في مدينة الخليل بين ١٥ و٢٢ نوفمبر.\n\nووثّق تقرير أوتشا عن الوضع الإنساني المؤرخ في ٣ ديسمبر استمرار تقديم مساعدات الإيواء الإنسانية في عدة محافظات بالضفة الغربية، منها محافظة الخليل. وتتعلق هذه الأرقام بالمساعدات المقدّمة على مستوى المنطقة، ولا تخصّ مدينة الخليل وحدها.\n\nفي ٩ ديسمبر، أفاد نادي الأسير الفلسطيني بأن القوات الإسرائيلية احتجزت ما لا يقل عن ٥٠ فلسطينيًا خلال حملة منسّقة في محافظات رام الله والبيرة ونابلس وجنين والخليل. ولا تورد المصادر التي جرت مراجعتها حصيلة منفصلة لمدينة الخليل.\n\nولا يزال الوصول الآمن إلى مرافق التعليم والعقارات السكنية وخدمات الرعاية الصحية والمناطق التجارية يشكّل مصدر قلق مهم للسكان الفلسطينيين.",
+            "textEn": "Between December 11 and 17, Hebron and its surrounding neighborhoods experienced reported settler attacks, military raids, arrests and restrictions on civilian movement.\n\nOn December 12, military restrictions in the Old City reportedly disrupted businesses and prevented Palestinian residents from accessing their homes.\n\nOn December 16, Israeli forces reportedly demolished the home of Bilal Jaber in Jallajel, leaving eight residents homeless. Additional arrests were reported throughout the city.\n\nEmergency shelter, winter assistance, protection of civilian homes and safe access to healthcare, education and essential supplies remain humanitarian priorities.",
+            "textAr": "بين ١١ و١٧ ديسمبر، أفادت تقارير بوقوع اعتداءات من مستوطنين ومداهمات عسكرية واعتقالات وفرض قيود على حركة المدنيين في الخليل والأحياء المحيطة بها.\n\nفي ١٢ ديسمبر، أفادت تقارير بأن القيود العسكرية في البلدة القديمة عطّلت النشاط التجاري ومنعت السكان الفلسطينيين من الوصول إلى منازلهم.\n\nفي ١٦ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية هدمت منزل بلال جابر في جلاجل، ما ترك ثمانية أشخاص بلا مأوى. ووردت أنباء عن اعتقالات إضافية في أنحاء المدينة.\n\nيظل توفير المأوى الطارئ والمساعدات الشتوية وحماية منازل المدنيين وضمان الوصول الآمن إلى الرعاية الصحية والتعليم والإمدادات الأساسية من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 8, 2026: Al-Shuhada Street checkpoint closure and disruption to Cordoba School",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦: إغلاق حاجز شارع الشهداء وتعطيل الوصول إلى مدرسة قرطبة",
-                    "url": "https://english.wafa.ps/Pages/Details/177670"
+                    "labelEn": "Anadolu Agency via Reuters Connect — December 12, 2026: Restrictions in Hebron’s Old City",
+                    "labelAr": "وكالة الأناضول عبر رويترز كونكت — ١٢ ديسمبر ٢٠٢٦: قيود في البلدة القديمة بالخليل",
+                    "url": "https://www.reutersconnect.com/item/israeli-forces-raid-west-banks-old-city-and-shut-down-palestinian-shops/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwVVNaUFRS"
                 },
                 {
-                    "labelEn": "Al Shorouk — December 2026: Movement restrictions affecting Hebron’s Old City",
-                    "labelAr": "الشروق — ديسمبر ٢٠٢٦: قيود على الحركة في البلدة القديمة من الخليل",
-                    "url": "https://alshorouk.ps/en/post?id=14958&slug=occupation-closes-martyrs-street-in-hebron-and-presses-on-with-restrictions-on-old-city-residents"
+                    "labelEn": "WAFA — December 16, 2026: Home demolition in Jallajel",
+                    "labelAr": "وفا — ١٦ ديسمبر ٢٠٢٦: هدم منزل في جلاجل",
+                    "url": "https://english.wafa.ps/Pages/Details/177891"
                 },
                 {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report and regional assistance",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني والمساعدات المقدّمة على مستوى المنطقة",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+                    "labelEn": "Sawa News Agency — December 16, 2026: Additional coverage of the Jallajel home demolition",
+                    "labelAr": "وكالة سوا الإخبارية — ١٦ ديسمبر ٢٠٢٦: تغطية إضافية لهدم المنزل في جلاجل",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/16/israeli-forces-demolish-inhabited-home-east-of-hebron-displacing-family-of-8"
                 },
                 {
-                    "labelEn": "UN OCHA — November 26, 2026: Historical context on psychological support for students in Hebron City",
-                    "labelAr": "أوتشا — ٢٦ نوفمبر ٢٠٢٦: سياق سابق عن الدعم النفسي للطلاب في مدينة الخليل",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026"
-                },
-                {
-                    "labelEn": "Xinhua — December 10, 2026: Prisoners’ Club account of December 9 arrests",
-                    "labelAr": "شينخوا — ١٠ ديسمبر ٢٠٢٦: إفادة نادي الأسير بشأن اعتقالات ٩ ديسمبر",
-                    "url": "https://www.chinadailyasia.com/hk/article/644051"
-                },
-                {
-                    "labelEn": "Ahram Online — December 9, 2026: West Bank arrest campaign",
-                    "labelAr": "الأهرام أونلاين — ٩ ديسمبر ٢٠٢٦: حملة الاعتقالات في الضفة الغربية",
-                    "url": "https://english.ahram.org.eg/NewsContentP/58/585494/War-on-Gaza/Israel-detains-dozens-of-Palestinians%2C-including-f.aspx"
+                    "labelEn": "Sawa — December 16, 2026: Raids and arrests across the West Bank",
+                    "labelAr": "سوا — ١٦ ديسمبر ٢٠٢٦: مداهمات واعتقالات في أنحاء الضفة الغربية",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/16/israeli-forces-launch-widespread-raids-and-arrests-across-the-west-bank"
                 }
             ]
         },
@@ -644,43 +619,28 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Residents of Beit Ummar observed a commercial strike on December 10 in mourning for Rani Yousef Ibrahim Shatat, a 33-year-old resident who was shot and killed the previous day near Efrat, south of Bethlehem.\n\nShatat was married and a father of three children.\n\nIsraeli forces had arrested him at his home in Beit Ummar on December 8.\n\nThe Palestinian Commission of Detainees' Affairs and Palestinian Prisoners' Club subsequently alleged that he had been severely beaten during his arrest and that the contents of his home had been damaged.\n\nOn December 9, the Palestinian Ministry of Health confirmed his death after receiving notification from the General Authority of Civil Affairs.\n\nPalestinian authorities identified the shooter as an Israeli settler.\n\nIsraeli military authorities subsequently identified the individual who shot Shatat as an inspector employed by the Civil Administration.\n\nIsraeli police stated that Shatat had been arrested on suspicion of weapons offenses and alleged that he attempted to assault a soldier and escape custody during his transfer.\n\nThe circumstances surrounding his death remain disputed.\n\nOn December 10, the Commission of Detainees' Affairs and Palestinian Prisoners' Club issued a joint statement calling for an independent investigation and accountability.\n\nThe Times of Israel reported that Israeli police and military police had opened investigations and that Shatat's body had been transferred for forensic examination.\n\nWAFA reported that his body had not been returned to his family as of December 10.\n\nCommercial establishments throughout Beit Ummar closed in mourning that day.\n\nThese developments raise serious concerns regarding the protection of detainees, the use of lethal force, access to independent investigations and the rights of bereaved families.",
-            "textAr": "شهدت بلدة بيت أمر إضرابًا تجاريًا في 10 ديسمبر حدادًا على راني يوسف إبراهيم شتات، أحد سكان البلدة البالغ من العمر 33 عامًا، الذي قُتل بالرصاص في اليوم السابق قرب إفرات، جنوب بيت لحم.\n\nكان شتات متزوجًا وأبًا لثلاثة أطفال.\n\nوكانت القوات الإسرائيلية قد اعتقلته من منزله في بيت أمر في 8 ديسمبر.\n\nوقالت هيئة شؤون الأسرى والمحررين ونادي الأسير الفلسطيني لاحقًا إنه تعرّض للضرب المبرح أثناء اعتقاله وإن محتويات منزله تعرّضت للتخريب.\n\nوفي 9 ديسمبر، أكدت وزارة الصحة الفلسطينية وفاته بعد تلقيها بلاغًا من الهيئة العامة للشؤون المدنية.\n\nوقالت الجهات الفلسطينية إن مطلق النار مستوطن إسرائيلي.\n\nوأفادت السلطات العسكرية الإسرائيلية لاحقًا بأن من أطلق النار على شتات مفتّش يعمل لدى الإدارة المدنية.\n\nوقالت الشرطة الإسرائيلية إن شتات اعتُقل للاشتباه في ارتكابه مخالفات تتعلق بالأسلحة، وزعمت أنه حاول الاعتداء على جندي والفرار من الحجز أثناء نقله.\n\nولا تزال ملابسات مقتله موضع خلاف.\n\nوفي 10 ديسمبر، أصدرت هيئة شؤون الأسرى والمحررين ونادي الأسير الفلسطيني بيانًا مشتركًا طالبا فيه بإجراء تحقيق مستقل ومحاسبة المسؤولين.\n\nوأفادت صحيفة تايمز أوف إسرائيل بأن الشرطة الإسرائيلية والشرطة العسكرية فتحتا تحقيقين، وبأن جثمان شتات نُقل لإجراء فحص طبّي شرعي.\n\nوأفادت وكالة وفا بأن جثمانه لم يُسلّم إلى عائلته حتى 10 ديسمبر.\n\nوأغلقت المحال والمؤسسات التجارية في أنحاء بيت أمر أبوابها ذلك اليوم حدادًا عليه.\n\nوتثير هذه التطورات مخاوف جدّية بشأن حماية المعتقلين واستخدام القوة المميتة وإمكانية إجراء تحقيقات مستقلة وحقوق العائلات الثكلى.",
+            "textEn": "On December 12, Israeli forces arrested four young Palestinian men following residential searches in Beit Ummar. Residents reported damage to household property.\n\nOn December 16, Israeli forces reportedly assaulted members of a Palestinian family during a raid in the Al-Zahlfan neighborhood, detaining a 17-year-old secondary school student.\n\nProtection of children, civilian homes, freedom of movement, access to education, medical assistance and legal support remain humanitarian priorities.",
+            "textAr": "في ١٢ ديسمبر، اعتقلت القوات الإسرائيلية أربعة شبان فلسطينيين عقب تفتيش منازل في بيت أمر. وأفاد السكان بتضرر ممتلكات منزلية.\n\nفي ١٦ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية اعتدت على أفراد أسرة فلسطينية خلال مداهمة في حي الزعلفان واحتجزت طالبًا في المرحلة الثانوية يبلغ من العمر ١٧ عامًا.\n\nتظل حماية الأطفال ومنازل المدنيين وحرية التنقل والوصول إلى التعليم والمساعدة الطبية والدعم القانوني من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA Arabic — December 9, 2026 — Death of Rani Shatat following his arrest",
-                    "labelAr": "وفا بالعربية — ٩ ديسمبر ٢٠٢٦ — مقتل راني شتات بعد اعتقاله",
-                    "url": "https://api.wafa.ps/news/2026/12/9/استشهاد-شاب-من-بيت-أمر-برصاص-مستعمر-قرب-بيت"
+                    "labelEn": "WAFA (French) — December 12, 2026: Arrests in Beit Ummar",
+                    "labelAr": "وفا (بالفرنسية) — ١٢ ديسمبر ٢٠٢٦: اعتقالات في بيت أمر",
+                    "url": "https://french.wafa.ps/Pages/Details/248966"
                 },
                 {
-                    "labelEn": "WAFA Arabic — December 10, 2026 — Commercial strike and calls for an independent investigation",
-                    "labelAr": "وفا بالعربية — ١٠ ديسمبر ٢٠٢٦ — الإضراب التجاري والمطالبة بتحقيق مستقل",
-                    "url": "https://www.wafa.ps/news/2026/12/10/هيئة-الأسرى-ونادي-الأسير-يطالبان-بتحقيق"
+                    "labelEn": "Sawa — December 16, 2026: Raids and arrests across the West Bank",
+                    "labelAr": "سوا — ١٦ ديسمبر ٢٠٢٦: مداهمات واعتقالات في أنحاء الضفة الغربية",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/16/israeli-forces-launch-widespread-raids-and-arrests-across-the-west-bank"
                 },
                 {
-                    "labelEn": "Commission of Detainees’ Affairs and Palestinian Prisoners’ Club — December 10, 2026 — Joint statement",
-                    "labelAr": "هيئة شؤون الأسرى والمحررين ونادي الأسير الفلسطيني — ١٠ ديسمبر ٢٠٢٦ — البيان المشترك",
-                    "url": "https://www.cda.gov.ps/index.php/ar/ar-news/hyyt-alasry-wnady-alasyr-yn-ayan-alshhyd-rany-ywsf-shtat-33-amaan-mn-bldt-byt-amr-alkhlyl-wytalban-bfth-thqyq-fy-zrwf-astshhadh"
-                },
-                {
-                    "labelEn": "Times of Israel — December 10, 2026 — Israeli authorities’ accounts and reported investigations",
-                    "labelAr": "تايمز أوف إسرائيل — ١٠ ديسمبر ٢٠٢٦ — روايات السلطات الإسرائيلية والتحقيقات المُبلّغ عنها",
-                    "url": "https://www.timesofisrael.com/palestinian-detainee-escapes-idf-custody-is-shot-dead-by-civil-administration-member/amp/"
-                },
-                {
-                    "labelEn": "Shireen Observatory — Memorial record for Rani Yousef Ibrahim Shatat",
-                    "labelAr": "مرصد شيرين — صفحة توثيق راني يوسف إبراهيم شتات",
-                    "url": "https://www.shireen.ps/en/martyrs/show/202608826/rani-yousef-ibrahim-shatat"
-                },
-                {
-                    "labelEn": "Arab Organisation for Human Rights in the UK — December 10, 2026 — Human rights analysis",
-                    "labelAr": "المنظمة العربية لحقوق الإنسان في بريطانيا — ١٠ ديسمبر ٢٠٢٦ — تحليل حقوقي",
-                    "url": "https://aohr.org.uk/settler-kills-handcuffed-palestinian-detainee-in-army-custody-near-bethlehem/"
+                    "labelEn": "Sada News — Beit Ummar",
+                    "labelAr": "صدى نيوز — بيت أمر",
+                    "url": "https://www.sadanews.ps/en/news/362220.html"
                 }
             ]
         },
@@ -747,58 +707,28 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Displaced residents of Jenin Refugee Camp face a further extension of restrictions preventing their return home.\n\nOn November 29, Israeli forces announced that the closure of Jenin, Tulkarm and Nur Shams refugee camps would continue until the end of January 2027, according to the December 3 UN OCHA humanitarian situation report.\n\nThe announcement prolongs the displacement crisis that began with Israeli military operations in early 2025.\n\nUNRWA's 2026 humanitarian progress report documented more than 34,000 displaced Palestinian refugees from the three northern camps and surrounding areas as of late June. This figure represents the combined affected population, not Jenin Refugee Camp alone.\n\nAn OHCHR report published on September 4 documented extensive infrastructure destruction, estimating that approximately 52 percent of structures within Jenin Refugee Camp had been damaged or destroyed by October 2025.\n\nUNRWA has continued providing education and healthcare services to displaced camp residents at alternative locations. OCHA also reported recent shelter assistance across several governorates, including Jenin.\n\nOn December 9, the Palestinian Prisoners’ Club reported that Israeli forces detained at least 50 Palestinians in a coordinated campaign across Ramallah and Al-Bireh, Nablus, Jenin and Hebron governorates.\n\nOn December 10, WAFA reporting carried by Qatar News Agency recorded eight arrests in towns and villages across Jenin governorate and 14 in total across Jenin, Tubas and Nablus. Sanad News Agency reported 15 across the same three governorates. The overall count remains unsettled. The sources reviewed do not place these arrests inside Jenin Refugee Camp.\n\nWith winter approaching and the camp closure extended, access to adequate accommodation, healthcare, education and essential supplies remains an important humanitarian concern.",
-            "textAr": "يواجه النازحون من مخيم جنين للاجئين تمديدًا جديدًا للقيود التي تحول دون عودتهم إلى منازلهم.\n\nفي ٢٩ نوفمبر، أعلنت القوات الإسرائيلية استمرار إغلاق مخيمات جنين وطولكرم ونور شمس للاجئين حتى نهاية يناير ٢٠٢٧، وفقًا لتقرير مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) عن الوضع الإنساني المؤرخ في ٣ ديسمبر.\n\nويطيل هذا الإعلان أمد أزمة النزوح التي بدأت مع العمليات العسكرية الإسرائيلية في أوائل عام ٢٠٢٥.\n\nوثّق تقرير الأونروا عن التقدّم في الاستجابة الإنسانية لعام ٢٠٢٦ نزوح أكثر من ٣٤٬٠٠٠ لاجئ فلسطيني من المخيمات الشمالية الثلاثة والمناطق المحيطة بها حتى أواخر يونيو. ويمثّل هذا الرقم إجمالي السكان المتأثرين في تلك المناطق مجتمعة، ولا يقتصر على مخيم جنين للاجئين.\n\nووثّق تقرير نشرته مفوضية الأمم المتحدة السامية لحقوق الإنسان في ٤ سبتمبر دمارًا واسع النطاق في البنية التحتية، وقدّر أن نحو ٥٢ في المئة من المنشآت داخل مخيم جنين للاجئين كانت قد تضررت أو دُمّرت بحلول أكتوبر ٢٠٢٥.\n\nوواصلت الأونروا تقديم خدمات التعليم والرعاية الصحية لسكان المخيم النازحين في مواقع بديلة. كما أفادت أوتشا بتقديم مساعدات إيواء مؤخرًا في عدة محافظات، منها محافظة جنين.\n\nفي ٩ ديسمبر، أفاد نادي الأسير الفلسطيني بأن القوات الإسرائيلية احتجزت ما لا يقل عن ٥٠ فلسطينيًا خلال حملة منسّقة في محافظات رام الله والبيرة ونابلس وجنين والخليل.\n\nفي ١٠ ديسمبر، أفادت وكالة «وفا»، بحسب ما نقلت عنها وكالة الأنباء القطرية، بثمانية اعتقالات في بلدات وقرى بمحافظة جنين، وبـ١٤ اعتقالًا في محافظات جنين وطوباس ونابلس مجتمعة. وذكرت وكالة «سند» للأنباء أن الحصيلة في المحافظات الثلاث بلغت ١٥. ولا تزال الحصيلة الإجمالية غير محسومة. ولا تشير المصادر التي جرت مراجعتها إلى وقوع هذه الاعتقالات داخل مخيم جنين للاجئين.\n\nومع اقتراب الشتاء وتمديد إغلاق المخيم، يظل الوصول إلى سكن ملائم ورعاية صحية وتعليم وإمدادات أساسية مصدر قلق إنساني مهم.",
+            "textEn": "Land Seizure and Threats to Reconstruction\n\nOn December 16, Israeli authorities reportedly issued a military order to seize approximately 93 dunams of land in Jenin City and its refugee camp for military purposes.\n\nThe order affects areas where Palestinian homes were previously demolished. Local officials warned that the restrictions could prevent displaced families from reclaiming their properties and rebuilding their homes.\n\nResidents displaced since early 2025 continue to face uncertainty, with the camp's closure reportedly extended through January 2027.\n\nEmergency housing, winter assistance, legal support for affected property owners, reconstruction and the safe return of displaced families remain urgent humanitarian priorities.",
+            "textAr": "الاستيلاء على الأراضي والتهديدات التي تواجه إعادة الإعمار\n\nفي ١٦ ديسمبر، أفادت تقارير بأن السلطات الإسرائيلية أصدرت أمرًا عسكريًا بالاستيلاء على نحو ٩٣ دونمًا من الأراضي في مدينة جنين ومخيمها للاجئين لأغراض عسكرية.\n\nيشمل الأمر مناطق هُدمت فيها سابقًا منازل فلسطينية. وحذّر مسؤولون محليون من أن القيود قد تمنع الأسر النازحة من استعادة ممتلكاتها وإعادة بناء منازلها.\n\nلا يزال السكان النازحون منذ مطلع عام ٢٠٢٥ يواجهون حالة من عدم اليقين، إذ أفادت تقارير بتمديد إغلاق المخيم حتى نهاية يناير ٢٠٢٧.\n\nيظل توفير السكن الطارئ والمساعدات الشتوية والدعم القانوني لأصحاب العقارات المتضررين وإعادة الإعمار والعودة الآمنة للأسر النازحة من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report on the November 29 extension of refugee camp closures",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني بشأن تمديد إغلاق مخيمات اللاجئين في ٢٩ نوفمبر",
+                    "labelEn": "WAFA — December 16, 2026: Military order to seize land in Jenin",
+                    "labelAr": "وفا — ١٦ ديسمبر ٢٠٢٦: أمر عسكري بالاستيلاء على أراضٍ في جنين",
+                    "url": "https://english.wafa.ps/Pages/Details/177903"
+                },
+                {
+                    "labelEn": "Arab News — December 17, 2026: Land seizure and displacement in Jenin Refugee Camp",
+                    "labelAr": "عرب نيوز — ١٧ ديسمبر ٢٠٢٦: الاستيلاء على الأراضي والتهجير في مخيم جنين",
+                    "url": "https://www.arabnews.com/middle-east/jenin-refugee-camp-faces-israeli-land-seizure-threat-amid-ongoing-military-campaign-3016762"
+                },
+                {
+                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian background on refugee camp closures",
+                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: خلفية إنسانية عن إغلاق مخيمات اللاجئين",
                     "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "UNRWA — October 19, 2026: Occupied Palestinian Territory Flash Appeal 2026 Progress Report",
-                    "labelAr": "الأونروا — ١٩ أكتوبر ٢٠٢٦: تقرير التقدّم المحرز في تنفيذ النداء العاجل لعام ٢٠٢٦ للأرض الفلسطينية المحتلة",
-                    "url": "https://www.unrwa.org/news-reports/reports/occupied-palestinian-territory-flash-appeal-2026-progress-report-back"
-                },
-                {
-                    "labelEn": "OHCHR — September 4, 2026: Displacement and infrastructure destruction in northern West Bank refugee camps",
-                    "labelAr": "مفوضية الأمم المتحدة السامية لحقوق الإنسان — ٤ سبتمبر ٢٠٢٦: النزوح ودمار البنية التحتية في مخيمات اللاجئين شمال الضفة الغربية",
-                    "url": "https://palestine.un.org/en/322146-israeli-forces-expelled-palestinian-refugees-three-west-bank-camps-violation-international"
-                },
-                {
-                    "labelEn": "UNRWA — Jenin Camp profile: Community background and humanitarian services",
-                    "labelAr": "الأونروا — نبذة عن مخيم جنين: خلفية عن المجتمع المحلي والخدمات الإنسانية",
-                    "url": "https://www.unrwa.org/where-we-work/our-locations/occupied-west-bank-including-east-jerusalem/jenin-camp"
-                },
-                {
-                    "labelEn": "Xinhua — December 10, 2026: Prisoners’ Club account of December 9 arrests",
-                    "labelAr": "شينخوا — ١٠ ديسمبر ٢٠٢٦: إفادة نادي الأسير بشأن اعتقالات ٩ ديسمبر",
-                    "url": "https://www.chinadailyasia.com/hk/article/644051"
-                },
-                {
-                    "labelEn": "Ahram Online — December 9, 2026: West Bank arrest campaign",
-                    "labelAr": "الأهرام أونلاين — ٩ ديسمبر ٢٠٢٦: حملة الاعتقالات في الضفة الغربية",
-                    "url": "https://english.ahram.org.eg/NewsContentP/58/585494/War-on-Gaza/Israel-detains-dozens-of-Palestinians%2C-including-f.aspx"
-                },
-                {
-                    "labelEn": "Qatar News Agency citing WAFA — December 10, 2026: Eight arrests in Jenin governorate, 14 overall",
-                    "labelAr": "وكالة الأنباء القطرية نقلًا عن وفا — ١٠ ديسمبر ٢٠٢٦: ثمانية اعتقالات في محافظة جنين و١٤ إجمالًا",
-                    "url": "https://qna.org.qa/en/news/news-details?date=10%2F12%2F2026&id=israeli-occupation-forces-arrest-14-palestinians-in-raids-across-west-bank"
-                },
-                {
-                    "labelEn": "Sanad News Agency — December 10, 2026: Separate count of 15 arrests",
-                    "labelAr": "وكالة سند للأنباء — ١٠ ديسمبر ٢٠٢٦: حصيلة أخرى بلغت ١٥ اعتقالًا",
-                    "url": "https://snd.ps/post/172630/الاحتلال-يعتقل-15-فلسطينيا-في-الضفة-الغربية"
-                },
-                {
-                    "labelEn": "Vozia — December 10, 2026: Comparison of arrest totals",
-                    "labelAr": "فوزيا — ١٠ ديسمبر ٢٠٢٦: مقارنة حصيلتي الاعتقالات",
-                    "url": "https://vozia.africa/story/west-bank-raids-14-palestinians-arrested-jenin-tubas-nablus-wafa-reports/"
                 }
             ]
         },
@@ -962,63 +892,23 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Residents of Ya'bad continue to experience military incursions, detentions and uncertainty surrounding movement restrictions.\n\nOn December 2, WAFA and the Palestine Media Agency reported an Israeli military operation involving searches of residential properties and the detention of several Palestinian residents.\n\nAccording to local sources cited by both outlets, Israeli forces temporarily used a private residence to question detainees. Some residents were subsequently released, while others remained detained when the reports were published. Their subsequent status has not been confirmed.\n\nMovement restrictions remain an additional concern for the community.\n\nB'Tselem's checkpoint inventory documents the installation of three road gates on October 12, 2026, affecting Ya'bad's eastern entrance and connections to surrounding roads, including the route toward Jenin.\n\nAlthough B'Tselem lists these gates as open, WAFA previously documented temporary closures on October 25 that disrupted travel between Ya'bad and neighboring communities.\n\nThese historical incidents illustrate the uncertainty residents face when traveling between communities, accessing agricultural land and reaching essential services.\n\nUN OCHA's December 3 humanitarian situation report provides broader regional context, documenting continuing displacement, movement restrictions and humanitarian assistance across the West Bank.\n\nOn December 9, the Palestinian Prisoners’ Club reported that Israeli forces detained at least 50 Palestinians in a coordinated campaign across Ramallah and Al-Bireh, Nablus, Jenin and Hebron governorates.\n\nOn December 10, WAFA reporting carried by Qatar News Agency recorded eight arrests in towns and villages across Jenin governorate and 14 in total across Jenin, Tubas and Nablus. Sanad News Agency reported 15 across the same three governorates. The overall count remains unsettled. The sources reviewed do not establish any additional arrests in Ya’bad on December 9 or 10.\n\nThe protection of civilian residents, reliable access to essential services and freedom of movement remain important concerns for Ya'bad.",
-            "textAr": "لا يزال سكان يعبد يواجهون اقتحامات عسكرية واحتجازات وحالة من عدم اليقين بشأن القيود المفروضة على الحركة.\n\nفي ٢ ديسمبر، أفادت وكالة «وفا» ووكالة فلسطين للإعلام بوقوع عملية عسكرية إسرائيلية شملت تفتيش منازل واحتجاز عدد من السكان الفلسطينيين.\n\nوبحسب مصادر محلية نقلت عنها الوكالتان، استخدمت القوات الإسرائيلية منزلًا خاصًا بصورة مؤقتة لاستجواب المحتجزين. وأُفرج لاحقًا عن بعض السكان، فيما ظل آخرون محتجزين وقت نشر التقريرين. ولم يتأكد وضعهم بعد ذلك.\n\nولا تزال القيود على الحركة مصدر قلق إضافي لسكان البلدة.\n\nوتوثّق قائمة الحواجز العسكرية التي أعدّتها «بتسيلم» تركيب ثلاث بوابات على الطرق في ١٢ أكتوبر ٢٠٢٦، تؤثّر في المدخل الشرقي ليعبد والطرق المتصلة بها، ومنها الطريق المؤدي إلى جنين.\n\nومع أن «بتسيلم» تُدرج هذه البوابات على أنها مفتوحة، فقد وثّقت وكالة «وفا» سابقًا إغلاقات مؤقتة في ٢٥ أكتوبر عطّلت التنقل بين يعبد والتجمعات المجاورة.\n\nوتوضح هذه الوقائع السابقة حالة عدم اليقين التي يواجهها السكان عند التنقل بين التجمعات، والوصول إلى الأراضي الزراعية، والحصول على الخدمات الأساسية.\n\nويقدّم تقرير مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) عن الوضع الإنساني المؤرخ في ٣ ديسمبر سياقًا إقليميًا أوسع، إذ يوثّق استمرار النزوح والقيود على الحركة وتقديم المساعدات الإنسانية في أنحاء الضفة الغربية.\n\nفي ٩ ديسمبر، أفاد نادي الأسير الفلسطيني بأن القوات الإسرائيلية احتجزت ما لا يقل عن ٥٠ فلسطينيًا خلال حملة منسّقة في محافظات رام الله والبيرة ونابلس وجنين والخليل.\n\nفي ١٠ ديسمبر، أفادت وكالة «وفا»، بحسب ما نقلت عنها وكالة الأنباء القطرية، بثمانية اعتقالات في بلدات وقرى بمحافظة جنين، وبـ١٤ اعتقالًا في محافظات جنين وطوباس ونابلس مجتمعة. وذكرت وكالة «سند» للأنباء أن الحصيلة في المحافظات الثلاث بلغت ١٥. ولا تزال الحصيلة الإجمالية غير محسومة. ولم تثبت المصادر التي جرت مراجعتها وقوع اعتقالات إضافية في يعبد في ٩ أو ١٠ ديسمبر.\n\nوتظل حماية السكان المدنيين، وضمان الوصول إلى الخدمات الأساسية بصورة موثوقة، وحرية التنقل، من الشواغل المهمة في يعبد.",
+            "textEn": "Military Arrests and Agricultural Destruction\n\nOn December 14, Israeli forces reportedly arrested seven Palestinians during military raids in Ya'bad, including a father and his son.\n\nOn December 17, Israeli settlers reportedly brought livestock into residential areas and olive groves in the neighboring community of Khirbet Masoud, damaging agricultural crops.\n\nKhirbet Masoud continues to experience recurring settler attacks targeting residents, agricultural lands and livelihoods.\n\nProtection of civilian homes, agricultural land, access to essential services and legal assistance for detained residents remain humanitarian priorities.",
+            "textAr": "اعتقالات عسكرية وتدمير المحاصيل الزراعية\n\nفي ١٤ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية اعتقلت سبعة فلسطينيين خلال مداهمات عسكرية في يعبد، بينهم أب وابنه.\n\nفي ١٧ ديسمبر، أفادت تقارير بأن مستوطنين إسرائيليين أدخلوا مواشيهم إلى مناطق سكنية وبساتين زيتون في خربة مسعود المجاورة، ما ألحق أضرارًا بالمحاصيل الزراعية.\n\nلا تزال خربة مسعود تتعرض لاعتداءات متكررة من المستوطنين تستهدف السكان والأراضي الزراعية وسبل العيش.\n\nتظل حماية منازل المدنيين والأراضي الزراعية وضمان الوصول إلى الخدمات الأساسية وتقديم المساعدة القانونية للسكان المحتجزين من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 2, 2026: Military incursion and detention of residents in Ya’bad (French)",
-                    "labelAr": "وفا — ٢ ديسمبر ٢٠٢٦: اقتحام عسكري واحتجاز سكان في يعبد (بالفرنسية)",
-                    "url": "https://french.wafa.ps/Pages/Details/248768"
+                    "labelEn": "Akhbar Palestine — December 14, 2026: Seven arrests in Ya'bad",
+                    "labelAr": "أخبار فلسطين — ١٤ ديسمبر ٢٠٢٦: اعتقال سبعة فلسطينيين في يعبد",
+                    "url": "https://akhbarpalestine.com/en/israeli-raids-arrest-15-palestinians-west-bank-en-57608/"
                 },
                 {
-                    "labelEn": "Palestine Media Agency — December 2, 2026: Residential searches, detentions and field interrogations",
-                    "labelAr": "وكالة فلسطين للإعلام — ٢ ديسمبر ٢٠٢٦: تفتيش منازل واحتجازات وتحقيقات ميدانية",
-                    "url": "https://pmedia.ps/2026/12/02/occupation-forces-raid-yabad-town-conducting-arrests-and-field-interrogations/?lang=en"
-                },
-                {
-                    "labelEn": "B’Tselem — Military Checkpoint Inventory: Road gates installed on October 12, 2026",
-                    "labelAr": "بتسيلم — قائمة الحواجز العسكرية: بوابات على الطرق رُكّبت في ١٢ أكتوبر ٢٠٢٦",
-                    "url": "https://www.btselem.org/node/211213?order=field_district_term&sort=asc"
-                },
-                {
-                    "labelEn": "WAFA — October 25, 2026: Historical context on road gate closures affecting communities near Jenin",
-                    "labelAr": "وفا — ٢٥ أكتوبر ٢٠٢٦: سياق سابق عن إغلاق بوابات الطرق وتأثيره في التجمعات قرب جنين",
-                    "url": "https://english.wafa.ps/Pages/Details/176261"
-                },
-                {
-                    "labelEn": "UN OCHA — December 3, 2026: Regional humanitarian situation report",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني على مستوى المنطقة",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "Xinhua — December 10, 2026: Prisoners’ Club account of December 9 arrests",
-                    "labelAr": "شينخوا — ١٠ ديسمبر ٢٠٢٦: إفادة نادي الأسير بشأن اعتقالات ٩ ديسمبر",
-                    "url": "https://www.chinadailyasia.com/hk/article/644051"
-                },
-                {
-                    "labelEn": "Ahram Online — December 9, 2026: West Bank arrest campaign",
-                    "labelAr": "الأهرام أونلاين — ٩ ديسمبر ٢٠٢٦: حملة الاعتقالات في الضفة الغربية",
-                    "url": "https://english.ahram.org.eg/NewsContentP/58/585494/War-on-Gaza/Israel-detains-dozens-of-Palestinians%2C-including-f.aspx"
-                },
-                {
-                    "labelEn": "Qatar News Agency citing WAFA — December 10, 2026: Eight arrests in Jenin governorate, 14 overall",
-                    "labelAr": "وكالة الأنباء القطرية نقلًا عن وفا — ١٠ ديسمبر ٢٠٢٦: ثمانية اعتقالات في محافظة جنين و١٤ إجمالًا",
-                    "url": "https://qna.org.qa/en/news/news-details?date=10%2F12%2F2026&id=israeli-occupation-forces-arrest-14-palestinians-in-raids-across-west-bank"
-                },
-                {
-                    "labelEn": "Sanad News Agency — December 10, 2026: Separate count of 15 arrests",
-                    "labelAr": "وكالة سند للأنباء — ١٠ ديسمبر ٢٠٢٦: حصيلة أخرى بلغت ١٥ اعتقالًا",
-                    "url": "https://snd.ps/post/172630/الاحتلال-يعتقل-15-فلسطينيا-في-الضفة-الغربية"
-                },
-                {
-                    "labelEn": "Vozia — December 10, 2026: Comparison of arrest totals",
-                    "labelAr": "فوزيا — ١٠ ديسمبر ٢٠٢٦: مقارنة حصيلتي الاعتقالات",
-                    "url": "https://vozia.africa/story/west-bank-raids-14-palestinians-arrested-jenin-tubas-nablus-wafa-reports/"
+                    "labelEn": "WAFA — December 17, 2026: Crop damage in Khirbet Masoud",
+                    "labelAr": "وفا — ١٧ ديسمبر ٢٠٢٦: إتلاف محاصيل زراعية في خربة مسعود",
+                    "url": "https://english.wafa.ps/Pages/Details/177921"
                 }
             ]
         },
@@ -1175,35 +1065,14 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Displaced Palestinian families from Tulkarm Refugee Camp face a further extension of restrictions preventing their return home.\n\nOn November 29, WAFA reported that Israeli authorities had extended military restrictions affecting Tulkarm and Nur Shams refugee camps until January 31, 2027.\n\nThe Popular Committee for Services in Tulkarm Camp expressed concern that the decision would prolong displacement, economic hardship and uncertainty for affected families. The committee called for residents to be permitted to return safely to their homes.\n\nUN OCHA confirmed the extension in its humanitarian situation report dated December 3, noting that thousands of refugee families across Tulkarm, Nur Shams and Jenin remain displaced following military operations that began in early 2025.\n\nEarlier reporting on November 18 documented the closure of camp entrances and military land seizure orders affecting areas where homes had previously been demolished. These developments raised concerns regarding future reconstruction.\n\nUNRWA's camp profile records 28,673 registered Palestinian refugees in 2025. This registration figure does not represent the camp's current resident population or an independently verified displacement count.\n\nUNRWA also reports that the camp's four schools and primary healthcare centre are not operational, with services provided to displaced residents at alternative locations.\n\nAs winter approaches, adequate accommodation, uninterrupted education, healthcare access and the ability of displaced families to return safely remain important humanitarian concerns.",
-            "textAr": "تواجه العائلات الفلسطينية النازحة من مخيم طولكرم للاجئين تمديدًا جديدًا للقيود التي تحول دون عودتها إلى منازلها.\n\nفي ٢٩ نوفمبر، أفادت وكالة «وفا» بأن السلطات الإسرائيلية مدّدت القيود العسكرية المفروضة على مخيمي طولكرم ونور شمس للاجئين حتى ٣١ يناير ٢٠٢٧.\n\nوأعربت اللجنة الشعبية لخدمات مخيم طولكرم عن قلقها من أن يطيل القرار أمد النزوح والضائقة الاقتصادية وحالة عدم اليقين لدى العائلات المتضررة. ودعت اللجنة إلى السماح للسكان بالعودة إلى منازلهم بأمان.\n\nوأكّد مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) هذا التمديد في تقريره عن الوضع الإنساني المؤرخ في ٣ ديسمبر، مشيرًا إلى أن آلاف العائلات اللاجئة من مخيمات طولكرم ونور شمس وجنين لا تزال نازحة إثر العمليات العسكرية التي بدأت في أوائل عام ٢٠٢٥.\n\nوكانت تقارير سابقة في ١٨ نوفمبر قد وثّقت إغلاق مداخل المخيم وصدور أوامر عسكرية بالاستيلاء على أراضٍ في مناطق هُدمت فيها منازل من قبل. وأثارت هذه التطورات مخاوف بشأن إمكانية إعادة الإعمار مستقبلًا.\n\nوتشير نبذة الأونروا عن المخيم إلى تسجيل ٢٨٬٦٧٣ لاجئًا فلسطينيًا في عام ٢٠٢٥. ولا يمثّل رقم التسجيل هذا عدد المقيمين حاليًا في المخيم أو إحصاءً للنازحين جرى التحقق منه بصورة مستقلة.\n\nوتفيد الأونروا أيضًا بأن مدارس المخيم الأربع ومركز الرعاية الصحية الأولية فيه متوقفة عن العمل، وأن الخدمات تُقدّم للسكان النازحين في مواقع بديلة.\n\nومع اقتراب الشتاء، يظل توفير سكن ملائم واستمرار التعليم وإتاحة الرعاية الصحية وتمكين العائلات النازحة من العودة بأمان من الشواغل الإنسانية المهمة.",
+            "textEn": "Displaced Residents Await Safe Return\n\nOn December 11, displaced residents of Tulkarm Refugee Camp expressed cautious optimism following the change in Israeli leadership, hoping for an opportunity to return to their homes and rebuild their lives.\n\nDespite these hopes, military restrictions announced on November 29 remain scheduled to continue through January 31, 2027.\n\nPrevious land seizure orders and extensive destruction of civilian infrastructure continue to threaten reconstruction and the restoration of community life.\n\nUNRWA continues to provide education and healthcare services to displaced residents at alternative locations.\n\nAdequate winter accommodation, financial assistance, access to healthcare and education, reconstruction and the safe return of displaced families remain urgent humanitarian priorities.",
+            "textAr": "السكان النازحون ينتظرون العودة الآمنة\n\nفي ١١ ديسمبر، أعرب السكان النازحون من مخيم طولكرم عن تفاؤل حذر عقب التغيير في القيادة الإسرائيلية، آملين أن تتاح لهم فرصة العودة إلى منازلهم وإعادة بناء حياتهم.\n\nورغم هذه الآمال، لا يزال من المقرر أن تستمر القيود العسكرية التي أُعلن عنها في ٢٩ نوفمبر حتى ٣١ يناير ٢٠٢٧.\n\nلا تزال أوامر الاستيلاء السابقة على الأراضي والدمار الواسع الذي لحق بالبنية التحتية المدنية يهددان إعادة الإعمار وعودة الحياة المجتمعية إلى طبيعتها.\n\nتواصل الأونروا تقديم خدمات التعليم والرعاية الصحية للسكان النازحين في مواقع بديلة.\n\nيظل توفير سكن ملائم لفصل الشتاء ومساعدات مالية وضمان الوصول إلى الرعاية الصحية والتعليم وإعادة الإعمار والعودة الآمنة للأسر النازحة من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
-            "sources": [
-                {
-                    "labelEn": "WAFA — November 29, 2026: Extension of military restrictions and response from the Tulkarm Camp Popular Committee",
-                    "labelAr": "وفا — ٢٩ نوفمبر ٢٠٢٦: تمديد القيود العسكرية وردّ اللجنة الشعبية لخدمات مخيم طولكرم",
-                    "url": "https://english.wafa.ps/Pages/Details/177405"
-                },
-                {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report confirming extended closures of northern refugee camps",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني يؤكد تمديد إغلاق مخيمات اللاجئين في شمال الضفة الغربية",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "WAFA — November 18, 2026: Historical context on camp entrance closures and military land seizure orders",
-                    "labelAr": "وفا — ١٨ نوفمبر ٢٠٢٦: سياق سابق بشأن إغلاق مداخل المخيم وأوامر الاستيلاء العسكري على الأراضي",
-                    "url": "https://english.wafa.ps/Pages/Details/177106"
-                },
-                {
-                    "labelEn": "UNRWA — Tulkarm Camp profile: Registered refugees, infrastructure, education and healthcare services",
-                    "labelAr": "الأونروا — نبذة عن مخيم طولكرم: اللاجئون المسجلون والبنية التحتية وخدمات التعليم والرعاية الصحية",
-                    "url": "https://www.unrwa.org/where-we-work/our-locations/occupied-west-bank-including-east-jerusalem/tulkarm-camp"
-                }
-            ]
+            "sources": []
         },
         "locationMap": {
             "embedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=35.02532%2C32.30378%2C35.04532%2C32.32378&layer=mapnik&marker=32.31378%2C35.03532",
@@ -1353,45 +1222,14 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Displaced families from Nur Shams Refugee Camp continue to face restrictions on returning home, extensive infrastructure damage and uncertainty regarding reconstruction.\n\nOn December 8, WAFA reported the detention of 14 Palestinians across Ramallah, Nablus and Tulkarm governorates, according to a December 9 report published by IPAN. The available reporting does not establish whether any of these arrests occurred specifically within Nur Shams Refugee Camp.\n\nOn November 29, Israeli authorities extended military restrictions affecting Nur Shams and Tulkarm refugee camps until January 31, 2027.\n\nUN OCHA confirmed the extension in its December 3 humanitarian situation report. The closure prolongs the displacement of Palestinian refugee families following Israeli military operations that began in early 2025.\n\nEarlier reporting published by Qatar News Agency on November 24 documented the detention of five former Palestinian prisoners from Nur Shams and the neighboring Iktaba suburb combined. These arrests occurred before the current reporting period.\n\nOn November 17, WAFA reported concerns raised by the Tulkarm Camp Popular Committee regarding military land seizure orders covering areas of Nur Shams and Tulkarm camps where residential properties had previously been demolished. The committee warned that these orders could obstruct future reconstruction.\n\nA September 4 report from the UN Human Rights Office documented that approximately 48 percent of structures in Nur Shams Refugee Camp had been damaged or destroyed by October 2025.\n\nThe continued displacement of families during winter raises concerns regarding adequate shelter, financial hardship, access to essential services and the possibility of safely returning home.",
-            "textAr": "لا تزال العائلات النازحة من مخيم نور شمس للاجئين تواجه قيودًا على العودة إلى منازلها، وأضرارًا واسعة في البنية التحتية، وحالة من عدم اليقين بشأن إعادة الإعمار.\n\nفي ٨ ديسمبر، أفادت وكالة «وفا» باحتجاز ١٤ فلسطينيًا في محافظات رام الله ونابلس وطولكرم، وفقًا لتقرير نشرته شبكة «آيبان» في ٩ ديسمبر. ولا تبيّن التقارير المتاحة ما إذا وقع أيّ من هذه الاعتقالات داخل مخيم نور شمس للاجئين تحديدًا.\n\nفي ٢٩ نوفمبر، مدّدت السلطات الإسرائيلية القيود العسكرية المفروضة على مخيمي نور شمس وطولكرم للاجئين حتى ٣١ يناير ٢٠٢٧.\n\nوأكّد مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) هذا التمديد في تقريره عن الوضع الإنساني المؤرخ في ٣ ديسمبر. ويطيل الإغلاق أمد نزوح العائلات الفلسطينية اللاجئة في أعقاب العمليات العسكرية الإسرائيلية التي بدأت في أوائل عام ٢٠٢٥.\n\nووثّقت تغطية سابقة نشرتها وكالة الأنباء القطرية في ٢٤ نوفمبر احتجاز خمسة أسرى فلسطينيين سابقين من مخيم نور شمس وضاحية اكتابا المجاورة مجتمعتين. وسبق وقوع هذه الاعتقالات فترة التقرير الحالي.\n\nوفي ١٧ نوفمبر، نقلت وكالة «وفا» مخاوف اللجنة الشعبية لخدمات مخيم طولكرم بشأن أوامر عسكرية بالاستيلاء على أراضٍ في مناطق من مخيمي نور شمس وطولكرم سبق أن هُدمت فيها عقارات سكنية. وحذّرت اللجنة من أن هذه الأوامر قد تعرقل إعادة الإعمار مستقبلًا.\n\nووثّق تقرير أصدرته مفوضية الأمم المتحدة السامية لحقوق الإنسان في ٤ سبتمبر أن نحو ٤٨ في المئة من المنشآت في مخيم نور شمس للاجئين كانت قد تضررت أو دُمّرت بحلول أكتوبر ٢٠٢٥.\n\nويثير استمرار نزوح العائلات خلال الشتاء مخاوف بشأن توافر المأوى الملائم، والضائقة المالية، والوصول إلى الخدمات الأساسية، وإمكانية العودة إلى المنازل بأمان.",
+            "textEn": "Displaced Families Face Housing and Economic Hardship\n\nOn December 11, displaced residents of Nur Shams Refugee Camp spoke about the financial hardship, separation of families and housing insecurity resulting from their prolonged displacement.\n\nResidents expressed hope that they would be permitted to return home, resume employment and rebuild their community.\n\nMilitary restrictions remain scheduled through January 31, 2027. Previous land seizure orders continue to threaten reconstruction and the recovery of civilian property.\n\nUNRWA continues to provide education and healthcare services at alternative locations while facilities inside the camp remain inaccessible.\n\nWinter accommodation, financial assistance, family reunification, employment opportunities, reconstruction and the safe return of displaced residents remain urgent humanitarian priorities.",
+            "textAr": "الأسر النازحة تواجه صعوبات سكنية واقتصادية\n\nفي ١١ ديسمبر، تحدث السكان النازحون من مخيم نور شمس عن الضائقة المالية وتشتت الأسر وانعدام الاستقرار السكني نتيجة نزوحهم المطوّل.\n\nأعرب السكان عن أملهم في أن يُسمح لهم بالعودة إلى منازلهم واستئناف عملهم وإعادة بناء مجتمعهم.\n\nلا يزال من المقرر أن تستمر القيود العسكرية حتى ٣١ يناير ٢٠٢٧. ولا تزال أوامر الاستيلاء السابقة على الأراضي تهدد إعادة الإعمار واستعادة المدنيين لممتلكاتهم.\n\nتواصل الأونروا تقديم خدمات التعليم والرعاية الصحية في مواقع بديلة، فيما لا يزال الوصول إلى المرافق داخل المخيم متعذرًا.\n\nيظل توفير السكن لفصل الشتاء والمساعدات المالية ولمّ شمل الأسر وتوفير فرص العمل وإعادة الإعمار والعودة الآمنة للسكان النازحين من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
-            "sources": [
-                {
-                    "labelEn": "IPAN — December 9, 2026: Daily report summarizing December 8 arrests across several governorates",
-                    "labelAr": "آيبان — ٩ ديسمبر ٢٠٢٦: تقرير يومي يلخّص اعتقالات ٨ ديسمبر في عدة محافظات",
-                    "url": "https://ipan.au/storage/daily-news/2026-12-09/daily_report.pdf"
-                },
-                {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report confirming extended refugee camp closures",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني يؤكد تمديد إغلاق مخيمات اللاجئين",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "WAFA — November 29, 2026: Extension of military restrictions until January 31, 2027",
-                    "labelAr": "وفا — ٢٩ نوفمبر ٢٠٢٦: تمديد القيود العسكرية حتى ٣١ يناير ٢٠٢٧",
-                    "url": "https://english.wafa.ps/Pages/Details/177405"
-                },
-                {
-                    "labelEn": "Qatar News Agency — November 24, 2026: Historical context on arrests affecting Nur Shams and Iktaba",
-                    "labelAr": "وكالة الأنباء القطرية — ٢٤ نوفمبر ٢٠٢٦: سياق سابق بشأن اعتقالات في نور شمس واكتابا",
-                    "url": "https://qna.org.qa/en/news/news-details?date=24%2F11%2F2026&id=israeli-occupation-forces-launch-widespread-arrest-campaign-detain-23-palestinians-in-west-bank"
-                },
-                {
-                    "labelEn": "WAFA — November 17, 2026: Military land seizure orders and reconstruction concerns",
-                    "labelAr": "وفا — ١٧ نوفمبر ٢٠٢٦: أوامر الاستيلاء العسكري على الأراضي ومخاوف بشأن إعادة الإعمار",
-                    "url": "https://english.wafa.ps/Pages/Details/177089"
-                },
-                {
-                    "labelEn": "OHCHR — September 4, 2026: Historical assessment of displacement and structural damage",
-                    "labelAr": "مفوضية الأمم المتحدة السامية لحقوق الإنسان — ٤ سبتمبر ٢٠٢٦: تقييم سابق للنزوح والأضرار التي لحقت بالمنشآت",
-                    "url": "https://palestine.un.org/en/322146-israeli-forces-expelled-palestinian-refugees-three-west-bank-camps-violation-international"
-                }
-            ]
+            "sources": []
         },
         "locationMap": {
             "embedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=35.04981%2C32.30804%2C35.06981%2C32.32804&layer=mapnik&marker=32.31804%2C35.05981",
@@ -1551,50 +1389,14 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Palestinian families in Khirbet Ras al-Ahmar continue to face military restrictions, temporary evacuation orders, attacks on property and disruptions to essential services and agricultural livelihoods.\n\nOn November 30, Israeli authorities notified seven Palestinian families that they would be required to temporarily leave their residences for military training.\n\nOn December 1, the evacuation order was enforced for ten hours, from 5 a.m. until 3 p.m.\n\nOn December 3, WAFA reported that Israeli settlers targeted Palestinian property within the community.\n\nOn December 4, according to local settlement-monitoring activist Mutaz Basharat, settlers damaged an electrical distribution facility and severed a supply cable, interrupting electricity service for six households.\n\nOn December 5, Quds News published an account of severe restrictions affecting the community. The report described four closed access gates, with residents permitted to travel during two daily windows of 15 minutes each.\n\nQuds News also reported that 30 families had departed the community amid prolonged restrictions, alongside disruptions to children's education and livestock-based livelihoods. This is a cumulative figure rather than the number of families displaced during the current reporting period.\n\nOn December 9, WAFA reported that dozens of Israeli settlers pursued Palestinian livestock herders near their residences, interfering with their access to grazing areas.\n\nEarlier UN OCHA reporting dated October 2 documented damage to a water pipeline affecting approximately 47 households on September 25. Access restrictions also disrupted school attendance for ten children.\n\nThe combined effects of restricted movement, interruptions to electricity and water supplies, pressure on agricultural livelihoods and repeated temporary evacuations remain significant humanitarian concerns for the community.",
-            "textAr": "لا تزال العائلات الفلسطينية في خربة الرأس الأحمر تواجه قيودًا عسكرية وأوامر إخلاء مؤقتة واعتداءات على الممتلكات، فضلًا عن تعطّل الخدمات الأساسية وتضرّر سبل العيش الزراعية.\n\nفي ٣٠ نوفمبر، أخطرت السلطات الإسرائيلية سبع عائلات فلسطينية بوجوب مغادرة مساكنها مؤقتًا لإجراء تدريبات عسكرية.\n\nوفي ١ ديسمبر، نُفّذ أمر الإخلاء لمدة عشر ساعات، من الخامسة صباحًا حتى الثالثة بعد الظهر.\n\nوفي ٣ ديسمبر، أفادت وكالة «وفا» بأن مستوطنين إسرائيليين استهدفوا ممتلكات فلسطينية داخل التجمع.\n\nوفي ٤ ديسمبر، أفاد الناشط المحلي معتز بشارات، الذي يرصد الأنشطة الاستيطانية، بأن مستوطنين ألحقوا أضرارًا بمنشأة لتوزيع الكهرباء وقطعوا كابل تغذية، مما أدى إلى انقطاع التيار الكهربائي عن ست أسر.\n\nوفي ٥ ديسمبر، نشرت شبكة «قدس الإخبارية» تقريرًا عن القيود الشديدة المفروضة على التجمع. ووصف التقرير إغلاق أربع بوابات تؤدي إليه، مع السماح للسكان بالتنقل خلال فترتين يوميًا مدة كل منهما ١٥ دقيقة.\n\nوأفادت شبكة «قدس الإخبارية» أيضًا بأن ٣٠ عائلة غادرت التجمع في ظل القيود المطوّلة، بالتزامن مع تعطّل تعليم الأطفال وتضرّر سبل العيش القائمة على تربية المواشي. وهذا رقم تراكمي ولا يمثّل عدد العائلات التي نزحت خلال فترة التقرير الحالي وحدها.\n\nوفي ٩ ديسمبر، أفادت وكالة «وفا» بأن عشرات المستوطنين الإسرائيليين لاحقوا رعاة مواشٍ فلسطينيين قرب مساكنهم، مما أعاق وصولهم إلى مناطق الرعي.\n\nووثّق تقرير سابق لمكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا)، مؤرخ في ٢ أكتوبر، تضرّر خط أنابيب مياه في ٢٥ سبتمبر، مما أثّر في نحو ٤٧ أسرة. كما عطّلت قيود الوصول انتظام عشرة أطفال في الدراسة.\n\nولا تزال الآثار المجتمعة لقيود التنقل وانقطاع إمدادات الكهرباء والمياه والضغوط على سبل العيش الزراعية وعمليات الإخلاء المؤقتة المتكررة تشكّل شواغل إنسانية كبيرة للتجمع.",
+            "textEn": "Grazing Restrictions, Land Seizure and Displacement\n\nOn December 12, Israeli settlers reportedly entered the Ras al-Ahmar area. On December 15, settlers pursued Palestinian shepherds, preventing them from accessing grazing lands essential to their livelihoods.\n\nOn December 16, Israeli forces continued clearing Palestinian-owned land near the Tubas plain for military road construction. Earlier construction activities affected agricultural land, greenhouses, groundwater wells and water pipelines in Ras al-Ahmar and neighboring areas.\n\nThe Palestinian Colonization and Wall Resistance Commission previously documented the displacement of 24 families, comprising approximately 94 residents, through November 23.\n\nProtection of civilian families, reliable water supplies, access to grazing lands, agricultural livelihoods, education and assistance for displaced residents remain urgent humanitarian priorities.",
+            "textAr": "قيود الرعي والاستيلاء على الأراضي والتهجير\n\nفي ١٢ ديسمبر، أفادت تقارير بأن مستوطنين إسرائيليين دخلوا منطقة الرأس الأحمر. وفي ١٥ ديسمبر، طارد مستوطنون رعاة فلسطينيين ومنعوهم من الوصول إلى المراعي الضرورية لكسب عيشهم.\n\nفي ١٦ ديسمبر، واصلت القوات الإسرائيلية تجريف أراضٍ يملكها فلسطينيون قرب سهل طوباس لشق طرق عسكرية. وطالت أعمال الإنشاء السابقة أراضي زراعية وبيوتًا بلاستيكية وآبار مياه جوفية وخطوط أنابيب مياه في الرأس الأحمر والمناطق المجاورة.\n\nسبق أن وثّقت هيئة مقاومة الجدار والاستيطان الفلسطينية تهجير ٢٤ أسرة تضم نحو ٩٤ شخصًا حتى ٢٣ نوفمبر.\n\nتظل حماية الأسر المدنية وضمان إمدادات مياه موثوقة وإتاحة الوصول إلى المراعي وحماية سبل العيش الزراعية وتوفير التعليم ومساعدة السكان النازحين من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
-            "sources": [
-                {
-                    "labelEn": "WAFA — November 30, 2026: Temporary evacuation orders affecting seven families",
-                    "labelAr": "وفا — ٣٠ نوفمبر ٢٠٢٦: أوامر إخلاء مؤقتة طالت سبع عائلات",
-                    "url": "https://english.wafa.ps/Pages/Details/177442"
-                },
-                {
-                    "labelEn": "WAFA — December 1, 2026: Enforcement of temporary evacuations for military exercises",
-                    "labelAr": "وفا — ١ ديسمبر ٢٠٢٦: تنفيذ أوامر الإخلاء المؤقت لإجراء تدريبات عسكرية",
-                    "url": "https://english.wafa.ps/Pages/Details/177459"
-                },
-                {
-                    "labelEn": "WAFA — December 3, 2026: Reported settler attacks on Palestinian property",
-                    "labelAr": "وفا — ٣ ديسمبر ٢٠٢٦: اعتداءات مستوطنين على ممتلكات فلسطينية",
-                    "url": "https://english.wafa.ps/Pages/Details/177553"
-                },
-                {
-                    "labelEn": "WAFA — December 4, 2026: Damage to electricity infrastructure affecting six families",
-                    "labelAr": "وفا — ٤ ديسمبر ٢٠٢٦: أضرار في البنية التحتية للكهرباء أثّرت في ست عائلات",
-                    "url": "https://english.wafa.ps/Pages/Details/177568"
-                },
-                {
-                    "labelEn": "Quds News — December 5, 2026: Movement restrictions, displacement and educational disruption",
-                    "labelAr": "شبكة قدس الإخبارية — ٥ ديسمبر ٢٠٢٦: قيود التنقل والنزوح وتعطّل التعليم",
-                    "url": "https://qudsn.co/public/post?id=219268&slug=%D8%AE%D8%A7%D8%B5%D8%B1%D8%A8%D8%B9-%D8%B3%D8%A7%D8%B9%D8%A9-%D9%84%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D9%88%D9%85%D8%AB%D9%84%D9%87%D8%A7-%D9%84%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%AE%D8%A7%D9%86%D9%82-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%AA%D9%87%D8%AC%D9%8A%D8%B1-%D8%AE%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1"
-                },
-                {
-                    "labelEn": "WAFA — December 9, 2026: Reported harassment of Palestinian livestock herders",
-                    "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: ملاحقة رعاة المواشي الفلسطينيين",
-                    "url": "https://english.wafa.ps/Pages/Details/177699"
-                },
-                {
-                    "labelEn": "UN OCHA — October 2, 2026: Historical context on water infrastructure damage and access to education",
-                    "labelAr": "أوتشا — ٢ أكتوبر ٢٠٢٦: سياق سابق بشأن أضرار البنية التحتية للمياه وقيود الوصول إلى التعليم",
-                    "url": "https://container.ochaopt.org/content/humanitarian-situation-report-2-october-2026"
-                }
-            ]
+            "sources": []
         },
         "pendingReport": null,
         "locationMap": {
@@ -1726,43 +1528,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Residents of Tammun continue to experience military incursions and searches of residential properties.\n\nOn December 2, WAFA reported that Israeli military patrols entered several neighborhoods of Tammun and conducted residential raids. Local sources reported no arrests during that operation.\n\nElsewhere in Tubas governorate, military incursions and arrests continued during the reporting period.\n\nOn December 7, according to reporting published by Anadolu and carried by Yeni Şafak on December 8, Israeli forces entered Aqaba, north of Tubas, and searched residential properties. No arrests were reported during that particular operation.\n\nOn December 10, Qatar News Agency, citing WAFA, reported the arrest of four Palestinians in Aqaba as part of a wider campaign affecting Tubas, Jenin and Nablus. These arrests were not reported as occurring in Tammun.\n\nEarlier reporting dated November 20 documented the detention of two Tammun residents, Musab Najeh Qatishat, aged 28, and Naji Ibrahim Basharat, aged 50, following residential raids. Their subsequent detention status has not been established by the sources reviewed.\n\nThe protection of civilian residents, security within residential neighborhoods and accountability for military operations remain significant concerns for the community.",
-            "textAr": "لا يزال سكان طمون يواجهون اقتحامات عسكرية وعمليات تفتيش للمنازل.\n\nفي ٢ ديسمبر، أفادت وكالة «وفا» بأن دوريات عسكرية إسرائيلية دخلت عدة أحياء في طمون وداهمت منازل فيها. وأفادت مصادر محلية بعدم تسجيل اعتقالات خلال تلك العملية.\n\nوفي مناطق أخرى من محافظة طوباس، تواصلت الاقتحامات العسكرية والاعتقالات خلال فترة التقرير.\n\nفي ٧ ديسمبر، دخلت القوات الإسرائيلية بلدة عقابا شمال طوباس وفتّشت منازل فيها، وفقًا لتغطية نشرتها وكالة الأناضول وأوردتها صحيفة «يني شفق» في ٨ ديسمبر. ولم يُبلّغ عن اعتقالات خلال تلك العملية.\n\nفي ١٠ ديسمبر، أفادت وكالة الأنباء القطرية، نقلًا عن «وفا»، باعتقال أربعة فلسطينيين في عقابا ضمن حملة أوسع شملت طوباس وجنين ونابلس. ولم تُشر التقارير إلى وقوع هذه الاعتقالات في طمون.\n\nووثّقت تغطية سابقة مؤرخة في ٢٠ نوفمبر احتجاز اثنين من سكان طمون عقب مداهمة منازل، وهما مصعب ناجح قطيشات (٢٨ عامًا) وناجي إبراهيم بشارات (٥٠ عامًا). ولم يتضح من المصادر التي جرت مراجعتها وضعهما بعد الاحتجاز.\n\nوتظل حماية السكان المدنيين والأمن داخل الأحياء السكنية والمساءلة عن العمليات العسكرية من الشواغل المهمة للتجمع.",
+            "textEn": "Repeated Military Raids, Detentions and Property Confiscation\n\nOn December 13, Israeli forces conducted residential searches in Tammun and reportedly confiscated two vehicles belonging to former Palestinian prisoners.\n\nOn December 15, approximately 20 Palestinians were reportedly detained during military raids. Israeli forces temporarily converted a Palestinian home into an interrogation centre.\n\nOn December 17, further military incursions and residential searches were reported in Tammun.\n\nRepeated military operations and property confiscations continue to disrupt civilian life and threaten household economic stability.\n\nProtection of civilian homes, legal assistance for detained residents, psychological support for affected families and safe access to employment, education and healthcare remain humanitarian priorities.",
+            "textAr": "مداهمات عسكرية متكررة واحتجاز ومصادرة ممتلكات\n\nفي ١٣ ديسمبر، فتّشت القوات الإسرائيلية منازل في طمون، وأفادت تقارير بأنها صادرت مركبتين تعودان لأسرى فلسطينيين محررين.\n\nفي ١٥ ديسمبر، أفادت تقارير باحتجاز نحو ٢٠ فلسطينيًا خلال مداهمات عسكرية. وحوّلت القوات الإسرائيلية منزلًا فلسطينيًا مؤقتًا إلى مركز للتحقيق.\n\nفي ١٧ ديسمبر، وردت تقارير عن مزيد من الاقتحامات العسكرية وعمليات تفتيش المنازل في طمون.\n\nلا تزال العمليات العسكرية المتكررة ومصادرة الممتلكات تعطلان حياة المدنيين وتهددان الاستقرار الاقتصادي للأسر.\n\nتظل حماية منازل المدنيين وتقديم المساعدة القانونية للسكان المحتجزين والدعم النفسي للأسر المتضررة وضمان الوصول الآمن إلى أماكن العمل والتعليم والرعاية الصحية من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 2, 2026: Residential raids in Tammun",
-                    "labelAr": "وفا — ٢ ديسمبر ٢٠٢٦: مداهمات لمنازل في طمون",
-                    "url": "https://english.wafa.ps/Pages/Details/177519"
+                    "labelEn": "WAFA — December 13, 2026: Residential raids and vehicle confiscation",
+                    "labelAr": "وفا — ١٣ ديسمبر ٢٠٢٦: مداهمة منازل ومصادرة مركبات",
+                    "url": "https://french.wafa.ps/Pages/Details/248988"
                 },
                 {
-                    "labelEn": "Palestine News Gazette — December 2, 2026: Additional coverage of Tammun raids, citing WAFA",
-                    "labelAr": "بالستاين نيوز غازيت — ٢ ديسمبر ٢٠٢٦: تغطية إضافية لمداهمات طمون نقلًا عن وفا",
-                    "url": "https://palestinenewsgazette.com/israeli-forces-conduct-raids-in-tammun-south-of-tubas/"
+                    "labelEn": "SABA — December 15, 2026: Mass detentions in Tammun and Tayasir",
+                    "labelAr": "سبأ — ١٥ ديسمبر ٢٠٢٦: احتجاز جماعي في طمون وتياسير",
+                    "url": "https://www.sabanews.info/en/news3859849.htm?cid=15"
                 },
                 {
-                    "labelEn": "Anadolu / Yeni Şafak — December 8, 2026: Regional context on residential searches in Aqaba",
-                    "labelAr": "الأناضول / يني شفق — ٨ ديسمبر ٢٠٢٦: سياق إقليمي بشأن تفتيش منازل في عقابا",
-                    "url": "https://en.yenisafak.com/world/israel-orders-two-palestinian-homes-demolished-in-west-bank-3726430"
+                    "labelEn": "Qayd — December 15, 2026: Daily incident documentation",
+                    "labelAr": "قيد — ١٥ ديسمبر ٢٠٢٦: التوثيق اليومي للحوادث",
+                    "url": "https://qaydps.org/en/daily/2026-12-15/"
                 },
                 {
-                    "labelEn": "Qatar News Agency — December 10, 2026: Regional arrests affecting Tubas, Jenin and Nablus",
-                    "labelAr": "وكالة الأنباء القطرية — ١٠ ديسمبر ٢٠٢٦: حملة اعتقالات إقليمية شملت طوباس وجنين ونابلس",
-                    "url": "https://qna.org.qa/en/news/news-details?date=10%2F12%2F2026&id=israeli-occupation-forces-arrest-14-palestinians-in-raids-across-west-bank"
-                },
-                {
-                    "labelEn": "Sada News — December 10, 2026: Additional reporting on four Aqaba detainees",
-                    "labelAr": "صدى نيوز — ١٠ ديسمبر ٢٠٢٦: تغطية إضافية تحدّد أسماء المعتقلين الأربعة من عقابا",
-                    "url": "https://www.sadanews.ps/en/news/360385.html"
-                },
-                {
-                    "labelEn": "WAFA — November 20, 2026: Historical context on the detention of two Tammun residents",
-                    "labelAr": "وفا — ٢٠ نوفمبر ٢٠٢٦: سياق سابق بشأن احتجاز اثنين من سكان طمون",
-                    "url": "https://english.wafa.ps/Pages/Details/177137"
+                    "labelEn": "WAFA — December 17, 2026: Further military raids",
+                    "labelAr": "وفا — ١٧ ديسمبر ٢٠٢٦: مداهمات عسكرية إضافية",
+                    "url": "https://english.wafa.ps/Pages/Details/177905"
                 }
             ]
         },
@@ -1930,33 +1722,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "On December 7, Israeli forces demolished three unfinished storage buildings in Burin, south of Nablus.\n\nAccording to WAFA, the demolition took place near Burin Boys' Secondary School, on the eastern side of the village. The buildings belonged to Palestinian resident Hashim Mahmoud Najjar and occupied approximately 200 square metres in total.\n\nThe demolition represents another loss of privately owned infrastructure within a community already experiencing restrictions on agricultural access and disruptions to essential services.\n\nUN OCHA's December 3 humanitarian situation report documented 466 harvest-related settler attacks resulting in casualties or property damage across the West Bank between September 1 and November 30, 2026. This represents the highest seasonal total since UN monitoring began and provides regional context for the pressures experienced by agricultural communities such as Burin.\n\nHuman Rights Watch previously reported on November 23 that approximately 60 people were detained during an October 27 military raid in Burin, according to the Palestinian grassroots organization Sumood Network.\n\nAll were subsequently released except Ghassan Najjar, a Palestinian farmer, human rights defender and co-founder of the Sumood Network.\n\nA four-month administrative detention order was approved on November 17. The Israeli military alleged that Najjar was suspected of throwing stones at Israeli civilians, an allegation disputed by the Sumood Network. His subsequent detention status has not been independently established for the current reporting period.\n\nEarlier UN OCHA reporting dated November 13 documented damage to water infrastructure and electricity poles in Burin. The report also described obstruction of pipeline repairs, leaving at least two households without running water at that time.\n\nProtection of civilian residents, agricultural livelihoods, essential infrastructure and access to due process remain significant concerns for the community.",
-            "textAr": "في ٧ ديسمبر، هدمت القوات الإسرائيلية ثلاثة مبانٍ غير مكتملة مخصّصة للتخزين في بورين، جنوب نابلس.\n\nوبحسب وكالة «وفا»، جرى الهدم قرب مدرسة بورين الثانوية للبنين في الجهة الشرقية من القرية. وكانت المباني تعود للمواطن الفلسطيني هاشم محمود النجار، وبلغت مساحتها الإجمالية نحو ٢٠٠ متر مربع.\n\nويمثّل الهدم خسارة أخرى للبنية التحتية المملوكة لأفراد في قرية تواجه أصلًا قيودًا على الوصول إلى الأراضي الزراعية وتعطّلًا في الخدمات الأساسية.\n\nووثّق تقرير مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) عن الوضع الإنساني، المؤرخ في ٣ ديسمبر، ٤٦٦ اعتداءً للمستوطنين مرتبطًا بموسم الحصاد، أسفرت عن إصابات أو وفيات أو أضرار في الممتلكات في أنحاء الضفة الغربية بين ١ سبتمبر و٣٠ نوفمبر ٢٠٢٦. وتمثّل هذه الحصيلة أعلى رقم يُسجّل في موسم واحد منذ بدء الرصد الأممي، وتوفّر سياقًا إقليميًا للضغوط التي تواجهها التجمعات الزراعية مثل بورين.\n\nوكانت منظمة «هيومن رايتس ووتش» قد أفادت في ٢٣ نوفمبر، نقلًا عن «شبكة صمود» الشعبية الفلسطينية، باحتجاز نحو ٦٠ شخصًا خلال اقتحام عسكري لبورين في ٢٧ أكتوبر.\n\nوأُفرج لاحقًا عن جميع المحتجزين باستثناء غسان النجار، وهو مزارع فلسطيني ومدافع عن حقوق الإنسان وأحد مؤسسي شبكة صمود.\n\nوفي ١٧ نوفمبر، أُقرّ أمر اعتقال إداري لمدة أربعة أشهر. وقال الجيش الإسرائيلي إن النجار يُشتبه في إلقائه حجارة على مدنيين إسرائيليين، وهو ادعاء تطعن فيه شبكة صمود. ولم يتسنَّ التحقق بصورة مستقلة من وضعه بعد ذلك خلال فترة التقرير الحالي.\n\nووثّق تقرير سابق لأوتشا، مؤرخ في ١٣ نوفمبر، أضرارًا لحقت بالبنية التحتية للمياه وأعمدة الكهرباء في بورين. وتناول التقرير أيضًا عرقلة إصلاح خطّ المياه، مما ترك أسرتين على الأقل دون مياه جارية في ذلك الوقت.\n\nوتظل حماية السكان المدنيين وسبل العيش الزراعية والبنية التحتية الأساسية وضمان الحق في الإجراءات القانونية الواجبة من الشواغل المهمة للقرية.",
+            "textEn": "Agricultural Livelihoods and Civilian Protection\n\nResidents of Burin continue to face concerns surrounding agricultural livelihoods, property demolitions and safe access to surrounding communities.\n\nOn December 12, Israeli forces reportedly detained a Palestinian resident of neighboring Iraq Burin during a residential raid.\n\nOn December 14, the Palestinian Colonization and Wall Resistance Commission warned of increasing settler attacks targeting vehicles along major roads connecting Palestinian communities in Nablus governorate.\n\nThe humanitarian consequences of the December 7 demolition of three storage buildings in Burin remain a concern for affected property owners and their livelihoods.\n\nProtection of civilian property, agricultural lands, freedom of movement, legal assistance and safe access to essential services remain humanitarian priorities.",
+            "textAr": "سبل العيش الزراعية وحماية المدنيين\n\nلا يزال سكان بورين يواجهون مخاوف تتعلق بسبل العيش الزراعية وهدم الممتلكات والوصول الآمن إلى التجمعات المحيطة.\n\nفي ١٢ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية احتجزت فلسطينيًا من قرية عراق بورين المجاورة خلال مداهمة منزل.\n\nفي ١٤ ديسمبر، حذّرت هيئة مقاومة الجدار والاستيطان الفلسطينية من تزايد اعتداءات المستوطنين على المركبات على الطرق الرئيسية التي تربط التجمعات الفلسطينية في محافظة نابلس.\n\nلا تزال التداعيات الإنسانية لهدم ثلاثة مبانٍ للتخزين في بورين في ٧ ديسمبر تثير القلق بشأن أصحاب الممتلكات المتضررين وسبل عيشهم.\n\nتظل حماية ممتلكات المدنيين والأراضي الزراعية وحرية التنقل وتقديم المساعدة القانونية والوصول الآمن إلى الخدمات الأساسية من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 7, 2026: Demolition of three storage buildings in Burin",
-                    "labelAr": "وفا — ٧ ديسمبر ٢٠٢٦: هدم ثلاثة مبانٍ مخصّصة للتخزين في بورين",
+                    "labelEn": "December 12 — WAFA: Arrests in Nablus governorate",
+                    "labelAr": "١٢ ديسمبر — وفا: اعتقالات في محافظة نابلس",
+                    "url": "https://english.wafa.ps/Pages/Details/177755"
+                },
+                {
+                    "labelEn": "December 14 — SANA: Increasing settler attacks on West Bank roads",
+                    "labelAr": "١٤ ديسمبر — سانا: تزايد اعتداءات المستوطنين على طرق الضفة الغربية",
+                    "url": "https://sana.sy/en/middle-east/2368381/"
+                },
+                {
+                    "labelEn": "December 7 — WAFA: Demolition of three storage buildings in Burin (background)",
+                    "labelAr": "٧ ديسمبر — وفا: هدم ثلاثة مبانٍ للتخزين في بورين (خلفية)",
                     "url": "https://english.wafa.ps/Pages/Details/177631"
                 },
                 {
-                    "labelEn": "UN OCHA — December 3, 2026: Regional humanitarian situation report and olive harvest statistics",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني الإقليمي وإحصاءات موسم قطف الزيتون",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "Human Rights Watch — November 23, 2026: Detention of Palestinian farmers and activists, including Ghassan Najjar in Burin",
-                    "labelAr": "هيومن رايتس ووتش — ٢٣ نوفمبر ٢٠٢٦: احتجاز مزارعين ونشطاء فلسطينيين بينهم غسان النجار في بورين",
+                    "labelEn": "November 23 — Human Rights Watch: Harassment and detention of activists protecting Palestinian farmers (background)",
+                    "labelAr": "٢٣ نوفمبر — هيومن رايتس ووتش: مضايقة واحتجاز ناشطين يحمون المزارعين الفلسطينيين (خلفية)",
                     "url": "https://www.hrw.org/news/2026/11/23/west-bank-israeli-authorities-harass-arrest-activists-protecting-palestinian"
-                },
-                {
-                    "labelEn": "UN OCHA — November 13, 2026: Historical context on damage to water and electricity infrastructure in Burin",
-                    "labelAr": "أوتشا — ١٣ نوفمبر ٢٠٢٦: سياق سابق عن أضرار البنية التحتية للمياه والكهرباء في بورين",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026"
                 }
             ]
         },
@@ -2099,48 +1891,38 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "The community of Madama is mourning the death of Palestinian grandfather Hikmat al-Qutt, who was fatally shot by Israeli forces during a military raid on November 28.\n\nWAFA reported that another Palestinian was injured during the operation.\n\nOn December 4, the United Nations Human Rights Office published findings concerning the killing, identifying Hikmat Qot as 62 years old.\n\nAccording to testimony collected from his family, soldiers assaulted him inside his residence while relatives, including three young grandchildren, were present. Forensic findings indicated that the fatal gunshot was fired at point-blank range.\n\nIsraeli military authorities alleged that he attempted to seize a soldier's weapon during a confrontation. The military also reported that an Israeli officer was accidentally wounded by another soldier.\n\nUN Human Rights raised serious concerns that the killing may constitute an extrajudicial execution and called for an independent, transparent investigation.\n\nMilitary arrests continued in the surrounding area.\n\nOn December 9, WAFA reported the detention of Thabet Nayef Muslim following a raid on his residence in Khirbet al-Marajem, located on Madama's lands south of Nablus.\n\nHe was among seven Palestinians reportedly arrested across Nablus governorate during that operation. His subsequent detention status remains unconfirmed.\n\nFurther regional reporting on December 10 documented two arrests in Nablus city as part of wider military operations across Nablus, Jenin and Tubas governorates. These arrests were not reported as occurring in Madama.\n\nThe protection of Palestinian families within their homes, civilian safety, due process and accountability for the use of lethal force remain urgent concerns for the community.",
-            "textAr": "يعيش أهالي مادما حالة من الحداد على مقتل الجد الفلسطيني حكمت القط، الذي قُتل برصاص القوات الإسرائيلية خلال اقتحام عسكري في ٢٨ نوفمبر.\n\nوأفادت وكالة «وفا» بإصابة فلسطيني آخر خلال العملية.\n\nوفي ٤ ديسمبر، نشر مكتب الأمم المتحدة لحقوق الإنسان نتائج بشأن مقتله، وذكر أن حكمت القط كان يبلغ من العمر ٦٢ عامًا.\n\nوبحسب شهادات أدلى بها أفراد عائلته، اعتدى عليه جنود داخل منزله بحضور أقارب له، بينهم ثلاثة من أحفاده الصغار. وأشارت نتائج الطب الشرعي إلى أن الطلقة القاتلة أُطلقت من مسافة ملاصقة.\n\nوادّعت السلطات العسكرية الإسرائيلية أنه حاول انتزاع سلاح أحد الجنود خلال مواجهة. كما أفاد الجيش بإصابة ضابط إسرائيلي برصاص جندي آخر عن طريق الخطأ.\n\nوأعرب مكتب الأمم المتحدة لحقوق الإنسان عن مخاوف جدّية من أن يكون القتل إعدامًا خارج نطاق القضاء، ودعا إلى إجراء تحقيق مستقل وشفاف.\n\nوتواصلت الاعتقالات العسكرية في المناطق المحيطة.\n\nوفي ٩ ديسمبر، أفادت وكالة «وفا» باحتجاز ثابت نايف مسلم بعد مداهمة منزله في خربة المراجم الواقعة على أراضي مادما جنوب نابلس.\n\nوكان من بين سبعة فلسطينيين أفادت التقارير باعتقالهم في أنحاء محافظة نابلس خلال تلك العملية. ولا يزال وضعه بعد الاحتجاز غير مؤكّد.\n\nووثّقت تقارير إقليمية إضافية في ١٠ ديسمبر اعتقال شخصين في مدينة نابلس ضمن عمليات عسكرية أوسع شملت محافظات نابلس وجنين وطوباس. ولم تذكر التقارير أن هذين الاعتقالين وقعا في مادما.\n\nوتظل حماية العائلات الفلسطينية داخل منازلها وسلامة المدنيين وضمان الإجراءات القانونية الواجبة والمساءلة عن استخدام القوة المميتة من الشواغل الملحّة للأهالي.",
+            "textEn": "Repeated Military Raids and Residential Detentions\n\nOn December 12, Israeli forces reportedly detained a Palestinian father and his son during a military raid in Madama.\n\nOn December 13, Israeli forces returned to the village, conducting residential searches and detaining four additional Palestinian residents.\n\nThese incidents follow months of documented military incursions, settler violence and movement restrictions affecting the community.\n\nPrevious restrictions have disrupted access to emergency medical care, essential supplies, education and employment.\n\nProtection of civilian families, legal assistance for detained residents, unrestricted emergency medical access and protection of agricultural livelihoods remain urgent humanitarian priorities.",
+            "textAr": "مداهمات عسكرية متكررة واحتجاز سكان في منازلهم\n\nفي ١٢ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية احتجزت أبًا فلسطينيًا وابنه خلال مداهمة عسكرية في مادما.\n\nفي ١٣ ديسمبر، عادت القوات الإسرائيلية إلى القرية وفتشت منازل واحتجزت أربعة سكان فلسطينيين آخرين.\n\nتأتي هذه الحوادث بعد أشهر من الاقتحامات العسكرية الموثقة وعنف المستوطنين والقيود على الحركة التي طالت القرية.\n\nعطّلت القيود السابقة الوصول إلى الرعاية الطبية الطارئة والإمدادات الأساسية والتعليم والعمل.\n\nتظل حماية الأسر المدنية وتقديم المساعدة القانونية للسكان المحتجزين وضمان الوصول دون قيود إلى الرعاية الطبية الطارئة وحماية سبل العيش الزراعية من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — November 28, 2026: Fatal shooting and injury during a military raid in Madama",
-                    "labelAr": "وفا — ٢٨ نوفمبر ٢٠٢٦: مقتل فلسطيني وإصابة آخر بالرصاص خلال اقتحام عسكري في مادما",
-                    "url": "https://english.wafa.ps/Pages/Details/177376"
+                    "labelEn": "December 12 — WAFA: Father and son detained",
+                    "labelAr": "١٢ ديسمبر — وفا: احتجاز أب وابنه",
+                    "url": "https://english.wafa.ps/Pages/Details/177755"
                 },
                 {
-                    "labelEn": "Times of Israel — November 28, 2026: Israeli military account of the fatal incident",
-                    "labelAr": "تايمز أوف إسرائيل — ٢٨ نوفمبر ٢٠٢٦: رواية الجيش الإسرائيلي عن حادثة القتل",
-                    "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/"
+                    "labelEn": "December 13 — WAFA: Four Madama residents detained",
+                    "labelAr": "١٣ ديسمبر — وفا: احتجاز أربعة من سكان مادما",
+                    "url": "https://english.wafa.ps/Pages/Details/177784"
                 },
                 {
-                    "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report on the killing and differing accounts",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني بشأن القتل وتباين الروايات",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+                    "labelEn": "December 14 — UNA-OIC: Identification of detained residents",
+                    "labelAr": "١٤ ديسمبر — يونا: تحديد هوية السكان المحتجزين",
+                    "url": "https://www.una-oic.org/en/palestinians/2026/12/14/The-occupation-continues-its-aggression-in-Gaza-and-the-West-Bank./"
                 },
                 {
-                    "labelEn": "UN Human Rights — December 4, 2026: Findings concerning the killing of Hikmat Qot",
-                    "labelAr": "مكتب الأمم المتحدة لحقوق الإنسان — ٤ ديسمبر ٢٠٢٦: نتائج بشأن مقتل حكمت القط",
-                    "url": "https://palestine.un.org/en/327082-israeli-forces-kill-palestinian-grandfather-his-home-madama-occupied-west-bank"
+                    "labelEn": "October 20 — WAFA: Humanitarian impact of movement restrictions (background)",
+                    "labelAr": "٢٠ أكتوبر — وفا: الأثر الإنساني لقيود الحركة (خلفية)",
+                    "url": "https://english.wafa.ps/Pages/Details/176097"
                 },
                 {
-                    "labelEn": "WAFA — December 9, 2026: Arrests across Nablus governorate, including Khirbet al-Marajem",
-                    "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: اعتقالات في أنحاء محافظة نابلس، بينها خربة المراجم",
-                    "url": "https://english.wafa.ps/Pages/Details/177696"
-                },
-                {
-                    "labelEn": "SABA — December 9, 2026: Additional regional arrest coverage, citing WAFA and Sanad (supplied link, unverified)",
-                    "labelAr": "سبأ — ٩ ديسمبر ٢٠٢٦: تغطية إضافية للاعتقالات في المنطقة نقلًا عن وفا وسند (رابط مرفق لم يتسنّ التحقق منه)",
-                    "url": "https://www.saba.ye/en/news3854597.htm"
-                },
-                {
-                    "labelEn": "Vozia — December 10, 2026: Preliminary comparison of regional arrest reporting",
-                    "labelAr": "فوزيا — ١٠ ديسمبر ٢٠٢٦: مقارنة أولية بين تقارير الاعتقالات في المنطقة",
-                    "url": "https://vozia.africa/story/west-bank-raids-14-palestinians-arrested-jenin-tubas-nablus-wafa-reports/"
+                    "labelEn": "August 25 — WAFA: Settler attack on residential property (background)",
+                    "labelAr": "٢٥ أغسطس — وفا: اعتداء مستوطنين على ممتلكات سكنية (خلفية)",
+                    "url": "https://english.wafa.ps/Pages/Details/174105"
                 }
             ]
         },
@@ -2314,30 +2096,14 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Military incursions and reported settler attacks against residential property have affected Beita during the current reporting period.\n\nThe December 10 daily monitoring report published by the PLO Negotiations Affairs Department documented Israeli forces entering Beita and conducting patrols during its reporting cycle.\n\nThe entry did not identify any arrests or injuries resulting from this particular incursion.\n\nOn November 29, WAFA reported that Israeli settlers entered the Jabal Quzza area of Beita and threw stones at Palestinian residences.\n\nAccording to local sources cited by WAFA, no injuries were reported.\n\nIn a separate incident elsewhere in Nablus governorate, settlers reportedly placed sharp objects along a road connecting the al-Masaken area and Asira al-Shamaliya, damaging Palestinian vehicles.\n\nThis road incident did not occur within Beita.\n\nEarlier November records maintained by the Palestinian settlement-monitoring organization Marsaad documented additional incidents of reported settler harassment, property damage and fires in the Beita area.\n\nThese incidents occurred before the current reporting period.\n\nThe December 10 monitoring report also documented six arrests in other communities across Nablus governorate. None of those arrests was specifically attributed to Beita.\n\nProtection of civilian residences, agricultural livelihoods, access to land and the safety of residents remain significant humanitarian concerns.",
-            "textAr": "شهدت بيتا خلال فترة التقرير اقتحامات عسكرية واعتداءات أُفيد بأن مستوطنين شنّوها على ممتلكات سكنية.\n\nووثّق تقرير الرصد اليومي الصادر عن دائرة شؤون المفاوضات في 10 ديسمبر دخول القوات الإسرائيلية إلى بيتا وتسيير دوريات فيها خلال الفترة التي يغطيها التقرير.\n\nولم يذكر التقرير وقوع اعتقالات أو إصابات نتيجة هذا الاقتحام تحديدًا.\n\nوفي 29 نوفمبر، أفادت وكالة وفا بأن مستوطنين إسرائيليين دخلوا منطقة جبل قوزا في بيتا ورشقوا منازل فلسطينية بالحجارة.\n\nوبحسب مصادر محلية نقلت عنها وفا، لم يُبلّغ عن وقوع إصابات.\n\nوفي حادثة منفصلة في مكان آخر من محافظة نابلس، أُفيد بأن مستوطنين وضعوا أجسامًا حادّة على الطريق الواصل بين منطقة المساكن وعصيرة الشمالية، مما ألحق أضرارًا بمركبات فلسطينية.\n\nووقعت حادثة الطريق هذه خارج بيتا.\n\nووثّقت سجلات سابقة لشهر نوفمبر لدى مرصد الاستيطان الفلسطيني حوادث أخرى في منطقة بيتا شملت مضايقات منسوبة إلى مستوطنين وأضرارًا بالممتلكات وحرائق.\n\nووقعت هذه الحوادث قبل فترة التقرير الحالية.\n\nووثّق تقرير الرصد الصادر في 10 ديسمبر أيضًا ست حالات اعتقال في تجمعات أخرى بمحافظة نابلس. ولم ينسب التقرير أيًا من هذه الحالات إلى بيتا تحديدًا.\n\nوتظلّ حماية مساكن المدنيين وسبل العيش الزراعية والوصول إلى الأراضي وسلامة السكان من الشواغل الإنسانية المهمة.",
+            "textEn": "Residential Arrest and Protection of Agricultural Livelihoods\n\nOn December 15, Israeli forces reportedly arrested Sharar Issa Bani Mufleh at his home in Beita, according to incident documentation published on December 16.\n\nThe community continues to face concerns following earlier settler attacks targeting residential properties, vehicles and agricultural lands.\n\nPrevious incidents have included damage to electricity infrastructure, destruction of olive trees and attacks against Palestinian farmers.\n\nProtection of civilian homes, agricultural livelihoods, reliable electricity supplies, legal assistance for detained residents and safe access to farmland remain humanitarian priorities.",
+            "textAr": "اعتقال في منزل وحماية سبل العيش الزراعية\n\nفي ١٥ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية اعتقلت شرار عيسى بني مفلح في منزله في بيتا، وفقًا لتوثيق الحادثة المنشور في ١٦ ديسمبر.\n\nلا تزال المخاوف قائمة في البلدة إثر اعتداءات سابقة للمستوطنين استهدفت ممتلكات سكنية ومركبات وأراضي زراعية.\n\nشملت الحوادث السابقة إلحاق أضرار بالبنية التحتية للكهرباء وتدمير أشجار الزيتون والاعتداء على مزارعين فلسطينيين.\n\nتظل حماية منازل المدنيين وسبل العيش الزراعية وضمان إمدادات كهرباء موثوقة وتقديم المساعدة القانونية للسكان المحتجزين والوصول الآمن إلى الأراضي الزراعية من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
-            "sources": [
-                {
-                    "labelEn": "PLO Negotiations Affairs Department — December 10, 2026 — Beita patrol and regional arrests",
-                    "labelAr": "دائرة شؤون المفاوضات — ١٠ ديسمبر ٢٠٢٦ — دورية في بيتا واعتقالات في المحافظة",
-                    "url": "https://www.nad.ps/ar/violations-reports/التقارير-اليومية/التقارير-اليومية-كانون-الإول-10-2026"
-                },
-                {
-                    "labelEn": "WAFA — November 29, 2026 — Reported attacks on homes in Jabal Quzza",
-                    "labelAr": "وفا — ٢٩ نوفمبر ٢٠٢٦ — اعتداءات مُبلّغ عنها على منازل في جبل قوزا",
-                    "url": "https://english.wafa.ps/Pages/Details/177378"
-                },
-                {
-                    "labelEn": "Marsaad — Beita Community Monitoring Database",
-                    "labelAr": "مرصد الاستيطان — قاعدة بيانات الرصد الخاصة ببلدة بيتا",
-                    "url": "https://marsaad.org/village/byta"
-                }
-            ]
+            "sources": []
         },
         "locationMap": {
             "embedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=35.267%2C32.127%2C35.307%2C32.157&layer=mapnik&marker=32.142%2C35.287",
@@ -2351,6 +2117,104 @@ window.WEST_BANK_COMMUNITIES = [
             "latitude": 32.142,
             "longitude": 35.287,
             "geographicReferenceUrl": "https://mapcarta.com/N332792443"
+        },
+        "previousReports": []
+    },
+    {
+        "id": "balata-camp",
+        "nameEn": "Balata Refugee Camp",
+        "nameAr": "مخيم بلاطة",
+        "governorateId": "nablus",
+        "governorateEn": "Nablus",
+        "governorateAr": "نابلس",
+        "descriptionEn": "Balata Refugee Camp lies on the eastern outskirts of Nablus. Established to accommodate approximately 5,000 Palestinians displaced following the 1948 Nakba, it has become the largest refugee camp in the West Bank by registered refugee population.\n\nThe camp has a strong tradition of community organization and cultural activity. UNRWA operates four schools and a primary healthcare centre. Overcrowding, unemployment, food insecurity and inadequate infrastructure remain significant humanitarian challenges.\n\nThe registered refugee population does not necessarily represent the current residential population.",
+        "descriptionAr": "يقع مخيم بلاطة على الأطراف الشرقية لمدينة نابلس. أُنشئ المخيم لإيواء نحو ٥٠٠٠ فلسطيني هُجّروا في أعقاب نكبة عام ١٩٤٨، وأصبح أكبر مخيم للاجئين في الضفة الغربية من حيث عدد اللاجئين المسجلين.\n\nللمخيم تقاليد راسخة في التنظيم المجتمعي والنشاط الثقافي. وتدير الأونروا أربع مدارس ومركزًا للرعاية الصحية الأولية. ولا يزال الاكتظاظ والبطالة وانعدام الأمن الغذائي وقصور البنية التحتية تشكل تحديات إنسانية كبيرة.\n\nلا يعكس عدد اللاجئين المسجلين بالضرورة عدد المقيمين حاليًا في المخيم.",
+        "sourceUrl": "https://www.unrwa.org/where-we-work/west-bank/balata-camp",
+        "sourcePublicationDate": null,
+        "lastVerifiedDate": null,
+        "featureAnchor": null,
+        "imagePath": null,
+        "regionId": "nablus",
+        "backgroundEn": "Refugee camp · Established: 1950 · Registered refugees: 35,025 (2025) · Area: 0.25 km².\n\nBalata Refugee Camp lies on the eastern outskirts of Nablus. Established to accommodate approximately 5,000 Palestinians displaced following the 1948 Nakba, it has become the largest refugee camp in the West Bank by registered refugee population.\n\nThe camp has a strong tradition of community organization and cultural activity. UNRWA operates four schools and a primary healthcare centre. Overcrowding, unemployment, food insecurity and inadequate infrastructure remain significant humanitarian challenges.\n\nThe registered refugee population does not necessarily represent the current residential population.",
+        "backgroundAr": "مخيم للاجئين · سنة التأسيس: ١٩٥٠ · عدد اللاجئين المسجلين: ٣٥٬٠٢٥ (٢٠٢٥) · المساحة: ٠٫٢٥ كم².\n\nيقع مخيم بلاطة على الأطراف الشرقية لمدينة نابلس. أُنشئ المخيم لإيواء نحو ٥٠٠٠ فلسطيني هُجّروا في أعقاب نكبة عام ١٩٤٨، وأصبح أكبر مخيم للاجئين في الضفة الغربية من حيث عدد اللاجئين المسجلين.\n\nللمخيم تقاليد راسخة في التنظيم المجتمعي والنشاط الثقافي. وتدير الأونروا أربع مدارس ومركزًا للرعاية الصحية الأولية. ولا يزال الاكتظاظ والبطالة وانعدام الأمن الغذائي وقصور البنية التحتية تشكل تحديات إنسانية كبيرة.\n\nلا يعكس عدد اللاجئين المسجلين بالضرورة عدد المقيمين حاليًا في المخيم.",
+        "concernsEn": "Overcrowding, unemployment, food insecurity and inadequate infrastructure remain significant humanitarian challenges.",
+        "concernsAr": "لا يزال الاكتظاظ والبطالة وانعدام الأمن الغذائي وقصور البنية التحتية تشكل تحديات إنسانية كبيرة.",
+        "sources": [
+            {
+                "labelEn": "UNRWA — Balata Camp",
+                "labelAr": "الأونروا — مخيم بلاطة",
+                "url": "https://www.unrwa.org/where-we-work/west-bank/balata-camp",
+                "reportDate": null,
+                "publicationDate": null,
+                "reviewedOn": null,
+                "supports": [
+                    "background"
+                ],
+                "supportEn": "Camp background and services",
+                "supportAr": "خلفية المخيم وخدماته"
+            },
+            {
+                "labelEn": "UNRWA — Detailed community profile",
+                "labelAr": "الأونروا — ملف تفصيلي عن المخيم",
+                "url": "https://www.unrwa.org/sites/default/files/balata_camp_profile_-2023.pdf",
+                "reportDate": null,
+                "publicationDate": null,
+                "reviewedOn": null,
+                "supports": [
+                    "background",
+                    "concerns"
+                ],
+                "supportEn": "Community profile and humanitarian challenges",
+                "supportAr": "ملف المخيم والتحديات الإنسانية"
+            }
+        ],
+        "weeklyRecap": {
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+            "paragraphs": true,
+            "textEn": "Fatal Assault, Military Raids and Civilian Protection\n\nOn December 15, Abdul Karim Ibrahim Khalil Saqqa, a 41-year-old father of three, died following his arrest during an Israeli military raid on his home in Balata Refugee Camp.\n\nAccording to the Palestinian Health Ministry and Palestinian prisoners' organizations, Saqqa suffered severe physical assault during his detention.\n\nThe Palestinian Red Crescent Society received him in critical condition and transported him to the National Hospital in Nablus, where medical efforts to save his life were unsuccessful.\n\nThe Israeli military stated that Saqqa collapsed following his arrest and announced an investigation. Palestinian prisoners' organizations called for an independent international investigation and accountability.\n\nFurther residential raids and arrests were reported throughout Balata and surrounding areas of Nablus.\n\nProtection of civilian lives, accountability for violence against detainees, emergency medical access, legal assistance and psychological support for affected families remain urgent humanitarian priorities.",
+            "textAr": "اعتداء مميت ومداهمات عسكرية وحماية المدنيين\n\nفي ١٥ ديسمبر، توفي عبد الكريم إبراهيم خليل السقا، البالغ من العمر ٤١ عامًا والأب لثلاثة أطفال، عقب اعتقاله خلال مداهمة عسكرية إسرائيلية لمنزله في مخيم بلاطة.\n\nبحسب وزارة الصحة الفلسطينية ومؤسسات الأسرى الفلسطينية، تعرّض السقا لاعتداء جسدي شديد أثناء احتجازه.\n\nتسلّمت جمعية الهلال الأحمر الفلسطيني السقا في حالة حرجة ونقلته إلى المستشفى الوطني في نابلس، حيث لم تُكلّل الجهود الطبية لإنقاذ حياته بالنجاح.\n\nذكر الجيش الإسرائيلي أن السقا انهار عقب اعتقاله، وأعلن فتح تحقيق. ودعت مؤسسات الأسرى الفلسطينية إلى إجراء تحقيق دولي مستقل ومحاسبة المسؤولين.\n\nووردت أنباء عن مزيد من مداهمات المنازل والاعتقالات في أنحاء مخيم بلاطة والمناطق المحيطة به في نابلس.\n\nتظل حماية أرواح المدنيين والمساءلة عن العنف ضد المحتجزين وإتاحة الرعاية الطبية الطارئة وتقديم المساعدة القانونية والدعم النفسي للأسر المتضررة من الأولويات الإنسانية العاجلة.",
+            "emphasizeFinalParagraph": true,
+            "sources": [
+                {
+                    "labelEn": "December 15 — WAFA: Palestinian Red Crescent and Health Ministry reporting",
+                    "labelAr": "١٥ ديسمبر — وفا: إفادات الهلال الأحمر الفلسطيني ووزارة الصحة",
+                    "url": "https://english.wafa.ps/Pages/Details/177842"
+                },
+                {
+                    "labelEn": "December 15 — WAFA: Palestinian prisoners' organizations call for accountability",
+                    "labelAr": "١٥ ديسمبر — وفا: مؤسسات الأسرى الفلسطينية تدعو إلى المساءلة",
+                    "url": "https://english.wafa.ps/Pages/Details/177852"
+                },
+                {
+                    "labelEn": "December 15 — Commission of Detainees' Affairs: Joint statement",
+                    "labelAr": "١٥ ديسمبر — هيئة شؤون الأسرى والمحررين: بيان مشترك",
+                    "url": "https://www.cda.gov.ps/index.php/en/news/martyrdom-of-palestinian-man-during-arrest-beating-torture-by-iof-at-his-home-in-nablus-2"
+                },
+                {
+                    "labelEn": "December 15 — Safa: Residential raids and death of Palestinian detainee",
+                    "labelAr": "١٥ ديسمبر — صفا: مداهمات منازل ووفاة معتقل فلسطيني",
+                    "url": "https://en.safa.news/post/12253/Palestinian-Detainee-Dies-Hours-After-Israeli-Forces-Arrest-Him-in-Nablus-Raid"
+                },
+                {
+                    "labelEn": "December 15 — Times of Israel: Israeli military response and investigation",
+                    "labelAr": "١٥ ديسمبر — تايمز أوف إسرائيل: رد الجيش الإسرائيلي والتحقيق",
+                    "url": "https://www.timesofisrael.com/palestinian-dies-after-being-detained-by-israeli-troops-in-nablus-idf-investigating/"
+                }
+            ]
+        },
+        "locationMap": {
+            "embedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=35.276583%2C32.196406%2C35.296583%2C32.216406&layer=mapnik&marker=32.206406%2C35.286583",
+            "largerMapUrl": "https://www.openstreetmap.org/?mlat=32.206406&mlon=35.286583#map=15/32.206406/35.286583",
+            "captionEn": "Approximate Balata Refugee Camp location, not an exact residential address.",
+            "captionAr": "الموقع التقريبي لمخيم بلاطة للاجئين، وليس عنوانًا سكنيًا دقيقًا.",
+            "titleEn": "Approximate Balata Refugee Camp location",
+            "titleAr": "الموقع التقريبي لمخيم بلاطة للاجئين",
+            "buttonLabelEn": "Open Larger Map",
+            "buttonLabelAr": "فتح خريطة أكبر",
+            "latitude": 32.206406,
+            "longitude": 35.286583
         },
         "previousReports": []
     },
@@ -2403,38 +2267,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "On December 7, Israeli forces entered Yabrud, east of Ramallah, and detained a young Palestinian man at a temporary military checkpoint established near the village, according to local sources cited by WAFA.\n\nThe man's identity and subsequent detention status have not been established.\n\nOn the same day, Israeli forces restricted incoming traffic at the nearby Ein Sinya gate and established an additional checkpoint affecting outbound traffic. Palestine Media Agency reported significant traffic disruption.\n\nMilitary operations intensified across the surrounding governorate on December 9.\n\nAccording to reporting compiled by Qayd, WAFA documented 20 arrests across Ramallah and Al-Bireh governorate, including former prisoners, political figures and community representatives.\n\nAmong those detained were former Palestinian lawmaker Khalida Jarrar and 82-year-old retired lawyer Bashir al-Khairi.\n\nThe Palestinian Prisoners' Club subsequently reported at least 50 arrests across Ramallah and Al-Bireh, Nablus, Jenin and Hebron governorates.\n\nThese regional figures must not be interpreted as arrests occurring exclusively within Yabrud.\n\nXinhua reported on December 10 that Israeli military authorities had not issued a specific response to the latest arrest campaign at the time of publication.\n\nThe December 7 arrest in Yabrud, nearby movement restrictions and subsequent regional military operations highlight continuing concerns regarding civilian safety, freedom of movement and access to due process.",
-            "textAr": "في ٧ ديسمبر، دخلت القوات الإسرائيلية قرية يبرود شرق رام الله واحتجزت شابًا فلسطينيًا عند حاجز عسكري مؤقت أقامته قرب القرية، بحسب مصادر محلية نقلت عنها وكالة «وفا».\n\nولم تتأكد هوية الشاب أو وضعه بعد الاحتجاز.\n\nوفي اليوم نفسه، قيّدت القوات الإسرائيلية حركة السير الداخلة عبر بوابة عين سينيا القريبة، وأقامت حاجزًا إضافيًا أثّر في حركة السير الخارجة. وأفادت وكالة فلسطين للإعلام باضطراب كبير في حركة المرور.\n\nوتصاعدت العمليات العسكرية في أنحاء المحافظة المحيطة في ٩ ديسمبر.\n\nوبحسب التغطية التي جمعها «قيد»، وثّقت وكالة «وفا» ٢٠ اعتقالًا في أنحاء محافظة رام الله والبيرة، شملت أسرى سابقين وشخصيات سياسية وممثلين عن المجتمع المحلي.\n\nوكان من بين المحتجزين النائبة الفلسطينية السابقة خالدة جرار والمحامي المتقاعد بشير الخيري، البالغ من العمر ٨٢ عامًا.\n\nوأفاد نادي الأسير الفلسطيني لاحقًا بما لا يقل عن ٥٠ اعتقالًا في محافظات رام الله والبيرة ونابلس وجنين والخليل.\n\nولا ينبغي تفسير هذه الأرقام الإقليمية على أنها اعتقالات وقعت حصريًا داخل يبرود.\n\nوأفادت وكالة «شينخوا» في ١٠ ديسمبر بأن السلطات العسكرية الإسرائيلية لم تصدر ردًا محددًا على حملة الاعتقالات الأخيرة حتى وقت نشر الخبر.\n\nويسلّط اعتقال ٧ ديسمبر في يبرود، والقيود على التنقل في محيطها، والعمليات العسكرية اللاحقة في المنطقة، الضوء على استمرار المخاوف بشأن سلامة المدنيين وحرية التنقل وضمان الإجراءات القانونية الواجبة.",
+            "textEn": "Freedom of Movement and Regional Civilian Protection\n\nResidents of Yabrud continue to face concerns surrounding military checkpoints, freedom of movement and access to essential services.\n\nOn December 12, an arrest and allegations of mistreatment were reported at the Ein Sinya checkpoint, north of Ramallah.\n\nFurther military raids and arrests were documented across Ramallah governorate on December 14.\n\nThese regional developments follow the December 7 military incursion into Yabrud, during which a young Palestinian man was detained at a temporary checkpoint.\n\nProtection of civilian residents, freedom of movement, agricultural livelihoods and safe access to healthcare, education and employment remain humanitarian priorities.",
+            "textAr": "حرية التنقل وحماية المدنيين في المنطقة\n\nلا تزال لدى سكان يبرود مخاوف بشأن الحواجز العسكرية وحرية التنقل والوصول إلى الخدمات الأساسية.\n\nفي ١٢ ديسمبر، وردت تقارير عن حالة اعتقال وادعاءات بسوء المعاملة عند حاجز عين سينيا شمال رام الله.\n\nوفي ١٤ ديسمبر، وُثّقت مداهمات عسكرية واعتقالات إضافية في أنحاء محافظة رام الله.\n\nتأتي هذه التطورات في المنطقة عقب الاقتحام العسكري ليبرود في ٧ ديسمبر، الذي احتُجز خلاله شاب فلسطيني عند حاجز مؤقت.\n\nتظل حماية السكان المدنيين وحرية التنقل والحفاظ على سبل العيش الزراعية والوصول الآمن إلى الرعاية الصحية والتعليم وأماكن العمل من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 7, 2026: Incursion and arrest in Yabrud and restrictions at Ein Sinya",
-                    "labelAr": "وفا — ٧ ديسمبر ٢٠٢٦: اقتحام واعتقال في يبرود وقيود عند بوابة عين سينيا",
+                    "labelEn": "December 13 — Qayd: Checkpoint detention and reported mistreatment",
+                    "labelAr": "١٣ ديسمبر — قيد: احتجاز عند حاجز وتقارير عن سوء المعاملة",
+                    "url": "https://qaydps.org/en/daily/2026-12-13/"
+                },
+                {
+                    "labelEn": "December 14 — Qayd: Regional arrests",
+                    "labelAr": "١٤ ديسمبر — قيد: اعتقالات في المنطقة",
+                    "url": "https://qaydps.org/en/daily/2026-12-14/"
+                },
+                {
+                    "labelEn": "December 7 — WAFA: Yabrud military incursion and detention (background)",
+                    "labelAr": "٧ ديسمبر — وفا: اقتحام عسكري واحتجاز في يبرود (خلفية)",
                     "url": "https://english.wafa.ps/Pages/Details/177649"
                 },
                 {
-                    "labelEn": "Palestine Media Agency — December 7, 2026: Additional reporting on the Yabrud arrest and movement restrictions",
-                    "labelAr": "وكالة فلسطين للإعلام — ٧ ديسمبر ٢٠٢٦: تغطية إضافية للاعتقال في يبرود والقيود على الحركة",
-                    "url": "https://pmedia.ps/2026/12/07/israeli-occupation-issues-demolition-orders-for-two-homes-in-barqa-and-arrests-a-young-man-east-of-ramallah/?lang=en"
-                },
-                {
-                    "labelEn": "Qayd — December 9, 2026: Arrest reporting in Ramallah and Al-Bireh governorate",
-                    "labelAr": "قيد — ٩ ديسمبر ٢٠٢٦: تغطية الاعتقالات في محافظة رام الله والبيرة",
-                    "url": "https://qaydps.org/en/reports/west-bank-ramallah-al-bireh-arrest-raids-2026-12-09/"
-                },
-                {
-                    "labelEn": "Anadolu — December 9, 2026: West Bank mass arrest campaign",
-                    "labelAr": "الأناضول — ٩ ديسمبر ٢٠٢٦: حملة اعتقالات واسعة في الضفة الغربية",
-                    "url": "https://www.aa.com.tr/en/middle-east/israel-arrests-50-palestinians-in-occupied-west-bank-occupiers-set-fire-to-palestinian-home/4152904"
-                },
-                {
-                    "labelEn": "Xinhua — December 10, 2026: Palestinian Prisoners’ Club statement on at least 50 arrests",
-                    "labelAr": "شينخوا — ١٠ ديسمبر ٢٠٢٦: بيان نادي الأسير الفلسطيني بشأن ما لا يقل عن ٥٠ اعتقالًا",
-                    "url": "https://www.chinadailyasia.com/hk/article/644051"
+                    "labelEn": "September 15 — WAFA: Yabrud–Silwad checkpoint restrictions (background)",
+                    "labelAr": "١٥ سبتمبر — وفا: قيود عند حاجز يبرود–سلواد (خلفية)",
+                    "url": "https://english.wafa.ps/Pages/Details/174757"
                 }
             ]
         },
@@ -2587,38 +2446,28 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Civilian movement and safety remain significant concerns for Palestinian residents of Rammun and neighboring communities east of Ramallah.\n\nA daily monitoring report published by the PLO Negotiations Affairs Department on December 9 documented an incident involving Israeli settlers throwing stones at Palestinian vehicles traveling between Rammun and Deir Dibwan.\n\nThe report did not specify whether the incident resulted in injuries or vehicle damage.\n\nMilitary operations and arrests also continued throughout the surrounding governorate.\n\nOn December 7, Israeli forces detained a young Palestinian man at a temporary military checkpoint near neighboring Yabrud, according to reporting by WAFA and Anadolu.\n\nOn December 8, WAFA reported the detention of five Palestinian residents of Al-Mughayyir. Local sources alleged that the detainees were subjected to physical assault during the operation.\n\nOn December 9, Qayd reported that WAFA had documented 20 arrests across Ramallah and Al-Bireh governorate, including former prisoners and community representatives.\n\nThese arrests provide regional context and should not be interpreted as arrests occurring specifically within Rammun.\n\nRammun's settlement-monitoring database also records earlier incidents involving physical assaults, theft and gunfire. Its most recent listed injury incident occurred on November 17, before the current reporting period.\n\nSafe travel between neighboring communities, protection of civilian property, agricultural access and accountability for reported violence remain important concerns for Rammun residents.",
-            "textAr": "لا تزال حرية تنقّل المدنيين وسلامتهم من الشواغل المهمة للسكان الفلسطينيين في رمون والتجمعات المجاورة شرق رام الله.\n\nووثّق تقرير رصد يومي نشرته دائرة شؤون المفاوضات في منظمة التحرير الفلسطينية في ٩ ديسمبر واقعة رشق مستوطنين إسرائيليين مركبات فلسطينية بالحجارة أثناء مرورها بين رمون ودير دبوان.\n\nولم يحدّد التقرير ما إذا كانت الواقعة قد أسفرت عن إصابات أو أضرار في المركبات.\n\nكما تواصلت العمليات العسكرية والاعتقالات في أنحاء المحافظة المحيطة.\n\nفي ٧ ديسمبر، احتجزت القوات الإسرائيلية شابًا فلسطينيًا عند حاجز عسكري مؤقت قرب قرية يبرود المجاورة، بحسب تقارير وكالة «وفا» ووكالة الأناضول.\n\nوفي ٨ ديسمبر، أفادت وكالة «وفا» باحتجاز خمسة فلسطينيين من سكان المغير. وقالت مصادر محلية إن المحتجزين تعرّضوا لاعتداء جسدي خلال العملية.\n\nوفي ٩ ديسمبر، أفاد «قيد» بأن وكالة «وفا» وثّقت ٢٠ اعتقالًا في أنحاء محافظة رام الله والبيرة، شملت أسرى سابقين وممثلين عن المجتمع المحلي.\n\nوتوفّر هذه الاعتقالات سياقًا إقليميًا، ولا ينبغي تفسيرها على أنها وقعت داخل رمون تحديدًا.\n\nوتسجّل قاعدة بيانات مرصد الاستيطان الخاصة برمون أيضًا وقائع سابقة شملت اعتداءات جسدية وسرقات وإطلاق نار. ووقعت أحدث حادثة إصابة مدرجة فيها في ١٧ نوفمبر، قبل فترة التقرير الحالي.\n\nويظل التنقّل الآمن بين التجمعات المجاورة، وحماية ممتلكات المدنيين، والوصول إلى الأراضي الزراعية، والمساءلة عن أعمال العنف المبلّغ عنها، من الشواغل المهمة لسكان رمون.",
+            "textEn": "Land Allocation and Protection of Agricultural Livelihoods\n\nResidents of Rammun continue to face concerns surrounding land access, settlement expansion and the protection of agricultural livelihoods.\n\nOn December 14, military incursions were reported in neighboring Taybeh, alongside movement restrictions and residential raids in al-Mughayyir.\n\nPrevious land allocations totaling 2,494 dunams across Rammun, Taybeh and Deir Dibwan continue to raise concerns regarding Palestinian grazing rights, agricultural access and the return of displaced herding communities.\n\nProtection of civilian homes, agricultural lands, property rights, freedom of movement and assistance for displaced families remain humanitarian priorities.",
+            "textAr": "تخصيص الأراضي وحماية سبل العيش الزراعية\n\nلا تزال لدى سكان رمّون مخاوف بشأن الوصول إلى الأراضي والتوسع الاستيطاني وحماية سبل العيش الزراعية.\n\nفي ١٤ ديسمبر، وردت تقارير عن اقتحامات عسكرية في بلدة الطيبة المجاورة، إلى جانب فرض قيود على الحركة ومداهمة منازل في المغيّر.\n\nلا تزال عمليات تخصيص الأراضي السابقة التي شملت ما مجموعه ٢٬٤٩٤ دونمًا في رمّون والطيبة ودير دبوان تثير مخاوف بشأن حقوق الفلسطينيين في الرعي والوصول إلى الأراضي الزراعية وعودة التجمعات الرعوية المهجّرة.\n\nتظل حماية منازل المدنيين والأراضي الزراعية وحقوق الملكية وحرية التنقل وتقديم المساعدة للأسر النازحة من الأولويات الإنسانية.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "PLO Negotiations Affairs Department — December 9, 2026: Monitoring report on stone-throwing at vehicles between Rammun and Deir Dibwan",
-                    "labelAr": "دائرة شؤون المفاوضات في منظمة التحرير الفلسطينية — ٩ ديسمبر ٢٠٢٦: تقرير رصد عن رشق مركبات بالحجارة بين رمون ودير دبوان",
-                    "url": "https://www.nad.ps/ar/violations-reports/التقارير-اليومية/التقارير-اليومية-كانون-الأول-09-2026"
+                    "labelEn": "December 14 — UNA-OIC: Military incursions and movement restrictions",
+                    "labelAr": "١٤ ديسمبر — يونا: اقتحامات عسكرية وقيود على الحركة",
+                    "url": "https://www.una-oic.org/en/palestinians/2026/12/14/The-occupation-continues-its-aggression-in-Gaza-and-the-West-Bank./"
                 },
                 {
-                    "labelEn": "Qayd — December 9, 2026: Regional arrest campaign in Ramallah and Al-Bireh governorate",
-                    "labelAr": "قيد — ٩ ديسمبر ٢٠٢٦: حملة اعتقالات إقليمية في محافظة رام الله والبيرة",
-                    "url": "https://qaydps.org/en/reports/west-bank-ramallah-al-bireh-arrest-raids-2026-12-09/"
+                    "labelEn": "December 6 — National Bureau: Land allocations affecting Rammun (background)",
+                    "labelAr": "٦ ديسمبر — المكتب الوطني: تخصيص أراضٍ يؤثر في رمّون (خلفية)",
+                    "url": "https://nbprs.ps/2026/12/06/israeli-government-allocates-vast-areas-of-palestinian-lands-to-benefit-extremist-settlers/"
                 },
                 {
-                    "labelEn": "WAFA — December 8, 2026: Arrests and reported assaults in Al-Mughayyir",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦: اعتقالات واعتداءات جسدية أُبلغ عنها في المغير",
-                    "url": "https://english.wafa.ps/Pages/Details/177668"
-                },
-                {
-                    "labelEn": "Anadolu — December 8, 2026: Regional context on the December 7 arrest near Yabrud",
-                    "labelAr": "الأناضول — ٨ ديسمبر ٢٠٢٦: سياق إقليمي بشأن اعتقال ٧ ديسمبر قرب يبرود",
-                    "url": "https://www.aa.com.tr/en/middle-east/palestinians-face-home-demolition-orders-arrests-in-occupied-west-bank/4151251"
-                },
-                {
-                    "labelEn": "Marsaad — Rammun Community Monitoring Database: Historical settlement-related incidents",
-                    "labelAr": "مرصد الاستيطان — قاعدة بيانات رمون: توثيق وقائع سابقة مرتبطة بالاستيطان",
-                    "url": "https://www.marsaad.org/village/rmon"
+                    "labelEn": "November 25 — Peace Now: Land allocations for settler grazing (background)",
+                    "labelAr": "٢٥ نوفمبر — السلام الآن: تخصيص أراضٍ لرعي مواشي المستوطنين (خلفية)",
+                    "url": "https://peacenow.org.il/en/following-elections-israel-allocates-over-28000-dunams-of-west-bank-land-to-settlers-for-grazing"
                 }
             ]
         },
@@ -2772,48 +2621,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Recent military operations, arrests, movement restrictions and attacks affecting essential civilian infrastructure have placed considerable pressure on residents of Al-Mughayyir.\n\nOn December 9, the Arab Organisation for Human Rights in the UK published allegations that settlers had contaminated a water well used by residents and livestock in Al-Mughayyir.\n\nThe organization attributed the incident to December 8 monitoring by Palestinian authorities. Independent laboratory confirmation, the extent of contamination and any resulting health consequences have not been established in the sources reviewed.\n\nOn December 8, WAFA reported that Israeli forces entered the village, searched residential properties and arrested five residents:\n\n\n• Hamed Abu Na'im\n\n• His son, Izz al-Din Abu Na'im\n\n• Odai Najib al-Na'san\n\n• Fadlallah al-Na'san\n\n• Abd al-Rahman Abu Alia\n\nAccording to local sources cited by WAFA, the detainees were physically assaulted during the operation.\n\nThe five residents were among 14 Palestinians detained across Ramallah, Nablus and Tulkarm governorates that day. Their subsequent detention status has not been confirmed.\n\nIn a separate December 8 report, WAFA documented the closure of Al-Mughayyir's main entrance, preventing residents from entering or leaving for several hours.\n\nOn December 6, Israeli forces entered the village and searched several locations, including a residential property in its northern area.\n\nEarlier in the reporting period, UN OCHA documented damage to the village's principal electricity supply infrastructure on November 27, disrupting electricity services for approximately 4,000 residents.\n\nOn November 28, settlers reportedly attacked employees of the Jerusalem District Electricity Company undertaking repairs. Three employees were injured and two company vehicles were damaged.\n\nOn December 3, the Times of Israel reported that Israeli authorities had issued restraining orders against nine suspects accused of participating in the attack.\n\nThe suspects had been released by a court subject to restrictive conditions.\n\nThe Israeli military condemned the attack and acknowledged that troops had not been stationed near the repair work despite receiving advance notification.\n\nThese developments highlight continuing concerns regarding civilian protection, reliable access to electricity and water, agricultural livelihoods, freedom of movement and accountability for attacks against residents and essential service personnel.",
-            "textAr": "مارست العمليات العسكرية والاعتقالات وقيود الحركة والاعتداءات التي طالت البنية التحتية المدنية الأساسية في الآونة الأخيرة ضغوطًا كبيرة على سكان المغير.\n\nفي 9 ديسمبر، نشرت المنظمة العربية لحقوق الإنسان في بريطانيا ادعاءات بأن مستوطنين لوّثوا بئر مياه يستخدمها أهالي المغير لسدّ احتياجاتهم ولسقي مواشيهم.\n\nواستندت المنظمة إلى رصد أجرته جهات فلسطينية في 8 ديسمبر. ولم تتضمن المصادر التي روجعت نتائج فحوص مخبرية مستقلة تؤكد التلوث أو تحدد مداه أو تثبت أي آثار صحية ناجمة عنه.\n\nفي 8 ديسمبر، أفادت وكالة وفا بأن القوات الإسرائيلية اقتحمت القرية وفتشت منازل واعتقلت خمسة من سكانها:\n\n• حامد أبو نعيم\n\n• نجله عز الدين أبو نعيم\n\n• عدي نجيب النعسان\n\n• فضل الله النعسان\n\n• عبد الرحمن أبو عليا\n\nوبحسب مصادر محلية نقلت عنها وفا، تعرّض المعتقلون لاعتداء جسدي أثناء العملية.\n\nوكان سكان القرية الخمسة من بين 14 فلسطينيًا اعتُقلوا في محافظات رام الله ونابلس وطولكرم في ذلك اليوم. ولم يتسنّ التحقق من وضعهم لاحقًا.\n\nوفي تقرير منفصل بتاريخ 8 ديسمبر، وثّقت وفا إغلاق المدخل الرئيسي للمغير، مما منع السكان من دخول القرية أو مغادرتها لعدة ساعات.\n\nوفي 6 ديسمبر، اقتحمت القوات الإسرائيلية القرية وفتشت عدة مواقع، من بينها منزل في الجزء الشمالي منها.\n\nوفي وقت سابق من فترة التقرير، وثّق أوتشا تضرر البنية التحتية الرئيسية لإمداد القرية بالكهرباء في 27 نوفمبر، مما أدّى إلى انقطاع الخدمة عن نحو 4,000 شخص.\n\nوفي 28 نوفمبر، أفادت التقارير بأن مستوطنين اعتدوا على موظفين من شركة كهرباء محافظة القدس أثناء أعمال الإصلاح. وأُصيب ثلاثة موظفين وتضررت مركبتان تابعتان للشركة.\n\nوفي 3 ديسمبر، أفادت صحيفة تايمز أوف إسرائيل بأن السلطات الإسرائيلية أصدرت أوامر تقييد بحق تسعة أشخاص يُشتبه في مشاركتهم في الاعتداء.\n\nوكانت محكمة قد أفرجت عن المشتبه بهم بشروط مقيّدة.\n\nوأدان الجيش الإسرائيلي الاعتداء وأقرّ بأن قواته لم تتمركز قرب موقع أعمال الإصلاح رغم تلقيه إخطارًا مسبقًا.\n\nوتسلّط هذه التطورات الضوء على استمرار المخاوف بشأن حماية المدنيين، وانتظام الوصول إلى الكهرباء والمياه، وسبل العيش الزراعية، وحرية التنقّل، والمساءلة عن الاعتداءات على السكان والعاملين في الخدمات الأساسية.",
+            "textEn": "Settler Attacks, Detentions and Protection of Children\n\nOn December 12, Israeli forces detained Nashat Naasan and his son, Awadallah, at their workplace in the Wadi Amr area south of Al-Mughayyir.\n\nLater that day, Israeli settlers reportedly attacked Palestinian homes with stones in the Shaab al-Louz area. Local residents confronted the settlers, forcing them to withdraw.\n\nTwo Palestinian teenagers were subsequently detained, according to Sawa News Agency. Israeli forces established a military checkpoint at the village entrance, restricting civilian movement.\n\nThe community continues to face the consequences of agricultural destruction, settlement expansion and restrictions on access to farmland.\n\nProtection of civilian families and children, safe access to schools and healthcare, legal assistance for detained residents and restoration of agricultural livelihoods remain urgent humanitarian priorities.",
+            "textAr": "اعتداءات المستوطنين والاحتجاز وحماية الأطفال\n\nفي ١٢ ديسمبر، احتجزت القوات الإسرائيلية نشأت نعسان ونجله عوض الله في مكان عملهما بمنطقة وادي عمرو جنوب المغيّر.\n\nوفي وقت لاحق من اليوم نفسه، أفادت تقارير بأن مستوطنين إسرائيليين هاجموا منازل فلسطينية بالحجارة في منطقة شعب اللوز. وتصدّى لهم الأهالي وأجبروهم على الانسحاب.\n\nووفقًا لوكالة سوا الإخبارية، احتُجز بعد ذلك فتيان فلسطينيان. وأقامت القوات الإسرائيلية حاجزًا عسكريًا عند مدخل القرية، ما قيّد حركة المدنيين.\n\nلا تزال القرية تعاني من تداعيات تدمير الأراضي والمحاصيل الزراعية والتوسع الاستيطاني والقيود المفروضة على الوصول إلى الأراضي الزراعية.\n\nتظل حماية الأسر المدنية والأطفال والوصول الآمن إلى المدارس والرعاية الصحية وتقديم المساعدة القانونية للسكان المحتجزين واستعادة سبل العيش الزراعية من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "Arab Organisation for Human Rights in the UK — December 9, 2026 — Alleged well contamination",
-                    "labelAr": "المنظمة العربية لحقوق الإنسان في بريطانيا — ٩ ديسمبر ٢٠٢٦ — ادعاءات بتلويث بئر مياه",
-                    "url": "https://aohr.org.uk/west-bank-24-settler-attacks-in-one-day-including-poisoning-of-a-village-well/"
+                    "labelEn": "December 12 — WAFA: Father and son detained",
+                    "labelAr": "١٢ ديسمبر — وفا: احتجاز أب وابنه",
+                    "url": "https://english.wafa.ps/Pages/Details/177759"
                 },
                 {
-                    "labelEn": "WAFA — December 8, 2026 — Village arrests and reported assaults",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦ — اعتقالات في القرية واعتداءات مُبلّغ عنها",
-                    "url": "https://english.wafa.ps/Pages/Details/177661"
+                    "labelEn": "December 12 — WAFA: Settler attacks on Palestinian homes",
+                    "labelAr": "١٢ ديسمبر — وفا: اعتداءات مستوطنين على منازل فلسطينية",
+                    "url": "https://english.wafa.ps/Pages/Details/177768"
                 },
                 {
-                    "labelEn": "WAFA — December 8, 2026 — Detainee names and regional arrest figures",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦ — أسماء المعتقلين وحصيلة الاعتقالات على مستوى المحافظات",
-                    "url": "https://english.wafa.ps/Pages/Details/177668"
+                    "labelEn": "December 12 — Sawa: Settler attacks and detention of teenagers",
+                    "labelAr": "١٢ ديسمبر — سوا: اعتداءات المستوطنين واحتجاز فتيين",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/12/settlers-attack-homes-in-al-mughayyir-israeli-forces-detain-two-teens"
                 },
                 {
-                    "labelEn": "WAFA — December 8, 2026 — Closure of Al-Mughayyir’s main entrance",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦ — إغلاق المدخل الرئيسي للمغير",
-                    "url": "https://english.wafa.ps/Pages/Details/177664"
-                },
-                {
-                    "labelEn": "WAFA — December 6, 2026 — Military incursion and residential searches",
-                    "labelAr": "وفا — ٦ ديسمبر ٢٠٢٦ — اقتحام عسكري وتفتيش منازل",
-                    "url": "https://english.wafa.ps/Pages/Details/177611"
-                },
-                {
-                    "labelEn": "UN OCHA — December 3, 2026 — Power disruption and attack on repair workers",
-                    "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦ — انقطاع الكهرباء والاعتداء على عمال الإصلاح",
-                    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-                },
-                {
-                    "labelEn": "Times of Israel — December 3, 2026 — Restraining orders and military response",
-                    "labelAr": "تايمز أوف إسرائيل — ٣ ديسمبر ٢٠٢٦ — أوامر تقييد وردّ الجيش الإسرائيلي",
-                    "url": "https://www.timesofisrael.com/settler-suspects-handed-restraining-orders-as-authorities-step-up-crackdown/"
+                    "labelEn": "November 13 — WAFA: Agricultural destruction and land access restrictions (background)",
+                    "labelAr": "١٣ نوفمبر — وفا: تدمير زراعي وقيود على الوصول إلى الأراضي (خلفية)",
+                    "url": "https://english.wafa.ps/Pages/Details/176893"
                 }
             ]
         },
@@ -2882,28 +2716,38 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "On December 9, Israeli forces established a temporary checkpoint at the entrance to Immatin, conducting vehicle searches and identity checks for nearly two hours, according to the December 10 daily monitoring report published by the PLO Negotiations Affairs Department.\n\nRepeated military checkpoints, military incursions and reported settler interference with civilian transportation have affected Immatin during the current reporting period.\n\nOn December 4, Israeli forces entered the village and conducted patrols. The Palestinian monitoring organization Mo3ta recorded the use of tear gas and stun grenades, as well as stone throwing directed toward Israeli forces during the incursion.\n\nMo3ta documented repeated temporary checkpoints at the village entrance between November 28 and December 4, alongside another military incursion on December 1.\n\nOn November 29, the monitoring organization reported that Israeli settlers had embedded metal spikes in the road connecting Immatin and Asira al-Qibliya, allegedly intending to damage Palestinian vehicles and obstruct civilian transportation.\n\nElsewhere in Qalqilya governorate, Sada News reported military raids and damage to residential property in Qalqilya city and Kafr Qaddum on December 10.\n\nThese regional incidents occurred outside Immatin and must not be attributed directly to the village.\n\nThe repeated movement restrictions and reported road hazards raise continuing concerns regarding civilian safety, freedom of movement and access to employment, education, agricultural land and essential services.",
-            "textAr": "في ٩ ديسمبر، أقامت القوات الإسرائيلية حاجزًا مؤقتًا عند مدخل إماتين، وفتّشت المركبات ودقّقت في هويات المواطنين على مدى نحو ساعتين، وفقًا لتقرير الرصد اليومي الذي نشرته دائرة شؤون المفاوضات في منظمة التحرير الفلسطينية في ١٠ ديسمبر.\n\nوتأثرت إماتين خلال فترة التقرير الحالي بتكرار الحواجز والاقتحامات العسكرية، وبما أُفيد عنه من عرقلة المستوطنين لتنقّل المدنيين.\n\nفي ٤ ديسمبر، دخلت القوات الإسرائيلية القرية وسيّرت دوريات فيها. ووثّق مركز الرصد الفلسطيني «معطى» استخدام الغاز المسيل للدموع وقنابل الصوت، وكذلك رشق الحجارة باتجاه القوات الإسرائيلية خلال الاقتحام.\n\nووثّق «معطى» إقامة حواجز مؤقتة متكررة عند مدخل القرية بين ٢٨ نوفمبر و٤ ديسمبر، إلى جانب اقتحام عسكري آخر في ١ ديسمبر.\n\nوفي ٢٩ نوفمبر، أفاد المركز بأن مستوطنين إسرائيليين ثبّتوا مسامير معدنية في الطريق الواصل بين إماتين وعصيرة القبلية، وقال إن الغرض المزعوم كان إلحاق أضرار بالمركبات الفلسطينية وعرقلة تنقّل المدنيين.\n\nوفي مناطق أخرى من محافظة قلقيلية، أفادت وكالة «صدى نيوز» في ١٠ ديسمبر باقتحامات عسكرية وأضرار لحقت بممتلكات سكنية في مدينة قلقيلية وبلدة كفر قدوم.\n\nووقعت هذه الأحداث الإقليمية خارج إماتين، ولا ينبغي نسبها إلى القرية مباشرةً.\n\nوتثير القيود المتكررة على التنقّل والمخاطر المبلّغ عنها على الطرق مخاوف مستمرة بشأن سلامة المدنيين وحرية الحركة والوصول إلى أماكن العمل والتعليم والأراضي الزراعية والخدمات الأساسية.",
+            "textEn": "Military Raids, Detentions and Movement Restrictions\n\nBetween December 11 and 14, repeated military checkpoint restrictions were documented at the entrance to Immatin, obstructing civilian movement.\n\nOn December 13, the Settlement Observatory recorded a settler attack within the community.\n\nOn December 16, Israeli forces arrested eight Palestinian residents, most of whom were previously released prisoners, during a military incursion lasting approximately two hours.\n\nThese developments coincide with wider concerns regarding settler attacks targeting Palestinian vehicles along the Qalqilya–Nablus corridor.\n\nProtection of civilian homes, freedom of movement, legal assistance for detained residents, safe access to agricultural lands and uninterrupted access to education, healthcare and essential services remain urgent humanitarian priorities.",
+            "textAr": "مداهمات عسكرية واحتجاز وقيود على الحركة\n\nبين ١١ و١٤ ديسمبر، وُثّقت قيود متكررة على الحركة عند الحاجز العسكري على مدخل إماتين، ما أعاق تنقّل المدنيين.\n\nفي ١٣ ديسمبر، سجّل مرصد الاستيطان اعتداءً نفّذه مستوطنون داخل القرية.\n\nفي ١٦ ديسمبر، اعتقلت القوات الإسرائيلية ثمانية فلسطينيين من سكان القرية، معظمهم من الأسرى المحرّرين، خلال اقتحام عسكري استمر نحو ساعتين.\n\nتتزامن هذه التطورات مع مخاوف أوسع بشأن اعتداءات المستوطنين التي تستهدف المركبات الفلسطينية على الطريق الرابط بين قلقيلية ونابلس.\n\nتظل حماية منازل المدنيين وحرية التنقل وتقديم المساعدة القانونية للسكان المحتجزين وضمان الوصول الآمن إلى الأراضي الزراعية واستمرار الوصول إلى التعليم والرعاية الصحية والخدمات الأساسية دون انقطاع من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "PLO Negotiations Affairs Department — December 10, 2026: Daily monitoring report on the December 9 checkpoint at Immatin’s entrance",
-                    "labelAr": "دائرة شؤون المفاوضات في منظمة التحرير الفلسطينية — ١٠ ديسمبر ٢٠٢٦: تقرير الرصد اليومي عن حاجز ٩ ديسمبر عند مدخل إماتين",
-                    "url": "https://www.nad.ps/ar/violations-reports/التقارير-اليومية/التقارير-اليومية-كانون-الإول-10-2026"
-                },
-                {
-                    "labelEn": "Mo3ta — Immatin Community Monitoring Database: Incursions, checkpoints and reported interference with transportation",
-                    "labelAr": "معطى — قاعدة بيانات رصد إماتين: اقتحامات وحواجز وإفادات عن عرقلة التنقّل",
+                    "labelEn": "Mo3ta — Immatin incident records",
+                    "labelAr": "معطى — سجلات الحوادث في إماتين",
                     "url": "https://mo3ta.ps/localities/01kyspwtzwfprrr0vej16qs5nc"
                 },
                 {
-                    "labelEn": "Sada News Agency — December 10, 2026: Regional raids and reported damage in Qalqilya and Kafr Qaddum",
-                    "labelAr": "صدى نيوز — ١٠ ديسمبر ٢٠٢٦: اقتحامات وأضرار أُبلغ عنها في قلقيلية وكفر قدوم",
-                    "url": "https://www.sadanews.ps/news/360385.html"
+                    "labelEn": "December 13 — Settlement Observatory",
+                    "labelAr": "١٣ ديسمبر — مرصد الاستيطان",
+                    "url": "https://www.marsaad.org/governorate/qalqilya"
+                },
+                {
+                    "labelEn": "December 14 — SANA: Attacks on West Bank roads",
+                    "labelAr": "١٤ ديسمبر — سانا: اعتداءات على طرق الضفة الغربية",
+                    "url": "https://sana.sy/en/middle-east/2368381/"
+                },
+                {
+                    "labelEn": "December 16 — Qayd: Detention documentation",
+                    "labelAr": "١٦ ديسمبر — قيد: توثيق حالات الاحتجاز",
+                    "url": "https://qaydps.org/daily/2026-12-16/"
+                },
+                {
+                    "labelEn": "December 16 — Sawa: Military raids and arrests",
+                    "labelAr": "١٦ ديسمبر — سوا: مداهمات عسكرية واعتقالات",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/16/israeli-forces-launch-widespread-raids-and-arrests-across-the-west-bank"
                 }
             ]
         },
@@ -3076,42 +2920,42 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "On December 8, WAFA reported that Israeli police issued fines to several Palestinian residents in the Ein al-Lawza neighborhood. The report did not specify the amounts or individual grounds for the fines.\n\nResidential demolition, financial penalties and military incursions continue to affect Palestinian residents of Silwan in occupied East Jerusalem.\n\nOn December 5, the Palestinian monitoring organization Mo3ta reported that Jerusalem resident Saeed Yousef al-Abbasi was compelled by municipal authorities to demolish his own home in the Karm al-Sheikh neighborhood of Silwan.\n\nThe residence measured approximately 100 square meters. The number of displaced household members was not specified.\n\nMo3ta also recorded a military incursion into Silwan on December 5.\n\nOn December 1, Israeli forces accompanied by municipal personnel entered Silwan. WAFA also reported the establishment of a vehicle inspection checkpoint in Ras al-Amoud.\n\nThe Jerusalem Governorate's monthly report, published December 2, documented 40 demolition and land-leveling operations, 37 reported settler attacks, 19 demolition notices and one eviction order across the governorate during November.\n\nThese figures represent the wider Jerusalem Governorate and are not exclusive to Silwan.\n\nOn December 9, Israeli forces demolished two residential structures belonging to the Milihat family in Beit Hanina and cleared surrounding land. This incident occurred outside Silwan.\n\nEarlier investigations by Human Rights Watch and B'Tselem documented longstanding displacement pressures in Silwan, particularly in Al-Bustan and Batan al-Hawa.\n\nHuman Rights Watch's June 17 investigation highlighted the risk of forced displacement facing more than 2,000 residents, citing research by the Israeli organization Ir Amim.\n\nHousing security, protection from displacement, access to legal remedies and the preservation of Palestinian residential communities remain significant humanitarian concerns.",
-            "textAr": "في ٨ ديسمبر، أفادت وكالة «وفا» بأن الشرطة الإسرائيلية فرضت غرامات على عدد من السكان الفلسطينيين في حي عين اللوزة. ولم يحدّد التقرير مبالغ الغرامات أو أسباب فرض كل منها.\n\nولا تزال عمليات هدم المساكن والغرامات المالية والاقتحامات العسكرية تؤثّر في السكان الفلسطينيين في سلوان بالقدس الشرقية المحتلة.\n\nفي ٥ ديسمبر، أفاد مركز الرصد الفلسطيني «معطى» بأن سلطات البلدية أجبرت المقدسي سعيد يوسف العباسي على هدم منزله بنفسه في حي كرم الشيخ بسلوان.\n\nوبلغت مساحة المنزل نحو ١٠٠ متر مربع. ولم يُذكر عدد أفراد الأسرة الذين نزحوا من المنزل.\n\nوسجّل «معطى» أيضًا اقتحامًا عسكريًا لسلوان في ٥ ديسمبر.\n\nفي ١ ديسمبر، دخلت القوات الإسرائيلية سلوان برفقة طواقم البلدية. وأفادت وكالة «وفا» أيضًا بإقامة حاجز لتفتيش المركبات في رأس العمود.\n\nووثّق التقرير الشهري لمحافظة القدس، الصادر في ٢ ديسمبر، ٤٠ عملية هدم وتجريف، و٣٧ اعتداءً أُبلغ عن ارتكاب مستوطنين لها، و١٩ إخطارًا بالهدم، وأمر إخلاء واحدًا في أنحاء المحافظة خلال نوفمبر.\n\nوتخصّ هذه الأرقام محافظة القدس بأكملها ولا تقتصر على سلوان.\n\nفي ٩ ديسمبر، هدمت القوات الإسرائيلية منشأتين سكنيتين تعودان لعائلة مليحات في بيت حنينا، وجرّفت الأرض المحيطة بهما. ووقعت هذه الحادثة خارج سلوان.\n\nووثّقت تحقيقات سابقة لمنظمتي «هيومن رايتس ووتش» و«بتسيلم» ضغوطًا ممتدة تهدّد السكان بالنزوح في سلوان، ولا سيما في حيّي البستان وبطن الهوى.\n\nوسلّط تحقيق «هيومن رايتس ووتش» المنشور في ١٧ يونيو الضوء على خطر التهجير القسري الذي يواجه أكثر من ٢٬٠٠٠ من السكان، استنادًا إلى أبحاث المنظمة الإسرائيلية «عير عميم».\n\nويظل الأمن السكني والحماية من التهجير والوصول إلى سبل الانتصاف القانونية والحفاظ على التجمعات السكنية الفلسطينية من الشواغل الإنسانية المهمة.",
+            "textEn": "Residential Raids, Demolition Orders and Threatened Displacement\n\nOn December 15, Israeli forces conducted extensive residential searches and arrests across Silwan, Ras al-Amud and surrounding Jerusalem neighborhoods.\n\nOn the same day, an Israeli court upheld orders requiring the removal of walls and gates surrounding properties belonging to 14 residents of Al-Bustan. The residents were also ordered to pay 14,000 shekels in legal costs.\n\nOn December 16, reports indicated that 58 Palestinian families in Wadi Yasul face the threat of home demolitions following an unsuccessful legal challenge. Further detentions were reported in Jerusalem, including Wadi al-Rababa.\n\nHuman Rights Watch and the Israeli human rights organization B'Tselem have previously documented escalating demolitions, evictions and displacement throughout Silwan.\n\nProtection of civilian homes, prevention of forced displacement, legal representation, emergency housing assistance and psychological support for affected families and children remain urgent humanitarian priorities.",
+            "textAr": "مداهمات المنازل وأوامر الهدم وخطر التهجير\n\nفي ١٥ ديسمبر، نفّذت القوات الإسرائيلية حملة واسعة لتفتيش المنازل والاعتقالات في سلوان ورأس العامود والأحياء المحيطة بهما في القدس.\n\nوفي اليوم نفسه، أيّدت محكمة إسرائيلية أوامر تقضي بإزالة الجدران والبوابات المحيطة بعقارات يملكها ١٤ شخصًا من سكان حي البستان. وألزمت المحكمة السكان أيضًا بدفع ١٤٬٠٠٠ شيكل لتغطية التكاليف القانونية.\n\nفي ١٦ ديسمبر، أفادت تقارير بأن ٥٨ أسرة فلسطينية في وادي ياصول تواجه خطر هدم منازلها بعد إخفاق طعن قضائي. ووردت أنباء عن حالات احتجاز إضافية في القدس، بما في ذلك وادي الربابة.\n\nسبق أن وثّقت منظمتا هيومن رايتس ووتش وبتسيلم الإسرائيلية لحقوق الإنسان تصاعد عمليات الهدم والإخلاء والتهجير في أنحاء سلوان.\n\nتظل حماية منازل المدنيين ومنع التهجير القسري وتوفير التمثيل القانوني والمساعدة السكنية الطارئة والدعم النفسي للأسر والأطفال المتضررين من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 8, 2026: Fines in Ein al-Lawza and November statistics for Jerusalem Governorate",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦: غرامات في عين اللوزة وإحصاءات محافظة القدس لشهر نوفمبر",
-                    "url": "https://english.wafa.ps/Pages/Details/177673"
+                    "labelEn": "December 15 — WAFA: Residential raids and arrests",
+                    "labelAr": "١٥ ديسمبر — وفا: مداهمات منازل واعتقالات",
+                    "url": "https://english.wafa.ps/Pages/Details/177844"
                 },
                 {
-                    "labelEn": "Mo3ta — Silwan Community Monitoring Database: December 5 compelled self-demolition and military incursion",
-                    "labelAr": "معطى — قاعدة بيانات رصد سلوان: الهدم الذاتي القسري والاقتحام العسكري في ٥ ديسمبر",
-                    "url": "https://mo3ta.ps/localities/01kx9jv3sc92rafrcv8pe5bth0"
+                    "labelEn": "December 15 — WAFA: Al-Bustan court ruling",
+                    "labelAr": "١٥ ديسمبر — وفا: حكم المحكمة بشأن حي البستان",
+                    "url": "https://english.wafa.ps/Pages/Details/177884"
                 },
                 {
-                    "labelEn": "WAFA French — December 1, 2026: Entry into Silwan and movement restrictions in nearby Jerusalem neighborhoods",
-                    "labelAr": "وفا بالفرنسية — ١ ديسمبر ٢٠٢٦: دخول القوات إلى سلوان وقيود الحركة في أحياء القدس المجاورة",
-                    "url": "https://french.wafa.ps/Pages/Details/248742"
+                    "labelEn": "December 15 — Qayd: Detention documentation",
+                    "labelAr": "١٥ ديسمبر — قيد: توثيق حالات الاحتجاز",
+                    "url": "https://qaydps.org/en/daily/2026-12-15/"
                 },
                 {
-                    "labelEn": "WAFA — December 9, 2026: Regional context on residential demolitions in Beit Hanina",
-                    "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: سياق إقليمي بشأن هدم منشآت سكنية في بيت حنينا",
-                    "url": "https://english.wafa.ps/Pages/Details/177702"
+                    "labelEn": "December 17 — Akhbar Palestine: Wadi Yasul demolition threats",
+                    "labelAr": "١٧ ديسمبر — أخبار فلسطين: تهديدات بالهدم في وادي ياصول",
+                    "url": "https://akhbarpalestine.com/en/israeli-settlers-storm-al-aqsa-en-42037/"
                 },
                 {
-                    "labelEn": "Human Rights Watch — June 17, 2026: Historical investigation into demolitions, evictions and displacement risks",
-                    "labelAr": "هيومن رايتس ووتش — ١٧ يونيو ٢٠٢٦: تحقيق سابق بشأن الهدم والإخلاء ومخاطر التهجير",
+                    "labelEn": "June 17 — Human Rights Watch: Home demolitions and evictions (background)",
+                    "labelAr": "١٧ يونيو — هيومن رايتس ووتش: هدم المنازل وعمليات الإخلاء (خلفية)",
                     "url": "https://www.hrw.org/news/2026/06/17/east-jerusalem-israel-escalating-home-demolitions-evictions"
                 },
                 {
-                    "labelEn": "B’Tselem — March 22, 2026, updated April 27: Historical documentation of demolitions, evictions and displacement in Silwan",
-                    "labelAr": "بتسيلم — ٢٢ مارس ٢٠٢٦، حُدّث في ٢٧ أبريل: توثيق سابق للهدم والإخلاء والتهجير في سلوان",
+                    "labelEn": "B'Tselem — Displacement and eviction threats in Silwan (background)",
+                    "labelAr": "بتسيلم — تهديدات بالتهجير والإخلاء في سلوان (خلفية)",
                     "url": "https://www.btselem.org/jerusalem/202603_judaizing_jerusalem_11_palestinian_families_to_be_evicted_this_month_from_baten_al_hawa_in_silwan"
                 }
             ]
@@ -3276,37 +3120,22 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Housing security, agricultural property and the risk of displacement remain significant humanitarian concerns for residents of Al-Walaja, northwest of Bethlehem.\n\nOn December 2, WAFA covered the release of the Jerusalem Governorate’s November monitoring report.\n\nThe report documented 40 demolition and land-leveling operations across the governorate during November. This figure applies to the wider governorate and must not be interpreted as an Al-Walaja-specific total.\n\nThe latest detailed village-specific incident identified in the sources reviewed occurred on November 17, before the current reporting period.\n\nAccording to Al-Walaja Village Council head Khader al-Araj, Israeli forces demolished the inhabited 50-square-meter home of Jamal Ismail Absiyeh in the Ein Juweiza area.\n\nThe residence had previously been demolished approximately one year earlier and subsequently rebuilt.\n\nA staircase structure belonging to Adel Abu Srour's home was also demolished. The authorities cited the absence of building permits.\n\nDuring the operation, several residents reportedly suffered tear gas inhalation, and Israeli forces arrested Omar Hajjajleh, aged 58. His subsequent detention status has not been established.\n\nEarlier, on October 28, Israeli forces demolished a three-story residential building belonging to the Rabah family, affecting five families comprising 12 residents.\n\nAccording to WAFA, approximately 500 square meters of agricultural land were also bulldozed. More than 50 olive and other fruit-bearing trees were reportedly uprooted, alongside damage to retaining walls and water storage infrastructure.\n\nElsewhere in Bethlehem governorate, December 8 reporting documented the establishment of a settler caravan and livestock enclosure on Palestinian land in Al-Ubeidiya.\n\nThe December 10 daily monitoring report published by the PLO Negotiations Affairs Department also documented movement restrictions affecting transportation across Bethlehem governorate.\n\nThese developments provide regional context and did not occur within Al-Walaja itself.\n\nNo new village-specific incident occurring between November 27 and December 10 was established in the sources reviewed.\n\nThe protection of residential property, access to agricultural land, housing stability and the circumstances of previously displaced families remain important humanitarian concerns.",
-            "textAr": "لا يزال أمن السكن وحماية الممتلكات الزراعية وخطر التهجير من أبرز الشواغل الإنسانية لسكان الولجة، شمال غرب بيت لحم.\n\nفي 2 ديسمبر، غطّت وكالة وفا صدور تقرير الرصد الشهري لمحافظة القدس عن شهر نوفمبر.\n\nووثّق التقرير 40 عملية هدم وتجريف في أنحاء المحافظة خلال نوفمبر. ويخصّ هذا الرقم المحافظة ككل، ولا يمثّل حصيلة خاصة بالولجة.\n\nووقعت أحدث حادثة موثّقة بالتفصيل داخل القرية في المصادر التي جرت مراجعتها في 17 نوفمبر، قبل فترة التقرير الحالية.\n\nوبحسب رئيس مجلس قروي الولجة خضر الأعرج، هدمت القوات الإسرائيلية منزل جمال إسماعيل عبسية المأهول في منطقة عين جويزة، والبالغة مساحته 50 مترًا مربعًا.\n\nوكان المنزل قد هُدم قبل نحو عام، ثم أُعيد بناؤه.\n\nكما هُدم درج تابع لمنزل عادل أبو سرور. وعزت السلطات الهدم إلى عدم وجود تراخيص بناء.\n\nوأُفيد بأن عددًا من السكان أصيبوا بحالات اختناق جراء استنشاق الغاز المسيل للدموع أثناء العملية، واعتقلت القوات الإسرائيلية عمر حجاجلة، البالغ من العمر 58 عامًا. ولم يتسنّ التحقق من وضعه لاحقًا.\n\nوقبل ذلك، في 28 أكتوبر، هدمت القوات الإسرائيلية مبنى سكنيًا من ثلاثة طوابق يعود لعائلة رباح، ما أثّر على خمس عائلات تضمّ 12 شخصًا.\n\nوبحسب وكالة وفا، جُرّف أيضًا نحو 500 متر مربع من الأراضي الزراعية. وأُفيد باقتلاع أكثر من 50 شجرة زيتون وغيرها من الأشجار المثمرة، إلى جانب إلحاق أضرار بالجدران الاستنادية ومنشآت تخزين المياه.\n\nوفي أماكن أخرى من محافظة بيت لحم، وثّقت تقارير بتاريخ 8 ديسمبر وضع كرفان للمستوطنين وإقامة حظيرة للمواشي على أرض فلسطينية في العبيدية.\n\nووثّق تقرير الرصد اليومي الذي نشرته دائرة شؤون المفاوضات في 10 ديسمبر أيضًا قيودًا على الحركة أثّرت على التنقّل في أنحاء محافظة بيت لحم.\n\nوتوفّر هذه التطورات سياقًا على مستوى المحافظة، إذ وقعت خارج الولجة.\n\nولم تثبت المصادر التي جرت مراجعتها وقوع حادثة جديدة داخل القرية تحديدًا بين 27 نوفمبر و10 ديسمبر.\n\nوتظلّ حماية الممتلكات السكنية، والوصول إلى الأراضي الزراعية، والاستقرار السكني، وأوضاع العائلات التي سبق تهجيرها من الشواغل الإنسانية المهمة.",
+            "textEn": "Housing Security, Regional Military Operations and Agricultural Protection\n\nBetween December 11 and 16, further military raids, arrests and movement restrictions were reported throughout Bethlehem Governorate, including residential incursions into Al-Jab'a and Nahalin, west of Bethlehem.\n\nAl-Walaja has experienced repeated residential demolitions, including the destruction of a previously rebuilt family home in Ein Huwayza on November 17.\n\nEarlier demolitions on October 28 affected five families comprising 12 people. Agricultural land, fruit trees and water infrastructure were also destroyed.\n\nProtection of civilian homes, prevention of displacement, emergency accommodation, restoration of agricultural infrastructure, legal assistance and safe access to essential services remain urgent humanitarian priorities.",
+            "textAr": "الأمن السكني والعمليات العسكرية في المنطقة وحماية الزراعة\n\nبين ١١ و١٦ ديسمبر، وردت تقارير عن مزيد من المداهمات العسكرية والاعتقالات والقيود على الحركة في أنحاء محافظة بيت لحم، شملت اقتحام منازل في الجبعة ونحالين غرب بيت لحم.\n\nشهدت الولجة عمليات هدم متكررة للمنازل، من بينها هدم منزل أسرة في عين جويزة في ١٧ نوفمبر بعد أن أُعيد بناؤه سابقًا.\n\nطالت عمليات هدم سابقة في ٢٨ أكتوبر خمس أسر تضم ١٢ شخصًا. كما دُمّرت أراضٍ زراعية وأشجار مثمرة وبنية تحتية للمياه.\n\nتظل حماية منازل المدنيين ومنع التهجير وتوفير المأوى الطارئ وإعادة تأهيل البنية التحتية الزراعية وتقديم المساعدة القانونية وضمان الوصول الآمن إلى الخدمات الأساسية من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA Arabic — December 2, 2026 — Jerusalem Governorate’s November figures",
-                    "labelAr": "وفا بالعربية — ٢ ديسمبر ٢٠٢٦ — حصيلة الرصد لشهر نوفمبر في محافظة القدس",
-                    "url": "https://www.wafa.ps/news/2026/12/2/محافظة-القدس-5282-مستعمرا-اقتحموا-الأقصى-و40"
-                },
-                {
-                    "labelEn": "PLO Negotiations Affairs Department — December 10, 2026 — Movement restrictions in Bethlehem governorate",
-                    "labelAr": "دائرة شؤون المفاوضات — ١٠ ديسمبر ٢٠٢٦ — قيود الحركة في محافظة بيت لحم",
-                    "url": "https://www.nad.ps/ar/violations-reports/التقارير-اليومية/التقارير-اليومية-كانون-الإول-10-2026"
-                },
-                {
-                    "labelEn": "WAFA — December 8, 2026 — Settler caravan and livestock enclosure in Al-Ubeidiya",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦ — كرفان للمستوطنين وحظيرة للمواشي في العبيدية",
-                    "url": "https://english.wafa.ps/Pages/Details/177688"
-                },
-                {
-                    "labelEn": "WAFA English — November 17, 2026 — Residential demolitions, arrest and reported tear gas inhalation in Al-Walaja",
-                    "labelAr": "وفا بالإنجليزية — ١٧ نوفمبر ٢٠٢٦ — هدم سكني واعتقال وحالات اختناق مُبلّغ عنها في الولجة",
+                    "labelEn": "November 17 — WAFA: Al-Walaja home demolition (background)",
+                    "labelAr": "١٧ نوفمبر — وفا: هدم منزل في الولجة (خلفية)",
                     "url": "https://english.wafa.ps/Pages/Details/177039"
                 },
                 {
-                    "labelEn": "WAFA Arabic — October 28, 2026 — Residential demolition and agricultural damage in Al-Walaja",
-                    "labelAr": "وفا بالعربية — ٢٨ أكتوبر ٢٠٢٦ — هدم مبنى سكني وأضرار زراعية في الولجة",
+                    "labelEn": "October 28 — WAFA Arabic: Residential and agricultural destruction (background)",
+                    "labelAr": "٢٨ أكتوبر — وفا بالعربية: تدمير مبانٍ سكنية وأراضٍ زراعية (خلفية)",
                     "url": "https://www.wafa.ps/news/2026/10/28/الاحتلال-يهدم-بناية-سكنية-ويجرف-أرضا-في"
                 }
             ]
@@ -3451,46 +3280,26 @@ window.WEST_BANK_COMMUNITIES = [
         "labelAr": "٢٠ نوفمبر ٢٠٢٦"
     },
     "weeklyRecap": {
-        "date": "2026-12-10",
-        "dateLabelEn": "December 10, 2026",
-        "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
-        "paragraphs": true,
-        "textEn": "Military detentions, residential demolitions, restrictions on land use and reported attacks on religious sites have affected Jericho and surrounding communities during the current reporting period.\n\nOn December 3, Israeli forces detained approximately 20 Palestinians across Jericho city, Aqabat Jaber Refugee Camp and al-Duyuk al-Tahta village.\n\nEid Barahmeh, director of the Palestinian Prisoners' Club in Jericho and the Jordan Valley, told WAFA that detainees were taken to a temporary interrogation location on Al-Maghtas Street, east of Jericho, where they were reportedly physically assaulted before being released.\n\nWAFA listed Suleiman Abu Rumi, Mohammad Awad and Khaled Barahmeh among the detainees from Jericho city. The article also lists the name Mohammad Awad under Aqabat Jaber and does not clarify whether these entries refer to the same person.\n\nOther identified detainees were listed under Aqabat Jaber and al-Duyuk al-Tahta. The approximate total of 20 applies to the wider operation, not Jericho city alone.\n\nOn December 1, UN OCHA documented a reported settler arson attack targeting the Monastery of Saint Chariton in the Ein Fara area of Jerusalem governorate, near Jericho. The incident formed part of a series of attacks on Christian religious sites that day.\n\nOn December 7, the Palestinian Colonization and Wall Resistance Commission reported that Israeli authorities had declared an expansion of approximately 387 dunums to the Ein Fashkha nature reserve along the western Dead Sea shoreline. According to the commission, the declaration was signed on November 26 and takes effect 60 days after publication.\n\nThe commission expressed concern about additional restrictions on Palestinian construction, farming, grazing and infrastructure development.\n\nOn December 9, WAFA reported the demolition of several homes belonging to the al-Rashaydeh Bedouin community near al-Nuwei'ma, north of Jericho. A settlement outpost had reportedly been established nearby on December 2.\n\nThese regional developments highlight continuing concerns regarding civilian safety, housing security, agricultural livelihoods, religious freedom and access to due process.",
-        "textAr": "شهدت أريحا والتجمعات المحيطة بها خلال فترة التقرير الحالي احتجازات نفّذتها القوات العسكرية، وعمليات هدم لمساكن، وقيودًا على استخدام الأراضي، واعتداءات أُبلغ عنها على مواقع دينية.\n\nفي ٣ ديسمبر، احتجزت القوات الإسرائيلية نحو ٢٠ فلسطينيًا في مدينة أريحا ومخيم عقبة جبر للاجئين وقرية الديوك التحتا.\n\nوقال عيد براهمة، مدير نادي الأسير الفلسطيني في أريحا والأغوار، لوكالة «وفا» إن المحتجزين نُقلوا إلى موقع مؤقت للتحقيق الميداني في شارع المغطس شرق أريحا، حيث أفاد بأنهم تعرّضوا لاعتداء جسدي قبل الإفراج عنهم.\n\nوأدرجت وكالة «وفا» سليمان أبو رومي ومحمد عوض وخالد براهمة ضمن المحتجزين من مدينة أريحا. كما أورد التقرير اسم محمد عوض ضمن قائمة مخيم عقبة جبر، دون توضيح ما إذا كان الاسمان يشيران إلى الشخص نفسه.\n\nوأُدرج محتجزون آخرون عُرفت أسماؤهم ضمن قائمتي مخيم عقبة جبر والديوك التحتا. ويشمل العدد التقريبي، وهو ٢٠ محتجزًا، العملية في المناطق الثلاث، ولا يقتصر على مدينة أريحا.\n\nووثّق مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) هجومًا بالحرق نُسب إلى مستوطنين واستهدف في ١ ديسمبر دير القديس خاريطون في منطقة عين فارة بمحافظة القدس، قرب أريحا. وجاء الحادث ضمن سلسلة اعتداءات على مواقع دينية مسيحية في ذلك اليوم.\n\nوفي ٧ ديسمبر، أفادت هيئة مقاومة الجدار والاستيطان الفلسطينية بأن السلطات الإسرائيلية أعلنت توسيع محمية عين فشخة الطبيعية بنحو ٣٨٧ دونمًا على الشاطئ الغربي للبحر الميت. وبحسب الهيئة، وُقّع الإعلان في ٢٦ نوفمبر ويدخل حيّز التنفيذ بعد ٦٠ يومًا من نشره.\n\nوأعربت الهيئة عن قلقها من فرض قيود إضافية على البناء والزراعة والرعي وتطوير البنية التحتية للفلسطينيين.\n\nوفي ٩ ديسمبر، أفادت وكالة «وفا» بهدم عدة منازل تعود لتجمع عرب الرشايدة البدوي قرب النويعمة شمال أريحا. وأُفيد بإقامة بؤرة استيطانية في المنطقة القريبة في ٢ ديسمبر.\n\nوتسلّط هذه التطورات الإقليمية الضوء على استمرار المخاوف بشأن سلامة المدنيين والأمن السكني وسبل العيش الزراعية والحرية الدينية وضمان الإجراءات القانونية الواجبة.",
-        "emphasizeFinalParagraph": true,
-        "sources": [
-            {
-                "labelEn": "WAFA — December 3, 2026: Detentions, reported assaults and releases across Jericho and neighboring communities",
-                "labelAr": "وفا — ٣ ديسمبر ٢٠٢٦: احتجازات واعتداءات أُبلغ عنها وإفراج عن محتجزين في أريحا والتجمعات المجاورة",
-                "url": "https://english.wafa.ps/Pages/Details/177544"
-            },
-            {
-                "labelEn": "Sawa News Agency — December 3, 2026: Additional reporting on identified detainees and their communities",
-                "labelAr": "وكالة سوا الإخبارية — ٣ ديسمبر ٢٠٢٦: تغطية إضافية لأسماء المحتجزين والتجمعات التي ينتمون إليها",
-                "url": "https://palsawa.com/en/palestinian-news/2026/12/03/israeli-forces-detain-assault-20-palestinians-in-jericho-field-interrogations"
-            },
-            {
-                "labelEn": "UN OCHA — December 3, 2026: Humanitarian situation report on attacks on Christian religious sites",
-                "labelAr": "أوتشا — ٣ ديسمبر ٢٠٢٦: تقرير الوضع الإنساني بشأن الاعتداءات على مواقع دينية مسيحية",
-                "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
-            },
-            {
-                "labelEn": "WAFA — December 7, 2026: Ein Fashkha nature reserve expansion declaration",
-                "labelAr": "وفا — ٧ ديسمبر ٢٠٢٦: إعلان توسيع محمية عين فشخة الطبيعية",
-                "url": "https://english.wafa.ps/Pages/Details/177655"
-            },
-            {
-                "labelEn": "Anadolu — December 8, 2026: Ein Fashkha declaration and effective-date rule",
-                "labelAr": "الأناضول — ٨ ديسمبر ٢٠٢٦: إعلان توسيع محمية عين فشخة وموعد سريانه",
-                "url": "https://m.aa.com.tr/en/middle-east/israel-expands-boundaries-of-nature-reserve-in-occupied-west-bank/4151341"
-            },
-            {
-                "labelEn": "WAFA — December 9, 2026: Demolitions of al-Rashaydeh homes near al-Nuwei’ma",
-                "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: هدم منازل لعرب الرشايدة قرب النويعمة",
-                "url": "https://english.wafa.ps/Pages/Details/177704"
-            }
-        ]
-    },
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+            "paragraphs": true,
+            "textEn": "Residential Raids, Religious Site Protection and Displacement\n\nOn December 14, reports documented a settler attack against an Orthodox church in Wadi al-Qelt near Jericho, resulting in significant property damage.\n\nOn December 15, Israeli forces conducted residential raids and arrests in the Katf al-Wad neighborhood. Further arrests were reported across Jericho and surrounding refugee camps and villages.\n\nThe humanitarian consequences of earlier home demolitions affecting the al-Rashaydeh Bedouin community north of Jericho remain a concern for displaced families.\n\nProtection of civilian homes, religious sites, agricultural livelihoods, emergency accommodation, legal assistance and safe access to essential services remain urgent humanitarian priorities.",
+            "textAr": "مداهمات المنازل وحماية المواقع الدينية والتهجير\n\nفي ١٤ ديسمبر، وثّقت تقارير اعتداء مستوطنين على كنيسة أرثوذكسية في وادي القلط قرب أريحا، أسفر عن أضرار مادية كبيرة.\n\nفي ١٥ ديسمبر، داهمت القوات الإسرائيلية منازل ونفّذت اعتقالات في حي كتف الواد. ووردت أنباء عن اعتقالات إضافية في أنحاء أريحا ومخيمات اللاجئين والقرى المحيطة بها.\n\nلا تزال التداعيات الإنسانية لعمليات هدم منازل سابقة طالت تجمع الرشايدة البدوي شمال أريحا تثير قلق الأسر النازحة.\n\nتظل حماية منازل المدنيين والمواقع الدينية وسبل العيش الزراعية وتوفير المأوى الطارئ والمساعدة القانونية وضمان الوصول الآمن إلى الخدمات الأساسية من الأولويات الإنسانية العاجلة.",
+            "emphasizeFinalParagraph": true,
+            "sources": [
+                {
+                    "labelEn": "December 15 — Akhbar Palestine: Residential raids in Jericho",
+                    "labelAr": "١٥ ديسمبر — أخبار فلسطين: مداهمات منازل في أريحا",
+                    "url": "https://akhbarpalestine.com/en/israeli-forces-raid-jericho-en-57809/"
+                },
+                {
+                    "labelEn": "December 15 — Qayd: Regional arrest documentation",
+                    "labelAr": "١٥ ديسمبر — قيد: توثيق الاعتقالات في المنطقة",
+                    "url": "https://qaydps.org/en/daily/2026-12-15/"
+                }
+            ]
+        },
     "previousReports": [
         {
             "date": "2026-11-26",
@@ -3593,36 +3402,41 @@ window.WEST_BANK_COMMUNITIES = [
         "labelAr": "٢٠ نوفمبر ٢٠٢٦"
     },
     "weeklyRecap": {
-        "date": "2026-12-10",
-        "dateLabelEn": "December 10, 2026",
-        "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
-        "paragraphs": true,
-        "textEn": "Repeated military incursions and arrests have affected residents of Aqabat Jaber Refugee Camp during the current reporting period.\n\nOn December 7, Israeli forces arrested Ahmad Yousef Mohammad Yaghi and his wife, Watfa Mohammad Hassan Yaghi, during military operations in Jericho and its refugee camps.\n\nThe arrests were reported by WAFA, citing Eid Barahmeh, director of the Palestinian Prisoners' Club in Jericho and the Jordan Valley.\n\nThe couple's subsequent detention status has not been confirmed.\n\nThis followed a wider military operation on December 3, during which approximately 20 Palestinians were detained across Jericho city, Aqabat Jaber Refugee Camp and al-Duyuk al-Tahta.\n\nWAFA listed eight of the identified detainees as residents of Aqabat Jaber: Aysar al-Samhouri, Suhaib Farah, Saleh Ashraf al-Awdat, Khalaf Khaled al-Ka'abneh, Mohammad Awad, Wael al-Awdat, Sheikh Mohammad Oweidat (director of the Jericho Awqaf Department), and Mohammad Ali Abu Zeina.\n\nAccording to the Palestinian Prisoners' Club, detainees were subjected to field interrogation and physical assault before being released.\n\nThe Mo3ta monitoring database also records military incursions into the camp on December 1, 2 and 7. Its December 2 entry records 16 temporary detentions.\n\nThe relationship between the December 2 monitoring entry and the December 3 mass detention report has not been established. These figures must not be combined into a cumulative arrest total.\n\nThe repeated incursions and reported treatment of detainees raise continuing concerns regarding civilian safety, security within residential neighborhoods and access to due process.",
-        "textAr": "شهد سكان مخيم عقبة جبر للاجئين اقتحامات عسكرية واعتقالات متكررة خلال فترة التقرير الحالي.\n\nفي ٧ ديسمبر، اعتقلت القوات الإسرائيلية أحمد يوسف محمد ياغي وزوجته وطفة محمد حسن ياغي خلال عمليات عسكرية في أريحا ومخيماتها.\n\nوأفادت وكالة «وفا» بالاعتقالين نقلًا عن عيد براهمة، مدير نادي الأسير الفلسطيني في أريحا والأغوار.\n\nولم يتأكد وضع الزوجين بعد اعتقالهما.\n\nوجاء ذلك بعد عملية عسكرية أوسع في ٣ ديسمبر، احتُجز خلالها نحو ٢٠ فلسطينيًا في مدينة أريحا ومخيم عقبة جبر للاجئين والديوك التحتا.\n\nوأدرجت وكالة «وفا» ثمانية من المحتجزين الذين عُرفت أسماؤهم ضمن سكان عقبة جبر: أيسر السمهوري، وصهيب فرح، وصالح أشرف العوضات، وخلف خالد الكعابنة، ومحمد عوض، ووائل العوضات، والشيخ محمد عويدات (مدير أوقاف أريحا)، ومحمد علي أبو زينة.\n\nوبحسب نادي الأسير الفلسطيني، تعرّض المحتجزون للتحقيق الميداني والاعتداء الجسدي قبل الإفراج عنهم.\n\nوتوثّق قاعدة بيانات مركز «معطى» أيضًا اقتحامات عسكرية للمخيم في ١ و٢ و٧ ديسمبر. ويسجّل قيد ٢ ديسمبر احتجاز ١٦ شخصًا بصورة مؤقتة.\n\nولم تتضح العلاقة بين قيد الرصد المؤرخ في ٢ ديسمبر وتقرير الاحتجاز الجماعي في ٣ ديسمبر. ولا يجوز جمع هذين الرقمين في حصيلة تراكمية للاعتقالات.\n\nوتثير الاقتحامات المتكررة وما أُبلغ عنه بشأن معاملة المحتجزين مخاوف مستمرة بشأن سلامة المدنيين والأمن داخل الأحياء السكنية وضمان الإجراءات القانونية الواجبة.",
-        "emphasizeFinalParagraph": true,
-        "sources": [
-            {
-                "labelEn": "WAFA Arabic — December 7, 2026: Arrest of Ahmad Yousef Mohammad Yaghi and his wife",
-                "labelAr": "وفا بالعربية — ٧ ديسمبر ٢٠٢٦: اعتقال أحمد يوسف محمد ياغي وزوجته",
-                "url": "https://api.wafa.ps/news/2026/12/7/الاحتلال-يعتقل-مواطنا-وزوجته-من-مخيم-عقبة"
-            },
-            {
-                "labelEn": "WAFA English — December 3, 2026: Mass detentions, field interrogation and reported assaults",
-                "labelAr": "وفا بالإنجليزية — ٣ ديسمبر ٢٠٢٦: احتجازات جماعية وتحقيق ميداني واعتداءات أُبلغ عنها",
-                "url": "https://english.wafa.ps/Pages/Details/177544"
-            },
-            {
-                "labelEn": "Union of News Agencies of the Organization of Islamic Cooperation — December 3, 2026: Detention operation, citing WAFA",
-                "labelAr": "اتحاد وكالات أنباء دول منظمة التعاون الإسلامي — ٣ ديسمبر ٢٠٢٦: تغطية عملية الاحتجاز نقلًا عن وفا",
-                "url": "https://www.una-oic.org/en/palestinians/2026/12/03/The-occupation-forces-are-detaining-approximately-20-citizens-from-Jericho-and/"
-            },
-            {
-                "labelEn": "Mo3ta — Aqabat Jaber community incident records, reviewed December 10, 2026",
-                "labelAr": "معطى — سجل الوقائع في مخيم عقبة جبر، روجع في ١٠ ديسمبر ٢٠٢٦",
-                "url": "https://mo3ta.ps/localities/01kyspwrsknstfcqqw65p5znp3"
-            }
-        ]
-    },
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+            "paragraphs": true,
+            "textEn": "Repeated Military Raids, Detentions and Civilian Intimidation\n\nOn December 13, Israeli forces entered Aqabat Jaber Refugee Camp during widespread military operations across the West Bank.\n\nOn December 15, further residential searches and arrests were reported within the camp and surrounding areas of Jericho.\n\nOn December 17, Israeli forces returned to the camp, searching Palestinian homes and reportedly distributing threatening leaflets throughout residential neighborhoods.\n\nRepeated military incursions continue to raise concerns regarding civilian safety, household security and the psychological well-being of families and children.\n\nProtection of civilian homes, legal assistance for detained residents, psychological support for affected families and safe access to education, healthcare and essential services remain urgent humanitarian priorities.",
+            "textAr": "مداهمات عسكرية متكررة واحتجاز وترهيب المدنيين\n\nفي ١٣ ديسمبر، دخلت القوات الإسرائيلية مخيم عقبة جبر خلال عمليات عسكرية واسعة النطاق في أنحاء الضفة الغربية.\n\nفي ١٥ ديسمبر، وردت تقارير عن مزيد من عمليات تفتيش المنازل والاعتقالات داخل المخيم وفي المناطق المحيطة به في أريحا.\n\nفي ١٧ ديسمبر، عادت القوات الإسرائيلية إلى المخيم وفتّشت منازل فلسطينية، وأفادت تقارير بأنها وزّعت منشورات تهديد في مختلف الأحياء السكنية.\n\nلا تزال الاقتحامات العسكرية المتكررة تثير مخاوف بشأن سلامة المدنيين وأمن المنازل والصحة النفسية للأسر والأطفال.\n\nتظل حماية منازل المدنيين وتقديم المساعدة القانونية للسكان المحتجزين والدعم النفسي للأسر المتضررة وضمان الوصول الآمن إلى التعليم والرعاية الصحية والخدمات الأساسية من الأولويات الإنسانية العاجلة.",
+            "emphasizeFinalParagraph": true,
+            "sources": [
+                {
+                    "labelEn": "December 13 — Sawa: Military incursions",
+                    "labelAr": "١٣ ديسمبر — سوا: اقتحامات عسكرية",
+                    "url": "https://palsawa.com/en/palestinian-news/2026/12/13/israeli-forces-detain-dozens-of-palestinians-including-a-journalist-in-sweeping-west-bank-raids"
+                },
+                {
+                    "labelEn": "December 15 — Akhbar Palestine: Residential raids and arrests",
+                    "labelAr": "١٥ ديسمبر — أخبار فلسطين: مداهمات منازل واعتقالات",
+                    "url": "https://akhbarpalestine.com/en/israeli-forces-raid-jericho-en-57809/"
+                },
+                {
+                    "labelEn": "December 15 — Palestinian Information Center: Residential searches and arrests",
+                    "labelAr": "١٥ ديسمبر — المركز الفلسطيني للإعلام: تفتيش منازل واعتقالات",
+                    "url": "https://english.palinfo.com/news/2026/12/15/375475/"
+                },
+                {
+                    "labelEn": "December 15 — Qayd: Regional detention documentation",
+                    "labelAr": "١٥ ديسمبر — قيد: توثيق حالات الاحتجاز في المنطقة",
+                    "url": "https://qaydps.org/en/daily/2026-12-15/"
+                },
+                {
+                    "labelEn": "December 17 — WAFA: Residential searches and threatening leaflets",
+                    "labelAr": "١٧ ديسمبر — وفا: تفتيش منازل ومنشورات تهديد",
+                    "url": "https://french.wafa.ps/Pages/Details/249067"
+                }
+            ]
+        },
     "previousReports": [
         {
             "date": "2026-11-26",
@@ -3730,46 +3544,31 @@ window.WEST_BANK_COMMUNITIES = [
         "labelAr": "٢٠ نوفمبر ٢٠٢٦"
     },
     "weeklyRecap": {
-        "date": "2026-12-10",
-        "dateLabelEn": "December 10, 2026",
-        "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
-        "paragraphs": true,
-        "textEn": "Recent residential demolitions and settlement expansion in neighboring communities highlight continuing concerns regarding housing security and agricultural livelihoods in the area surrounding Al-Auja.\n\nOn December 9, WAFA reported that Israeli forces demolished several homes belonging to the al-Rashaydeh Bedouin community near al-Nuwei'ma, north of Jericho.\n\nAccording to local sources, a settlement outpost had been established in the same area on December 2, and residents had received demolition notices.\n\nOn December 3, approximately 20 Palestinians were detained across Jericho city, Aqabat Jaber Refugee Camp and al-Duyuk al-Tahta. The Palestinian Prisoners' Club reported that detainees were physically assaulted before being released.\n\nThese incidents occurred elsewhere in the governorate and have not been established as incidents within Al-Auja itself.\n\nA December 2 investigation published by the Times of Israel documented allegations of agricultural damage, settler harassment and restrictions on Palestinian farmers in neighboring Ein al-Duyuk al-Tahta.\n\nThe Israeli military told the publication that its forces were responsible for protecting all residents and maintaining public order.\n\nThese developments provide regional context for the pressures experienced by Palestinian agricultural and Bedouin communities.\n\nEarlier this year, on January 31, the Bedouin rights organization Al-Baidar reported that the final three families had departed Ras Ein al-Auja following prolonged settler harassment. Approximately 120 families had previously lived in the community.\n\nBoth WAFA and the Times of Israel reported the departure of these families.\n\nThe displacement of Ras Ein al-Auja must be distinguished from the population and circumstances of Al-Auja town itself.\n\nNo new incident specifically within Al-Auja town was verified in the sources reviewed for November 27–December 10.\n\nHousing security, access to water and grazing land, civilian protection and the circumstances of previously displaced families remain important humanitarian concerns.",
-        "textAr": "تسلّط عمليات هدم المساكن والتوسع الاستيطاني في التجمعات المجاورة مؤخرًا الضوء على استمرار المخاوف بشأن الأمن السكني وسبل العيش الزراعية في محيط العوجا.\n\nفي ٩ ديسمبر، أفادت وكالة «وفا» بأن القوات الإسرائيلية هدمت عدة منازل تعود لتجمع الرشايدة البدوي قرب النويعمة شمال أريحا.\n\nوبحسب مصادر محلية، أُقيمت بؤرة استيطانية في المنطقة نفسها في ٢ ديسمبر، وكان السكان قد تلقّوا إخطارات بالهدم.\n\nوفي ٣ ديسمبر، احتُجز نحو ٢٠ فلسطينيًا في مدينة أريحا ومخيم عقبة جبر للاجئين والديوك التحتا. وأفاد نادي الأسير الفلسطيني بأن المحتجزين تعرّضوا لاعتداء جسدي قبل الإفراج عنهم.\n\nووقعت هذه الأحداث في مناطق أخرى من المحافظة، ولم يثبت وقوعها داخل العوجا نفسها.\n\nووثّق تحقيق نشرته صحيفة «تايمز أوف إسرائيل» في ٢ ديسمبر إفادات عن أضرار زراعية ومضايقات من المستوطنين وقيود على المزارعين الفلسطينيين في عين الديوك التحتا المجاورة.\n\nوقال الجيش الإسرائيلي للصحيفة إن قواته مسؤولة عن حماية جميع السكان والحفاظ على النظام العام.\n\nوتوفّر هذه التطورات سياقًا إقليميًا للضغوط التي تواجهها التجمعات الزراعية والبدوية الفلسطينية.\n\nوفي وقت سابق من هذا العام، أفادت منظمة «البيدر» للدفاع عن حقوق البدو في ٣١ يناير بأن آخر ثلاث عائلات غادرت رأس عين العوجا بعد مضايقات استمرت طويلًا من المستوطنين. وكان نحو ١٢٠ عائلة يعيشون في التجمع سابقًا.\n\nوأوردت وكالة «وفا» وصحيفة «تايمز أوف إسرائيل» خبر مغادرة هذه العائلات.\n\nويجب التمييز بين نزوح أهالي رأس عين العوجا وبين سكان بلدة العوجا نفسها وظروفهم.\n\nولم يُتحقق من وقوع حادثة جديدة داخل بلدة العوجا تحديدًا في المصادر التي جرت مراجعتها للفترة من ٢٧ نوفمبر إلى ١٠ ديسمبر.\n\nويظل الأمن السكني والوصول إلى المياه وأراضي الرعي وحماية المدنيين وأوضاع العائلات التي نزحت سابقًا من الشواغل الإنسانية المهمة.",
-        "emphasizeFinalParagraph": true,
-        "sources": [
-            {
-                "labelEn": "WAFA — December 9, 2026: Home demolitions near al-Nuwei’ma and nearby outpost",
-                "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: هدم منازل قرب النويعمة وإقامة بؤرة استيطانية مجاورة",
-                "url": "https://english.wafa.ps/Pages/Details/177704"
-            },
-            {
-                "labelEn": "WAFA — December 3, 2026: Regional detentions and reported mistreatment",
-                "labelAr": "وفا — ٣ ديسمبر ٢٠٢٦: احتجازات على مستوى المنطقة وإفادات عن سوء المعاملة",
-                "url": "https://english.wafa.ps/Pages/Details/177544"
-            },
-            {
-                "labelEn": "Times of Israel — December 2, 2026: Investigation into settler violence and agricultural restrictions in Ein al-Duyuk al-Tahta",
-                "labelAr": "تايمز أوف إسرائيل — ٢ ديسمبر ٢٠٢٦: تحقيق عن عنف المستوطنين والقيود الزراعية في عين الديوك التحتا",
-                "url": "https://www.timesofisrael.com/after-settlers-move-into-jericho-village-palestinians-say-death-and-destruction-came-with-them/amp/"
-            },
-            {
-                "labelEn": "Times of Israel — January 31, 2026: Departure of the last families from Ras Ein al-Auja",
-                "labelAr": "تايمز أوف إسرائيل — ٣١ يناير ٢٠٢٦: مغادرة آخر العائلات من رأس عين العوجا",
-                "url": "https://www.timesofisrael.com/liveblog_entry/last-families-flee-ras-ein-al-auja-following-repeated-settler-harassment-bedouin-rights-group-says/"
-            },
-            {
-                "labelEn": "WAFA — January 31, 2026: Al-Baidar’s account of the departure of the last three families",
-                "labelAr": "وفا — ٣١ يناير ٢٠٢٦: إفادة منظمة البيدر بشأن مغادرة آخر ثلاث عائلات",
-                "url": "https://english.wafa.ps/Pages/Details/166868"
-            },
-            {
-                "labelEn": "Mo3ta — Al-Auja Community Monitoring Database: Historical and community-specific incident records",
-                "labelAr": "معطى — قاعدة بيانات رصد العوجا: سجل الوقائع السابقة والخاصة بالبلدة",
-                "url": "https://mo3ta.ps/localities/01kyspwpt70t4t46gd1rs6phad"
-            }
-        ]
-    },
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+            "paragraphs": true,
+            "textEn": "Water Security, Agricultural Livelihoods and Displacement\n\nResidents of Al-Auja face significant humanitarian concerns surrounding water security, agricultural livelihoods and access to traditional grazing areas.\n\nThe December 13 National Bureau report documented interference with Palestinian shepherds and damage to civilian electricity infrastructure elsewhere in the Jordan Valley, highlighting wider pressures on pastoral communities.\n\nEarlier Associated Press reporting documented the seizure and diversion of Al-Auja's natural springs, leaving farmers unable to cultivate their fields and damaging local tourism.\n\nRestoration of reliable water supplies, protection of agricultural lands, access to grazing areas and assistance for affected families remain urgent humanitarian priorities.",
+            "textAr": "الأمن المائي وسبل العيش الزراعية والتهجير\n\nيواجه سكان العوجا تحديات إنسانية كبيرة تتعلق بالأمن المائي وسبل العيش الزراعية والوصول إلى مناطق الرعي التقليدية.\n\nوثّق تقرير المكتب الوطني الصادر في ١٣ ديسمبر مضايقات تعرّض لها رعاة فلسطينيون وأضرارًا لحقت بالبنية التحتية المدنية للكهرباء في مناطق أخرى من الأغوار، ما يسلّط الضوء على الضغوط الأوسع التي تواجهها التجمعات الرعوية.\n\nوثّقت وكالة أسوشيتد برس في تغطية سابقة الاستيلاء على ينابيع العوجا الطبيعية وتحويل مجرى مياهها، ما حال دون تمكّن المزارعين من زراعة حقولهم وأضرّ بالسياحة المحلية.\n\nتظل استعادة إمدادات المياه الموثوقة وحماية الأراضي الزراعية وإتاحة الوصول إلى مناطق الرعي ومساعدة الأسر المتضررة من الأولويات الإنسانية العاجلة.",
+            "emphasizeFinalParagraph": true,
+            "sources": [
+                {
+                    "labelEn": "December 13 — National Bureau: Regional developments",
+                    "labelAr": "١٣ ديسمبر — المكتب الوطني: تطورات في المنطقة",
+                    "url": "https://nbprs.ps/2026/12/13/settlers-strengthen-their-position-in-the-knesset-lose-their-influence-in-decision-making-circles/"
+                },
+                {
+                    "labelEn": "September 26 — Associated Press: Water diversion and agricultural losses (background)",
+                    "labelAr": "٢٦ سبتمبر — أسوشيتد برس: تحويل مجرى المياه والخسائر الزراعية (خلفية)",
+                    "url": "https://apnews.com/article/54bc068caadceecdeaf13b98f5d8038e"
+                },
+                {
+                    "labelEn": "June 1 — Jordan News Agency: Settlement expansion near Al-Auja (background)",
+                    "labelAr": "١ يونيو — وكالة الأنباء الأردنية (بترا): التوسع الاستيطاني قرب العوجا (خلفية)",
+                    "url": "https://petra.gov.jo/bands/index.php/en/news/settlers-establish-new-outpost-near-jericho-israeli-forces-detain-15-palestinians"
+                }
+            ]
+        },
     "previousReports": [
         {
             "date": "2026-11-26",
@@ -3872,41 +3671,26 @@ window.WEST_BANK_COMMUNITIES = [
         "labelAr": "٢٠ نوفمبر ٢٠٢٦"
     },
     "weeklyRecap": {
-        "date": "2026-12-10",
-        "dateLabelEn": "December 10, 2026",
-        "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
-        "paragraphs": true,
-        "textEn": "Palestinian communities in the Fasayil area continue to face concerns regarding civilian safety, housing security, water access and agricultural livelihoods.\n\nA preliminary Genocide.live monitoring entry dated December 6 relayed social media allegations of Israeli settlers throwing stones and bringing livestock into the Fasayil area, followed by Israeli soldiers entering Palestinian residences.\n\nThe precise location, circumstances and consequences of the alleged incident have not been independently confirmed.\n\nElsewhere in Jericho governorate, December 9 reporting documented the demolition of several residential structures belonging to the al-Rashaydeh Bedouin community near al-Nuwei'ma. These demolitions occurred outside Fasayil.\n\nEarlier investigations provide important context for the community's continuing humanitarian concerns.\n\nOn August 14, Reuters reported that Israeli settlers had diverted water from a spring near Fasayil into an ancient pool promoted as a tourist attraction. Palestinian farmers described agricultural and financial losses resulting from reduced water access.\n\nAssociated Press subsequently reported that Israel's Coordinator of Government Activities in the Territories (COGAT), the military body overseeing civilian affairs in the West Bank, acknowledged that the diversion was unauthorized and said it would investigate.\n\nB'Tselem documented the demolition of the home of the last remaining family in Fasayil al-Wusta on March 16, 2026. The household consisted of seven people, including four children. Water storage and livestock facilities were also destroyed.\n\nThese historical developments must be distinguished from newly reported December incidents.\n\nReliable access to water, protection of civilian property, agricultural livelihoods and the circumstances of displaced families remain important humanitarian concerns throughout the Fasayil area.",
-        "textAr": "لا تزال التجمعات الفلسطينية في منطقة فصايل تواجه مخاوف تتعلق بسلامة المدنيين والأمن السكني والوصول إلى المياه وسبل العيش الزراعية.\n\nونقل قيد رصد أولي مؤرخ في ٦ ديسمبر في أرشيف «جينوسايد لايف» ادعاءات وردت على وسائل التواصل الاجتماعي بأن مستوطنين إسرائيليين رشقوا الحجارة وجلبوا مواشيهم إلى منطقة فصايل، ثم دخل جنود إسرائيليون مساكن فلسطينية.\n\nولم يُتحقق بصورة مستقلة من الموقع الدقيق للواقعة المزعومة أو ظروفها أو تبعاتها.\n\nوفي منطقة أخرى من محافظة أريحا، وثّقت تقارير ٩ ديسمبر هدم عدة منشآت سكنية تعود لتجمع الرشايدة البدوي قرب النويعمة. ووقعت عمليات الهدم هذه خارج فصايل.\n\nوتوفّر التحقيقات السابقة سياقًا مهمًا للشواغل الإنسانية المستمرة في المنطقة.\n\nفي ١٤ أغسطس، أفادت وكالة «رويترز» بأن مستوطنين إسرائيليين حوّلوا مياه نبع قرب فصايل إلى بركة أثرية رُوّج لها بوصفها مقصدًا سياحيًا. ووصف مزارعون فلسطينيون خسائر زراعية ومالية ناجمة عن تراجع قدرتهم على الحصول على المياه.\n\nوأفادت وكالة «أسوشيتد برس» لاحقًا بأن منسّق أعمال الحكومة الإسرائيلية في المناطق، وهو الجهة العسكرية التي تشرف على الشؤون المدنية في الضفة الغربية، أقرّ بأن تحويل المياه تمّ دون ترخيص وقال إنه سيحقّق في الأمر.\n\nووثّقت منظمة «بتسيلم» هدم منزل آخر عائلة بقيت في فصايل الوسطى في ١٦ مارس ٢٠٢٦. وكانت العائلة تتألف من سبعة أشخاص، بينهم أربعة أطفال. كما دُمّرت مرافق لتخزين المياه وتربية المواشي.\n\nويجب التمييز بين هذه التطورات السابقة والوقائع التي وردت عنها تقارير جديدة في ديسمبر.\n\nويظل الوصول المنتظم إلى المياه، وحماية ممتلكات المدنيين، وسبل العيش الزراعية، وأوضاع العائلات النازحة، من الشواغل الإنسانية المهمة في أنحاء منطقة فصايل.",
-        "emphasizeFinalParagraph": true,
-        "sources": [
-            {
-                "labelEn": "Genocide.live — December 6, 2026: Preliminary, uncorroborated social media account of alleged settler harassment and military entry into homes",
-                "labelAr": "جينوسايد لايف — ٦ ديسمبر ٢٠٢٦: رواية أولية غير مؤكدة من وسائل التواصل الاجتماعي بشأن مضايقات مزعومة من المستوطنين ودخول جنود إلى منازل",
-                "url": "https://genocide-live.db4p.org/45566"
-            },
-            {
-                "labelEn": "WAFA — December 9, 2026: Regional context on demolitions near al-Nuwei’ma",
-                "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: سياق إقليمي بشأن عمليات الهدم قرب النويعمة",
-                "url": "https://english.wafa.ps/Pages/Details/177704"
-            },
-            {
-                "labelEn": "Reuters via MarketScreener — August 14, 2026: Spring water diversion and agricultural losses near Fasayil",
-                "labelAr": "رويترز عبر ماركت سكرينر — ١٤ أغسطس ٢٠٢٦: تحويل مياه نبع وخسائر زراعية قرب فصايل",
-                "url": "https://uk.marketscreener.com/news/the-palestinian-freshwater-springs-being-seized-by-israeli-settlers-ce7859dedd8ef023"
-            },
-            {
-                "labelEn": "Associated Press via The Times of Israel — September 26, 2026: Water diversion, agricultural consequences and COGAT’s response",
-                "labelAr": "أسوشيتد برس عبر تايمز أوف إسرائيل — ٢٦ سبتمبر ٢٠٢٦: تحويل المياه وتبعاته الزراعية وردّ منسّق أعمال الحكومة الإسرائيلية في المناطق",
-                "url": "https://www.timesofisrael.com/settlers-divert-west-bank-spring-water-as-israel-pushes-heritage-site-takeovers/"
-            },
-            {
-                "labelEn": "B’Tselem — March 16, 2026: Historical demolitions of a home and agricultural facilities in Fasayil al-Wusta",
-                "labelAr": "بتسيلم — ١٦ مارس ٢٠٢٦: توثيق سابق لهدم منزل ومرافق زراعية في فصايل الوسطى",
-                "url": "https://www.btselem.org/facing_expulsion_blog?nid=217728"
-            }
-        ]
-    },
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+            "paragraphs": true,
+            "textEn": "Water Security, Land Allocation and Agricultural Protection\n\nResidents of Fasayil continue to face humanitarian concerns surrounding water security, agricultural livelihoods and access to traditional grazing lands.\n\nA December 13 regional report documented further attacks on civilian infrastructure, property destruction and restrictions affecting Palestinian herding communities throughout the Jordan Valley.\n\nPrevious land allocations covering 5,545 dunams across Fasayil and Kafr Malik continue to raise concerns regarding agricultural access, settlement expansion and displacement.\n\nEarlier reporting documented the unauthorized diversion of spring water supplying Palestinian farmland near Fasayil, severely affecting agricultural production and household livelihoods.\n\nRestoration of reliable water supplies, protection of agricultural lands, housing security, access to grazing areas and assistance for affected farming families remain urgent humanitarian priorities.",
+            "textAr": "الأمن المائي وتخصيص الأراضي وحماية الزراعة\n\nلا يزال سكان فصايل يواجهون تحديات إنسانية تتعلق بالأمن المائي وسبل العيش الزراعية والوصول إلى المراعي التقليدية.\n\nوثّق تقرير إقليمي صدر في ١٣ ديسمبر مزيدًا من الاعتداءات على البنية التحتية المدنية وتدمير الممتلكات والقيود التي تطال تجمعات الرعاة الفلسطينيين في مختلف أنحاء الأغوار.\n\nلا تزال عمليات تخصيص الأراضي السابقة التي شملت ٥٬٥٤٥ دونمًا في فصايل وكفر مالك تثير مخاوف بشأن الوصول إلى الأراضي الزراعية والتوسع الاستيطاني والتهجير.\n\nوثّقت تقارير سابقة تحويل مجرى مياه نبع يروي أراضي زراعية فلسطينية قرب فصايل دون تصريح، ما ألحق أضرارًا جسيمة بالإنتاج الزراعي وسبل عيش الأسر.\n\nتظل استعادة إمدادات المياه الموثوقة وحماية الأراضي الزراعية وضمان الأمن السكني وإتاحة الوصول إلى مناطق الرعي ومساعدة الأسر الزراعية المتضررة من الأولويات الإنسانية العاجلة.",
+            "emphasizeFinalParagraph": true,
+            "sources": [
+                {
+                    "labelEn": "December 6 — National Bureau: Land allocations affecting Palestinian communities (background)",
+                    "labelAr": "٦ ديسمبر — المكتب الوطني: تخصيص أراضٍ يؤثر في تجمعات فلسطينية (خلفية)",
+                    "url": "https://nbprs.ps/2026/12/06/israeli-government-allocates-vast-areas-of-palestinian-lands-to-benefit-extremist-settlers/"
+                },
+                {
+                    "labelEn": "November 25 — Peace Now: Grazing land allocations (background)",
+                    "labelAr": "٢٥ نوفمبر — السلام الآن: تخصيص أراضٍ للرعي (خلفية)",
+                    "url": "https://peacenow.org.il/en/following-elections-israel-allocates-over-28000-dunams-of-west-bank-land-to-settlers-for-grazing"
+                }
+            ]
+        },
     "previousReports": [
         {
             "date": "2026-11-26",
@@ -4006,46 +3790,31 @@ window.WEST_BANK_COMMUNITIES = [
         "labelAr": "٢٠ نوفمبر ٢٠٢٦"
     },
     "weeklyRecap": {
-        "date": "2026-12-10",
-        "dateLabelEn": "December 10, 2026",
-        "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
-        "paragraphs": true,
-        "textEn": "On December 9, Israeli forces interrupted the installation of a protective fence at a date palm farm belonging to the Adaiq family in Al-Jiftlik, north of Jericho.\n\nAccording to local sources cited by WAFA, soldiers entered the agricultural property, ordered the fencing work to stop and confiscated the materials intended to complete the project.\n\nThe incident was also reported by Safa News Agency, Palestine News Network and the National Bureau for Defending Land and Resisting Settlements.\n\nThe reports did not specify the legal grounds for the confiscation or whether the materials would be returned.\n\nAgricultural property and the ability of Palestinian farmers to protect their livelihoods remain significant concerns in Al-Jiftlik.\n\nElsewhere in Jericho governorate, December 9 reporting documented residential demolitions affecting the al-Rashaydeh Bedouin community near al-Nuwei'ma, where a settlement outpost had reportedly been established on December 2.\n\nThese residential demolitions occurred outside Al-Jiftlik and must be understood as regional context rather than a local incident.\n\nThe interruption of agricultural work highlights continuing concerns regarding Palestinian farmers' ability to maintain their property, protect crops and sustain their livelihoods throughout the Jordan Valley.",
-        "textAr": "في ٩ ديسمبر، أوقفت القوات الإسرائيلية أعمال تركيب سياج واقٍ حول مزرعة نخيل تعود لعائلة ادعيق في الجفتلك، شمال أريحا.\n\nوبحسب مصادر محلية نقلت عنها وكالة «وفا»، دخل الجنود المزرعة وأمروا بوقف أعمال التسييج وصادروا المواد المخصّصة لاستكمالها.\n\nوأوردت وكالة «صفا» الإخبارية وشبكة فلسطين الإخبارية والمكتب الوطني للدفاع عن الأرض ومقاومة الاستيطان تقارير عن الواقعة نفسها.\n\nولم تحدّد التقارير الأساس القانوني للمصادرة أو ما إذا كانت المواد ستُعاد.\n\nوتظل الممتلكات الزراعية وقدرة المزارعين الفلسطينيين على حماية سبل عيشهم من الشواغل المهمة في الجفتلك.\n\nوفي منطقة أخرى من محافظة أريحا، وثّقت تقارير ٩ ديسمبر هدم مساكن في تجمع الرشايدة البدوي قرب النويعمة، حيث أُفيد بإقامة بؤرة استيطانية في ٢ ديسمبر.\n\nووقعت عمليات هدم المساكن هذه خارج الجفتلك، وترد هنا ضمن السياق الإقليمي.\n\nويسلّط تعطيل العمل الزراعي الضوء على المخاوف المستمرة بشأن قدرة المزارعين الفلسطينيين على صيانة ممتلكاتهم وحماية محاصيلهم والحفاظ على سبل عيشهم في أنحاء الأغوار الفلسطينية.",
-        "emphasizeFinalParagraph": true,
-        "sources": [
-            {
-                "labelEn": "WAFA — December 9, 2026: Military intervention and confiscation of fencing materials",
-                "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: تدخل عسكري ومصادرة مواد التسييج",
-                "url": "https://english.wafa.ps/Pages/Details/177703"
-            },
-            {
-                "labelEn": "WAFA Arabic — December 9, 2026: Original reporting on the Adaiq family’s farm",
-                "labelAr": "وفا بالعربية — ٩ ديسمبر ٢٠٢٦: التقرير الأصلي عن مزرعة عائلة ادعيق",
-                "url": "https://www.wafa.ps/news/2026/12/9/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%81%D9%8A-%D8%AA%D8%B3%D9%8A%D9%8A%D8%AC-%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%84%D9%84%D9%86%D8%AE%D9%8A%D9%84"
-            },
-            {
-                "labelEn": "Palestine News Network — December 9, 2026: Additional coverage of the agricultural restrictions",
-                "labelAr": "شبكة فلسطين الإخبارية — ٩ ديسمبر ٢٠٢٦: تغطية إضافية للقيود على العمل الزراعي",
-                "url": "https://pnn.ps/news/731166"
-            },
-            {
-                "labelEn": "Safa News Agency — December 9, 2026: Confiscation of fencing materials",
-                "labelAr": "وكالة صفا الإخبارية — ٩ ديسمبر ٢٠٢٦: مصادرة مواد التسييج",
-                "url": "https://safa.ps/post/426050/قوات-الاحتلال-ت-وقف-العمل-في-تسييج-مزرعة-للنخيل-بالجفتلك"
-            },
-            {
-                "labelEn": "National Bureau for Defending Land and Resisting Settlements — December 9, 2026: Fencing halted at a palm farm in Al-Jiftlik",
-                "labelAr": "المكتب الوطني للدفاع عن الأرض ومقاومة الاستيطان — ٩ ديسمبر ٢٠٢٦: وقف أعمال تسييج مزرعة نخيل في الجفتلك",
-                "url": "https://nbprs.ps/2026/12/09/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AA%D9%8F%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%81%D9%8A-%D8%AA%D8%B3%D9%8A%D9%8A%D8%AC-%D9%85%D8%B2%D8%B1/"
-            },
-            {
-                "labelEn": "WAFA — December 9, 2026: Regional reporting on demolitions near al-Nuwei’ma",
-                "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦: تغطية إقليمية لهدم مساكن قرب النويعمة",
-                "url": "https://english.wafa.ps/Pages/Details/177704"
-            }
-        ]
-    },
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+            "paragraphs": true,
+            "textEn": "Property Destruction, Agricultural Restrictions and Housing Security\n\nA December 13 report by the Palestinian National Bureau documented settler attacks in Al-Jiftlik involving vehicle arson, theft of documents and money, and property destruction.\n\nEarlier reporting on December 3 documented vehicle arson, livestock theft and damage to the village's sewage infrastructure.\n\nOn November 5, B'Tselem documented the demolition of 11 homes belonging to six families. Three families comprising 21 people, including 15 children, were left homeless. Water infrastructure, solar energy equipment and livestock shelters were also demolished or confiscated.\n\nEmergency accommodation, reliable water supplies, restoration of electricity and sanitation infrastructure, protection of agricultural lands and assistance for displaced families remain urgent humanitarian priorities.",
+            "textAr": "تدمير الممتلكات والقيود على الزراعة والأمن السكني\n\nوثّق تقرير صادر عن المكتب الوطني الفلسطيني في ١٣ ديسمبر اعتداءات مستوطنين في الجفتلك شملت إحراق مركبات وسرقة وثائق وأموال وتدمير ممتلكات.\n\nوثّقت تقارير سابقة في ٣ ديسمبر إحراق مركبات وسرقة مواشٍ وأضرارًا لحقت بالبنية التحتية للصرف الصحي في القرية.\n\nفي ٥ نوفمبر، وثّقت منظمة بتسيلم هدم ١١ منزلًا تعود لست أسر. وبقيت ثلاث أسر تضم ٢١ شخصًا، بينهم ١٥ طفلًا، بلا مأوى. كما طالت أعمال الهدم أو المصادرة البنية التحتية للمياه ومعدات الطاقة الشمسية وحظائر المواشي.\n\nيظل توفير المأوى الطارئ وإمدادات المياه الموثوقة وإعادة تأهيل البنية التحتية للكهرباء والصرف الصحي وحماية الأراضي الزراعية ومساعدة الأسر النازحة من الأولويات الإنسانية العاجلة.",
+            "emphasizeFinalParagraph": true,
+            "sources": [
+                {
+                    "labelEn": "December 13 — National Bureau: Weekly documentation of settler attacks",
+                    "labelAr": "١٣ ديسمبر — المكتب الوطني: التوثيق الأسبوعي لاعتداءات المستوطنين",
+                    "url": "https://nbprs.ps/2026/12/13/settlers-strengthen-their-position-in-the-knesset-lose-their-influence-in-decision-making-circles/"
+                },
+                {
+                    "labelEn": "December 3 — Anadolu Agency: Vehicle arson, livestock theft and infrastructure damage (background)",
+                    "labelAr": "٣ ديسمبر — وكالة الأناضول: إحراق مركبات وسرقة مواشٍ وأضرار بالبنية التحتية (خلفية)",
+                    "url": "https://m.aa.com.tr/en/middle-east/israeli-occupiers-burn-palestinian-vehicle-steal-sheep-in-occupied-west-bank-/4146348"
+                },
+                {
+                    "labelEn": "November 5 — B'Tselem: Residential and infrastructure demolitions (background)",
+                    "labelAr": "٥ نوفمبر — بتسيلم: هدم المنازل والبنية التحتية (خلفية)",
+                    "url": "https://www.btselem.org/facing_expulsion_blog?nid=213892"
+                }
+            ]
+        },
     "previousReports": [
         {
             "date": "2026-11-26",
@@ -4161,43 +3930,28 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Residential demolitions, settlement planning, restrictions affecting Palestinian property and tensions surrounding religious sites remain significant concerns across East Jerusalem and the surrounding Jerusalem Governorate.\n\nOn December 9, WAFA reported that Israeli forces demolished two residential structures belonging to the Milihat family in Beit Hanina and cleared adjacent land.\n\nIn a separate report published on December 9, the Jerusalem Governorate stated that final demolition notices had been issued for ten properties and an industrial facility in Anata, a neighboring town northeast of Jerusalem.\n\nProperty owners were given until January 7, 2027, to carry out the demolitions themselves.\n\nThe governorate reported that some of the affected properties were inhabited and that the industrial facility supported the livelihoods of its owners and workers.\n\nOn December 8, WAFA reported the demolition of a car wash belonging to Ismail Muhammad Ahmad Alian and his sons in Anata's industrial area.\n\nLocal sources stated that the business had been licensed for 15 years.\n\nWAFA and Al Jazeera Arabic, in reports published on December 8 and December 10 respectively, also documented tensions surrounding Israeli visits and religious activities at the Al-Aqsa compound during Hanukkah.\n\nThe Jerusalem Governorate's November monitoring report, published December 2, recorded:\n\n\n• 41 Palestinian arrests, including four women.\n\n• 40 demolition and land-leveling operations.\n\n• Five exclusion orders relating to Al-Aqsa Mosque.\n\n• Approval of five settlement plans involving 735 residential units.\n\nThese statistics cover the wider Jerusalem Governorate in November.\n\nHousing security, protection of civilian property, religious access, cultural preservation and Palestinian economic livelihoods remain central humanitarian concerns.",
-            "textAr": "لا يزال هدم المساكن والتخطيط الاستيطاني والقيود المفروضة على الممتلكات الفلسطينية والتوتر حول المواقع الدينية من أبرز الشواغل في القدس الشرقية ومحيطها في محافظة القدس.\n\nفي 9 ديسمبر، أفادت وكالة وفا بأن القوات الإسرائيلية هدمت منشأتين سكنيتين تعودان لعائلة مليحات في بيت حنينا، وجرفت الأرض المجاورة لهما.\n\nوفي تقرير منفصل نُشر في 9 ديسمبر، أفادت محافظة القدس بصدور إخطارات نهائية بهدم عشرة عقارات ومنشأة صناعية في بلدة عناتا المجاورة، شمال شرق القدس.\n\nوأُمهل أصحاب العقارات حتى 7 يناير 2027 لتنفيذ الهدم بأنفسهم.\n\nوأوضحت المحافظة أن بعض العقارات المشمولة بالإخطارات مأهولة، وأن المنشأة الصناعية توفّر مصدر رزق لأصحابها والعاملين فيها.\n\nوفي 8 ديسمبر، أفادت وفا بهدم مغسلة سيارات تعود لإسماعيل محمد أحمد عليان وأبنائه في المنطقة الصناعية في عناتا.\n\nوقالت مصادر محلية إن المغسلة كانت مرخّصة منذ 15 عامًا.\n\nكما تناولت وفا والجزيرة بالعربية، في تقريرين نُشرا في 8 و10 ديسمبر على التوالي، التوتر المحيط بالزيارات الإسرائيلية والأنشطة الدينية في باحات المسجد الأقصى خلال عيد الحانوكا.\n\nوسجّل تقرير الرصد لشهر نوفمبر الصادر عن محافظة القدس في 2 ديسمبر:\n\n\n• اعتقال 41 فلسطينيًا، من بينهم أربع نساء.\n\n• تنفيذ 40 عملية هدم وتجريف.\n\n• صدور خمسة قرارات إبعاد عن المسجد الأقصى.\n\n• المصادقة على خمسة مخططات استيطانية تشمل 735 وحدة سكنية.\n\nوتخصّ هذه الإحصاءات نطاق محافظة القدس الأوسع خلال شهر نوفمبر.\n\nويظلّ أمن السكن وحماية ممتلكات المدنيين والوصول إلى المواقع الدينية وصون التراث الثقافي وحماية سبل العيش الاقتصادية للفلسطينيين من الشواغل الإنسانية الأساسية.",
+            "textEn": "Residential Raids, Demolition Orders and Civilian Protection\n\nBetween December 12 and 15, Israeli military raids, residential searches and arrests were reported across occupied East Jerusalem and surrounding communities.\n\nOn December 15, WAFA reported the detention of at least 29 Palestinians across Silwan, Ras al-Amud and other Jerusalem neighborhoods during extensive residential search operations.\n\nEarlier demolition notices issued on December 9 in neighboring Anata affect ten properties and an industrial facility. Property owners were given until January 7, 2027, to carry out the demolitions themselves, threatening residential security and employment.\n\nProtection of civilian homes, prevention of forced displacement, legal representation, protection of livelihoods and safe access to education, healthcare and essential services remain urgent humanitarian priorities.",
+            "textAr": "مداهمات المنازل وأوامر الهدم وحماية المدنيين\n\nبين ١٢ و١٥ ديسمبر، وردت تقارير عن مداهمات عسكرية إسرائيلية وعمليات تفتيش للمنازل واعتقالات في أنحاء القدس الشرقية المحتلة والتجمعات المحيطة بها.\n\nفي ١٥ ديسمبر، أفادت وكالة وفا باحتجاز ما لا يقل عن ٢٩ فلسطينيًا في سلوان ورأس العامود وأحياء أخرى من القدس خلال عمليات تفتيش واسعة النطاق للمنازل.\n\nتطال إخطارات هدم سابقة صدرت في ٩ ديسمبر في بلدة عناتا المجاورة عشرة عقارات ومنشأة صناعية. وأُمهل أصحاب العقارات حتى ٧ يناير ٢٠٢٧ لتنفيذ الهدم بأنفسهم، ما يهدد الاستقرار السكني وفرص العمل.\n\nتظل حماية منازل المدنيين ومنع التهجير القسري وتوفير التمثيل القانوني وحماية سبل العيش وضمان الوصول الآمن إلى التعليم والرعاية الصحية والخدمات الأساسية من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA — December 9, 2026 — Final demolition notices in Anata",
-                    "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦ — إخطارات هدم نهائية في عناتا",
+                    "labelEn": "December 14 — Jordan News Agency: Regional military raids and arrests",
+                    "labelAr": "١٤ ديسمبر — وكالة الأنباء الأردنية (بترا): مداهمات عسكرية واعتقالات في المنطقة",
+                    "url": "https://petra.gov.jo/cen_portal/index.php/en/news/israel-arrests-116-palestinians-in-west-bank-raids-demolitions-documented"
+                },
+                {
+                    "labelEn": "December 15 — WAFA: Residential searches and arrests",
+                    "labelAr": "١٥ ديسمبر — وفا: تفتيش منازل واعتقالات",
+                    "url": "https://english.wafa.ps/Pages/Details/177844"
+                },
+                {
+                    "labelEn": "December 9 — WAFA: Final demolition notices in Anata (background)",
+                    "labelAr": "٩ ديسمبر — وفا: إخطارات هدم نهائية في عناتا (خلفية)",
                     "url": "https://english.wafa.ps/Pages/Details/177701"
-                },
-                {
-                    "labelEn": "WAFA — December 9, 2026 — Residential demolitions in Beit Hanina",
-                    "labelAr": "وفا — ٩ ديسمبر ٢٠٢٦ — هدم منشآت سكنية في بيت حنينا",
-                    "url": "https://english.wafa.ps/Pages/Details/177702"
-                },
-                {
-                    "labelEn": "WAFA — December 8, 2026 — Commercial property demolition in Anata",
-                    "labelAr": "وفا — ٨ ديسمبر ٢٠٢٦ — هدم منشأة تجارية في عناتا",
-                    "url": "https://english.wafa.ps/Pages/Details/177665"
-                },
-                {
-                    "labelEn": "WAFA Arabic — December 2, 2026 — Jerusalem Governorate’s November monitoring report",
-                    "labelAr": "وفا بالعربية — ٢ ديسمبر ٢٠٢٦ — تقرير الرصد لشهر نوفمبر الصادر عن محافظة القدس",
-                    "url": "https://www.wafa.ps/news/2026/12/2/محافظة-القدس-5282-مستعمرا-اقتحموا-الأقصى-و40"
-                },
-                {
-                    "labelEn": "Al Jazeera Arabic — December 10, 2026 — Al-Aqsa during Hanukkah",
-                    "labelAr": "الجزيرة بالعربية — ١٠ ديسمبر ٢٠٢٦ — المسجد الأقصى خلال عيد الحانوكا",
-                    "url": "https://www.aljazeera.net/politics/2026/12/10/حانوكا-التهويد-الأقصى-والقدس-في-مرمى"
-                },
-                {
-                    "labelEn": "WAFA Arabic — December 8, 2026 — Visits and religious activities at Al-Aqsa",
-                    "labelAr": "وفا بالعربية — ٨ ديسمبر ٢٠٢٦ — زيارات وأنشطة دينية في المسجد الأقصى",
-                    "url": "https://www.wafa.ps/news/2026/12/8/محدث-مستعمرون-يقتحمون-باحات-المسجد-الأقصى"
                 }
             ]
         },
@@ -4287,43 +4041,33 @@ window.WEST_BANK_COMMUNITIES = [
             }
         ],
         "weeklyRecap": {
-            "date": "2026-12-10",
-            "dateLabelEn": "December 10, 2026",
-            "dateLabelAr": "١٠ ديسمبر ٢٠٢٦",
+            "date": "2026-12-18",
+            "dateLabelEn": "December 18, 2026",
+            "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "On December 10, WAFA reported that Israeli forces entered Kafr Qaddum and raided the home of Hosni Shteiwi in the Al-Maghayir neighborhood.\n\nLocal sources reported damage to the home's contents during the operation.\n\nSawa News Agency and Palestine News Network also covered the incident as part of their coverage of military operations across the occupied West Bank.\n\nThe reports did not identify any arrests or injuries resulting from this particular raid.\n\nOn December 8, the Palestinian Information Center reported that Israeli forces entered Kafr Qaddum and raided several Palestinian residences.\n\nMilitary incursions were also reported in neighboring Baqat al-Hatab.\n\nElsewhere in Qalqilya governorate, WAFA reported that four Palestinians were detained in Qalqilya city on December 2 during a wider West Bank operation involving 30 reported detentions.\n\nAdditional residential raids and property damage were documented in Qalqilya city on December 1 and December 10.\n\nThese regional incidents occurred outside Kafr Qaddum.\n\nProtection of civilian residences, freedom of movement, access to agricultural land and the safety of Palestinian residents remain significant humanitarian concerns.",
-            "textAr": "في 10 ديسمبر، أفادت وكالة وفا بأن القوات الإسرائيلية اقتحمت كفر قدوم وداهمت منزل حسني شتيوي في منطقة المغاير.\n\nوأفادت مصادر محلية بأن محتويات المنزل تضرّرت خلال العملية.\n\nكما تناولت وكالة سوا الإخبارية وشبكة فلسطين الإخبارية الحادثة ضمن تغطيتهما للعمليات العسكرية في أنحاء الضفة الغربية المحتلة.\n\nولم تذكر التقارير وقوع اعتقالات أو إصابات جراء هذه المداهمة تحديدًا.\n\nوفي 8 ديسمبر، أفاد المركز الفلسطيني للإعلام بأن القوات الإسرائيلية اقتحمت كفر قدوم وداهمت عدة منازل فلسطينية.\n\nكما أُفيد باقتحام القوات بلدة باقة الحطب المجاورة.\n\nوفي مناطق أخرى من محافظة قلقيلية، أفادت وفا باعتقال أربعة فلسطينيين في مدينة قلقيلية يوم 2 ديسمبر، ضمن عملية أوسع في الضفة الغربية أُفيد باعتقال 30 فلسطينيًا خلالها.\n\nووُثّقت مداهمات أخرى لمنازل وأضرار بممتلكات في مدينة قلقيلية في 1 و10 ديسمبر.\n\nووقعت هذه الحوادث في المحافظة خارج كفر قدوم.\n\nوتظلّ حماية مساكن المدنيين وحرية التنقّل والوصول إلى الأراضي الزراعية وسلامة السكان الفلسطينيين من الشواغل الإنسانية المهمة.",
+            "textEn": "Residential Security, Agricultural Access and Regional Military Operations\n\nOn December 14, further military incursions, residential searches and arrests were reported in Azzun and Kafr Thulth within Qalqilya Governorate.\n\nThese regional developments follow a December 10 military incursion into Kafr Qaddum, during which Israeli forces reportedly searched a Palestinian resident's home and damaged personal belongings.\n\nEarlier reporting documented restrictions preventing Palestinian farmers from accessing agricultural lands in northern Kafr Qaddum. Four olive harvesters, including two minors, were also detained during an October 19 military operation.\n\nProtection of civilian homes, freedom of movement, safe access to agricultural lands, protection of farming livelihoods and legal assistance for affected residents remain urgent humanitarian priorities.",
+            "textAr": "الأمن السكني والوصول إلى الأراضي الزراعية والعمليات العسكرية في المنطقة\n\nفي ١٤ ديسمبر، وردت تقارير عن مزيد من الاقتحامات العسكرية وعمليات تفتيش المنازل والاعتقالات في عزون وكفر ثلث بمحافظة قلقيلية.\n\nتأتي هذه التطورات في المنطقة عقب اقتحام عسكري لكفر قدوم في ١٠ ديسمبر، أفادت تقارير بأن القوات الإسرائيلية فتّشت خلاله منزل أحد السكان الفلسطينيين وأتلفت متعلقات شخصية.\n\nوثّقت تقارير سابقة قيودًا منعت المزارعين الفلسطينيين من الوصول إلى الأراضي الزراعية في شمال كفر قدوم. كما احتُجز أربعة من قاطفي الزيتون، بينهم قاصران، خلال عملية عسكرية في ١٩ أكتوبر.\n\nتظل حماية منازل المدنيين وحرية التنقل وضمان الوصول الآمن إلى الأراضي الزراعية وحماية سبل عيش المزارعين وتقديم المساعدة القانونية للسكان المتضررين من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
             "sources": [
                 {
-                    "labelEn": "WAFA Arabic — December 10, 2026 — Kafr Qaddum raid and reported property damage",
-                    "labelAr": "وفا بالعربية — ١٠ ديسمبر ٢٠٢٦ — مداهمة في كفر قدوم وأضرار مُبلّغ عنها بالممتلكات",
-                    "url": "https://azure.wafa.ps/news/2026/12/10/الاحتلال-يقتحم-مدينة-قلقيلية-وبلدة-كفر-قدوم-159651"
+                    "labelEn": "December 14 — UNA-OIC: Regional military operations",
+                    "labelAr": "١٤ ديسمبر — يونا: عمليات عسكرية في المنطقة",
+                    "url": "https://www.una-oic.org/en/palestinians/2026/12/14/The-occupation-continues-its-aggression-in-Gaza-and-the-West-Bank./"
                 },
                 {
-                    "labelEn": "Palestine News Network — December 10, 2026 — Coverage of the Kafr Qaddum and Qalqilya raids",
-                    "labelAr": "شبكة فلسطين الإخبارية — ١٠ ديسمبر ٢٠٢٦ — تغطية المداهمات في كفر قدوم ومدينة قلقيلية",
-                    "url": "https://pnn.ps/news/731180"
+                    "labelEn": "December 10 — Sada News: Military incursion into Kafr Qaddum (background)",
+                    "labelAr": "١٠ ديسمبر — صدى نيوز: اقتحام عسكري لكفر قدوم (خلفية)",
+                    "url": "https://www.sadanews.ps/en/news/360385.html"
                 },
                 {
-                    "labelEn": "Sawa News Agency — December 10, 2026 — Residential raid in Al-Maghayir and regional operations",
-                    "labelAr": "وكالة سوا الإخبارية — ١٠ ديسمبر ٢٠٢٦ — مداهمة منزل في منطقة المغاير وعمليات في أنحاء الضفة الغربية",
-                    "url": "https://palsawa.com/local/2026/12/10/الاحتلال-يشن-حملة-دهم-بالضفة"
+                    "labelEn": "October 22 — WAFA: Agricultural access restrictions (background)",
+                    "labelAr": "٢٢ أكتوبر — وفا: قيود على الوصول إلى الأراضي الزراعية (خلفية)",
+                    "url": "https://english.wafa.ps/Pages/Details/176160"
                 },
                 {
-                    "labelEn": "Palestinian Information Center — December 8, 2026 — Incursions in Kafr Qaddum and Baqat al-Hatab",
-                    "labelAr": "المركز الفلسطيني للإعلام — ٨ ديسمبر ٢٠٢٦ — اقتحامات في كفر قدوم وباقة الحطب",
-                    "url": "https://palinfo.com/news/2026/12/08/1125870/"
-                },
-                {
-                    "labelEn": "WAFA English — December 2, 2026 — Regional context on detentions in Qalqilya city",
-                    "labelAr": "وفا بالإنجليزية — ٢ ديسمبر ٢٠٢٦ — سياق المحافظة: اعتقالات في مدينة قلقيلية",
-                    "url": "https://english.wafa.ps/Pages/Details/177543"
-                },
-                {
-                    "labelEn": "WAFA English — December 1, 2026 — Raids and reported property damage in Qalqilya city",
-                    "labelAr": "وفا بالإنجليزية — ١ ديسمبر ٢٠٢٦ — مداهمات وأضرار مُبلّغ عنها بالممتلكات في مدينة قلقيلية",
-                    "url": "https://english.wafa.ps/Pages/Details/177464"
+                    "labelEn": "October 19 — WAFA: Detention of olive harvesters (background)",
+                    "labelAr": "١٩ أكتوبر — وفا: احتجاز قاطفي الزيتون (خلفية)",
+                    "url": "https://english.wafa.ps/Pages/Details/176076"
                 }
             ]
         },
