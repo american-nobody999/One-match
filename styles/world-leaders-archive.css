@@ -1,0 +1,1249 @@
+
+/* Author: Leslie Brockman */
+/* Date Modified: 12-18-2026 */
+/* Code review tasked: 12-18-2026 */
+/* The collection main ends before the shared reading dialog. */
+[data-archive-collection="world-leaders"],
+.archive-dialog[data-presidential-reader] {
+    --graphite: #131B24;
+    --metal: #242E38;
+    --screen: #101C25;
+    --copper: #B78D69;
+    --rim: #D8B18A;
+    --cyan: #55D6D2;
+    --green: #A6F578;
+    --violet: #B58AFF;
+    --amber: #E9BB72;
+    --blue: #AABBCB;
+    --platinum: #E5E9EE;
+    --screw: linear-gradient(135deg, transparent 44%, var(--graphite) 45% 55%, transparent 56%),
+             radial-gradient(circle, var(--copper) 43%, var(--screen) 47% 64%, transparent 68%);
+    --vents: repeating-linear-gradient(115deg, transparent 0 4px, var(--screen) 4px 7px, #41505c 7px 8px);
+    --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+[data-archive-collection="world-leaders"] {
+    width: min(68rem, calc(100% - 1.5rem));
+    margin-block: clamp(.8rem, 2vw, 1.75rem);
+    color: var(--platinum);
+}
+
+[data-archive-collection="world-leaders"] .archive-shell {
+    padding: clamp(.45rem, 1.4vw, 1rem);
+    border: 1px solid var(--copper);
+    background: var(--metal);
+    box-shadow: inset 0 0 0 3px var(--graphite), inset 0 0 0 4px var(--copper);
+}
+
+[data-archive-collection="world-leaders"] .archive-body {
+    padding: clamp(.7rem, 2vw, 1.35rem);
+    background:
+        linear-gradient(90deg, #55d6d209 1px, transparent 1px) center / 24px 24px,
+        linear-gradient(#55d6d209 1px, transparent 1px) center / 24px 24px,
+        var(--graphite);
+    border: 1px solid var(--copper);
+    box-shadow: inset 0 0 0 3px var(--screen);
+}
+
+[data-archive-collection="world-leaders"] .archive-body::after {
+    content: "";
+    display: block;
+    height: .85rem;
+    margin-top: 1rem;
+    background:
+        var(--vents) center / 19% 100% no-repeat,
+        radial-gradient(circle, var(--cyan) 2px, transparent 3px) 37% center / 12px 12px no-repeat,
+        radial-gradient(circle, var(--violet) 2px, transparent 3px) 63% center / 12px 12px no-repeat,
+        linear-gradient(var(--copper),var(--copper)) left center / 36% 1px no-repeat,
+        linear-gradient(var(--copper),var(--copper)) right center / 36% 1px no-repeat;
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-breadcrumb {
+    margin: 0;
+    text-align: start;
+    background: var(--vents) right center / 18% .8rem no-repeat;
+}
+
+[data-archive-collection="world-leaders"] .archive-breadcrumb:lang(ar) { background-position: left center; }
+
+[data-archive-collection="world-leaders"] .archive-breadcrumb .site-button {
+    padding: .38rem .85rem;
+    background: var(--metal);
+    color: var(--platinum);
+    border: 1px solid var(--copper);
+    box-shadow: inset 0 -3px var(--screen);
+    transform: none;
+    transition: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-breadcrumb a::before,
+[data-archive-collection="world-leaders"] .archive-entry-card::after {
+    content: "";
+    width: .48rem;
+    height: .48rem;
+    border: solid var(--violet);
+    border-width: 0 0 2px 2px;
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-breadcrumb a:lang(ar)::before { transform: rotate(225deg); }
+[data-archive-collection="world-leaders"] .archive-intro { padding: 0; }
+
+[data-archive-collection="world-leaders"] .network-assembly {
+    display: block;
+    width: min(100%, 54rem);
+    height: auto;
+    margin: -1.3rem auto 0;
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .lang-en {
+    font-family: system-ui, sans-serif;
+}
+
+[data-archive-collection="world-leaders"] #archive-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3%;
+    margin: 0 0 .75rem;
+    font-size: clamp(1.35rem, 4vw, 2.25rem);
+    color: var(--platinum);
+    text-shadow: 0 2px var(--screen);
+}
+
+[data-archive-collection="world-leaders"] #archive-title .lang-en {
+    font: 650 1em/1.25 system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .09em;
+}
+
+[data-archive-collection="world-leaders"] #archive-title::before,
+[data-archive-collection="world-leaders"] #archive-title::after {
+    content: "";
+    flex: 1;
+    height: .5rem;
+    border-block: 1px solid var(--copper);
+    background: repeating-linear-gradient(90deg, var(--rim) 0 1px, transparent 1px 6px) center / 100% 3px no-repeat;
+}
+
+[data-archive-collection="world-leaders"] .archive-section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+}
+
+[data-archive-collection="world-leaders"] .archive-section > :is(h2, #archive-month-note) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Center partial rows while keeping every destination the same width. */
+[data-archive-collection="world-leaders"] .archive-series-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .9rem;
+}
+
+[data-archive-collection="world-leaders"] .archive-series-grid > li {
+    flex: 0 0 calc((100% - 1.8rem) / 3);
+}
+
+[data-archive-collection="world-leaders"] .archive-choice {
+    --lamp: var(--violet);
+    position: relative;
+    box-sizing: border-box;
+    gap: .35rem;
+    padding: .8rem;
+    color: var(--platinum);
+    background: var(--screen);
+    border: 1px solid var(--copper);
+    box-shadow: inset 0 0 0 3px var(--graphite), inset 0 0 0 4px #48525c;
+    line-height: 1.4;
+}
+
+[data-archive-collection="world-leaders"] .archive-series-card {
+    min-height: 11rem;
+    padding: 1.2rem .8rem;
+    background:
+        radial-gradient(circle, var(--rim) 1.5px, transparent 2px) left 3.7rem top .55rem / 6px 6px no-repeat,
+        radial-gradient(circle, var(--rim) 1.5px, transparent 2px) right 3.7rem bottom .55rem / 6px 6px no-repeat,
+        linear-gradient(var(--copper),var(--copper)) left 2.35rem top .7rem / 1.5rem 1px no-repeat,
+        linear-gradient(var(--copper),var(--copper)) right 2.35rem bottom .7rem / 1.5rem 1px no-repeat,
+        linear-gradient(135deg, transparent 46%, var(--copper) 47% 50%, transparent 51%) left 1.6rem top .5rem / 1rem 1rem no-repeat,
+        linear-gradient(135deg, transparent 46%, var(--copper) 47% 50%, transparent 51%) right 1.6rem bottom .5rem / 1rem 1rem no-repeat,
+        linear-gradient(var(--metal), var(--screen));
+    border: 3px double var(--copper);
+}
+
+[data-archive-collection="world-leaders"] .archive-series-card::before {
+    content: "";
+    width: 3.75rem;
+    aspect-ratio: 3 / 2;
+    border: 1px solid var(--blue);
+    border-radius: 2px;
+    background: var(--flag, repeating-linear-gradient(135deg, var(--metal) 0 4px, var(--blue) 5px 6px)) center / contain no-repeat;
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-series-card > .lang-en::before,
+[data-archive-collection="world-leaders"] .archive-series-card > .lang-ar::before {
+    content: "";
+    position: absolute;
+    inset: .48rem;
+    background-image: var(--screw), var(--screw), var(--screw), var(--screw);
+    background-position: left top, left top, right top, right top, left bottom, left bottom, right bottom, right bottom;
+    background-size: 11px 11px;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-leader-country {
+    color: var(--cyan);
+    font-size: 1.18rem;
+}
+
+[data-archive-collection="world-leaders"] .archive-leader-person { font-weight: 500; }
+
+[data-archive-collection="world-leaders"] :is(.archive-series-card,.archive-month-card)::after {
+    content: "";
+    width: 1.75rem;
+    height: .28rem;
+    border-radius: 3px;
+    background: var(--lamp);
+    box-shadow: 0 0 6px color-mix(in srgb, var(--lamp) 45%, transparent);
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-section .archive-choice[aria-pressed="true"] {
+    --lamp: var(--green);
+    border-color: var(--rim);
+    background-color: var(--metal);
+    box-shadow: inset 0 0 0 2px var(--graphite), inset 0 0 0 3px var(--rim);
+}
+
+[data-archive-collection="world-leaders"] .archive-selected-label {
+    color: var(--green);
+    font-size: .85rem;
+}
+
+[data-archive-collection="world-leaders"] :is(.archive-month-grid,.archive-entry-list):not(:empty) {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 3px double var(--copper);
+}
+
+[data-archive-collection="world-leaders"] .archive-month-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+[data-archive-collection="world-leaders"] .archive-month-grid > li {
+    flex: 0 1 12rem;
+    max-width: 100%;
+}
+
+[data-archive-collection="world-leaders"] .archive-month-card {
+    min-height: 5rem;
+    border-color: var(--blue);
+}
+
+[data-archive-collection="world-leaders"] .archive-month-card > .lang-en,
+[data-archive-collection="world-leaders"] .archive-entry-card time .lang-en {
+    font-family: var(--mono);
+}
+
+[data-archive-collection="world-leaders"] .archive-entry-card {
+    min-height: 6.5rem;
+    padding-inline: 2.35rem;
+    border-color: var(--blue);
+}
+
+[data-archive-collection="world-leaders"] .archive-entry-card time {
+    color: var(--cyan);
+    font-size: .95rem;
+}
+
+[data-archive-collection="world-leaders"] .archive-entry-card::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: .9rem;
+    width: .8rem;
+    height: 1.1rem;
+    border: 1px solid var(--amber);
+    background: repeating-linear-gradient(var(--amber) 0 1px, transparent 1px 4px) center / 65% 60% no-repeat;
+    pointer-events: none;
+}
+
+[data-archive-collection="world-leaders"] .archive-entry-card::after {
+    position: absolute;
+    inset-inline-end: 1rem;
+    transform: rotate(225deg);
+    border-color: var(--rim);
+}
+
+[data-archive-collection="world-leaders"] .archive-entry-card:lang(ar)::after { transform: rotate(45deg); }
+
+[data-archive-collection="world-leaders"] .archive-section .archive-choice:not(:disabled):hover,
+[data-archive-collection="world-leaders"] .archive-breadcrumb .site-button:hover {
+    border-color: var(--green);
+    background-color: var(--metal);
+    box-shadow: inset 0 0 0 2px var(--metal);
+}
+
+[data-archive-collection="world-leaders"] .archive-section .archive-choice:disabled {
+    --lamp: var(--blue);
+    background: var(--graphite);
+    border-style: dashed;
+    color: var(--blue);
+}
+
+[data-archive-collection="world-leaders"] .archive-section .archive-choice:focus-visible,
+[data-archive-collection="world-leaders"] .archive-breadcrumb .site-button:focus-visible {
+    background-color: var(--screen);
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+
+@media (max-width: 48rem) {
+    [data-archive-collection="world-leaders"] .archive-series-grid > li { flex-basis: calc((100% - .9rem) / 2); }
+    [data-archive-collection="world-leaders"] .network-assembly { margin-top: 0; }
+}
+
+@media (max-width: 34rem) {
+    [data-archive-collection="world-leaders"] .archive-series-grid > li { flex-basis: 100%; }
+    [data-archive-collection="world-leaders"] .archive-series-card { min-height: 9rem; }
+    [data-archive-collection="world-leaders"] .peripheral-bus { display: none; }
+    [data-archive-collection="world-leaders"] .archive-month-grid > li { flex-grow: 1; }
+}
+
+/* Artwork only. Buttons and translated names come from the manifest. */
+[data-archive-collection="world-leaders"] .archive-series-card[data-archive-series="trump"] {
+    --flag: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 90 60%22%3E%3Crect width=%2290%22 height=%2260%22 fill=%22white%22/%3E%3Cpath stroke=%22%23b34350%22 stroke-width=%224.62%22 d=%22M0 2.3H90M0 11.54H90M0 20.77H90M0 30H90M0 39.23H90M0 48.46H90M0 57.7H90%22/%3E%3Crect width=%2240%22 height=%2232.3%22 fill=%22%23344878%22/%3E%3Cpath stroke=%22white%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-dasharray=%22.1 6.5%22 d=%22M3.5 3h34M6.8 6.3h28M3.5 9.6h34M6.8 12.9h28M3.5 16.2h34M6.8 19.5h28M3.5 22.8h34M6.8 26.1h28M3.5 29.4h34%22/%3E%3C/svg%3E");
+}
+[data-archive-collection="world-leaders"] .archive-series-card[data-archive-series="iran"] {
+    --flag: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 90 60%22%3E%3Crect width=%2290%22 height=%2260%22 fill=%22white%22/%3E%3Cpath stroke=%22%2324865c%22 stroke-width=%2220%22 d=%22M0 10H90%22/%3E%3Cpath stroke=%22%23c84444%22 stroke-width=%2220%22 d=%22M0 50H90%22/%3E%3Cpath stroke=%22white%22 stroke-dasharray=%222 1%22 stroke-width=%222%22 d=%22M0 18H90M0 42H90%22/%3E%3Cpath fill=%22%23c84444%22 d=%22M45 22l1.5 2L45 39l-1.5-15zM42 23Q34 30 44 37Q29 33 42 23M48 23Q56 30 46 37Q61 33 48 23M41 24Q34 26 37 34Q31 27 41 24M49 24Q56 26 53 34Q59 27 49 24%22/%3E%3C/svg%3E");
+}
+[data-archive-collection="world-leaders"] .archive-series-card[data-archive-series="pope-leo"] {
+    --flag: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 90 60%22%3E%3Crect width=%2290%22 height=%2260%22 fill=%22white%22/%3E%3Crect width=%2245%22 height=%2260%22 fill=%22%23f4d155%22/%3E%3Cg fill=%22none%22 stroke-width=%223%22%3E%3Cpath stroke=%22%23ad8329%22 d=%22M57 42L80 23h-6M61 45a4 4 0 1 1-8 0a4 4 0 1 1 8 0%22/%3E%3Cpath stroke=%22%2389919c%22 d=%22M78 42L55 23h6M82 45a4 4 0 1 1-8 0a4 4 0 1 1 8 0%22/%3E%3Cpath stroke=%22%23bb4545%22 stroke-width=%222%22 d=%22M58 37Q68 47 77 37M67 32v15%22/%3E%3C/g%3E%3Cpath fill=%22%23e4bc57%22 stroke=%22%23a57b24%22 d=%22M61 24L65 13H70L74 24Z M67 8v6M64 10h6%22/%3E%3Cpath stroke=%22white%22 d=%22M63 18H72M62 21H73%22/%3E%3C/svg%3E");
+}
+
+/* World Leaders correspondence. Only the native dialog scrolls. */
+.archive-dialog[data-presidential-reader] {
+    --metal: #26333F;
+    --blue: #A5B9CB;
+    --ivory: #FCF6E9;
+    --ink: #302D27;
+    --ticks: repeating-linear-gradient(90deg, var(--rim) 0 1px, transparent 1px 6px);
+}
+
+.archive-dialog:is([data-presidential-reader], [data-iran-reader]) {
+    box-sizing: border-box;
+    padding: clamp(.25rem, 1vw, .65rem);
+    border: 3px double var(--copper);
+    background: var(--graphite);
+    color: var(--platinum);
+    overscroll-behavior: contain;
+}
+
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-panel {
+    display: block;
+    flex: none;
+    box-sizing: border-box;
+    max-height: none;
+    padding: clamp(.3rem, 1vw, .75rem);
+    background: var(--metal);
+    border: 1px solid var(--copper);
+}
+
+[data-presidential-reader] :is(.archive-dialog-header,.trump-countdown),
+[data-iran-reader] .archive-dialog-header {
+    box-sizing: border-box;
+    padding: 1rem;
+    background-color: var(--graphite);
+    background-image: var(--screw), var(--screw), var(--screw), var(--screw), var(--ticks), var(--ticks);
+    background-position: left top, left top, right top, right top, left bottom, left bottom, right bottom, right bottom, center top, center bottom;
+    background-size: 14px 14px, 14px 14px, 14px 14px, 14px 14px, 14px 14px, 14px 14px, 14px 14px, 14px 14px, 48% 5px, 48% 5px;
+    background-repeat: no-repeat;
+    border: 3px double var(--copper);
+    border-radius: .45rem;
+    color: var(--platinum);
+    text-align: center;
+}
+
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header {
+    grid-template-columns: 14% minmax(0, 1fr) 14%;
+    align-items: center;
+    gap: 0;
+}
+:is([data-presidential-reader], [data-iran-reader]) .instrument-coil {
+    display: block;
+    width: 100%;
+    max-width: 6rem;
+    height: auto;
+    margin: auto;
+    pointer-events: none;
+}
+:is([data-presidential-reader], [data-iran-reader]) .instrument-coil:last-of-type { transform: scaleX(-1); }
+/* Center against the housing, reserving equal space for the two coils. */
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header > div {
+    grid-area: 1 / 1 / 2 / -1;
+    justify-self: stretch;
+    margin-inline: 14%;
+    min-width: 0;
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header > .instrument-coil {
+    grid-area: 1 / 1;
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header > .instrument-coil:last-of-type {
+    grid-column: -2 / -1;
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header :is(#archive-entry-title, #archive-entry-date),
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header :is(#archive-entry-title, #archive-entry-date) :is(span, time) {
+    margin-inline: 0;
+    text-indent: 0;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header h2 {
+    color: var(--platinum);
+    font-family: var(--mono);
+    font-size: clamp(1.1rem, 3vw, 1.65rem);
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header p {
+    color: var(--cyan);
+    font: 1rem/1.5 var(--mono);
+}
+
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-writing {
+    overflow: visible;
+    scrollbar-gutter: auto;
+    margin-block: .65rem;
+    border: 1px solid var(--rim);
+    box-shadow: none;
+    background-color: var(--ivory);
+    background-size: 100% auto;
+    color: var(--ink);
+    font-size: clamp(1rem, 1.65vw, 1.125rem);
+    font-weight: 600;
+    line-height: 1.75;
+    padding: clamp(.65rem, 3vw, 2rem);
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-writing > .lang-en {
+    font-family: "Courier Prime", "Courier New", Courier, monospace;
+}
+
+/* The November 6 disclosures retain their own headings, media and links. */
+[data-presidential-reader]:not([data-archive-entry="trump-2026-11-06"]) .archive-dialog-writing :is(h2,h3,h4,h5,h6) {
+    text-align: center;
+    font-family: inherit;
+    border-block: 1px solid var(--copper);
+    padding-block: .4rem;
+}
+[data-presidential-reader] .trump-gesture,
+[data-presidential-reader] .trump-minimal > p:has(+ .trump-countdown) {
+    text-align: center;
+    text-indent: 0;
+}
+
+[data-presidential-reader] .trump-countdown {
+    --signal: var(--violet);
+    position: relative;
+    container-type: inline-size;
+    margin: .8rem auto 1.25rem;
+    background-color: var(--metal);
+    font-size: 1rem;
+    line-height: 1.45;
+}
+[data-presidential-reader] .trump-countdown[data-state="active"] { --signal: var(--green); }
+[data-presidential-reader] .trump-countdown .instrument-coil {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 13%;
+    transform: translateY(-50%);
+}
+[data-presidential-reader] .trump-countdown .instrument-coil:last-of-type {
+    left: auto;
+    right: 0;
+    transform: translateY(-50%) scaleX(-1);
+}
+[data-presidential-reader] .trump-countdown > p {
+    margin: 0 auto .55rem;
+    max-width: 76%;
+    text-indent: 0;
+    text-align: center;
+}
+[data-presidential-reader] .instrument-digits {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .35rem;
+    width: 76%;
+    margin: auto;
+    padding-block: .45rem;
+    border-block: 1px solid var(--violet);
+}
+[data-presidential-reader] .instrument-digits > div {
+    padding: .45rem .1rem;
+    color: var(--blue);
+    background: var(--screen);
+    border: 1px solid var(--copper);
+    border-radius: .25rem;
+    font-size: .85rem;
+    text-align: center;
+}
+[data-presidential-reader] .instrument-digits bdi {
+    display: block;
+    color: var(--signal);
+    font: 700 clamp(1.45rem, 4.8cqi, 2rem)/1.25 var(--mono);
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+[data-presidential-reader] .instrument-status {
+    color: var(--signal);
+    text-align: center;
+}
+[data-presidential-reader] .instrument-status:not(:empty) { margin-block: .45rem; }
+[data-presidential-reader] .trump-countdown summary {
+    width: fit-content;
+    max-width: 100%;
+    margin: .45rem auto 0;
+    color: var(--rim);
+    font-size: .9rem;
+    cursor: pointer;
+}
+[data-presidential-reader] .trump-countdown details > div {
+    display: inline-block;
+    margin: .3rem;
+    text-align: center;
+}
+[data-presidential-reader] .trump-countdown details p { margin: 0; text-indent: 0; }
+[data-presidential-reader] .trump-countdown[data-state="historical"] > div:not(.instrument-status) {
+    display: inline-block;
+    padding: .4rem;
+    background: var(--screen);
+    color: var(--blue);
+}
+
+@container (max-width: 32rem) {
+    [data-presidential-reader] .trump-countdown .instrument-coil { display: none; }
+    [data-presidential-reader] .instrument-digits { width: 100%; }
+    [data-presidential-reader] .trump-countdown > p { max-width: 100%; }
+}
+@container (max-width: 23rem) {
+    [data-presidential-reader] .instrument-digits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+[data-presidential-reader]:not([data-archive-entry="trump-2026-11-06"]) .archive-dialog-writing iframe,
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-path-song iframe,
+[data-iran-reader] .archive-dialog-writing iframe {
+    display: block;
+    box-sizing: content-box;
+    width: 83%;
+    max-width: min(560px, 100% - 20px);
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 1rem auto;
+    padding: 7px;
+    border: 3px double var(--copper);
+    background:
+        radial-gradient(circle, var(--green) 2px, transparent 3px) left top / 8px 8px no-repeat,
+        radial-gradient(circle, var(--violet) 2px, transparent 3px) right bottom / 8px 8px no-repeat,
+        var(--metal);
+}
+
+:is([data-presidential-reader], [data-iran-reader]) .archive-photo-link {
+    display: block;
+    box-sizing: border-box;
+    width: min(78%, 480px);
+    margin: 1rem auto;
+    padding: .65rem;
+    background:
+        radial-gradient(circle, var(--copper) 2px, transparent 3px) left top / 10px 10px no-repeat,
+        radial-gradient(circle, var(--copper) 2px, transparent 3px) right bottom / 10px 10px no-repeat,
+        var(--ivory);
+    border: 3px double var(--copper);
+    box-shadow: inset 0 0 0 1px var(--blue);
+    text-align: center;
+}
+:is([data-presidential-reader], [data-iran-reader]) .archive-photo-link img { display: block; width: 100%; height: auto; object-fit: contain; }
+[data-presidential-reader] .scrollable-gallery {
+    box-sizing: border-box;
+    overflow-x: auto;
+    padding: .5rem;
+    gap: .6rem;
+    border: 1px solid var(--copper);
+    box-shadow: none;
+}
+[data-presidential-reader] .scrollable-gallery > * { flex: 0 0 min(100%, 12rem); min-width: 0; margin: 0; }
+[data-presidential-reader] .scrollable-gallery .archive-photo-link { width: 100%; margin: 0; }
+[data-presidential-reader] .scrollable-gallery .archive-photo-link img { aspect-ratio: 4 / 3; }
+
+[data-presidential-reader] .archive-dialog-writing a.site-button:not(.trump-path-reference),
+:is([data-presidential-reader], [data-iran-reader]) .archive-dialog-close {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    margin: .75rem auto;
+    border: 3px double var(--copper);
+    background: var(--metal);
+    color: var(--platinum);
+    box-shadow: none;
+    text-indent: 0;
+    text-decoration: none;
+    transform: none;
+    transition: none;
+}
+[data-presidential-reader] .archive-dialog-writing a.site-button:not(.trump-path-reference) {
+    background: var(--blue);
+    color: var(--ink);
+}
+[data-presidential-reader] .archive-dialog-writing a.site-button:not(.trump-path-reference)::before {
+    content: "";
+    flex: none;
+    width: .8rem;
+    height: 1.1rem;
+    border: 1px solid var(--ink);
+    background: repeating-linear-gradient(var(--ink) 0 1px, transparent 1px 4px) center / 65% 60% no-repeat;
+    box-shadow: .24rem .2rem 0 -.08rem var(--cyan);
+}
+[data-presidential-reader] .archive-dialog-close::before,
+[data-presidential-reader] .archive-dialog-close::after {
+    content: "";
+    width: 1.4rem;
+    height: .5rem;
+    border-block: 1px solid var(--violet);
+    background: radial-gradient(circle, var(--violet) 2px, transparent 3px);
+}
+[data-presidential-reader] .archive-dialog-close:is(:hover,:focus-visible) {
+    border-color: var(--green);
+    background: var(--screen);
+    transform: none;
+    box-shadow: none;
+}
+[data-presidential-reader] :is(.archive-dialog-close,h2,.trump-countdown summary):focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+[data-presidential-reader] .archive-dialog-writing:focus-visible,
+[data-presidential-reader] .archive-dialog-writing a:focus-visible {
+    outline: 3px solid var(--metal);
+    outline-offset: 2px;
+}
+
+@media (max-width: 40rem) {
+    :is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header { grid-template-columns: minmax(0, 1fr); }
+    :is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header > div { margin-inline: 0; }
+    :is([data-presidential-reader], [data-iran-reader]) .archive-dialog-header .instrument-coil { display: none; }
+    [data-presidential-reader] .trump-countdown { padding: .9rem .45rem; }
+    :is([data-presidential-reader], [data-iran-reader]) .archive-photo-link { width: min(100%, 480px); }
+    [data-presidential-reader]:not([data-archive-entry="trump-2026-11-06"]) .archive-dialog-writing iframe,
+    [data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-path-song iframe,
+    [data-iran-reader] .archive-dialog-writing iframe {
+        width: calc(100% - 20px);
+    }
+}
+
+[data-presidential-reader] .trump-countdown[data-state="expired"] .instrument-coil { opacity: .45; }
+[data-presidential-reader] .archive-dialog-writing a.site-button:not(.trump-path-reference)::after {
+    content: "";
+    flex: none;
+    width: .5rem;
+    height: .5rem;
+    border: 2px solid var(--metal);
+    border-radius: 50%;
+    background: var(--amber);
+}
+[data-presidential-reader] .archive-dialog-writing a.site-button:not(.trump-path-reference):hover {
+    background: var(--ivory);
+}
+
+/* November 6 only. Both paths remain independent native disclosures. */
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-snapshot > p:first-child {
+    margin: .25rem auto 1.25rem;
+    text-align: center;
+    text-indent: 0;
+    font-weight: 700;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-snapshot > p:first-child::after {
+    content: "";
+    display: block;
+    width: min(14rem, 75%);
+    height: .85rem;
+    margin: .65rem auto 0;
+    background:
+        radial-gradient(circle, var(--cyan) 2px, var(--metal) 3px 5px, transparent 6px) center / 14px 100% no-repeat,
+        linear-gradient(135deg, transparent 43%, var(--copper) 44% 54%, transparent 55%) center / 2rem 100% no-repeat,
+        linear-gradient(var(--copper),var(--copper)) left 30% / 48% 1px no-repeat,
+        linear-gradient(var(--copper),var(--copper)) right 70% / 48% 1px no-repeat;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice {
+    --lamp: var(--green);
+    --trace: var(--cyan);
+    --sheet: #f1f5e9;
+    --inset: clamp(.8rem, 2vw, 1.4rem);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    margin: 1rem 0;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice + .trump-nov6-choice {
+    --lamp: var(--violet);
+    --trace: var(--amber);
+    --sheet: #f6f1fa;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice[open] {
+    padding: var(--inset);
+    border: 3px double var(--copper);
+    background:
+        linear-gradient(45deg, transparent 47%, var(--trace) 48% 52%, transparent 53%) bottom left / 1.25rem 1.25rem no-repeat,
+        linear-gradient(-45deg, transparent 47%, var(--lamp) 48% 52%, transparent 53%) bottom right / 1.25rem 1.25rem no-repeat,
+        linear-gradient(90deg, var(--trace), var(--lamp)) bottom center / 92% 2px no-repeat,
+        var(--sheet);
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary {
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    min-height: 4.25rem;
+    padding: .8rem 3.25rem;
+    border: 3px double var(--copper);
+    border-radius: .4rem;
+    list-style: none;
+    text-align: center;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
+    color: var(--platinum);
+    background-color: var(--metal);
+    background-image: var(--screw), var(--screw), var(--screw), var(--screw),
+        linear-gradient(var(--copper),var(--copper)), linear-gradient(var(--copper),var(--copper)),
+        linear-gradient(90deg, var(--trace), var(--lamp));
+    background-position: left top, left top, right top, right top, left bottom, left bottom, right bottom, right bottom,
+        left 1rem top .55rem, right 1rem bottom .55rem, center bottom;
+    background-size: 12px 12px, 12px 12px, 12px 12px, 12px 12px, 12px 12px, 12px 12px, 12px 12px, 12px 12px,
+        16% 1px, 16% 1px, 35% 2px;
+    background-repeat: no-repeat;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] summary::-webkit-details-marker { display: none; }
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice[open] > summary {
+    margin: calc(-1 * var(--inset) - 3px) calc(-1 * var(--inset) - 3px) var(--inset);
+    color: var(--lamp);
+    background-color: var(--graphite);
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary::before,
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    width: .7rem;
+    height: .7rem;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary::before {
+    inset-inline-start: 1.25rem;
+    border-radius: 50%;
+    background: var(--lamp);
+    box-shadow: 0 0 0 3px var(--screen), 0 0 0 4px var(--copper);
+    opacity: .65;
+}
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice[open] > summary::before {
+    opacity: 1;
+    box-shadow: 0 0 0 2px var(--screen), 0 0 9px var(--lamp);
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary::after {
+    inset-inline-end: 1.25rem;
+    border: solid var(--trace);
+    border-width: 0 2px 2px 0;
+    transform: translateY(-20%) rotate(45deg);
+}
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice[open] > summary::after {
+    transform: translateY(20%) rotate(225deg);
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary:hover { border-color: var(--trace); }
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice :is(summary,a):focus-visible {
+    outline: 3px solid var(--graphite);
+    outline-offset: 3px;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-photo-link {
+    display: block;
+    box-sizing: border-box;
+    width: min(64%, 300px);
+    margin-inline: auto;
+    padding: .5rem;
+    border: 3px double var(--copper);
+    background:
+        radial-gradient(circle, var(--trace) 1px, var(--metal) 2px 3px, transparent 4px) top left / 8px 8px no-repeat,
+        radial-gradient(circle, var(--lamp) 1px, var(--metal) 2px 3px, transparent 4px) bottom right / 8px 8px no-repeat,
+        var(--ivory);
+}
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-path-portrait {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+}
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-path-social {
+    display: flex;
+    justify-content: center;
+    margin: .5rem 0 1rem;
+}
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-path-social .social-link {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--copper);
+    border-radius: .4rem;
+    background: var(--metal);
+}
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-path-social .social-link:hover {
+    box-shadow: inset 0 0 0 2px var(--cyan);
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice :is(h2,h3) {
+    font-family: inherit;
+    margin: .8rem 0;
+    text-align: center;
+}
+
+[data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice + .trump-nov6-choice iframe {
+    --green: #B58AFF;
+    --violet: #E9BB72;
+}
+
+@media (max-width: 40rem) {
+    [data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-nov6-choice > summary {
+        padding-inline: 2.5rem;
+        background-image: linear-gradient(90deg, var(--trace), var(--lamp));
+        background-position: center bottom;
+        background-size: 40% 2px;
+    }
+    [data-presidential-reader][data-archive-entry="trump-2026-11-06"] .trump-photo-link { width: min(92%, 300px); }
+}
+
+/* Iran — Persian tilework and copper instrumentation. */
+.archive-dialog[data-iran-reader] {
+    --turquoise: #9DBEB8;
+    --sage: #B8C5AE;
+    --rose-wire: #D7B8A4;
+    --ivory: #FCF5E7;
+    --lavender: #C9C0D5;
+    --gold: #D6C29B;
+    --persian-blue: #8FA9BC;
+    --jade: #405D58;
+    --ink: #302D27;
+    --hardware: #A98370;
+    /* Map the shared frame and mount hardware to the pavilion palette. */
+    --copper: var(--gold);
+    --rim: var(--gold);
+    --blue: var(--turquoise);
+    --metal: var(--turquoise);
+    --platinum: var(--jade);
+    --graphite: var(--ivory);
+    --cyan: var(--jade);
+    --green: var(--jade);
+    --violet: #E9BB72;
+    --mono: "Courier Prime", "Courier New", Courier, monospace;
+    --slot: linear-gradient(135deg, transparent 44%, var(--jade) 45% 55%, transparent 56%);
+    --stud: radial-gradient(circle, var(--rose-wire) 43%, var(--hardware) 47% 64%, transparent 68%);
+    --screw: var(--slot), var(--stud);
+    --ticks: repeating-linear-gradient(90deg, var(--hardware) 0 1px, transparent 1px 6px);
+    --tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='none' stroke='%23405D58' stroke-opacity='.32' d='M16 0 32 16 16 32 0 16Z M5 5H27V27H5Z'/%3E%3Cpath fill='%23FCF5E7' stroke='%23D6C29B' d='M16 7 19 13 25 16 19 19 16 25 13 19 7 16 13 13Z'/%3E%3C/svg%3E");
+    background: var(--turquoise);
+    border-color: var(--gold);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 2px var(--rose-wire);
+}
+
+[data-iran-reader] .archive-dialog-panel {
+    background: var(--tile) center / 2rem 2rem, var(--turquoise);
+    border: 3px double var(--rose-wire);
+}
+
+[data-iran-reader] .archive-dialog-header {
+    background-color: var(--ivory);
+    border-color: var(--gold);
+    padding: .8rem .4rem;
+    box-shadow: inset 0 0 0 2px var(--rose-wire);
+}
+
+[data-iran-reader] .archive-dialog-header > div {
+    padding: clamp(2.25rem, 6vw, 3.75rem) .25rem .55rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60' preserveAspectRatio='none'%3E%3Cpath fill='%23B8C5AE' fill-opacity='.45' stroke='%23D6C29B' stroke-width='2' d='M2 59C20 14 142 38 200 2C258 38 380 14 398 59'/%3E%3Cpath fill='%23FCF5E7' stroke='%23A98370' d='M14 60C41 21 146 46 200 11C254 46 359 21 386 60'/%3E%3Cpath fill='%239DBEB8' stroke='%23405D58' d='M200 18 204 30 214 34 204 38 200 50 196 38 186 34 196 30Z'/%3E%3Cpath fill='none' stroke='%238FA9BC' d='M50 54H145L156 43H185M350 54H255L244 43H215'/%3E%3C/svg%3E") center top / 100% clamp(2rem, 5.8vw, 3.6rem) no-repeat;
+    border-bottom: 3px double var(--gold);
+}
+
+[data-iran-reader] .archive-dialog-header .instrument-coil {
+    background: var(--tile) center / 1.6rem 1.6rem, var(--ivory);
+    border-block: 1px solid var(--gold);
+}
+
+[data-iran-reader] .archive-dialog-header :is(h2,p),
+[data-iran-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6,.iran-subtitle) {
+    color: var(--jade);
+    text-indent: 0;
+    text-align: center;
+    font-weight: 700;
+}
+
+[data-iran-reader] .archive-dialog-writing {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px var(--rose-wire);
+}
+
+[data-iran-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6):lang(en) { font-family: var(--mono); }
+[data-iran-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6,.iran-subtitle) span { text-align: center; }
+[data-iran-reader] .archive-dialog-writing p { margin-block: 0 1.1em; }
+[data-iran-reader] .archive-dialog-writing .iran-subtitle { font-size: 1.1em; }
+
+[data-iran-reader] .archive-dialog-writing .archive-photo-link {
+    color: var(--jade);
+    border-color: var(--gold);
+    background:
+        radial-gradient(circle, var(--hardware) 1px, var(--rose-wire) 2px 4px, transparent 5px) left top / 10px 10px no-repeat,
+        radial-gradient(circle, var(--hardware) 1px, var(--rose-wire) 2px 4px, transparent 5px) right bottom / 10px 10px no-repeat,
+        var(--ivory);
+    box-shadow: inset 0 0 0 2px var(--turquoise);
+    font-size: .95rem;
+    text-underline-offset: .2em;
+}
+[data-iran-reader] .archive-photo-link span { text-align: center; }
+
+[data-iran-reader] .archive-dialog-writing iframe {
+    border-color: var(--rose-wire);
+    box-shadow: 0 0 0 1px var(--gold);
+    background:
+        radial-gradient(circle, var(--jade) 2px, transparent 3px) left top / 8px 8px no-repeat,
+        radial-gradient(circle, #E9BB72 2px, transparent 3px) right bottom / 8px 8px no-repeat,
+        var(--slot) right top / 8px 8px no-repeat,
+        var(--stud) right top / 8px 8px no-repeat,
+        var(--slot) left bottom / 8px 8px no-repeat,
+        var(--stud) left bottom / 8px 8px no-repeat,
+        linear-gradient(var(--lavender),var(--lavender)) center top / 85% 3px no-repeat,
+        linear-gradient(var(--lavender),var(--lavender)) center bottom / 85% 3px no-repeat,
+        var(--turquoise);
+}
+
+[data-iran-reader] .mecca-prayer-card {
+    margin-top: 1.5rem;
+    border-block: 3px double var(--gold);
+    padding: .7rem clamp(.5rem, 2vw, 1.1rem) 1rem;
+    background: linear-gradient(#b8c5ae38, #fcf5e766);
+}
+
+[data-iran-reader] .mecca-prayer-card::before {
+    content: "";
+    display: block;
+    height: 1.35rem;
+    background: var(--tile) center / 1.35rem repeat-x;
+    width: min(100%, 12.15rem);
+    margin: auto;
+}
+
+[data-iran-reader] .archive-dialog-writing .mecca-prayer-card h3 { margin: .5rem 0 .9rem; }
+/* Keep the entire arch inside the original link's hit area. */
+[data-iran-reader] .mecca-prayer-card > a.site-button[href="https://aloula.sba.sa/live/quran"] {
+    --face: var(--ivory);
+    --edge: var(--rose-wire);
+    --fitting: radial-gradient(circle, var(--ivory) 1px, var(--hardware) 2px, transparent 3px);
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    width: fit-content;
+    min-width: min(100%, 15rem);
+    max-width: min(100%, 24rem);
+    margin: .6rem auto 0;
+    padding: 2.75rem 1.4rem .95rem;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--jade);
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transform: none;
+    transition: none;
+    isolation: isolate;
+}
+
+[data-iran-reader] .mecca-prayer-card > a.site-button[href="https://aloula.sba.sa/live/quran"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 0 0 .45rem .45rem;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 320 40%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M1 40C12 11 106 34 160 2C214 34 308 11 319 40%22 fill=%22%23FCF5E7%22 stroke=%22%23D6C29B%22 stroke-width=%222%22/%3E%3Cpath d=%22M5 40C22 16 111 37 160 7C209 37 298 16 315 40%22 fill=%22none%22 stroke=%22%23D7B8A4%22 stroke-width=%221.5%22/%3E%3Cpath d=%22M32 37H81L88 30H107L113 36H134M288 37H239L232 30H213L207 36H186%22 fill=%22none%22 stroke=%22%23A98370%22/%3E%3Cpath d=%22M52 36L57 31L62 36L57 40ZM258 36L263 31L268 36L263 40Z%22 fill=%22%239DBEB8%22/%3E%3Cg stroke=%22%23A98370%22 fill=%22%23C9C0D5%22%3E%3Ccircle cx=%22134%22 cy=%2236%22 r=%222.5%22/%3E%3Ccircle cx=%22186%22 cy=%2236%22 r=%222.5%22/%3E%3C/g%3E%3C/svg%3E") center top / 100% 2.5rem no-repeat,
+        var(--fitting) left .35rem bottom .35rem / .65rem .65rem no-repeat,
+        var(--fitting) right .35rem bottom .35rem / .65rem .65rem no-repeat,
+        var(--tile) left .25rem bottom .2rem / 1rem 1rem no-repeat,
+        var(--tile) right .25rem bottom .2rem / 1rem 1rem no-repeat,
+        linear-gradient(90deg, var(--gold) 2px, transparent 2px 4px, var(--edge) 4px 5px,
+            transparent 5px calc(100% - 5px), var(--edge) calc(100% - 5px) calc(100% - 4px),
+            transparent calc(100% - 4px) calc(100% - 2px), var(--gold) calc(100% - 2px))
+            center bottom / 100% calc(100% - 2.45rem) no-repeat,
+        linear-gradient(to top, var(--gold) 2px, var(--face) 2px 4px, var(--edge) 4px 5px, var(--face) 5px)
+            center bottom / 100% calc(100% - 2.45rem) no-repeat;
+}
+
+[data-iran-reader] .mecca-prayer-card > a.site-button[href="https://aloula.sba.sa/live/quran"]::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    top: 1rem;
+    left: 50%;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    box-shadow: -.28rem .12rem var(--jade);
+    transform: translateX(-30%) rotate(-25deg);
+}
+
+[data-iran-reader] .mecca-prayer-card > a.site-button[href="https://aloula.sba.sa/live/quran"]:hover {
+    --face: color-mix(in srgb, var(--turquoise) 35%, var(--ivory));
+    --edge: var(--hardware);
+}
+
+[data-iran-reader] .archive-dialog-close {
+    color: var(--ivory);
+    background: var(--jade);
+    border-color: var(--gold);
+    font-family: var(--mono);
+    font-weight: 700;
+}
+
+[data-iran-reader] .archive-dialog-close::before,
+[data-iran-reader] .archive-dialog-close::after {
+    content: "";
+    width: 1.65rem;
+    height: .9rem;
+    background: radial-gradient(circle, var(--lavender) 2px, transparent 3px) left center / 7px 7px no-repeat,
+                var(--tile) right center / .9rem .9rem no-repeat,
+                linear-gradient(var(--rose-wire),var(--rose-wire)) center / 100% 1px no-repeat;
+}
+[data-iran-reader] .archive-dialog-close::after { transform: scaleX(-1); }
+[data-iran-reader] .archive-dialog-close:is(:hover,:focus-visible) {
+    background: var(--ink);
+    color: var(--ivory);
+    border-color: var(--rose-wire);
+    box-shadow: none;
+    transform: none;
+}
+[data-iran-reader] :is(.archive-dialog-writing, .archive-dialog-close, a, h2):focus-visible {
+    outline: 3px solid var(--jade);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--ivory);
+}
+
+@media (max-width: 40rem) {
+    [data-iran-reader] .archive-dialog-header { padding-inline: .75rem; }
+    [data-iran-reader] .mecca-prayer-card > a.site-button[href="https://aloula.sba.sa/live/quran"] { padding-inline: 1.1rem; }
+}
+
+/* Retain a visible focus cue without boxing in the title inside the arch. */
+[data-iran-reader] .archive-dialog-header #archive-entry-title {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+[data-iran-reader] .archive-dialog-header #archive-entry-title:focus-visible {
+    outline: none;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: .16em;
+}
+
+/* Vatican correspondence — a single, content-sized greeting card. */
+.archive-dialog[data-vatican-card] {
+    --ivory: #FFF8E9;
+    --gold: #D8C18A;
+    --periwinkle: #C5C9D9;
+    --rose: #D8B9BE;
+    --sage: #B8C5AF;
+    --amethyst: #82738D;
+    --plum: #62556D;
+    --ink: #302D27;
+    --serif: Georgia, "Palatino Linotype", Palatino, Baskerville, serif;
+    --fitting: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg stroke=%22%23A98370%22 stroke-width=%22.85%22%3E%3Cpath fill=%22%23C5C9D9%22 d=%22M16 2 30 16 16 30 2 16Z%22/%3E%3Cpath fill=%22%2382738D%22 d=%22M6 6H26V26H6Z%22/%3E%3Cpath fill=%22%23D8B9BE%22 d=%22M16 4 28 16 16 28 4 16Z%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22%23D8C18A%22/%3E%3Cpath d=%22M12 20L20 12%22 stroke=%22%2362556D%22 stroke-width=%221.6%22/%3E%3Ccircle cx=%2213%22 cy=%2213%22 r=%221.4%22 fill=%22%23FFF8E9%22/%3E%3C/g%3E%3C/svg%3E");
+    --flower: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 24'%3E%3Cpath stroke='%2382738D' fill='%23B8C5AF' d='M14 14Q4 20 1 9Q8 6 14 14M18 14Q26 6 31 11Q28 20 18 14'/%3E%3Cpath stroke='%2382738D' fill='%23D8B9BE' d='M16 5C24 0 26 8 22 11C30 16 22 22 18 18C13 26 6 18 10 14C2 10 9 2 12 7Q12 1 16 5Z'/%3E%3Ccircle cx='16' cy='12' r='3' fill='%23FFF8E9' stroke='%23D8C18A'/%3E%3C/svg%3E");
+    --rule: linear-gradient(var(--gold), var(--gold));
+    box-sizing: border-box;
+    width: min(46rem, calc(100% - 1rem));
+    padding: clamp(.35rem, 1.3vw, .8rem);
+    border: 4px double var(--gold);
+    background: var(--periwinkle);
+    color: var(--ink);
+    font: 1.125rem/1.6 var(--serif);
+    overscroll-behavior: contain;
+}
+
+.archive-dialog[data-vatican-card]::backdrop { background: rgb(51 41 60 / 48%); }
+
+[data-vatican-card] .archive-dialog-panel {
+    box-sizing: border-box;
+    display: block;
+    flex: none;
+    max-height: none;
+    padding: clamp(.6rem, 2vw, 1.25rem);
+    border: 3px double var(--gold);
+    background:
+        var(--fitting) left top / 24px 24px no-repeat,
+        var(--fitting) right top / 24px 24px no-repeat,
+        var(--fitting) left bottom / 24px 24px no-repeat,
+        var(--fitting) right bottom / 24px 24px no-repeat,
+        linear-gradient(135deg, var(--rose) 1rem, var(--gold) 1rem 1.1rem, transparent 1.1rem),
+        linear-gradient(225deg, var(--rose) 1rem, var(--gold) 1rem 1.1rem, transparent 1.1rem),
+        linear-gradient(45deg, var(--sage) 1rem, var(--gold) 1rem 1.1rem, transparent 1.1rem),
+        linear-gradient(315deg, var(--sage) 1rem, var(--gold) 1rem 1.1rem, transparent 1.1rem),
+        var(--ivory);
+}
+
+[data-vatican-card] .archive-dialog-header { gap: 0; }
+[data-vatican-card] .card-crest {
+    display: block;
+    width: min(90%, 22rem);
+    height: auto;
+    margin: 0 auto;
+    pointer-events: none;
+}
+
+[data-vatican-card] .archive-dialog-header h2 {
+    color: var(--plum);
+    margin: 0;
+    font: 700 clamp(1.4rem, 3.5vw, 2rem)/1.25 var(--serif);
+}
+
+[data-vatican-card] .archive-dialog-header p {
+    font-size: 1rem;
+    text-indent: 0;
+    color: var(--plum);
+    margin-top: .25rem;
+}
+
+[data-vatican-card] .archive-dialog-header::after,
+[data-vatican-card] .card-message > span:nth-last-child(2)::before {
+    content: "";
+    display: block;
+    width: min(78%, 14rem);
+    height: 1.15rem;
+    margin: .45rem auto;
+    background:
+        var(--flower) center / 1.5rem 100% no-repeat,
+        var(--rule) left center / 41% 1px no-repeat,
+        var(--rule) right center / 41% 1px no-repeat;
+}
+
+[data-vatican-card] .archive-dialog-writing {
+    overflow: visible;
+    scrollbar-gutter: auto;
+    border: 1px solid var(--gold);
+    margin: 0;
+    padding: 1.45rem clamp(.8rem, 4vw, 2.1rem);
+    color: var(--ink);
+    background-color: var(--ivory);
+    background-size: 100% auto;
+    box-shadow: inset 0 0 0 100vmax rgb(255 248 233 / 24%);
+    line-height: 1.6;
+    position: relative;
+}
+
+[data-vatican-card] .archive-dialog-writing::before,
+[data-vatican-card] .archive-dialog-writing::after {
+    content: "";
+    position: absolute;
+    inset-inline: .25rem;
+    height: 1.15rem;
+    background: var(--flower) left center / contain no-repeat, var(--flower) right center / contain no-repeat;
+    pointer-events: none;
+}
+[data-vatican-card] .archive-dialog-writing::before { top: .12rem; }
+[data-vatican-card] .archive-dialog-writing::after { bottom: .12rem; }
+
+[data-vatican-card] .archive-dialog-writing p {
+    text-indent: 0;
+    text-align: start;
+    margin: 0 0 .7em;
+}
+[data-vatican-card] .archive-dialog-writing p:last-child { margin: 0; }
+[data-vatican-card] .card-message > span { display: block; }
+[data-vatican-card] .card-message > span:nth-child(-n+2) { margin-bottom: .6em; }
+[data-vatican-card] .archive-dialog-writing .card-message > span:nth-last-child(-n+2) {
+    text-align: center;
+    color: var(--plum);
+}
+[data-vatican-card] .card-message:lang(en) > span:nth-last-child(2) { font-style: italic; }
+[data-vatican-card] .card-message > span:last-child { font-weight: 700; }
+
+[data-vatican-card] .archive-dialog-close {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    margin: .85rem auto 0;
+    padding: .45rem 1rem;
+    background:
+        var(--fitting) left top / 10px 10px no-repeat,
+        var(--fitting) right bottom / 10px 10px no-repeat,
+        var(--amethyst);
+    color: var(--ivory);
+    border: 3px double var(--gold);
+    border-radius: .65rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    box-shadow: none;
+    transition: none;
+    transform: none;
+}
+[data-vatican-card] .archive-dialog-close::before,
+[data-vatican-card] .archive-dialog-close::after {
+    content: "";
+    width: 1.45rem;
+    height: 1.15rem;
+    background: var(--flower) center / contain no-repeat;
+}
+[data-vatican-card] .archive-dialog-close:is(:hover,:focus-visible) {
+    background-color: var(--plum);
+    box-shadow: none;
+    transform: none;
+}
+[data-vatican-card] :is(.archive-dialog-close,.archive-dialog-writing):focus-visible {
+    outline: 3px solid var(--plum);
+    outline-offset: 2px;
+}
+[data-vatican-card] .archive-dialog-header h2:focus-visible {
+    outline: none;
+    text-decoration: underline;
+    text-underline-offset: .12em;
+}
+@media (max-width: 32rem) {
+    .archive-dialog[data-vatican-card] { font-size: 1.05rem; }
+    [data-vatican-card] .archive-dialog-close { gap: .35rem; padding-inline: .6rem; }
+}
