@@ -1,6 +1,6 @@
 //Author: Leslie Brockman
 //Date modified: 11/17/2026
-//Date last modified: 2026-12-11
+//Date last modified: 2026-12-18
 // Modern Quest Board: one reusable, non-modal detail panel.
 (() => {
     'use strict';
