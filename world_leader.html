@@ -1,278 +1,520 @@
-<!--Author: Leslie Brockman
-    date: 10-09-2026
-    Date modified: 2026-12-11-->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="American Nobody999">
+/* 
+   Author: Leslie Brockman
+   Date: 10-17-2026
+   Date modified: 12-18-2026
+*/
+:where(.world-leaders-page) h2 {
+font-family: var(--font-ar);
+    font-weight: 700;
+    margin: 0 0 1rem 0;
+}
 
-    <meta name="description" content="Bilingual educational and advocacy platform featuring stories, journalism, historical resources, cultural content, and community voices.">
-    <title>World Leaders - American Nobody</title>
-    
+:where(.world-leaders-page) main {
+display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    min-height: calc(100vh - 300px);
+}
 
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=Cormorant+Garamond:wght@600&amp;family=Lora:wght@400;700&amp;display=swap" rel="stylesheet">
-    
+:where(.world-leaders-page) main img {
+max-width: 300px;
+    width: 100%;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+}
 
-    <link rel="stylesheet" href="styles/styles2.css">
-    <link rel="stylesheet" href="styles/world-leaders.css">
-</head>
+:where(.world-leaders-page) main p {
+max-width: 600px;
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
 
-<body class="world-leaders-page">
-    <header class="site-header" data-global-chrome>
-      <div class="header-container">
+:where(.world-leaders-page) .video-wrapper {
+position: relative;
+    padding-top: 56.25%; 
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
 
-  <!-- Existing  wordmark and decorative botanical SVGs. Do not touch the SVGS. EVER. -->
-        <div class="header-logo mpga-wordmark">
-          <svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg><span>MPGA</span><svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg></div>
+:where(.world-leaders-page) .video-wrapper iframe {
+position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
 
-          <div class="header-center">
-              <h1 class="site-title state-title">
-                  <span class="lang-en">State of Palestine</span>
-                  <span class="lang-ar">دولة فلسطين</span>
-              </h1>
-              <nav id="world-leaders-navigation" class="main-nav" aria-label="Main navigation">
-                <ul class="nav-menu">
-                  <li><a href="index.html" class="nav-btn">
-                        <span class="lang-en">Home</span>
-                        <span class="lang-ar">الرئيسية</span>
-                  </a></li>
-                  <li><a href="mpga.html" class="nav-btn">
-                          <span class="lang-en">MPGA</span>
-                          <span class="lang-ar">MPGA</span>
-                  </a></li>
-                  <li><a href="about.html" class="nav-btn">
-                        <span class="lang-en">About Us</span>
-                        <span class="lang-ar">من نحن</span>
-                  </a></li>                 
-                </ul>
-              </nav>
-          </div>
-              <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
-                      English | العربية
-              </button>
-  <!-- Hamburger for Mobile--DO NOT TOUCH THIS!!!!!--EVER!-->
-              <button id="menu-toggle" aria-controls="world-leaders-navigation" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                  ☰
-              </button>
-        </div>
-  </header>
+:where(.world-leaders-page) h2 {
+text-align: center;
+    font-size: 2rem;
+    margin: 2rem auto 1rem;
+    max-width: 1200px;
+    padding: 0 1.5rem;
+    color: var(--dark);
+}
 
-    <main class="world-leaders-main">
-        <time class="world-leaders-date" datetime="2026-12-11">
-            <span class="lang-en" lang="en" dir="ltr">Friday, December 11, 2026</span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">الجمعة، ١١ ديسمبر ٢٠٢٦</span>
-        </time>
-        <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/million.jpg" alt="Million Voice Campaign / حملة المليون صوت" style="display: block; max-width: 100%; height: auto; margin-inline: auto;">
-        <section class="world-leaders-appeal" aria-labelledby="world-leaders-appeal-heading">
-            <h2 id="world-leaders-appeal-heading" class="appeal-heading"><span class="lang-en">An Appeal to the Leaders of the World</span><span class="lang-ar hidden" lang="ar" dir="rtl">نداء إلى قادة العالم</span></h2>
-            <p><span class="lang-en">Dear World Leaders,</span><span class="lang-ar hidden" lang="ar" dir="rtl">إلى قادة العالم الكرام،</span></p>
-            <p><span class="lang-en">We are writing with a simple request on behalf of our humanitarian mission for Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نكتب إليكم بطلب بسيط في إطار مهمتنا الإنسانية من أجل فلسطين.</span></p>
-            <p><span class="lang-en"><strong>Please do not forget the people of Palestine.</strong></span><span class="lang-ar hidden" lang="ar" dir="rtl"><strong>نرجوكم ألّا تنسوا شعب فلسطين.</strong></span></p>
-            <p><span class="lang-en">Families need safety. Children need food, clean water, medicine, shelter, and the opportunity to live without fear.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تحتاج العائلات إلى الأمان. ويحتاج الأطفال إلى الغذاء والمياه النظيفة والدواء والمأوى، وإلى فرصة للعيش بلا خوف.</span></p>
-            <p><span class="lang-en">Humanitarian crossings must remain open. Aid must reach the people who need it. Civilians must be protected, and international humanitarian law must be respected.</span><span class="lang-ar hidden" lang="ar" dir="rtl">يجب أن تبقى المعابر الإنسانية مفتوحة. ويجب أن تصل المساعدات إلى من يحتاجون إليها. ويجب حماية المدنيين واحترام القانون الدولي الإنساني.</span></p>
-            <p><span class="lang-en">We ask you to put aside political differences long enough to work together to protect human life.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نطلب منكم تنحية الخلافات السياسية جانبًا بما يكفي للعمل معًا على حماية حياة البشر.</span></p>
-            <p><span class="lang-en">No child should have to wait for governments to agree before receiving food or medical care.</span><span class="lang-ar hidden" lang="ar" dir="rtl">لا ينبغي لأي طفل أن يضطر إلى انتظار اتفاق الحكومات قبل أن يحصل على الغذاء أو الرعاية الطبية.</span></p>
-            <p><span class="lang-en">No family should have to wonder whether the world has forgotten them.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ولا ينبغي لأي عائلة أن تضطر إلى التساؤل عمّا إذا كان العالم قد نسيها.</span></p>
-            <p><span class="lang-en">We recognize every effort to bring relief, protect civilians, and pursue a lasting peace. We ask that those efforts continue.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نقدّر كل جهد يُبذل لتقديم الإغاثة وحماية المدنيين والسعي إلى سلام دائم. ونطلب أن تستمر هذه الجهود.</span></p>
-            <p><span class="lang-en">You do not have to agree on everything to agree that human lives matter.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ليس عليكم أن تتفقوا على كل شيء لكي تتفقوا على أن حياة البشر مهمة.</span></p>
-            <p><span class="lang-en"><strong>Please keep Palestine in your conversations, your decisions, and your actions.</strong></span><span class="lang-ar hidden" lang="ar" dir="rtl"><strong>نرجوكم أن تُبقوا فلسطين حاضرة في أحاديثكم وقراراتكم وأفعالكم.</strong></span></p>
-            <p><span class="lang-en">With respect and hope,</span><span class="lang-ar hidden" lang="ar" dir="rtl">مع الاحترام والأمل،</span></p>
-            <p class="appeal-signature"><span class="lang-en">MPGA — American Nobody</span><span class="lang-ar hidden" lang="ar" dir="rtl">MPGA — أمريكان نوبودي</span></p>
-            <p><span class="lang-en">For the people of Palestine. For humanity.</span><span class="lang-ar hidden" lang="ar" dir="rtl">من أجل شعب فلسطين. من أجل الإنسانية.</span></p>
-        </section>
-        <section class="world-leaders-section" aria-labelledby="world-leaders-title">
-            <h2 id="world-leaders-title" class="section-title"><span class="lang-en">Current World Leaders</span><span class="lang-ar hidden">قادة العالم الحاليون</span></h2>
-            <div class="world-leaders-grid">
-                <section id="leader-1-modal" class="trump-minimal" aria-label="Trump / ترامب">
-                    <div class="trump-countdown" role="timer" aria-live="off" aria-label="Countdown to January 20, 2029, noon New York time / العد التنازلي إلى ٢٠ يناير ٢٠٢٩، الساعة الثانية عشرة ظهرًا بتوقيت نيويورك">
-                        <div><span data-trump-countdown="days">00</span><br><span class="lang-en">Days</span><span class="lang-ar hidden" lang="ar" dir="rtl">أيام</span></div>
-                        <div><span data-trump-countdown="hours">00</span><br><span class="lang-en">Hours</span><span class="lang-ar hidden" lang="ar" dir="rtl">ساعات</span></div>
-                        <div><span data-trump-countdown="minutes">00</span><br><span class="lang-en">Minutes</span><span class="lang-ar hidden" lang="ar" dir="rtl">دقائق</span></div>
-                        <div><span data-trump-countdown="seconds">00</span><br><span class="lang-en">Seconds</span><span class="lang-ar hidden" lang="ar" dir="rtl">ثوانٍ</span></div>
-                    </div>
-                    <div class="trump-gesture" role="img" aria-label="Peace hand sign / إشارة السلام باليد">✌️</div>
-                    <p><span class="lang-en" lang="en" dir="ltr">Prez Trump,</span><span class="lang-ar hidden" lang="ar" dir="rtl">أيها الرئيس ترامب،</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr"><strong>Dialogue remains open.</strong></span><span class="lang-ar hidden" lang="ar" dir="rtl"><strong>باب الحوار لا يزال مفتوحًا.</strong></span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">What? I promised I would be nice.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ماذا؟ وعدتُ بأن أكون لطيفة.</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">That's as nice as I get.</span><span class="lang-ar hidden" lang="ar" dir="rtl">هذا أقصى ما عندي من لطف.</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr"><strong>Get the trucks moving.</strong></span><span class="lang-ar hidden" lang="ar" dir="rtl"><strong>حرّك الشاحنات.</strong></span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">Call Eisenkot and find out where Dr. Abu Safiya and the healthcare workers are.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اتصل بآيزنكوت واعرف أين الدكتور أبو صفية والعاملون في الرعاية الصحية.</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">Which grass would be better for the soccer field at the Palestinian Embassy?</span><span class="lang-ar hidden" lang="ar" dir="rtl">أيّ نوع من العشب أنسب لملعب كرة القدم في السفارة الفلسطينية؟</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">Kentucky bluegrass</span><span class="lang-ar hidden" lang="ar" dir="rtl">عشب كنتاكي الأزرق</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">Perennial ryegrass</span><span class="lang-ar hidden" lang="ar" dir="rtl">عشب الراي المعمّر</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">P.S. Call Iran. Seven points is fine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ملاحظة: اتصل بإيران. سبع نقاط تكفي.</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">Tell Trump Jr. we don't need robots in Gaza.</span><span class="lang-ar hidden" lang="ar" dir="rtl">قل لترامب الابن إننا لا نحتاج إلى روبوتات في غزة.</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr">We need robots on the moon.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نحتاج إلى روبوتات على القمر.</span></p>
-                    <p><span class="lang-en" lang="en" dir="ltr"><strong>Either way, I'm still here, and you still work for me.</strong></span><span class="lang-ar hidden" lang="ar" dir="rtl"><strong>في كل الأحوال، ما زلتُ هنا، وما زلتَ تعمل لديّ.</strong></span></p>
-                    <div class="video-wrapper trump-weekly-video">
-                        <iframe src="https://www.youtube-nocookie.com/embed/uLkJxn93vX8"
-                                title="Trump weekly video / فيديو ترامب الأسبوعي"
-                                loading="lazy"
-                                allowfullscreen></iframe>
-                    </div>
-                </section>
-                <article class="world-leader-card">
-                    <!-- Replace image src and alt when leader 2's image is supplied. -->
-                    <button type="button" class="world-leader-trigger" data-leader-modal="leader-2-modal" aria-haspopup="dialog" aria-controls="leader-2-modal" aria-labelledby="leader-2-card-title leader-2-action">
-                        <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/2387.jpg" alt="Second World Leaders feature image" width="800" height="600" loading="lazy">
-                        <span id="leader-2-card-title" class="world-leader-card-title"><span class="lang-en">Islamic Republic of Iran<br>Citizens</span><span class="lang-ar hidden">الجمهورية الإسلامية الإيرانية<br>المواطنون</span></span>
-                        <span id="leader-2-action" class="world-leader-action site-button"><span class="lang-en">Click me already</span><span class="lang-ar hidden">اضغط عليّ هيا!</span></span>
-                    </button>
-                </article>
-                <article class="world-leader-card">
-                    <!-- Replace image src and alt when leader 2's image is supplied. -->
-                    <button type="button" class="world-leader-trigger" data-leader-modal="leader-3-modal" aria-haspopup="dialog" aria-controls="leader-3-modal" aria-labelledby="leader-3-card-title leader-3-action">
-                        <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/popeleo.png" alt="Vatican City flag with yellow and white vertical bands and the papal coat of arms / علم مدينة الفاتيكان بشريطين عموديين أصفر وأبيض وشعار البابوية" width="800" height="600" loading="lazy">
-                        <span id="leader-3-card-title" class="world-leader-card-title"><span class="lang-en">Pope Leo</span><span class="lang-ar hidden">البابا ليو</span></span>
-                        <span id="leader-3-action" class="world-leader-action site-button"><span class="lang-en">Click me already</span><span class="lang-ar hidden">اضغط عليّ هيا!</span></span>
-                    </button>
-                </article>
-            </div>
-        </section>
-        <div class="world-leaders-archive-link">
-            <a class="site-button" href="archives/world-leaders/index.html">
-                <span class="lang-en" lang="en">American Nobody Archives</span>
-                <span class="lang-ar hidden" lang="ar" dir="rtl">أرشيف أمريكان نوبودي</span>
-            </a>
-        </div>
-    </main>
+:where(.world-leaders-page) main h2 {
+text-align: center;
+    font-size: 2rem;
+    margin: 2rem auto 1rem;
+    max-width: 1200px;
+    padding: 0 1.5rem;
+    color: var(--dark);
+}
 
-    <!-- Leader 2: replace the bilingual heading/paragraph and set data-video-src to
-         https://www.youtube-nocookie.com/embed/VIDEO_ID when supplied. No autoplay. -->
-    <dialog id="leader-2-modal" class="world-leader-modal" role="dialog" aria-modal="true" aria-label="Iranian Citizens / المواطنون الإيرانيون" aria-describedby="leader-2-description" tabindex="-1">
-        <h2 id="leader-2-title"><span class="lang-en">Good Morning, Dear Iran.</span><span class="lang-ar hidden" lang="ar" dir="rtl">صباح الخير يا إيران العزيزة.</span></h2>
-        <time class="iran-publication-date" datetime="2026-12-11"><span class="lang-en">Friday, December 11, 2026</span><span class="lang-ar hidden" lang="ar" dir="rtl">الجمعة، ١١ ديسمبر ٢٠٢٦</span></time>
-        <p class="iran-subtitle"><span class="lang-en">We Lead Them Now. They Will Lead Us Soon.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نحن نقودهم الآن. وهم سيقودوننا قريبًا.</span></p>
-        <p id="leader-2-description">
-            <span class="lang-en" lang="en" dir="ltr">
-                😂 😂 😂<br><br>
-                OK, loves, I had to get that out.<br><br>
-                I wanted to get a message to poor Prez P, bless his heart.<br><br>
-                I've been following the economic consequences of our administration's sanctions and the collective punishment they impose on your people. Prez P is doing a wonderful job trying to navigate solutions for the people.<br><br>
-                And at the end of every post, his office is practically saying, "Turn the lights off! We are not paying another high power bill."<br><br>
-                Here in America, we are having a similar problem with our youth.<br><br>
-                It's so frustrating for the kids because they haven't yet had the life experience that teaches us patience. They feel helpless sometimes, and they act out when they feel there is nothing they can do.<br><br>
-                I dislike it so much when I see my leaders targeting our youth.<br><br>
-                <strong>These kids are our legacy and our future. Not criminals or antagonists.</strong><br><br>
-                I keep telling them to give the youth some of the problems and let them find solutions.<br><br>
-                We all have so much on our plates.<br><br>
-                Put them in charge. Give them something they can make better, along with the independence they so rightly need for their growth.<br><br>
-                Of course, we are there to guide them, but this will allow a crucial part of our society to help hold it all together.<br><br>
-                <strong>We lead them now, but they will lead us soon.</strong><br><br>
-                I don't like bothering the leaders too much. They have a lot to figure out, and as I tell Palestine, your government is your own business.<br><br>
-                I'm having a great time dealing with mine, as we speak.<br><br>
-                I cannot believe the level of anti-Muslim propaganda being fed to us by people claiming to have an education.<br><br>
-                The great Prophet Muhammad, many blessings and hugs for him, experienced the sorrow of losing his sons. Among his greatest joys was his daughter, Fatimah, who became a deeply respected and influential woman in Islamic history, offering guidance and inspiration to generations.<br><br>
-                And somehow, I'm supposed to be afraid because I'm a woman?<br><br>
-                <strong>They should be afraid because I'm a woman.</strong><br><br>
-                Ramadan is approaching.<br><br>
-                May we all find forgiveness between now and then.<br><br>
-                May you be well, and may the great Creator make ease for you this week.<br><br>
-                All of my love,<br><br>
-                American Nobody
-            </span>
-            <span class="lang-ar hidden" lang="ar" dir="rtl">
-                😂 😂 😂<br><br>
-                حسنًا يا أحبّائي، كان لا بدّ أن أضحك قليلًا.<br><br>
-                أردت أن أوصل رسالة إلى الرئيس مسعود بزشكيان، يا حرام، الله يعينه.<br><br>
-                أتابع الآثار الاقتصادية لعقوبات إدارتنا وما تفرضه من عقاب جماعي على شعبكم. والرئيس بزشكيان يبذل جهدًا رائعًا في البحث عن حلول تخدم الناس.<br><br>
-                وفي آخر كل منشور، يكاد مكتبه يقول: «أطفئوا الأنوار! لن ندفع فاتورة كهرباء باهظة أخرى».<br><br>
-                وهنا في أمريكا نواجه مشكلة مشابهة مع شبابنا.<br><br>
-                هذا محبط جدًا لهم، فهم لم يمرّوا بعد بتجارب الحياة التي تعلّمنا الصبر. يشعرون بالعجز أحيانًا، وحين يحسّون أن الأمر ليس بأيديهم، يعبّرون عن إحباطهم بتصرّفات متمرّدة.<br><br>
-                يضايقني كثيرًا أن أرى قادتي يستهدفون شبابنا.<br><br>
-                <strong>هؤلاء الشباب هم إرثنا ومستقبلنا. ليسوا مجرمين ولا خصومًا.</strong><br><br>
-                ما زلت أقول لقادتنا: اعهدوا إلى الشباب ببعض المشكلات واتركوهم يجدون لها حلولًا.<br><br>
-                كلّنا مثقلون بالمسؤوليات.<br><br>
-                ضعوهم في موقع المسؤولية. أعطوهم شيئًا يستطيعون تحسينه، وامنحوهم الاستقلالية التي يحتاجون إليها، وعن حقّ، كي ينموا.<br><br>
-                بالطبع، نحن هنا لنرشدهم، لكن هذا سيتيح لفئة أساسية من مجتمعنا أن تسهم في الحفاظ على تماسكه.<br><br>
-                <strong>نحن نقودهم الآن، لكنهم سيقودوننا قريبًا.</strong><br><br>
-                لا أحبّ إزعاج القادة كثيرًا. لديهم أمور كثيرة عليهم تدبّرها، وكما أقول لفلسطين، حكومتكم شأنكم أنتم.<br><br>
-                وأنا أقضي وقتًا ممتعًا جدًا في التعامل مع حكومتي الآن، وأنا أكلّمكم.<br><br>
-                لا أصدّق إلى أيّ حدّ وصلت الدعاية المعادية للمسلمين التي يغذّينا بها أناس يدّعون أنهم متعلّمون.<br><br>
-                ذاق النبيّ العظيم محمد، عليه الصلاة والسلام وله منّي كلّ المحبة والأحضان، حزن فقد أبنائه. وكانت ابنته فاطمة من أعظم مصادر فرحه، وقد أصبحت من النساء اللواتي حظين بمكانة كبيرة وكان لهنّ أثر عميق في التاريخ الإسلامي، فكانت مصدر هداية وإلهام لأجيال.<br><br>
-                وبطريقة ما، يُفترض بي أن أخاف لأنني امرأة؟<br><br>
-                <strong>هم من ينبغي أن يخافوا لأنني امرأة.</strong><br><br>
-                رمضان يقترب.<br><br>
-                عسى أن ننال جميعًا المغفرة من الآن إلى حلول رمضان.<br><br>
-                عسى أن تكونوا بخير، وأن ييسّر الخالق العظيم أموركم هذا الأسبوع.<br><br>
-                بكلّ محبّتي،<br><br>
-                أمريكان نوبودي
-            </span>
-        </p>
-        <div class="mecca-prayer-card" role="group" aria-labelledby="leader-2-prayer-heading">
-            <h3 id="leader-2-prayer-heading"><span class="lang-en">A Moment of Prayer</span><span class="lang-ar hidden" lang="ar" dir="rtl">لحظة دعاء</span></h3>
-            <a class="site-button" href="https://aloula.sba.sa/live/quran" target="_blank" rel="noopener noreferrer"><span class="lang-en">Watch Mecca Live 🕋</span><span class="lang-ar hidden" lang="ar" dir="rtl">شاهد البث المباشر من مكة المكرمة 🕋</span></a>
-        </div>
-        <button type="button" class="world-leader-close site-button"><span class="lang-en">Back / Close</span><span class="lang-ar hidden">رجوع / إغلاق</span></button>
-    </dialog>
+:where(.world-leaders-page) .video-wrapper {
+position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 4px solid var(--dark);
+    box-shadow: 0 8px 20px rgba(207, 17, 39, 0.35);
+    background: #000;
+}
 
-<!-- Leader 3: replace the bilingual heading/paragraph and set data-video-src to, Pope Leo, Don't touch the notes above, I need it for a side quest on something else, human in the loop-->
-    <dialog id="leader-3-modal" class="world-leader-modal" role="dialog" aria-modal="true" aria-labelledby="leader-3-title" aria-describedby="leader-3-description">
-        <h2 id="leader-3-title" tabindex="-1" autofocus><span class="lang-en">Well Wishes for Pope Leo XIV,</span><span class="lang-ar hidden">أطيب التمنيات للبابا ليو الرابع عشر،</span></h2>
-        <p id="leader-3-description"><span class="lang-en"> Following the news of Pope Leo XIV's lung cancer diagnosis and recent surgery, we extend our heartfelt wishes for his continued recovery.<br>
-        May he find strength, comfort, and peace throughout his healing journey. We also extend our appreciation to the medical professionals caring for him.<br>
-        Regardless of our differences in faith, nationality, or beliefs, compassion in times of illness is something we can share as humanity.<br>
-        With respect and best wishes,<br>
+:where(.world-leaders-page) .video-wrapper iframe {
+position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
 
-American Nobody</span><span class="lang-ar hidden">عقب الأنباء عن تشخيص إصابة البابا ليو الرابع عشر بسرطان الرئة وخضوعه مؤخرًا لعملية جراحية، نتقدم إليه بأصدق تمنياتنا بمواصلة التعافي.<br>
-عسى أن يجد القوة والراحة والسلام طوال رحلة شفائه. كما نعبّر عن تقديرنا للكوادر الطبية التي تعتني به.<br>
-بغض النظر عن اختلافاتنا في الدين أو الجنسية أو المعتقدات، فإن التعاطف في أوقات المرض أمر يمكننا أن نتشارك فيه بوصفنا بشرًا.<br>
-مع الاحترام وأطيب التمنيات،<br>
-أمريكان نوبودي</span></p>
-    
-        <button type="button" class="world-leader-close site-button"><span class="lang-en">Back / Close</span><span class="lang-ar hidden">رجوع / إغلاق</span></button>
-    </dialog>
+@media (min-width: 1600px) {
+:where(.world-leaders-page) main p {
+font-size: 1.35rem;
+            max-width: 720px;
+}
+}
 
+@media (max-width: 768px) {
+:where(.world-leaders-page) main {
+min-height: auto;
+            padding: 1.5rem 0.85rem;
+}
 
-      <footer class="site-footer" data-global-chrome>
-        <div class="footer-container">
-        <div class="footer-row">
-          <a href="legal.html" class="footer-btn footer-btn-left">
-            <span class="lang-en">Legal</span>
-            <span class="lang-ar">قانوني</span>
-          </a>
+:where(.world-leaders-page) main p {
+max-width: 100%;
+            font-size: 1.05rem;
+            line-height: 1.55;
+}
 
-          <div class="footer-content">
-            <svg class="footer-flourish" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
-              <g fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round">
-                <g>
-                  <path d="M70 25Q38 27 10 9" fill="none"/>
-                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
-                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
-                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
-                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
-                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
-                </g>
-                <g transform="translate(140 0) scale(-1 1)">
-                  <path d="M70 25Q38 27 10 9" fill="none"/>
-                  <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
-                  <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
-                  <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
-                  <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
-                  <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
-                </g>
-              </g>
-            </svg>
-            <p class="footer-text">
-              <span class="lang-en">From the Ashes, a State Rises</span>
-              <span class="lang-ar">من الرماد، تنهض دولة</span>
-            </p>
-            <p class="copyright">
-              <span class="lang-en">&copy; 2026 <span class="footer-name">American Nobody</span>999 ✌️ 🇵🇸 🧭 👈</span>
-              <span class="lang-ar">&copy; 2026 <span class="footer-name">أمريكان نوبودي</span>999 ✌️ 🇵🇸 🧭 👈</span>
-            </p>
-          </div>
-          <a href="contact.html" class="footer-btn footer-btn-right">
-            <span class="lang-en">Contact Us</span>
-            <span class="lang-ar">اتصل بنا</span>
-          </a>
-            </div>
-        </div>
-  </footer>
+:where(.world-leaders-page) main h2 {
+font-size: 1.5rem;
+            margin: 1.5rem auto 0.75rem;
+            padding: 0 1rem;
+}
+}
 
-  <script src="js/main.js"></script>
-  <script src="js/world-leaders.js"></script>
-</body>
-</html>
+@media (min-width: 576px) and (max-width: 768px) {
+:where(.world-leaders-page) main p {
+font-size: 1rem;
+}
+}
+
+@media (max-width: 480px) {
+:where(.world-leaders-page) main p {
+font-size: 0.98rem;
+            line-height: 1.5;
+}
+
+:where(.world-leaders-page) .video-wrapper {
+border-radius: 10px;
+}
+}
+
+/* Loaded only by world_leader.html. */
+.world-leaders-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #080808 0%, #292929 40%, #555555 70%, #171717 100%);
+}
+.world-leaders-page .world-leaders-section > .section-title { color: #f5f5f5; }
+.world-leaders-main { max-width: 1500px; margin: 0 auto; padding: clamp(1rem, 4vw, 3rem); }
+.world-leaders-page .world-leaders-date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(.5rem, 2vw, 1rem);
+    min-width: 0;
+    margin-block: 0.5rem 1rem;
+    color: #D4AF77;
+    text-align: center;
+    font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem);
+    font-weight: 600;
+    line-height: 1.5;
+    text-shadow: 0 0 .45rem rgba(212, 175, 119, .25);
+}
+.world-leaders-page .world-leaders-date::before,
+.world-leaders-page .world-leaders-date::after {
+    content: "";
+    flex: 0 1 4rem;
+    height: 1px;
+    background: currentColor;
+    opacity: .6;
+}
+.world-leaders-page .world-leaders-date > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.world-leaders-page .world-leaders-date .lang-en {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: .04em;
+}
+.world-leaders-page .world-leaders-date .lang-ar {
+    font-family: var(--font-ar);
+    direction: rtl;
+    text-align: center;
+    letter-spacing: normal;
+}
+@media (max-width: 480px) {
+    .world-leaders-page .world-leaders-date {
+        gap: 0;
+    }
+    .world-leaders-page .world-leaders-date::before,
+    .world-leaders-page .world-leaders-date::after {
+        display: none;
+    }
+}
+.world-leaders-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.world-leader-card {
+    min-width: 0;
+    border: 3px solid transparent; /* Retain dimensions without the decorative frame. */
+    border-radius: 14px;
+    overflow: hidden;
+    background: radial-gradient(ellipse at center, #fff8df 0%, #f4dfaa 65%, #dfbd75 100%);
+    box-shadow: 0 0 24px rgba(226, 183, 83, 0.28), 0 0 48px rgba(226, 183, 83, 0.12);
+}
+.world-leader-trigger { display: block; width: 100%; padding: 0 0 1.5rem; border: 0; background: transparent; color: var(--dark, #111); font: inherit; cursor: pointer; text-align: center; }
+.world-leader-trigger img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; margin-inline: auto; object-fit: contain; object-position: center; }
+.world-leader-card-title { display: block; padding: 1rem; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 700; }
+/* Labels reuse .site-button without introducing nested interactive elements. */
+.world-leaders-page .world-leader-trigger:hover .world-leader-action,
+.world-leaders-page .world-leader-trigger:focus-visible .world-leader-action {
+    background: var(--button-hover-background);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 0 rgba(0, 0, 0, .75), 0 7px 12px rgba(0, 0, 0, .25);
+}
+.world-leaders-page .world-leader-trigger:focus-visible .world-leader-action {
+    outline: 3px solid var(--button-focus);
+    outline-offset: 4px;
+}
+.world-leader-trigger:focus-visible { outline: 4px solid #126441; outline-offset: -6px; }
+.world-leader-modal { box-sizing: border-box; width: min(760px, calc(100% - 2rem)); max-height: 90vh; max-height: 90dvh; padding: clamp(1rem, 4vw, 2rem); margin: auto; overflow-y: auto; overscroll-behavior: contain; border: 3px solid var(--dark, #111); border-radius: 14px; background: #e4f3df; color: #111; }
+.world-leader-modal::backdrop { background: rgb(0 0 0 / 75%); }
+.world-leader-modal h2, .world-leader-modal p { overflow-wrap: anywhere; }
+.world-leader-modal p { line-height: 1.7; }
+.world-leader-modal [hidden] { display: none; }
+.world-leader-video-placeholder { padding: 2rem; margin-block: 1.5rem; border: 2px dashed #525a50; background: #f2eee5; text-align: center; }
+.world-leaders-page .world-leader-modal .world-leader-close {
+    display: flex;
+    width: fit-content;
+    margin: 1.5rem auto 0;
+}
+html[lang="ar"] .world-leaders-section, html[lang="ar"] .world-leader-modal { direction: rtl; }
+@media (max-width: 700px) { .world-leaders-grid { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+.world-leader-gallery-section { margin-top: 1.5rem; }
+.world-leader-gallery-section h3 { font-size: 1rem; line-height: 1.5; text-align: center; }
+.world-leader-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.world-leader-gallery img { flex: 0 0 auto; display: block; width: calc(56.25% - 1.6875rem); height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; border-radius: 6px; }
+@media (max-width: 600px) {
+    .world-leader-gallery img { width: 100%; }
+}
+
+#leader-2-modal .video-wrapper {
+    width: 50%;
+    height: auto;
+    padding-bottom: 0;
+    aspect-ratio: 16 / 9;
+    margin: 1.5rem auto;
+}
+
+/* Keep the shared mobile control above the positioned title. */
+@media (max-width: 768px) {
+    .world-leaders-page .site-header[data-global-chrome] .menu-toggle {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+/* Explore frame belongs to the three card flags, not their card containers. */
+.world-leaders-page .world-leader-card .world-leader-trigger > img {
+    outline: 0;
+    border: 2px solid #303C22;
+    border-radius: 12px;
+    box-shadow: inset 0 0 0 1px #303C22,
+        inset 0 0 0 4px #FFFFFF,
+        inset 0 0 0 7px #151515,
+        inset 0 0 0 10px #C9AA65,
+        inset 0 0 0 13px #A52A32;
+}
+
+/* Direct collection link beneath the World Leaders cards. */
+.world-leaders-page .world-leaders-archive-link { display: flex; justify-content: center; width: 100%; margin-block: 2rem 1rem; }
+.world-leaders-page .world-leaders-archive-link .site-button { max-width: 100%; box-sizing: border-box; white-space: normal; overflow-wrap: anywhere; text-align: center; }
+.world-leaders-page .world-leaders-archive-link .lang-ar { text-align: center; }
+
+/* Iran detail panel: sapphire-edged parchment and engraved brass. */
+.world-leaders-page #leader-2-modal {
+    --iran-sapphire: #142c4c;
+    --iran-midnight: #0b1d33;
+    --iran-gold: #c79a52;
+    --iran-parchment: #f4e8ce;
+    --iran-copper: #a46b43;
+    --iran-turquoise: #318c94;
+    width: min(720px, calc(100% - 1rem));
+    padding: clamp(1.15rem, 4vw, 2rem);
+    border: 4px double var(--iran-gold);
+    background:
+        linear-gradient(45deg, transparent 46%, var(--iran-gold) 47% 53%, transparent 54%) top left / .95rem .95rem no-repeat,
+        linear-gradient(-45deg, transparent 46%, var(--iran-gold) 47% 53%, transparent 54%) top right / .95rem .95rem no-repeat,
+        linear-gradient(-45deg, transparent 46%, var(--iran-gold) 47% 53%, transparent 54%) bottom left / .95rem .95rem no-repeat,
+        linear-gradient(45deg, transparent 46%, var(--iran-gold) 47% 53%, transparent 54%) bottom right / .95rem .95rem no-repeat,
+        linear-gradient(90deg, #142c4c40, transparent 9% 91%, #142c4c40),
+        linear-gradient(160deg, #fff4dc, var(--iran-parchment) 58%, #ead8b8);
+    color: var(--iran-midnight);
+    box-shadow: inset 0 0 0 1px var(--iran-copper), 0 .7rem 2rem #050b1666;
+    font-size: 1.05rem;
+}
+
+.world-leaders-page #leader-2-modal :is(h2, h3, .iran-publication-date, .iran-subtitle) {
+    text-align: center;
+}
+
+.world-leaders-page #leader-2-modal :is(h2, h3) {
+    margin: 0 0 .6rem;
+    padding: 0;
+    color: var(--iran-sapphire);
+    font-size: clamp(1.5rem, 4vw, 2.25rem);
+    line-height: 1.2;
+}
+
+.world-leaders-page #leader-2-modal :is(h2, h3) .lang-en {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.world-leaders-page #leader-2-modal .iran-publication-date {
+    display: block;
+    color: #684324;
+}
+
+.world-leaders-page #leader-2-modal p {
+    max-inline-size: none;
+    margin: .65rem 0;
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.world-leaders-page #leader-2-modal p .lang-en { font-family: 'Lora', Georgia, serif; }
+.world-leaders-page #leader-2-modal .lang-ar { font-family: 'Amiri', serif; }
+.world-leaders-page #leader-2-modal .iran-subtitle {
+    margin-block-end: 1rem;
+    padding-block-end: .75rem;
+    border-block-end: 3px double var(--iran-copper);
+    font-weight: 700;
+}
+
+.world-leaders-page #leader-2-modal .mecca-prayer-card {
+    margin-block-start: 1.2rem;
+    padding: clamp(.75rem, 3vw, 1.25rem);
+    border-block: 3px double var(--iran-copper);
+    background: #fff4dd80;
+}
+
+.world-leaders-page #leader-2-modal .mecca-prayer-card h3 {
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.world-leaders-page #leader-2-modal .mecca-prayer-card > .site-button {
+    --button-text: #fff1cd;
+    --button-hover-background: #204263;
+    --button-focus: var(--iran-turquoise);
+    position: relative;
+    display: flex;
+    width: fit-content;
+    margin: .9rem auto .2rem;
+    border: 4px double var(--iran-gold);
+    background: linear-gradient(#254668, var(--iran-sapphire) 48%, var(--iran-midnight));
+    box-shadow: inset 0 1px #fff1cd66, 0 3px 0 var(--iran-copper), 0 5px 10px #0b1d3340;
+}
+
+.world-leaders-page #leader-2-modal .mecca-prayer-card > .site-button::before,
+.world-leaders-page #leader-2-modal .mecca-prayer-card > .site-button::after {
+    content: "";
+    position: absolute;
+    inset-block-start: .18rem;
+    inline-size: .35rem;
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, #f9e2ac, var(--iran-copper));
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+.world-leaders-page #leader-2-modal .mecca-prayer-card > .site-button::before { inset-inline-start: .2rem; }
+.world-leaders-page #leader-2-modal .mecca-prayer-card > .site-button::after { inset-inline-end: .2rem; }
+
+.world-leaders-page #leader-2-modal .mecca-prayer-card > .site-button:is(:hover, :focus-visible) {
+    background: linear-gradient(#315579, var(--iran-sapphire));
+    box-shadow: inset 0 1px #fff1cd99, 0 4px 0 var(--iran-copper), 0 6px 12px #0b1d3350;
+}
+
+.world-leaders-page #leader-2-modal .world-leader-close {
+    --button-background: var(--iran-parchment);
+    --button-border: var(--iran-copper);
+    --button-text: var(--iran-midnight);
+    --button-hover-background: #e8d3ad;
+    --button-focus: var(--iran-turquoise);
+    margin-block-start: 1rem;
+    box-shadow: none;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .world-leaders-page #leader-2-modal .site-button {
+        transition: none;
+        transform: none;
+    }
+}
+
+/* Minimal layout for the Trump countdown and message. */
+.world-leaders-page #leader-1-modal.trump-minimal {
+    min-width: 0;
+    padding: clamp(.75rem, 3vw, 1.5rem);
+    background: #FFFFFF;
+    color: #000000;
+    border: 2px solid #000000;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.65);
+    text-align: center;
+}
+
+.world-leaders-page #leader-1-modal .trump-countdown {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .75rem;
+    font-size: .9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.world-leaders-page #leader-1-modal [data-trump-countdown] {
+    font-size: 1.2rem;
+}
+
+.world-leaders-page #leader-1-modal .trump-gesture {
+    margin: .75rem auto;
+    font-size: clamp(4rem, 12vw, 7rem);
+    line-height: 1;
+}
+
+.world-leaders-page #leader-1-modal.trump-minimal p {
+    max-inline-size: 33rem;
+    margin: .75rem auto 0;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.world-leaders-page #leader-1-modal .lang-ar { text-align: center; }
+
+.world-leaders-page .trump-minimal .trump-weekly-video {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 33rem;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    margin: .75rem auto 0;
+}
+
+/* Compact diplomatic letter, framed like an engraved parchment scroll. */
+.world-leaders-page .world-leaders-appeal {
+    position: relative;
+    box-sizing: border-box;
+    inline-size: min(100%, 46rem);
+    min-inline-size: 0;
+    margin: 0 auto 2rem;
+    padding: clamp(1.15rem, 5vw, 2.4rem);
+    border: 4px double #a77847;
+    border-radius: .55rem;
+    background:
+        linear-gradient(90deg, #8e5c2933, transparent 5% 95%, #8e5c2933),
+        linear-gradient(155deg, #fff4de, #efe0c2 70%, #e6cca6);
+    color: #3d2d26;
+    box-shadow: inset 0 0 0 1px #bd8958, inset 0 0 1.2rem #8b54271e,
+        0 0 0 3px #463027, 0 .55rem 1.2rem #140e0d91;
+    text-align: start;
+    overflow-wrap: anywhere;
+}
+
+.world-leaders-page .world-leaders-appeal::before,
+.world-leaders-page .world-leaders-appeal::after {
+    content: "";
+    position: absolute;
+    inset-block-start: .4rem;
+    inline-size: clamp(.7rem, 2vw, 1rem);
+    aspect-ratio: 1;
+    border-block-start: 1px solid #875b38;
+    background: radial-gradient(circle, #edcb82 0 14%, #a0673f 16% 36%, #5d4132 38% 43%, transparent 46%);
+    pointer-events: none;
+}
+
+.world-leaders-page .world-leaders-appeal::before {
+    inset-inline-start: .4rem;
+    border-inline-start: 1px solid #875b38;
+}
+
+.world-leaders-page .world-leaders-appeal::after {
+    inset-inline-end: .4rem;
+    border-inline-end: 1px solid #875b38;
+}
+
+.world-leaders-page .world-leaders-appeal .appeal-heading {
+    margin: 0 0 1rem;
+    padding: 0;
+    color: #642f39;
+    font-size: clamp(1.65rem, 3.5vw, 2.15rem);
+    line-height: 1.25;
+    text-align: center;
+}
+
+.world-leaders-page .appeal-heading .lang-en { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+.world-leaders-page .appeal-heading::after {
+    content: "";
+    display: block;
+    inline-size: min(15rem, 68%);
+    margin: .8rem auto 0;
+    border-block-end: 3px double #956441;
+}
+
+.world-leaders-page .world-leaders-appeal p {
+    max-width: 100%;
+    margin: 0 0 .9rem;
+    font-size: clamp(1.05rem, 1.02rem + .2vw, 1.12rem);
+    line-height: 1.7;
+}
+
+.world-leaders-page .world-leaders-appeal p .lang-en { font-family: 'Lora', Georgia, serif; }
+.world-leaders-page .world-leaders-appeal:lang(ar) { direction: rtl; }
+.world-leaders-page .world-leaders-appeal .lang-ar { font-family: 'Amiri', serif; }
+
+.world-leaders-page .world-leaders-appeal .appeal-signature {
+    font-weight: 700;
+    color: #642f39;
+}
+
+.world-leaders-page .world-leaders-appeal p:last-child {
+    margin-block-end: 0;
+    padding-block-start: .45rem;
+    border-block-start: 1px solid #a7784780;
+    color: #5d4335;
+}
