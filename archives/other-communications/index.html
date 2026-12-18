@@ -1,24 +1,22 @@
 <!--
-   Archive page for the American Nobody project.
+   Archive page for the American Nobody project — Other Communications.
    Author: Leslie Brockman
-   Date: 10-19-2026
+   Date Modified: 12-18-2026
 -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="American Nobody written archives — Other Communications.">
-  <title>Other Communications — American Nobody Archives</title>
+  <meta name="description" content="Historical transmissions from the Command Center.">
+  <title>Transmissions — American Nobody Archives</title>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../styles/styles2.css">
   <link rel="stylesheet" href="../../styles/archive.css">
-  <!-- Shared chrome first, then archive-specific navigation and content loading. -->
+  <link rel="stylesheet" href="../../styles/transmissions.css">
   <script src="../../js/main.js" defer></script>
-  <script src="../../js/archive.js" defer></script>
 </head>
-<body class="archive-page home-page">
+<body class="archive-page home-page tx-page">
   <a class="archive-skip-link" href="#archive-main"><span class="lang-en" lang="en">Skip to archive</span><span class="lang-ar hidden" lang="ar" dir="rtl">انتقل إلى الأرشيف</span></a>
   <header class="site-header" data-global-chrome>
       <div class="header-container">
@@ -59,54 +57,17 @@
         </div>
   </header>
 
-  <main data-archive-collection="other-communications" id="archive-main" class="archive-main" tabindex="-1" aria-labelledby="archive-title">
-    <div class="archive-shell">
-      <div class="archive-body">
-        <nav class="archive-breadcrumb" aria-label="Archives"><a class="site-button" href="../index.html"><span class="lang-en" lang="en">All collections</span><span class="lang-ar hidden" lang="ar" dir="rtl">جميع المجموعات</span></a></nav>
-        <section class="archive-intro" aria-labelledby="archive-title">
-          <h2 id="archive-title"><span class="lang-en" lang="en">Other Communications</span><span class="lang-ar hidden" lang="ar" dir="rtl">مراسلات أخرى</span></h2>
-          <p id="archive-phase-note" class="archive-phase-note" role="status" aria-live="polite" aria-atomic="true"><span class="lang-en" lang="en">Loading the archive index…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل فهرس الأرشيف…</span></p>
-          <noscript><p>JavaScript is required to browse archive entries. / يلزم تفعيل JavaScript لتصفّح إدخالات الأرشيف.</p></noscript>
-        </section>
-
-        <section id="archive-series" class="archive-section archive-section--series" aria-labelledby="archive-series-title">
-          <h2 id="archive-series-title"><span class="lang-en" lang="en">Select a series</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر سلسلة</span></h2>
-          <ul class="archive-series-grid archive-card-list"></ul>
-        </section>
-
-        <section id="archive-months" class="archive-section archive-section--months" aria-labelledby="archive-months-title">
-          <h2 id="archive-months-title"><span class="lang-en" lang="en">Select a month</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر شهرًا</span></h2>
-          <p id="archive-month-note"><span class="lang-en" lang="en">Available months, newest first.</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأشهر المتاحة، من الأحدث إلى الأقدم.</span></p>
-          <ul class="archive-month-grid archive-card-list"></ul>
-        </section>
-
-        <section id="archive-entries" class="archive-section archive-section--entries" aria-labelledby="archive-entries-title">
-          <h2 id="archive-entries-title"><span class="lang-en" lang="en">Select an entry</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر إدخالًا</span></h2>
-          <p id="archive-demo-note"><span class="lang-en" lang="en">Choose a month to view its entries.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر شهرًا لعرض إدخالاته.</span></p>
-          <ul class="archive-entry-list archive-card-list" aria-busy="false"></ul>
-        </section>
+  <main id="archive-main" class="archive-main tx-main" tabindex="-1" aria-labelledby="archive-title">
+    <nav class="tx-back"><a href="../index.html"><span aria-hidden="true">←</span> <span class="lang-en" lang="en" dir="ltr">Return to Archives</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى الأرشيف</span></a></nav>
+    <section class="tx-frame tx-card">
+      <div class="tx-face">
+        <div class="tx-radio" aria-hidden="true"><i></i></div>
+        <h2 id="archive-title"><span class="lang-en" lang="en" dir="ltr">Transmission Archive</span><span class="lang-ar hidden" lang="ar" dir="rtl">أرشيف الإرسالات</span></h2>
+        <p><span class="lang-en" lang="en" dir="ltr">Explore historical weekly transmissions from the American Nobody Command Center.</span><span class="lang-ar hidden" lang="ar" dir="rtl">استكشف الإرسالات الأسبوعية السابقة من مركز قيادة أمريكان نوبودي.</span></p>
+        <a class="tx-connect" href="transmissions.html"><span class="lang-en" lang="en" dir="ltr">Establish Connection</span><span class="lang-ar hidden" lang="ar" dir="rtl">إنشاء اتصال</span></a>
       </div>
-    </div>
+    </section>
   </main>
-
-  <!-- Closed by default; populated only from validated monthly fragments. -->
-  <dialog id="archive-entry-dialog" class="archive-dialog" aria-labelledby="archive-entry-title" aria-describedby="archive-entry-date archive-entry-sample-note">
-    <div class="archive-dialog-panel">
-      <header class="archive-dialog-header">
-        <div>
-          <h2 id="archive-entry-title"><span class="lang-en" lang="en">Archive entry</span><span class="lang-ar hidden" lang="ar" dir="rtl">إدخال أرشيفي</span></h2>
-          <p id="archive-entry-date"></p>
-        </div>
-        <button type="button" class="site-button archive-dialog-close"><span class="lang-en" lang="en">Close</span><span class="lang-ar hidden" lang="ar" dir="rtl">إغلاق</span></button>
-      </header>
-      <p id="archive-entry-sample-note" class="archive-dialog-note"><span class="lang-en" lang="en">Demonstration record only. This is not a historical publication.</span><span class="lang-ar hidden" lang="ar" dir="rtl">سجل توضيحي فقط. هذا ليس منشورًا تاريخيًا.</span></p>
-      <h3 id="archive-writing-title" class="archive-writing-title"><span class="lang-en" lang="en">Writing</span><span class="lang-ar hidden" lang="ar" dir="rtl">النص</span></h3>
-      <div id="archive-entry-writing" class="archive-dialog-writing" role="region" tabindex="0" aria-labelledby="archive-writing-title">
-        <div id="archive-entry-en" class="lang-en" lang="en" dir="ltr"></div>
-        <div id="archive-entry-ar" class="lang-ar hidden" lang="ar" dir="rtl"></div>
-      </div>
-    </div>
-  </dialog>
 
   <footer class="site-footer" data-global-chrome>
         <div class="footer-container">
