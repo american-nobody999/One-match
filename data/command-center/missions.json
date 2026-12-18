@@ -1,0 +1,1366 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "archives",
+      "label": [
+        "Archives",
+        "الأرشيف"
+      ],
+      "components": [
+        {
+          "id": "records",
+          "label": [
+            "Archive checks",
+            "مراجعة الأرشيف"
+          ],
+          "page": "archives/index.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "records:preserve",
+              "label": [
+                "Archive outgoing content before replacing it",
+                "أرشف المحتوى السابق قبل استبداله"
+              ]
+            },
+            {
+              "id": "records:entries",
+              "label": [
+                "Match dates and bilingual entries to originals",
+                "طابق التواريخ والسجلات باللغتين مع الأصول"
+              ]
+            },
+            {
+              "id": "records:navigation",
+              "label": [
+                "Open archive navigation and readers",
+                "اختبر التنقل وقارئات الأرشيف"
+              ]
+            },
+            {
+              "id": "records:media",
+              "label": [
+                "Verify archived media",
+                "تحقق من الوسائط المؤرشفة"
+              ]
+            },
+            {
+              "id": "records:duplicates",
+              "label": [
+                "Check for duplicate records",
+                "تحقق من عدم تكرار السجلات"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hq",
+      "label": [
+        "Headquarters",
+        "المقر الرئيسي"
+      ],
+      "components": [
+        {
+          "id": "dispatch",
+          "label": [
+            "Weekly Dispatch",
+            "النشرة الأسبوعية"
+          ],
+          "page": "index.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "dispatch:slides",
+              "label": [
+                "Refresh bilingual carousel headlines and summaries",
+                "حدّث عناوين الشرائح وملخصاتها باللغتين"
+              ]
+            },
+            {
+              "id": "dispatch:images",
+              "label": [
+                "Check images and alternative text",
+                "راجع الصور والنصوص البديلة"
+              ]
+            },
+            {
+              "id": "dispatch:targets",
+              "label": [
+                "Test both destinations and carousel controls",
+                "اختبر الوجهتين وأدوات التنقل"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spotlight",
+          "label": [
+            "Featured Quest",
+            "المهمة المميزة"
+          ],
+          "page": "index.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "spotlight:copy",
+              "label": [
+                "Match the feature and image to the selected quest",
+                "طابق النص والصورة مع المهمة المختارة"
+              ]
+            },
+            {
+              "id": "spotlight:target",
+              "label": [
+                "Check that the homepage link targets the correct quest card",
+                "تحقق من أن رابط الصفحة الرئيسية يشير إلى بطاقة المهمة الصحيحة"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "urgent",
+          "label": [
+            "Urgent Message",
+            "رسالة عاجلة"
+          ],
+          "page": "index.html",
+          "recurrence": "as-needed",
+          "tasks": [
+            {
+              "id": "responsibility:urgent",
+              "label": [
+                "Urgent Message",
+                "رسالة عاجلة"
+              ]
+            }
+          ],
+          "cycle": "manual"
+        }
+      ]
+    },
+    {
+      "id": "ok",
+      "label": [
+        "OK Series",
+        "سلسلة حسنًا"
+      ],
+      "components": [
+        {
+          "id": "ok-palestine",
+          "label": [
+            "OK Palestine",
+            "حسنًا، فلسطين"
+          ],
+          "page": "ok-palestine.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "ok-palestine:archive",
+              "label": [
+                "Archive previous content where required.",
+                "أرشفة المحتوى السابق عند الحاجة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-palestine:date",
+              "label": [
+                "Update publication date.",
+                "تحديث تاريخ النشر."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-palestine:english",
+              "label": [
+                "Review and update the English letter",
+                "راجع الرسالة بالإنجليزية وحدّثها"
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-palestine:quote",
+              "label": [
+                "Verify Quote of the Day and attribution",
+                "تحقق من مقولة اليوم ونسبتها"
+              ]
+            },
+            {
+              "id": "ok-palestine:day",
+              "label": [
+                "Recalculate the day counter",
+                "أعد حساب عدّاد الأيام"
+              ]
+            },
+            {
+              "id": "ok-palestine:love",
+              "label": [
+                "Check the letter image and destination",
+                "راجع صورة الرسالة ورابطها"
+              ]
+            },
+            {
+              "id": "ok-palestine:song",
+              "label": [
+                "Update and play the song dedication",
+                "حدّث الإهداء الموسيقي وجرّب تشغيله"
+              ]
+            },
+            {
+              "id": "ok-palestine:arabic",
+              "label": [
+                "Review and update Arabic translations.",
+                "مراجعة الترجمات العربية وتحديثها."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-palestine:links",
+              "label": [
+                "Verify links and media.",
+                "التحقق من الروابط والوسائط."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/ok-series/index.html"
+        },
+        {
+          "id": "ok-humanity",
+          "label": [
+            "OK Humanity",
+            "حسنًا، الإنسانية"
+          ],
+          "page": "ok-humanity.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "ok-humanity:archive",
+              "label": [
+                "Archive previous content where required.",
+                "أرشفة المحتوى السابق عند الحاجة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-humanity:date",
+              "label": [
+                "Update publication date.",
+                "تحديث تاريخ النشر."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-humanity:english",
+              "label": [
+                "Review and update the English letter",
+                "راجع الرسالة بالإنجليزية وحدّثها"
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-humanity:song",
+              "label": [
+                "Update and play the song dedication",
+                "حدّث الإهداء الموسيقي وجرّب تشغيله"
+              ]
+            },
+            {
+              "id": "ok-humanity:arabic",
+              "label": [
+                "Review and update Arabic translations.",
+                "مراجعة الترجمات العربية وتحديثها."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-humanity:links",
+              "label": [
+                "Verify links and media.",
+                "التحقق من الروابط والوسائط."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/ok-series/index.html"
+        },
+        {
+          "id": "ok-america",
+          "label": [
+            "OK America",
+            "حسنًا، أمريكا"
+          ],
+          "page": "ok-america.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "ok-america:archive",
+              "label": [
+                "Archive previous content where required.",
+                "أرشفة المحتوى السابق عند الحاجة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-america:date",
+              "label": [
+                "Update publication date.",
+                "تحديث تاريخ النشر."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-america:english",
+              "label": [
+                "Review and update the English commentary",
+                "راجع التعليق بالإنجليزية وحدّثه"
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-america:documents",
+              "label": [
+                "Check the supporting articles and documents",
+                "راجع المقالات والوثائق الداعمة"
+              ]
+            },
+            {
+              "id": "ok-america:photos",
+              "label": [
+                "Review gallery images and descriptions",
+                "راجع صور المعرض وأوصافها"
+              ]
+            },
+            {
+              "id": "ok-america:song",
+              "label": [
+                "Update and play the song dedication",
+                "حدّث الإهداء الموسيقي وجرّب تشغيله"
+              ]
+            },
+            {
+              "id": "ok-america:arabic",
+              "label": [
+                "Review and update Arabic translations.",
+                "مراجعة الترجمات العربية وتحديثها."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-america:links",
+              "label": [
+                "Verify links and media.",
+                "التحقق من الروابط والوسائط."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/ok-series/index.html"
+        },
+        {
+          "id": "ok-israelis",
+          "label": [
+            "OK Israelis",
+            "حسنًا، الإسرائيليون"
+          ],
+          "page": "ok-israelis.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "ok-israelis:archive",
+              "label": [
+                "Archive previous content where required.",
+                "أرشفة المحتوى السابق عند الحاجة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-israelis:date",
+              "label": [
+                "Update publication date.",
+                "تحديث تاريخ النشر."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-israelis:english",
+              "label": [
+                "Review and update the English commentary",
+                "راجع التعليق بالإنجليزية وحدّثه"
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-israelis:subject",
+              "label": [
+                "Verify the featured person and portrait",
+                "تحقق من الشخصية المميزة وصورتها"
+              ]
+            },
+            {
+              "id": "ok-israelis:testimony",
+              "label": [
+                "Review Breaking the Silence and its quotation",
+                "راجع فقرة كسر الصمت والاقتباس"
+              ]
+            },
+            {
+              "id": "ok-israelis:photos",
+              "label": [
+                "Check gallery images and descriptions",
+                "راجع صور المعرض وأوصافها"
+              ]
+            },
+            {
+              "id": "ok-israelis:arabic",
+              "label": [
+                "Review and update Arabic translations.",
+                "مراجعة الترجمات العربية وتحديثها."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "ok-israelis:links",
+              "label": [
+                "Verify links and media.",
+                "التحقق من الروابط والوسائط."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/ok-series/index.html"
+        }
+      ]
+    },
+    {
+      "id": "leaders",
+      "label": [
+        "World Leaders",
+        "قادة العالم"
+      ],
+      "components": [
+        {
+          "id": "trump",
+          "label": [
+            "United States · Trump",
+            "الولايات المتحدة · ترامب"
+          ],
+          "page": "world_leader.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "trump:outgoing",
+              "label": [
+                "Archive outgoing correspondence before replacement",
+                "أرشف المراسلات السابقة قبل الاستبدال"
+              ]
+            },
+            {
+              "id": "world_leader:date",
+              "label": [
+                "Update global publication date.",
+                "تحديث تاريخ النشر العام."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "trump:message",
+              "label": [
+                "Update the presidential correspondence",
+                "حدّث المراسلات الرئاسية"
+              ]
+            },
+            {
+              "id": "trump:timer",
+              "label": [
+                "Check the countdown",
+                "راجع العد التنازلي"
+              ]
+            },
+            {
+              "id": "trump:video",
+              "label": [
+                "Test the weekly video",
+                "اختبر فيديو الأسبوع"
+              ]
+            },
+            {
+              "id": "trump:translation",
+              "label": [
+                "Check the Arabic against the English",
+                "طابق العربية مع الإنجليزية"
+              ]
+            }
+          ],
+          "archive": "archives/world-leaders/index.html"
+        },
+        {
+          "id": "iran",
+          "label": [
+            "Iran",
+            "إيران"
+          ],
+          "page": "world_leader.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "iran:outgoing",
+              "label": [
+                "Archive outgoing correspondence before replacement",
+                "أرشف المراسلات السابقة قبل الاستبدال"
+              ]
+            },
+            {
+              "id": "iran:letter",
+              "label": [
+                "Update the dated letter",
+                "حدّث الرسالة وتاريخها"
+              ]
+            },
+            {
+              "id": "iran:prayer",
+              "label": [
+                "Review the prayer moment and Mecca link",
+                "راجع لحظة الدعاء ورابط مكة"
+              ]
+            },
+            {
+              "id": "iran:translation",
+              "label": [
+                "Check the Arabic against the English",
+                "طابق العربية مع الإنجليزية"
+              ]
+            }
+          ],
+          "archive": "archives/world-leaders/index.html"
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "label": [
+        "Palestinian Collections",
+        "المجموعات الفلسطينية"
+      ],
+      "components": [
+        {
+          "id": "profile",
+          "label": [
+            "Featured Hero",
+            "بطل الأسبوع"
+          ],
+          "page": "featured-hero.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "profile:past",
+              "label": [
+                "Check the outgoing hero in Past Weekly Features",
+                "تحقق من ظهور البطل السابق في سجل الأبطال"
+              ]
+            },
+            {
+              "id": "profile:identity",
+              "label": [
+                "Confirm the subject and sources",
+                "تحقق من الشخصية والمصادر"
+              ]
+            },
+            {
+              "id": "profile:week",
+              "label": [
+                "Update both featured week dates",
+                "حدّث تاريخ أسبوع التكريم باللغتين"
+              ]
+            },
+            {
+              "id": "profile:story",
+              "label": [
+                "Update the bilingual biography",
+                "حدّث السيرة باللغتين"
+              ]
+            },
+            {
+              "id": "profile:portrait",
+              "label": [
+                "Replace the portrait and check social links",
+                "حدّث الصورة وراجع روابط التواصل"
+              ]
+            },
+            {
+              "id": "profile:home",
+              "label": [
+                "Synchronize the homepage introduction",
+                "طابق مقدمة الصفحة الرئيسية"
+              ]
+            }
+          ],
+          "archive": "featured.html"
+        },
+        {
+          "id": "influencers",
+          "label": [
+            "Influencers",
+            "المؤثرون"
+          ],
+          "page": "creators.html",
+          "recurrence": "as-needed",
+          "tasks": [
+            {
+              "id": "responsibility:influencers",
+              "label": [
+                "Influencers",
+                "المؤثرون"
+              ]
+            }
+          ],
+          "cycle": "manual"
+        },
+        {
+          "id": "journalists",
+          "label": [
+            "Journalist Directory",
+            "دليل الصحفيين"
+          ],
+          "page": "hero.html",
+          "recurrence": "as-needed",
+          "tasks": [
+            {
+              "id": "responsibility:journalists",
+              "label": [
+                "Journalist Directory",
+                "دليل الصحفيين"
+              ]
+            }
+          ],
+          "cycle": "manual"
+        },
+        {
+          "id": "museum",
+          "label": [
+            "Art and Creative Collections",
+            "الفنون والإبداع"
+          ],
+          "page": "art.html",
+          "recurrence": "as-needed",
+          "tasks": [
+            {
+              "id": "responsibility:museum",
+              "label": [
+                "Art and Creative Collections",
+                "الفنون والإبداع"
+              ]
+            }
+          ],
+          "cycle": "manual"
+        },
+        {
+          "id": "quest",
+          "label": [
+            "Leslie’s Quests",
+            "مهام ليزلي"
+          ],
+          "page": "quests.html",
+          "recurrence": "as-needed",
+          "tasks": [
+            {
+              "id": "responsibility:quest",
+              "label": [
+                "Leslie’s Quests",
+                "مهام ليزلي"
+              ]
+            }
+          ],
+          "cycle": "manual"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "label": [
+        "Community Reporting",
+        "التقارير المجتمعية"
+      ],
+      "components": [
+        {
+          "id": "gaza",
+          "label": [
+            "Gaza",
+            "غزة"
+          ],
+          "page": "gaza.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "gaza:archive",
+              "label": [
+                "Archive outgoing community reports",
+                "أرشف تقارير المجتمعات السابقة"
+              ]
+            },
+            {
+              "id": "gaza:research",
+              "label": [
+                "Research new reports for each community",
+                "ابحث عن تقارير جديدة لكل مجتمع"
+              ]
+            },
+            {
+              "id": "gaza:verify",
+              "label": [
+                "Verify dates and claims against original sources",
+                "تحقق من التواريخ والمعلومات من المصادر الأصلية"
+              ]
+            },
+            {
+              "id": "gaza:recaps",
+              "label": [
+                "Update community summaries",
+                "حدّث ملخصات المجتمعات"
+              ]
+            },
+            {
+              "id": "gaza:links",
+              "label": [
+                "Validate source links",
+                "تحقق من روابط المصادر"
+              ]
+            },
+            {
+              "id": "gaza:languages",
+              "label": [
+                "Compare English and Arabic reports",
+                "طابق التقارير الإنجليزية والعربية"
+              ]
+            }
+          ],
+          "archive": "archives/gaza/index.html"
+        },
+        {
+          "id": "west-bank",
+          "label": [
+            "West Bank",
+            "الضفة الغربية"
+          ],
+          "page": "west-bank.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "west-bank:archive",
+              "label": [
+                "Archive outgoing community reports",
+                "أرشف تقارير المجتمعات السابقة"
+              ]
+            },
+            {
+              "id": "west-bank:research",
+              "label": [
+                "Research new reports for each community",
+                "ابحث عن تقارير جديدة لكل مجتمع"
+              ]
+            },
+            {
+              "id": "west-bank:sources",
+              "label": [
+                "Verify original sources, publication dates and community-specific claims.",
+                "التحقق من المصادر الأصلية وتواريخ النشر والادعاءات الخاصة بكل مجتمع."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "west-bank:recaps",
+              "label": [
+                "Update approved English and Arabic weekly recaps.",
+                "تحديث الملخصات الأسبوعية المعتمدة بالإنجليزية والعربية."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "west-bank:links-maps",
+              "label": [
+                "Check supporting source links and approximate maps.",
+                "فحص روابط المصادر الداعمة والخرائط التقريبية."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "west-bank:bilingual-responsive",
+              "label": [
+                "Verify English/Arabic presentation and responsive behavior.",
+                "التحقق من العرض بالإنجليزية والعربية والسلوك المتجاوب."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/west-bank/index.html"
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "label": [
+        "Correspondence",
+        "المراسلات"
+      ],
+      "components": [
+        {
+          "id": "prayers",
+          "label": [
+            "Friday Prayers",
+            "أدعية الجمعة"
+          ],
+          "page": "faith.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "faith:archive",
+              "label": [
+                "Archive previous prayers.",
+                "أرشفة الأدعية السابقة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "faith:date",
+              "label": [
+                "Update Friday Prayer publication date.",
+                "تحديث تاريخ نشر دعاء الجمعة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "faith:first",
+              "label": [
+                "Update the first prayer.",
+                "تحديث الدعاء الأول."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "faith:arabic",
+              "label": [
+                "Review Arabic translations.",
+                "مراجعة الترجمات العربية."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "faith:links",
+              "label": [
+                "Verify presentation and links.",
+                "التحقق من العرض والروابط."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/friday-prayers/index.html"
+        },
+        {
+          "id": "love",
+          "label": [
+            "Love Letters for Palestine",
+            "رسائل حب لفلسطين"
+          ],
+          "page": "letter.html",
+          "recurrence": "monthly",
+          "tasks": [
+            {
+              "id": "letter:archive",
+              "label": [
+                "Archive the previous letter where required.",
+                "أرشفة الرسالة السابقة عند الحاجة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "letter:date",
+              "label": [
+                "Update letter publication date.",
+                "تحديث تاريخ نشر الرسالة."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "letter:languages",
+              "label": [
+                "Review the letter in English and Arabic.",
+                "مراجعة الرسالة بالإنجليزية والعربية."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/love-letters-palestine/index.html"
+        },
+        {
+          "id": "transmission",
+          "label": [
+            "Weekly Transmission",
+            "الرسالة الأسبوعية"
+          ],
+          "page": "leslie-updates.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "transmission:preserve",
+              "label": [
+                "Confirm the outgoing transmission is archived",
+                "تحقق من أرشفة الرسالة السابقة"
+              ]
+            },
+            {
+              "id": "transmission:number",
+              "label": [
+                "Advance the number and date",
+                "حدّث الرقم والتاريخ"
+              ]
+            },
+            {
+              "id": "leslie-updates:this-week",
+              "label": [
+                "Write This Week’s Transmission.",
+                "كتابة رسالة هذا الأسبوع."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "leslie-updates:next-week",
+              "label": [
+                "Write Next Week’s Mission.",
+                "كتابة مهمة الأسبوع القادم."
+              ],
+              "legacy": true
+            },
+            {
+              "id": "transmission:translate",
+              "label": [
+                "Review both Arabic panels",
+                "راجع اللوحتين بالعربية"
+              ]
+            },
+            {
+              "id": "leslie-updates:board",
+              "label": [
+                "Review the Mission Board and dependency map.",
+                "مراجعة لوحة المهام وخريطة الاعتماديات."
+              ],
+              "legacy": true
+            }
+          ],
+          "archive": "archives/other-communications/transmissions.html"
+        }
+      ]
+    },
+    {
+      "id": "arcade",
+      "label": [
+        "Arcade",
+        "صالة الألعاب"
+      ],
+      "components": [
+        {
+          "id": "wheel",
+          "label": [
+            "Wheel of Ridiculousness",
+            "عجلة السخافة"
+          ],
+          "page": "drinking-games.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "wheel:items",
+              "label": [
+                "Refresh bilingual wheel surprises",
+                "حدّث مفاجآت العجلة باللغتين"
+              ]
+            },
+            {
+              "id": "wheel:spin",
+              "label": [
+                "Test spins and optional media",
+                "اختبر الدوران والوسائط الاختيارية"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jukebox",
+          "label": [
+            "Jukebox",
+            "صندوق الموسيقى"
+          ],
+          "page": "drinking-games.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "jukebox:songs",
+              "label": [
+                "Update the weekly selections",
+                "حدّث اختيارات الأسبوع"
+              ]
+            },
+            {
+              "id": "jukebox:play",
+              "label": [
+                "Test all three players and titles",
+                "اختبر المشغلات الثلاثة وعناوينها"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "trophy",
+          "label": [
+            "Loser of the Week",
+            "خاسر الأسبوع"
+          ],
+          "page": "drinking-games.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "trophy:award",
+              "label": [
+                "Rotate or extend the feature and record award dates",
+                "غيّر الفائز أو مدّد عرضه وسجّل التواريخ"
+              ]
+            },
+            {
+              "id": "trophy:case",
+              "label": [
+                "Check the trophy case for duplicate winners",
+                "تحقق من عدم تكرار الفائزين في خزانة الجوائز"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "label": [
+        "Site maintenance",
+        "صيانة الموقع"
+      ],
+      "components": [
+        {
+          "id": "maintenance-weekly",
+          "label": [
+            "Weekly Site Maintenance",
+            "صيانة الموقع الأسبوعية"
+          ],
+          "page": "leslie-updates.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "publish:files",
+              "label": [
+                "Inspect this week’s HTML, CSS, JavaScript, JSON and other data changes.",
+                "راجع تغييرات هذا الأسبوع في HTML وCSS وجافاسكريبت وJSON والبيانات الأخرى."
+              ]
+            },
+            {
+              "id": "maintenance-weekly:dependencies",
+              "label": [
+                "Check modified files, their consumers and cross-file dependencies.",
+                "تحقق من الملفات المعدّلة والملفات التي تستخدمها والاعتماديات بينها."
+              ]
+            },
+            {
+              "id": "maintenance-weekly:regression",
+              "label": [
+                "Retest existing features affected by this week’s changes.",
+                "أعد اختبار الوظائف الحالية التي تأثرت بتغييرات الأسبوع."
+              ]
+            },
+            {
+              "id": "maintenance-weekly:diagnostics",
+              "label": [
+                "Check the browser console for JavaScript errors and the network panel for failed requests.",
+                "راجع أخطاء جافاسكريبت في وحدة تحكم المتصفح والطلبات الفاشلة في لوحة الشبكة."
+              ]
+            },
+            {
+              "id": "maintenance-weekly:resources",
+              "label": [
+                "Verify changed paths, links, images and videos.",
+                "تحقق من المسارات والروابط والصور ومقاطع الفيديو المعدّلة."
+              ]
+            },
+            {
+              "id": "publish:reports",
+              "label": [
+                "Inspect the Git diff and local change reports before publication.",
+                "راجع الفروق في Git وتقارير التغييرات المحلية قبل النشر."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maintenance-monthly",
+          "label": [
+            "Monthly Site Maintenance",
+            "صيانة الموقع الشهرية"
+          ],
+          "page": "leslie-updates.html",
+          "recurrence": "monthly",
+          "tasks": [
+            {
+              "id": "maintenance-monthly:architecture",
+              "label": [
+                "Review cross-file relationships and shared functionality.",
+                "راجع العلاقات بين الملفات والوظائف المشتركة."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:dependencies",
+              "label": [
+                "Identify missing, outdated or potentially unused dependencies.",
+                "حدّد الاعتماديات المفقودة أو القديمة أو التي قد لا تكون مستخدمة."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:cleanup",
+              "label": [
+                "Flag orphaned pages, dead code and redundant files for review.",
+                "حدّد للمراجعة الصفحات المعزولة والشيفرة غير المستخدمة والملفات الزائدة."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:css",
+              "label": [
+                "Check CSS for conflicting selectors, duplication and unnecessary overrides.",
+                "راجع تعارض محددات CSS والتكرار والتجاوزات غير الضرورية."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:javascript",
+              "label": [
+                "Check JavaScript for duplicate logic, unnecessary listeners and hard-coded dependencies.",
+                "راجع تكرار المنطق ومستمعات الأحداث الزائدة والاعتماديات المثبتة في شيفرة جافاسكريبت."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:data",
+              "label": [
+                "Validate JSON schemas, unique identifiers and cross-file references.",
+                "تحقق من مخططات JSON وفرادة المعرّفات والمراجع بين الملفات."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:performance",
+              "label": [
+                "Review load times, media sizes and unnecessary requests.",
+                "راجع أوقات التحميل وأحجام الوسائط والطلبات غير الضرورية."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:accessibility",
+              "label": [
+                "Check keyboard navigation, responsive layouts and support for both languages.",
+                "تحقق من التنقل بلوحة المفاتيح والتصميم المتجاوب ودعم اللغتين."
+              ]
+            },
+            {
+              "id": "maintenance-monthly:repository",
+              "label": [
+                "Check the site inventory and dependency snapshot against the repository.",
+                "قارن جرد الموقع ولقطة الاعتماديات بمحتويات المستودع."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "label": [
+        "Publication and QA",
+        "النشر وضمان الجودة"
+      ],
+      "components": [
+        {
+          "id": "publish",
+          "label": [
+            "Release checklist",
+            "قائمة النشر"
+          ],
+          "page": "index.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "publish:language",
+              "label": [
+                "Review English and Arabic content",
+                "راجع المحتوى بالإنجليزية والعربية"
+              ]
+            },
+            {
+              "id": "publish:internal",
+              "label": [
+                "Verify internal links",
+                "تحقق من الروابط الداخلية"
+              ]
+            },
+            {
+              "id": "publish:external",
+              "label": [
+                "Check external links and media",
+                "راجع الروابط الخارجية والوسائط"
+              ]
+            },
+            {
+              "id": "publish:desktop",
+              "label": [
+                "Review desktop layouts",
+                "راجع العرض على الحاسوب"
+              ]
+            },
+            {
+              "id": "publish:mobile",
+              "label": [
+                "Review mobile layouts",
+                "راجع العرض على الهاتف"
+              ]
+            },
+            {
+              "id": "publish:final",
+              "label": [
+                "Publish the final update",
+                "انشر التحديث النهائي"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "archives/index.html": [
+      "styles/archive.css",
+      "styles/archive-landing.css"
+    ],
+    "index.html": [
+      "styles/index.css",
+      "js/weekly-dispatch.js",
+      "js/index.js"
+    ],
+    "ok-palestine.html": [
+      "styles/ok-palestine.css"
+    ],
+    "archives/ok-series/index.html": [
+      "styles/archive.css",
+      "styles/archive-letter.css",
+      "styles/ok-series-archive.css",
+      "js/archive.js",
+      "archives/manifest.json"
+    ],
+    "ok-humanity.html": [
+      "styles/ok-humanity.css"
+    ],
+    "ok-america.html": [
+      "styles/ok-america.css"
+    ],
+    "ok-israelis.html": [
+      "styles/ok-israelis.css"
+    ],
+    "world_leader.html": [
+      "styles/world-leaders.css",
+      "js/world-leaders.js"
+    ],
+    "archives/world-leaders/index.html": [
+      "styles/archive.css",
+      "styles/world-leaders-archive.css",
+      "js/archive.js",
+      "archives/manifest.json"
+    ],
+    "featured-hero.html": [
+      "styles/feature-hero.css"
+    ],
+    "featured.html": [
+      "styles/featured.css",
+      "js/featured-data.js",
+      "js/featured.js"
+    ],
+    "creators.html": [
+      "styles/creators.css",
+      "js/creators.js"
+    ],
+    "hero.html": [
+      "styles/hero.css",
+      "js/hero.js"
+    ],
+    "art.html": [
+      "styles/featured.css",
+      "styles/art.css",
+      "js/featured-data.js",
+      "js/featured.js",
+      "js/art.js"
+    ],
+    "quests.html": [
+      "styles/quests.css",
+      "js/quests.js"
+    ],
+    "gaza.html": [
+      "styles/gaza.css",
+      "js/gaza-communities.js",
+      "js/gaza.js"
+    ],
+    "archives/gaza/index.html": [
+      "styles/archive.css",
+      "styles/gaza-archive.css",
+      "js/gaza-communities.js",
+      "archives/gaza/history.js",
+      "js/gaza-archive.js"
+    ],
+    "west-bank.html": [
+      "styles/west-bank.css",
+      "js/west-bank-communities.js",
+      "js/west-bank.js"
+    ],
+    "archives/west-bank/index.html": [
+      "styles/archive.css",
+      "styles/west-bank-archive.css",
+      "js/west-bank-communities.js",
+      "js/west-bank-reports.js",
+      "archives/west-bank/history.js",
+      "js/west-bank-archive.js"
+    ],
+    "faith.html": [
+      "styles/faith.css"
+    ],
+    "archives/friday-prayers/index.html": [
+      "styles/archive.css",
+      "styles/friday-prayers-archive.css",
+      "js/archive.js",
+      "archives/manifest.json"
+    ],
+    "letter.html": [
+      "styles/letter.css"
+    ],
+    "archives/love-letters-palestine/index.html": [
+      "styles/archive.css",
+      "styles/love-letters-archive.css",
+      "js/archive.js",
+      "archives/manifest.json"
+    ],
+    "leslie-updates.html": [
+      "styles/leslie-updates.css",
+      "js/leslie-updates.js",
+      "data/command-center/missions.json",
+      "data/command-center/projects.json",
+      "data/command-center/inventory.json",
+      "data/command-center/dependencies.json"
+    ],
+    "archives/other-communications/transmissions.html": [
+      "styles/archive.css",
+      "styles/transmissions.css",
+      "js/transmissions.js"
+    ],
+    "drinking-games.html": [
+      "styles/drinking-games.css",
+      "js/drinking-games.js"
+    ]
+  }
+}
