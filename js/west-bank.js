@@ -1,7 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date:11-01-2026
-//Date modified: 12-11-2026
+//Date modified: 12-18-2026
 // Explorer only: main.js remains responsible for shared language and navigation.
 (() => {
     const explorer = document.querySelector('.west-bank-page .community-explorer');
@@ -53,6 +53,12 @@
             link.rel = 'noopener noreferrer';
         }
     }
+    function archiveUrl(id) {
+        const params = new URLSearchParams({ community: id });
+        if (isArabic()) params.set('lang', 'ar');
+        return 'archives/west-bank/index.html?' + params;
+    }
+
     function renderReportTiles(community) {
         const current = community.weeklyRecap;
         const stagedCurrent = community.id === 'hebron-city' || community.id === 'umm-al-khair';
@@ -89,6 +95,9 @@
         } else {
             currentPanel.append(textElement('p', community.pendingReport?.textEn || (community.pendingReport ? 'Unpublished: the report and sources are awaiting approval.' : 'Reporting pending: verified updates and sources have not yet been supplied.'), community.pendingReport?.textAr || (community.pendingReport ? 'غير منشور: التقرير والمصادر بانتظار الاعتماد.' : 'التغطية قيد الانتظار: لم تُقدَّم بعد تحديثات ومصادر موثوقة.'), 'research-pending'));
         }
+        const records = textElement('a', 'View Historical Records', 'عرض السجلات التاريخية', 'community-history-link');
+        records.href = archiveUrl(community.id);
+        currentPanel.append(records);
         profile.append(currentPanel);
 
         const history = Array.isArray(community.previousReports) ? [...community.previousReports] : [];
@@ -268,7 +277,7 @@
         const previousReports = profile.querySelector('.community-report-archive, .community-previous-reports');
         if (previousReports) profile.append(previousReports);
     }
-    function selectRegion(region) {
+    function selectRegion(region, preferredId) {
         regionButtons.forEach((button, id) => {
             button.setAttribute('aria-pressed', String(id === region.id));
         });
@@ -284,7 +293,7 @@
             communityButtons.set(community.id, button);
             communityRoot.append(button);
         });
-        if (members.length) selectCommunity(members[0]);
+        if (members.length) selectCommunity(members.find(member => member.id === preferredId) || members[0]);
     }
     regions.forEach(region => {
         const button = textElement('button', region.en, region.ar, 'region-choice');
@@ -300,12 +309,22 @@
         explorer.querySelectorAll('.lang-en, .lang-ar').forEach(span => {
             span.classList.toggle('hidden', span.classList.contains('lang-ar') !== ar);
         });
+        const records = profile.querySelector('.community-history-link');
+        if (records) records.href = archiveUrl(profile.dataset.communityId);
         profile.lang = ar ? 'ar' : 'en';
         profile.dir = ar ? 'rtl' : 'ltr';
     }
     // Read shared state; do not register a second language-toggle handler.
     new MutationObserver(syncLanguage).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-    selectRegion(regions[0]);
+    const params = new URLSearchParams(location.search);
+    const requested = communities.find(community => community.id === params.get('community'));
+    selectRegion(regions.find(region => region.id === requested?.regionId) || regions[0], requested?.id);
+    // main.js owns the language state and installs its listener at DOMContentLoaded.
+    if (params.get('lang') === 'ar') {
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!isArabic()) document.getElementById('lang-toggle').click();
+        }, { once: true });
+    }
     syncLanguage();
     document.getElementById('explorer-controls').hidden = false;
 })();
