@@ -2,7 +2,7 @@
 Author: Leslie Brockman
 Date: 10-21-2026
 We keep moving forward. All our ways.
-Date Modified: 11-25-2026
+Date Modified: 12-18-2026
 
 */
 /* American Nobody Archives: manifest index + validated monthly HTML fragments. */
@@ -93,12 +93,27 @@ document.addEventListener('DOMContentLoaded', async () => {
         return Boolean(manifest?.series[series]?.months[month]) && !emptyMonths.has(`${series}/${month}`);
     }
 
-    function renderMonths() {
+    function isVatican(series) {
+        return main.dataset.archiveCollection === 'world-leaders' && series === 'pope-leo';
+    }
+
+    // Use the same validated, cached fragments for month discovery and reading.
+    async function cardMonths(series) {
+        const months = Object.keys(manifest.series[series].months);
+        const results = await Promise.allSettled(months.map(month => loadMonth(series, month)));
+        return {
+            populated: new Set(months.filter((month, i) => results[i].value?.length)),
+            failed: results.some(result => result.status === 'rejected')
+        };
+    }
+
+    function renderMonths(populated) {
         if (renderedSeries === route.series) return;
         renderedSeries = route.series;
         const fragment = document.createDocumentFragment();
         const months = Object.keys(manifest.series[route.series]?.months || {}).sort().reverse();
         for (const month of months) {
+            if (populated && !populated.has(month)) continue;
             const item = document.createElement('li');
             const button = document.createElement('button');
             button.type = 'button';
@@ -118,8 +133,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         monthButtons = [...monthGrid.querySelectorAll('.archive-month-card')];
     }
 
-    function renderSelections() {
-        renderMonths();
+    function renderSelections(populated) {
+        renderMonths(populated);
         seriesButtons.forEach(button => markSelected(button, button.dataset.archiveSeries === route.series));
         monthButtons.forEach(button => {
             const month = button.dataset.archiveMonth;
@@ -314,6 +329,8 @@ document.addEventListener('DOMContentLoaded', async () => {
             if (en.tagName !== 'DIV' || ar.tagName !== 'DIV' || en.dir !== 'ltr') throw new Error('Invalid writing containers.');
             return {
                 id: article.id, date, demo: article.dataset.demo === 'true',
+                // Preserve line breaks in the Iran reader without changing the console labels.
+                readerTitle: series === 'iran' && title.querySelector('br') ? title : null,
                 titles: { en: getLanguage(title, 'en').textContent.trim(), ar: getLanguage(title, 'ar').textContent.trim() },
                 dates: { en: getLanguage(time, 'en').textContent.trim(), ar: getLanguage(time, 'ar').textContent.trim() },
                 en, ar
@@ -383,7 +400,150 @@ document.addEventListener('DOMContentLoaded', async () => {
         return { selection };
     }
 
+    // Archive labels verified against the original New York target in world-leaders.js.
+    const presidentialLabels = [
+        'Countdown to January 20, 2029, noon New York time',
+        'العد التنازلي إلى ٢٠ يناير ٢٠٢٩، الساعة الثانية عشرة ظهرًا بتوقيت نيويورك'
+    ];
+
+    function presidentialDeadline(clock) {
+        const times = clock.querySelectorAll('time[datetime]');
+        if (times.length) {
+            if (times.length !== 1) return null;
+            const value = times[0].dateTime;
+            // Require an explicit zone and reject calendar rollover (e.g. February 30).
+            if (!/^\d{4}-\d\d-\d\dT(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/.test(value)
+                || !validDate(value.slice(0, 10))) return null;
+            const target = Date.parse(value);
+            return Number.isFinite(target) ? target : null;
+        }
+        const caption = clock.querySelector(':scope > p') || clock.previousElementSibling;
+        if (!caption || caption.tagName !== 'P' || !presidentialLabels.includes(caption.textContent.trim())) return null;
+        if (clock.title && clock.title !== presidentialLabels.join(' / ')) return null;
+        return Date.parse('2029-01-20T12:00:00-05:00');
+    }
+
+    function instrumentCoil() {
+        const ns = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(ns, 'svg');
+        svg.setAttribute('class', 'instrument-coil');
+        svg.setAttribute('viewBox', '62 12 218 226');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.setAttribute('focusable', 'false');
+        const assembly = document.createElementNS(ns, 'use');
+        assembly.setAttribute('href', '#network-side');
+        svg.append(assembly);
+        return svg;
+    }
+
+    // Share one recolored copy of the console artwork between both pavilion coils.
+    function iranCoilPair() {
+        const left = instrumentCoil();
+        const right = instrumentCoil();
+        const defs = document.createElementNS(left.namespaceURI, 'defs');
+        const paints = {
+            'url(#network-aura)': 'none', 'url(#network-wire)': 'var(--rose-wire)',
+            '#131B24': 'var(--jade)', '#101C25': 'var(--persian-blue)',
+            '#242E38': 'var(--sage)', '#AABBCB': 'var(--ivory)',
+            '#B78D69': 'var(--hardware)', '#D8B18A': 'var(--gold)',
+            '#55D6D2': 'var(--ivory)', '#B58AFF': 'var(--lavender)',
+            '#A6F578': 'var(--jade)'
+        };
+        for (const part of ['bolt', 'node', 'turn', 'coil', 'bus', 'side']) {
+            const source = document.getElementById('network-' + part);
+            if (!source) return [];
+            const copy = source.cloneNode(true);
+            copy.id = 'iran-network-' + part;
+            for (const element of [copy, ...copy.querySelectorAll('*')]) {
+                for (const attribute of ['stroke', 'fill', 'color']) {
+                    const paint = paints[element.getAttribute(attribute)];
+                    if (paint) element.setAttribute(attribute, paint);
+                }
+                const ref = element.getAttribute('href');
+                if (ref?.startsWith('#network-')) element.setAttribute('href', '#iran-' + ref.slice(1));
+            }
+            defs.append(copy);
+        }
+        for (const svg of [left, right]) {
+            svg.querySelector('use').setAttribute('href', '#iran-network-side');
+        }
+        left.prepend(defs);
+        return [left, right];
+    }
+
+    function prepareInstrument(clock) {
+        const target = presidentialDeadline(clock);
+        const ar = clock.closest('[lang]')?.lang === 'ar';
+        const status = document.createElement('div');
+        status.className = 'instrument-status';
+        if (target === null) {
+            clock.dataset.state = 'historical';
+            status.textContent = ar ? 'قيمة مسجلة في الأرشيف' : 'Historical display';
+            clock.prepend(status);
+            return null;
+        }
+
+        // Keep the original wording visible and the archived fields available verbatim.
+        const caption = clock.querySelector(':scope > time[datetime]') || clock.querySelector(':scope > p');
+        const original = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = ar ? 'العرض الأصلي' : 'Original display';
+        original.append(summary);
+        for (const child of [...clock.childNodes]) {
+            if (child !== caption) original.append(child);
+        }
+        const display = document.createElement('div');
+        display.className = 'instrument-digits';
+        display.setAttribute('role', 'timer');
+        display.setAttribute('aria-live', 'off');
+        display.setAttribute('aria-label', ar ? 'الوقت المتبقي' : 'Time remaining');
+        const labels = ar ? ['أيام', 'ساعات', 'دقائق', 'ثوانٍ'] : ['Days', 'Hours', 'Minutes', 'Seconds'];
+        const fields = labels.map(label => {
+            const cell = document.createElement('div');
+            const number = document.createElement('bdi');
+            cell.append(number, ' ' + label);
+            display.append(cell);
+            return number;
+        });
+        clock.append(instrumentCoil(), display, instrumentCoil(), status);
+        if (original.children.length > 1 || original.textContent.trim() !== summary.textContent) clock.append(original);
+        clock.dataset.state = 'active';
+        status.setAttribute('role', 'status');
+        return now => {
+            const remaining = Math.max(0, Math.ceil((target - now) / 1000));
+            const values = [Math.floor(remaining / 86400), Math.floor(remaining / 3600) % 24,
+                Math.floor(remaining / 60) % 60, remaining % 60];
+            fields.forEach((field, index) => {
+                const text = String(values[index]).padStart(2, '0');
+                if (field.textContent !== text) field.textContent = text;
+            });
+            if (remaining) return true;
+            clock.dataset.state = 'expired';
+            status.textContent = ar ? 'انتهى العد التنازلي' : 'Countdown Expired';
+            return false;
+        };
+    }
+
+    let instrumentInterval = null;
+    function stopInstruments() {
+        if (instrumentInterval !== null) clearInterval(instrumentInterval);
+        instrumentInterval = null;
+    }
+
+    function startInstruments() {
+        stopInstruments();
+        let clocks = [...writing.querySelectorAll('.trump-countdown')].map(prepareInstrument).filter(Boolean);
+        function refresh() {
+            const now = Date.now();
+            clocks = clocks.filter(update => update(now));
+            if (!clocks.length) stopInstruments();
+        }
+        refresh();
+        if (clocks.length) instrumentInterval = setInterval(refresh, 1000);
+    }
+
     function releaseModal() {
+        stopInstruments();
         if (scrollState) {
             document.body.style.overflow = scrollState.body;
             document.documentElement.style.overflow = scrollState.html;
@@ -400,9 +560,91 @@ document.addEventListener('DOMContentLoaded', async () => {
         releaseModal();
     }
 
-    function renderEntries() {
+    const envelopeTemplate = main.querySelector('#letter-envelope');
+
+    function usesEnvelopes() {
+        return main.dataset.archiveCollection === 'love-letters-palestine' && envelopeTemplate
+            && knownSeries.size === 1 && knownSeries.has('love-letters-palestine');
+    }
+
+    function envelopeLabels(entries) {
+        const counts = new Map();
+        const sequence = new Map();
+        for (const { date } of entries) {
+            for (const key of [date.slice(0, 7), date]) counts.set(key, (counts.get(key) || 0) + 1);
+        }
+        return entries.map(({ date }) => {
+            const index = (sequence.get(date) || 0) + 1;
+            sequence.set(date, index);
+            const format = language => {
+                const options = { month: 'long', year: 'numeric', timeZone: 'UTC' };
+                if (counts.get(date.slice(0, 7)) > 1) options.day = 'numeric';
+                const label = new Intl.DateTimeFormat(language, options).format(new Date(date + 'T00:00:00Z'));
+                return counts.get(date) > 1 ? label + ' · ' + index.toLocaleString(language) : label;
+            };
+            return { en: format('en'), ar: format('ar') };
+        });
+    }
+
+    // Keep the same envelope nodes mounted during dialog and history transitions.
+    async function showEnvelopes(ticket, invalid) {
+        const series = 'love-letters-palestine';
+        if (loadedKey !== series) {
+            list.setAttribute('aria-busy', 'true');
+            message('Loading letters…', 'جارٍ تحميل الرسائل…');
+            const months = Object.keys(manifest.series[series].months);
+            const results = await Promise.allSettled(months.map(month => loadMonth(series, month)));
+            if (ticket !== generation) return;
+            const unique = new Map();
+            for (const result of results) {
+                if (result.status !== 'fulfilled') continue;
+                for (const record of result.value) unique.set(record.id, record);
+            }
+            records = [...unique.values()].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+            loadedKey = series;
+            renderEntries(envelopeLabels(records));
+            const failed = results.some(result => result.status === 'rejected');
+            if (failed) {
+                const item = document.createElement('li');
+                item.className = 'archive-empty';
+                item.append(translated('Some letters could not be loaded.', 'تعذّر تحميل بعض الرسائل.'));
+                const retry = document.createElement('button');
+                retry.type = 'button';
+                retry.className = 'letter-retry';
+                retry.append(translated('Retry', 'إعادة المحاولة'));
+                retry.addEventListener('click', async () => {
+                    retry.disabled = true;
+                    loadedKey = null;
+                    await applyRoute(route);
+                    if (!dialog.open && !retry.isConnected) {
+                        (list.querySelector('.letter-retry, .archive-entry-card') || main).focus();
+                    }
+                });
+                item.append(retry);
+                list.append(item);
+                applyLanguage(item);
+            } else if (!records.length) {
+                emptyList('No archived letters yet.', 'لا توجد رسائل مؤرشفة بعد.');
+            }
+            list.setAttribute('aria-busy', 'false');
+            message(...(failed
+                ? ['Some letters could not be loaded.', 'تعذّر تحميل بعض الرسائل.']
+                : [records.length + ' letters available.', 'عدد الرسائل المتاحة: ' + records.length]));
+        }
+        const entry = records.find(record => record.id === route.entry);
+        if (entry) openEntry(entry);
+        else if (invalid || route.entry) {
+            if (route.entry && !list.querySelector('.letter-retry')) {
+                route.entry = null;
+                writeURL(route, 'replace');
+            }
+            message('The requested letter is unavailable.', 'الرسالة المطلوبة غير متاحة.');
+        }
+    }
+
+    function renderEntries(labels) {
         const fragment = document.createDocumentFragment();
-        for (const entry of records) {
+        for (const [index, entry] of records.entries()) {
             const item = document.createElement('li');
             const button = document.createElement('button');
             button.type = 'button';
@@ -410,22 +652,29 @@ document.addEventListener('DOMContentLoaded', async () => {
             button.className = 'archive-choice archive-entry-card';
             button.dataset.archiveEntry = entry.id;
             button.dataset.archiveSeries = route.series;
-            button.dataset.archiveMonth = route.month;
+            const month = labels ? entry.date.slice(0, 7) : route.month;
+            button.dataset.archiveMonth = month;
             button.setAttribute('aria-haspopup', 'dialog');
             button.setAttribute('aria-controls', dialog.id);
             const time = document.createElement('time');
             time.dateTime = entry.date;
-            time.append(translated(entry.dates.en, entry.dates.ar));
+            const date = labels ? labels[index] : entry.dates;
+            time.append(translated(date.en, date.ar));
             const title = document.createElement('strong');
-            title.append(translated(entry.titles.en, entry.titles.ar));
-            button.append(time, title);
+            if (labels) {
+                title.append(translated('Open Letter', 'فتح الرسالة'));
+                button.append(time, envelopeTemplate.content.cloneNode(true), title);
+            } else {
+                title.append(translated(entry.titles.en, entry.titles.ar));
+                button.append(time, title);
+            }
             if (entry.demo) {
                 const note = document.createElement('span');
                 note.className = 'archive-entry-note';
                 note.append(translated('Test record · Not a historical publication', 'سجل تجريبي · ليس منشورًا تاريخيًا'));
                 button.append(note);
             }
-            button.addEventListener('click', () => applyRoute({ ...route, entry: entry.id }, 'push'));
+            button.addEventListener('click', () => applyRoute({ ...route, month, entry: entry.id }, 'push'));
             item.append(button);
             fragment.append(item);
         }
@@ -433,40 +682,224 @@ document.addEventListener('DOMContentLoaded', async () => {
         applyLanguage(list);
     }
 
+    function linkArchivePhoto(image) {
+        // Keep any existing editorial link intact, including on repeat passes.
+        if (image.closest('a')) return;
+        const link = document.createElement('a');
+        link.className = 'archive-photo-link';
+        link.href = image.src;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        const action = image.closest('[lang]')?.lang === 'ar'
+            ? 'عرض بالحجم الكامل' : 'View full size';
+        if (dialog.hasAttribute('data-iran-reader')) {
+            link.setAttribute('aria-label', [image.alt, action].filter(Boolean).join(' — '));
+            image.replaceWith(link);
+            link.append(image);
+            return;
+        }
+        const label = document.createElement('span');
+        label.textContent = action;
+        const arrow = document.createElement('span');
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = ' ↗';
+        label.append(arrow);
+        image.replaceWith(link);
+        link.append(image, label);
+    }
+
+    function linkLetterPhotos(series) {
+        if (series === 'ok-israelis' || series === 'ok-palestine') {
+            writing.querySelectorAll('img').forEach(linkArchivePhoto);
+        } else if (series === 'ok-america') {
+            for (const gallery of writing.querySelectorAll('.ok-america-gallery')) {
+                // Only America's grid replaces the horizontal scroller.
+                gallery.removeAttribute('tabindex');
+                gallery.querySelectorAll('.gallery-card > img').forEach(linkArchivePhoto);
+            }
+        }
+    }
+
+    function plateHistoricalCounts() {
+        // Older records nest both language variants inside each counter.
+        for (const counter of writing.querySelectorAll('.day-counter')) {
+            const variants = counter.querySelectorAll(':scope > .lang-en, :scope > .lang-ar');
+            for (const label of variants.length ? variants : [counter]) {
+                if (label.childElementCount) continue;
+                const match = label.textContent.match(/^(\D*?)([0-9٠-٩۰-۹]+)(\s*)$/u);
+                if (!match) continue;
+                const [, prefix, digits, suffix] = match;
+                const original = document.createElement('span');
+                original.className = 'archive-count-original';
+                original.textContent = digits;
+                const plates = document.createElement('span');
+                plates.className = 'archive-count-plates';
+                plates.dir = 'ltr';
+                plates.setAttribute('aria-hidden', 'true');
+                for (const digit of digits) {
+                    const plate = document.createElement('span');
+                    plate.dataset.digit = digit;
+                    plates.append(plate);
+                }
+                label.replaceChildren(prefix, original, plates, suffix);
+            }
+        }
+    }
+
+    function decorateCard(header, entry) {
+        // Fixed ornament only. The heading, date and message remain archive HTML.
+        header.insertAdjacentHTML('afterbegin', `
+            <svg class="card-crest" viewBox="0 0 360 82" aria-hidden="true" focusable="false">
+              <defs>
+                <g id="card-bloom" stroke="#82738D" stroke-width=".85">
+                  <path fill="#D8B9BE" d="M0-7C7-14 11-6 7-2C16 2 8 10 3 6C1 15-9 10-6 4C-16 3-11-8-5-5Q-6-12 0-7Z"/>
+                  <path fill="none" d="M-5-5Q-5 6 4 5M7-2Q-2-6-3 3"/>
+                  <circle r="2.5" fill="#D8C18A"/>
+                </g>
+                <g id="card-vine">
+                  <path fill="none" stroke="#A98370" d="M4 64Q60 33 111 57T165 54M45 49Q10 46 29 28Q40 20 41 33Q38 41 33 34M88 50Q109 25 124 40Q132 51 119 48"/>
+                  <path fill="#B8C5AF" stroke="#82738D" stroke-width=".6" d="M24 55Q8 53 8 39Q22 41 24 55M48 49Q62 33 76 39Q67 51 48 49M79 49Q65 66 50 59Q58 49 79 49M111 57Q130 51 139 66Q119 69 111 57"/>
+                  <path fill="#C5C9D9" stroke="#D8C18A" d="M70 9L78 22L70 35L62 22Z"/>
+                  <path fill="#82738D" d="M70 15L74 22L70 29L66 22Z"/>
+                  <use href="#card-bloom" x="44" y="45"/><use href="#card-bloom" x="98" y="52"/>
+                </g>
+              </defs>
+              <use href="#card-vine"/><use href="#card-vine" transform="translate(360 0) scale(-1 1)"/>
+              <g stroke="#82738D" stroke-width="1.2" fill="white" stroke-linejoin="round">
+                <path d="M177 49Q189 19 217 6L211 18L221 14Q216 33 191 49Z"/>
+                <path d="M184 44Q194 46 201 36Q211 27 219 39L213 43Q207 66 171 57L147 72L150 63L137 61L147 55L139 48L165 46Q141 32 136 9L154 19L149 5Q172 14 184 44Z"/>
+                <path fill="none" d="M148 23Q162 39 177 40M163 23L177 34M165 46Q175 52 185 46"/>
+              </g>
+              <circle cx="211" cy="37" r="1.5" fill="#62556D"/>
+              <path fill="#D8C18A" d="M216 36L225 40L215 42Z"/>
+              <path fill="#B8C5AF" stroke="#58664F" stroke-width=".9" d="M217 48L233 20M223 37Q214 31 219 23Q225 28 223 37M226 32Q231 22 240 27Q234 34 226 32M232 21Q229 11 238 9Q239 17 232 21"/>
+            </svg>`);
+        // Only this card uses a single paragraph with five line-delimited passages.
+        if (entry.id !== 'pope-leo-2026-10-16') return;
+        for (const copy of [english, arabic]) {
+            const paragraph = copy.querySelector(':scope > p');
+            if (!paragraph || paragraph.querySelectorAll('br').length !== 4) continue;
+            const lines = document.createDocumentFragment();
+            let line = document.createElement('span');
+            lines.append(line);
+            for (const node of [...paragraph.childNodes]) {
+                if (node.nodeName === 'BR') {
+                    line = document.createElement('span');
+                    lines.append(line);
+                } else line.append(node);
+            }
+            paragraph.classList.add('card-message');
+            paragraph.replaceChildren(lines);
+        }
+    }
+
     function openEntry(entry) {
         if (dialog.open && dialog.dataset.archiveEntry === entry.id) return;
         closeSilently();
-        heading.replaceChildren(translated(entry.titles.en, entry.titles.ar));
+        const isLetter = (main.dataset.archiveCollection || 'ok-series') === 'ok-series'
+            && ['ok-america', 'ok-humanity', 'ok-israelis', 'ok-palestine'].includes(route.series);
+        const isPrayer = main.dataset.archiveCollection === 'friday-prayers' && route.series === 'friday-prayers';
+        const worldLeaders = main.dataset.archiveCollection === 'world-leaders';
+        const presidential = worldLeaders && route.series === 'trump';
+        const iran = worldLeaders && route.series === 'iran';
+        const standardCorrespondence = presidential && entry.id !== 'trump-2026-11-06';
+        const card = isVatican(route.series);
+        const continuous = isLetter || isPrayer || presidential || iran || card;
+        const wasContinuous = dialog.hasAttribute('data-letter-series') || dialog.hasAttribute('data-prayer-reader')
+            || dialog.hasAttribute('data-presidential-reader') || dialog.hasAttribute('data-iran-reader') || dialog.hasAttribute('data-vatican-card');
+        stopInstruments();
+        const header = dialog.querySelector('.archive-dialog-header');
+        header.querySelectorAll('.instrument-coil, .card-crest').forEach(coil => coil.remove());
+        dialog.toggleAttribute('data-presidential-reader', presidential);
+        dialog.toggleAttribute('data-iran-reader', iran);
+        dialog.toggleAttribute('data-vatican-card', card);
+        if (presidential || iran) {
+            const [left, right] = iran ? iranCoilPair() : [instrumentCoil(), instrumentCoil()];
+            if (left && right) {
+                header.prepend(left);
+                header.append(right);
+            }
+        }
+        dialog.toggleAttribute('data-prayer-reader', isPrayer);
+        if (isLetter) dialog.dataset.letterSeries = route.series;
+        else delete dialog.dataset.letterSeries;
+
+        if (continuous) {
+            heading.tabIndex = -1;
+            closeButton.replaceChildren(card
+                ? translated('Close Card', 'إغلاق البطاقة')
+                : isPrayer ? translated('Close Prayer', 'إغلاق الدعاء')
+                : translated('Close Letter', 'إغلاق الرسالة'));
+            writing.after(closeButton);
+        } else if (wasContinuous) {
+            heading.removeAttribute('tabindex');
+            closeButton.replaceChildren(translated('Close', 'إغلاق'));
+            dialog.querySelector('.archive-dialog-header').append(closeButton);
+        }
+        if (iran && entry.readerTitle) {
+            heading.replaceChildren(...[...entry.readerTitle.childNodes].map(node => node.cloneNode(true)));
+        } else {
+            heading.replaceChildren(translated(entry.titles.en, entry.titles.ar));
+        }
         const time = document.createElement('time');
         time.dateTime = entry.date;
         time.append(translated(entry.dates.en, entry.dates.ar));
         dateLabel.replaceChildren(translated(entry.demo ? 'Sample date: ' : 'Publication date: ', entry.demo ? 'تاريخ تجريبي: ' : 'تاريخ النشر: '), time);
         english.replaceChildren(...[...entry.en.childNodes].map(node => node.cloneNode(true)));
         arabic.replaceChildren(...[...entry.ar.childNodes].map(node => node.cloneNode(true)));
+        if (card) decorateCard(header, entry);
+        if (isPrayer || standardCorrespondence || iran) {
+            writing.querySelectorAll('img').forEach(linkArchivePhoto);
+        }
+        if (isLetter) {
+            linkLetterPhotos(route.series);
+            if (route.series === 'ok-palestine') plateHistoricalCounts();
+        }
         sampleNote.hidden = !entry.demo;
         dialog.setAttribute('aria-describedby', entry.demo ? 'archive-entry-date archive-entry-sample-note' : 'archive-entry-date');
         dialog.dataset.archiveEntry = entry.id;
         applyLanguage(dialog);
         opener = document.getElementById(`archive-button-${entry.id}`);
         dialog.showModal();
+        if (standardCorrespondence) startInstruments();
         scrollState = { body: document.body.style.overflow, html: document.documentElement.style.overflow };
         document.body.style.overflow = 'hidden';
         document.documentElement.style.overflow = 'hidden';
         writing.scrollTop = 0;
-        closeButton.focus({ preventScroll: true });
+        if (continuous) dialog.scrollTop = 0;
+        (continuous ? heading : closeButton).focus({ preventScroll: true });
     }
 
     async function applyRoute(selection, mode = 'none', invalid = false) {
         const ticket = ++generation;
         if (selection.entry !== route.entry || selection.month !== route.month || selection.series !== route.series) closeSilently();
         route = { ...selection };
+        if (usesEnvelopes()) route.series = 'love-letters-palestine';
         writeURL(route, mode);
-        renderSelections();
+        if (usesEnvelopes()) return showEnvelopes(ticket, invalid);
+        let cardIndex;
+        if (isVatican(route.series) && renderedSeries !== route.series) {
+            renderedSeries = undefined;
+            monthGrid.replaceChildren();
+            list.replaceChildren();
+            loadedKey = null;
+            records = [];
+            list.setAttribute('aria-busy', 'true');
+            seriesButtons.forEach(button => markSelected(button, button.dataset.archiveSeries === route.series));
+            message('Checking available months…', 'جارٍ التحقق من الأشهر المتاحة…');
+            cardIndex = await cardMonths(route.series);
+            if (ticket !== generation) return;
+        }
+        renderSelections(cardIndex?.populated);
         list.setAttribute('aria-busy', 'false');
         if (!route.series || !route.month) {
             loadedKey = null;
             records = [];
             list.replaceChildren();
+            if (cardIndex?.failed) {
+                message('Some months could not be verified. Reload to retry.', 'تعذّر التحقق من بعض الأشهر. أعد تحميل الصفحة للمحاولة مجددًا.');
+                return;
+            }
             message(...(invalid
                 ? ['This archive link is unavailable or malformed. Please choose a series and an available month.', 'رابط الأرشيف غير متاح أو غير صالح. يُرجى اختيار سلسلة وشهر متاح.']
                 : route.series && !monthButtons.some(button => !button.disabled)
@@ -547,7 +980,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         releaseModal();
         route.entry = null;
         const parent = history.state?.[historyKey]?.entryParent;
-        if (parent && parent === urlFor(route).href) history.back();
+        if (usesEnvelopes()) route.month = null;
+        if (parent && (usesEnvelopes() || parent === urlFor(route).href)) history.back();
         else writeURL(route, 'replace');
     });
     window.addEventListener('popstate', () => { if (manifest) restoreURL(); });
