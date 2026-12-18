@@ -1,6 +1,6 @@
 "use strict";
 //Author: Leslie Brockman
-//Date: 12-04-2026
+//Date: 12-18-2026
 // The lounge owns its dialogs and wheel; main.js owns language and navigation.
 (() => {
     const page = document.querySelector('.drinking-games-page');
@@ -76,16 +76,14 @@
     // Weekly edits belong here. Null mediaUrl means a complete text-only surprise.
     // Supported content types: text, image, video, embed (approved URLs only).
     const surprises = [
-        { sectionId: 1, id: 'bonus-song', titleEn: 'Bonus Song', titleAr: 'أغنية إضافية', type: 'embed', descriptionEn: 'We will be gone long before the last tree goes. Earth has reset itself before, and it will do so again.', descriptionAr: 'سنرحل قبل وقت طويل من اختفاء آخر شجرة. لقد أعادت الأرض تشكيل نفسها من قبل، وستفعل ذلك مجددًا.', mediaUrl: 'https://www.youtube-nocookie.com/embed/rdKfuwy6LUM', mediaTitleEn: 'Bonus Song — YouTube video', mediaTitleAr: 'أغنية إضافية — فيديو يوتيوب' },
+        { sectionId: 1, id: 'bonus-song', titleEn: 'Bonus Song', titleAr: 'أغنية إضافية', type: 'embed', descriptionEn: "I close my eyes...Heaven help MEEEEEEEE.... 😂", descriptionAr: "أغمض عينيّ... يا رب ساعدنييييييي.... 😂", mediaUrl: "https://www.youtube-nocookie.com/embed/UXDuCWQtciI", mediaTitleEn: 'Bonus Song — YouTube video', mediaTitleAr: 'أغنية إضافية — فيديو يوتيوب' },
         {
             sectionId: 2, id: 'meme-madness', titleEn: 'Meme Madness', titleAr: 'جنون الميمات', type: 'image',
-            descriptionEn: 'Operation Bubble Wrap.',
-            descriptionAr: 'عملية التغليف بالفقاعات.',
-            mediaUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/12-1.png',
-            mediaTitleEn: 'AI-generated political satire featuring David the robot, an American eagle journalist, and a bubble-wrapped figure representing Iran.',
-            mediaTitleAr: 'عمل ساخر سياسي مولّد بالذكاء الاصطناعي يظهر الروبوت ديفيد ونسرًا أمريكيًا صحفيًا وشخصية ترمز إلى إيران ملفوفة بغلاف فقاعي.',
-            disclaimerCommentEn: "MPGA does not currently have any Iranian diplomats or officials in the closet and has no intention of kidnapping them. We're just making that clear. 😉",
-            disclaimerCommentAr: 'لا تحتجز MPGA حاليًا أي دبلوماسيين أو مسؤولين إيرانيين في الخزانة، وليس لديها أي نية لاختطافهم. أردنا فقط توضيح ذلك. 😉',
+            descriptionEn: "Millions of Us, 24/7. Go Take a Nap.",
+            descriptionAr: "الملايين منا، على مدار الساعة. اذهب وخذ قيلولة.",
+            mediaUrl: "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/alert.png",
+            mediaTitleEn: "Fictional editorial satire — Millions of Us, 24/7. Go Take a Nap.",
+            mediaTitleAr: "عمل ساخر تحريري خيالي — الملايين منا، على مدار الساعة. اذهب وخذ قيلولة.",
             satire: true
         },
         {
@@ -93,43 +91,29 @@
             titleEn: 'Important Big Words to Know',
             titleAr: 'كلمات مهمة وكبيرة يجب معرفتها',
             numberAr: '٣',
-            descriptionEn: [
-                'Pariah State\n/pəˈraɪ.ə steɪt/\nnoun',
-                'A political term describing a state that faces widespread international isolation, condemnation, or exclusion because of its conduct or perceived violations of international norms.',
-                'Sounding it out: puh-RYE-uh stayt.',
-                "Today's educational commentary:",
-                "Apparently, international relations come with a group chat. If enough countries stop inviting you to dinner, perhaps it's time to review your table manners.",
-                'And no, flipping the table is not a foreign policy. 😉',
-                'The term is a political characterization, not a formal legal designation.'
-            ].join('\n\n'),
-            descriptionAr: [
-                'دولة منبوذة\nاسم',
-                'مصطلح سياسي يصف دولة تواجه عزلة دولية واسعة أو إدانة أو استبعادًا بسبب سلوكها أو ما يُنظر إليه على أنه انتهاك للأعراف الدولية.',
-                'طريقة النطق: بَرايَا ستيت.',
-                'تعليق اليوم التعليمي:',
-                'يبدو أن العلاقات الدولية لديها مجموعة دردشة خاصة بها. إذا توقّف عدد كافٍ من الدول عن دعوتك إلى العشاء، فربما حان الوقت لمراجعة آداب المائدة.',
-                'ولا، قلب الطاولة ليس سياسة خارجية. 😉',
-                'هذا المصطلح توصيف سياسي وليس تصنيفًا قانونيًا رسميًا.'
-            ].join('\n\n')
+            descriptionEn: "Sanctions\n(noun)\n\nA diplomatic instrument designed to put pressure on governments, with the unfortunate tendency to deliver the pressure directly to ordinary people's kitchen tables.\n\nWhen sanctions are imposed on nations for opposing the occupation, ordinary families are made to bear the consequences of political disagreements. When economic pressure deprives innocent civilians of basic necessities, where does diplomacy end and collective punishment begin? And where is that same political resolve when it comes to accountability for alleged* Israeli war crimes?",
+            descriptionAr: "العقوبات\n(اسم)\n\nأداة دبلوماسية تهدف إلى الضغط على الحكومات، لكنها تميل، للأسف، إلى إيصال هذا الضغط مباشرةً إلى موائد المواطنين العاديين.\n\nعندما تُفرض العقوبات على الدول بسبب معارضتها للاحتلال، تُجبر الأسر العادية على تحمل عواقب الخلافات السياسية. وعندما يحرم الضغط الاقتصادي المدنيين الأبرياء من احتياجاتهم الأساسية، أين تنتهي الدبلوماسية وأين يبدأ العقاب الجماعي؟ وأين تلك الإرادة السياسية نفسها عندما يتعلق الأمر بالمساءلة عن جرائم الحرب المزعومة* التي ارتكبتها إسرائيل؟",
+            footnoteEn: '*Legal reasons.',
+            footnoteAr: '*لأسباب قانونية.'
         },
         {
             sectionId: 4, id: 'mystery-box', type: 'image',
             titleEn: 'Breaking News: Reality Has Entered the Chat',
             titleAr: 'خبر عاجل: الواقع انضمّ إلى الدردشة',
-            descriptionEn: 'Open the Gates.',
-            descriptionAr: 'افتحوا البوابات.',
-            mediaUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/12-3.png',
-            mediaTitleEn: 'AI-generated political satire depicting humanitarian aid trucks and peaceful protesters waiting at a raised drawbridge.',
-            mediaTitleAr: 'عمل ساخر سياسي مولّد بالذكاء الاصطناعي يصوّر شاحنات المساعدات الإنسانية ومتظاهرين سلميين ينتظرون أمام جسر متحرك مرفوع.',
+            descriptionEn: "Just Sit Down, Princesses. The People Will Take It From Here.",
+            descriptionAr: "اجلسوا فحسب، أيتها الأميرات. سيتولى الشعب الأمر من هنا.",
+            mediaUrl: "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/tower.png",
+            mediaTitleEn: "Fictional editorial satire — Just Sit Down, Princesses. The People Will Take It From Here.",
+            mediaTitleAr: "عمل ساخر تحريري خيالي — اجلسوا فحسب، أيتها الأميرات. سيتولى الشعب الأمر من هنا.",
             disclaimerCommentEn: 'Are you happy now? Does everyone in the room know I used an AI tool for this? Can you see it in the back? 😉',
             disclaimerCommentAr: 'هل أنتم سعداء الآن؟ هل يعرف الجميع في القاعة أنني استخدمت أداة ذكاء اصطناعي لهذا؟ هل ترون ذلك في الصفوف الخلفية؟ 😉',
             satire: true
         },
         {
             sectionId: 5, id: 'ridiculous-challenge', titleEn: 'Ridiculous Challenge', titleAr: 'تحدٍّ طريف', type: 'embed',
-            descriptionEn: "I don't know, I like this song, and this is my website. All the good real talent supports Palestine, so that's a plus too. 😉",
-            descriptionAr: 'لا أدري، تعجبني هذه الأغنية، وهذا موقعي الإلكتروني. كل أصحاب المواهب الحقيقية يدعمون فلسطين، وهذه نقطة إضافية أيضًا. 😉',
-            mediaUrl: 'https://www.youtube-nocookie.com/embed/NxxjLD2pmlk',
+            descriptionEn: "I'm going to the station to get more coffee ☕, anyone want anything?",
+            descriptionAr: "سأذهب إلى المحطة لإحضار المزيد من القهوة ☕، هل يريد أحد شيئًا؟",
+            mediaUrl: "https://www.youtube-nocookie.com/embed/iMHlDRWX5kg",
             mediaTitleEn: 'Ridiculous Challenge — YouTube video',
             mediaTitleAr: 'تحدٍّ طريف — فيديو يوتيوب'
         },
@@ -139,8 +123,8 @@
             descriptionAr: 'قلتُ إنني سأقلب هذا العالم رأسًا على عقب من أجل فلسطين.',
             emphasisEn: 'I MEANT THAT.',
             emphasisAr: 'وكنتُ أعني ما قلتُه تمامًا.',
-            afterwordEn: "Apparently, flipping tables wasn't enough. Now we're making waves. 🌊🇵🇸",
-            afterwordAr: 'يبدو أن قلب الطاولات لم يكن كافيًا. والآن نُحدث الأمواج. 🌊🇵🇸',
+            afterwordEn: "Apparently, flipping tables wasn't enough. Now we're making waves.",
+            afterwordAr: 'يبدو أن قلب الطاولات لم يكن كافيًا. والآن نُحدث الأمواج.',
             mediaUrl: null
         }
     ];
@@ -277,6 +261,14 @@
                         description.append(label, text.slice(labelEnd));
                     } else description.append(text);
                 });
+                const note = surprise[ar ? 'footnoteAr' : 'footnoteEn'];
+                if (note) {
+                    const footnote = document.createElement('small');
+                    const italic = document.createElement('i');
+                    italic.textContent = note;
+                    footnote.append(italic);
+                    description.append(document.createElement('br'), footnote);
+                }
             }
             const emphasisText = surprise[ar ? 'emphasisAr' : 'emphasisEn'];
             if (emphasisText) {
@@ -536,11 +528,83 @@
         flipLabelEn: 'What He Did', flipLabelAr: 'ماذا فعل؟' };
     const previousLosers = [
         archivedNikol,
-        { id: 'andrey', nameEn: 'Andrey', nameAr: 'أندريه', awardDates: ['2026-10-23', '2026-11-06'],
+        { id: 'andrey', nameEn: 'Attack on Andrey', nameAr: 'الاعتداء على أندريه', awardDates: ['2026-10-23', '2026-11-06'],
           cardHtml: "          <div class=\"loser-week-card\" data-loser-card>\n            <div id=\"loser-week-front\" class=\"loser-week-face\" data-loser-face=\"front\">\n              <div class=\"loser-week-images\">\n                <img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-2.jpg\" alt=\"Front editorial image 1 of 2 / صورة تحريرية 2\" loading=\"lazy\">\n                <img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-1.jpg\" alt=\"Front editorial image 2 of 2 / صورة تحريرية 1\" loading=\"lazy\">\n              </div>\n              <button type=\"button\" id=\"loser-week-more\" class=\"loser-week-button\" data-loser-flip=\"back\" aria-controls=\"loser-week-back\" aria-expanded=\"false\"><span class=\"lang-en\">What He Did</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ماذا فعل؟</span></button>\n            </div>\n            <div id=\"loser-week-back\" class=\"loser-week-face\" data-loser-face=\"back\" hidden inert aria-hidden=\"true\">\n              <div class=\"loser-week-images\">\n                <img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-3.jpg\" alt=\"Back editorial image 1 of 3 / صورة تحريرية 3\" loading=\"lazy\">\n                <img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-4.jpg\" alt=\"Back editorial image 2 of 3 / صورة تحريرية 4\" loading=\"lazy\">\n                <img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-5.jpg\" alt=\"Back editorial image 3 of 3 / صورة تحريرية 5\" loading=\"lazy\">\n              </div>\n              <h3><span class=\"lang-en\">What They Did</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ماذا فعلوا؟</span></h3>\n              <div class=\"loser-week-description loser-week-intro\">\n                <p><span class=\"lang-en\">Violence isn't strength. It's a failure of humanity.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">العنف ليس قوة. إنه إخفاق في الإنسانية.</span></p>\n                <p><span class=\"lang-en\">This week's spotlight is reserved for acts of violence captured and documented by those who witnessed them.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">نسلّط الضوء هذا الأسبوع على أعمال عنف التقطها ووثّقها من شهدوها.</span></p>\n                <p><span class=\"lang-en\">No threats. No retaliation. No celebration of harm.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">لا تهديدات. لا انتقام. لا احتفاء بالأذى.</span></p>\n                <p><span class=\"lang-en\">Just a reminder that actions have consequences, witnesses have voices, and accountability begins when we refuse to look away.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">إنه مجرد تذكير بأن للأفعال عواقب، وللشهود أصواتًا، وأن المساءلة تبدأ حين نرفض أن نُشيح بأنظارنا.</span></p>\n                <p><span class=\"lang-en\">Our rocks are made of truth, evidence, and peaceful resistance.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">حجارتنا مصنوعة من الحقيقة والأدلة والمقاومة السلمية.</span></p>\n              </div>\n              <details id=\"andrey-coverage\" class=\"andrey-coverage\">\n                <summary class=\"loser-week-button\"><span class=\"lang-en\">View Andrey Coverage</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">عرض تغطية أندريه</span></summary>\n                <div class=\"andrey-coverage-content\">\n        <h2 id=\"meet-andrey-heading\" class=\"west-bank-heading\"><span class=\"west-bank-alert\"><span class=\"lang-en\">ALL EYES ON THE WEST BANK!</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">كل الأنظار على الضفة الغربية!</span></span><span class=\"west-bank-place\"><span class=\"lang-en\">AL-KHAIR</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">أم الخير</span></span></h2>\n        <div class=\"west-bank-decoration\" aria-hidden=\"true\">✌️ 👀 ✌️</div>\n      <section class=\"meet-andrey\" aria-labelledby=\"meet-andrey-heading\">\n        <img class=\"meet-andrey-portrait\"\n             src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/617.jpg\"\n             alt=\"Andrey X peace in cuffs / أندريه إكس: السلام مكبّل اليدين\"\n             loading=\"lazy\">\n        <div class=\"andrey-account\">\n          <p><span class=\"lang-en\">On October 28, 2026, journalist and activist Andrey X was attacked near the Palestinian village of Umm al-Khair in the occupied West Bank.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">في 28 أكتوبر 2026، تعرّض الصحفي والناشط أندريه إكس لاعتداء قرب قرية أم الخير الفلسطينية في الضفة الغربية المحتلة.</span></p>\n          <p><span class=\"lang-en\">Andrey was there alongside American journalist Jasper Nathaniel and fellow journalist Adele Shoko. Video footage shared by Shoko shows a violent confrontation with Israeli settlers, including an armed individual.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">كان أندريه هناك برفقة الصحفي الأمريكي جاسبر ناثانيال وزميلتهما الصحفية أديل شوكو. وتُظهر لقطات فيديو نشرتها شوكو مواجهة عنيفة مع مستوطنين إسرائيليين، بينهم شخص مسلّح.</span></p>\n          <p><span class=\"lang-en\">According to Shoko, Andrey was beaten, suffered a head injury, and lost consciousness multiple times. She also reported that his phone was stolen and that he was denied hospital treatment.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">وبحسب شوكو، تعرّض أندريه للضرب، وأُصيب في رأسه، وفقد الوعي عدة مرات. وأفادت أيضًا بأن هاتفه سُرق وأنه حُرم من العلاج في المستشفى.</span></p>\n          <p><span class=\"lang-en\">Instead of receiving hospital care, Andrey and Jasper were taken into Israeli police custody.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">وبدلًا من تلقي الرعاية في المستشفى، اقتيد أندريه وجاسبر إلى عهدة الشرطة الإسرائيلية.</span></p>\n          <p><span class=\"lang-en\">Israeli police stated that they were investigating allegations arising from the confrontation. Both men were subsequently released, but reportedly barred from entering the West Bank for the remainder of 2026.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">وقالت الشرطة الإسرائيلية إنها تحقق في ادعاءات نشأت عن المواجهة. وأُفرج عن الرجلين لاحقًا، لكن ورد أنهما مُنعا من دخول الضفة الغربية حتى نهاية عام 2026.</span></p>\n          <p><span class=\"lang-en\">Andrey has spent years documenting the experiences of Palestinian communities and bringing attention to violence in the West Bank. His work has helped people around the world witness events they might otherwise never see.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">أمضى أندريه سنوات في توثيق تجارب المجتمعات الفلسطينية وتسليط الضوء على العنف في الضفة الغربية. وقد ساعد عمله الناس في أنحاء العالم على مشاهدة أحداث ربما لم يكونوا ليروها لولاه.</span></p>\n          <p><span class=\"lang-en\">Journalists and witnesses should not face violence for documenting what happens around them.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">لا ينبغي أن يتعرّض الصحفيون والشهود للعنف بسبب توثيق ما يجري من حولهم.</span></p>\n          <p><span class=\"lang-en\">To Andrey, Jasper, Adele, and the people of Umm al-Khair: we see you. Your courage matters, your safety matters, and your voices deserve to be heard.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">إلى أندريه وجاسبر وأديل وأهل أم الخير: نحن نراكم. شجاعتكم مهمة، وسلامتكم مهمة، وأصواتكم تستحق أن تُسمع.</span></p>\n        </div>\n        <div class=\"andrey-modal-actions\">\n          <button class=\"modal-back-button\" id=\"andrey-modal-back\" type=\"button\" onclick=\"window.location.href='index.html'\">\n            <span class=\"lang-en\">Back</span>\n            <span class=\"lang-ar hidden\">رجوع</span>\n          </button>\n          <a class=\"andrey-profile-link\" href=\"hero.html#journalist-13\">\n            <span class=\"lang-en\">Learn More About Andrey</span>\n            <span class=\"lang-ar hidden\">تعرّف أكثر على أندريه</span>\n          </a>\n        </div>\n      </section>\n                </div>\n              </details>\n              <button type=\"button\" id=\"loser-week-return\" class=\"loser-week-button\" data-loser-flip=\"front\" aria-controls=\"loser-week-front\"><span class=\"lang-en\">Back</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">رجوع</span></button>\n            </div>\n          </div>" }
     ];
     const featured = root.querySelector('[data-current-loser]');
     const currentLoser = {
+        id: 'itamar-ben-gvir-2026-12-18',
+        nameEn: 'Itamar Ben-Gvir',
+        nameAr: 'إيتمار بن غفير',
+        awardDate: '2026-12-18',
+        frontImages: [{
+            src: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/skunk.jpg',
+            altEn: 'Itamar Ben-Gvir — Loser of the Week',
+            altAr: 'إيتمار بن غفير — خاسر الأسبوع'
+        }],
+        backArtwork: {
+            src: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/loserw.jpg',
+            altEn: 'Editorial artwork for the Itamar Ben-Gvir feature',
+            altAr: 'رسم تحريري لموضوع إيتمار بن غفير'
+        },
+        story: [{
+            en: "No words needed. We could add so much more, but I'm not wasting 1s and 0s.",
+            ar: 'لا حاجة للكلام. يمكننا إضافة الكثير، لكنني لن أهدر المزيد من الأصفار والآحاد.'
+        }],
+        sources: [
+            {
+                labelEn: 'Times of Israel — Ben-Gvir taunts detained flotilla activists',
+                labelAr: 'تايمز أوف إسرائيل — بن غفير يسخر من نشطاء الأسطول المحتجزين',
+                url: 'https://www.timesofisrael.com/ben-gvir-posts-video-of-himself-taunting-bound-and-detained-gaza-flotilla-activists/'
+            },
+            {
+                labelEn: 'The Guardian — International outrage over flotilla video',
+                labelAr: 'الغارديان — غضب دولي إزاء فيديو الأسطول',
+                url: 'https://www.theguardian.com/world/2026/may/20/israeli-security-minister-itamar-ben-gvir-stirs-diplomatic-outrage-with-flotilla-activist-abuse-video'
+            },
+            {
+                labelEn: 'ABC News — Treatment of detained Global Sumud Flotilla activists',
+                labelAr: 'إيه بي سي نيوز — معاملة نشطاء أسطول الصمود العالمي المحتجزين',
+                url: 'https://www.abc.net.au/news/2026-05-20/itamar-ben-gvir-flotilla-detainees-video-x/106704000'
+            },
+            {
+                labelEn: "Le Monde — Ben-Gvir's video and treatment of Palestinian prisoners",
+                labelAr: 'لوموند — فيديو بن غفير ومعاملة الأسرى الفلسطينيين',
+                url: 'https://www.lemonde.fr/en/international/article/2026/05/21/ben-gvir-video-of-european-activists-exhibits-his-ill-treatment-of-palestinian-prisoners_6753685_4.html'
+            },
+            {
+                labelEn: 'ABC News — Allegations of mistreatment during the 2025 flotilla',
+                labelAr: 'إيه بي سي نيوز — ادعاءات بسوء معاملة نشطاء أسطول 2025',
+                url: 'https://www.abc.net.au/news/2025-10-07/australians-from-flotilla-to-gaza-reports-from-israel-prison/105860420'
+            },
+            {
+                labelEn: 'ABC News — Flotilla activists submit evidence of alleged abuse to the ICC',
+                labelAr: 'إيه بي سي نيوز — نشطاء الأسطول يقدّمون أدلة على انتهاكات مزعومة إلى المحكمة الجنائية الدولية',
+                url: 'https://www.abc.net.au/news/2026-05-31/flotilla-activists-take-evidence-of-alleged-abuse-to-icc/106741964'
+            },
+            {
+                labelEn: 'Reuters — Italian investigation into Ben-Gvir',
+                labelAr: 'رويترز — تحقيق إيطالي بشأن بن غفير',
+                url: 'https://www.investing.com/news/world-news/israeli-minister-bengvir-under-investigation-in-italy-over-gaza-flotilla-4731351'
+            },
+            {
+                labelEn: 'Reuters — Italy expands flotilla investigation',
+                labelAr: 'رويترز — إيطاليا توسّع تحقيقها بشأن الأسطول',
+                url: 'https://www.reuters.com/world/middle-east/italy-names-senior-israelis-katz-probe-over-gaza-flotilla-activists-2026-10-16/'
+            },
+            {
+                labelEn: 'ABC News — Australian Federal Police inquiries into assault allegations',
+                labelAr: 'إيه بي سي نيوز — الشرطة الفيدرالية الأسترالية تستقصي ادعاءات بالاعتداء',
+                url: 'https://www.abc.net.au/news/2026-06-15/flotilla-activists-say-afp-to-investigate-assault-allegations/106800664'
+            },
+            {
+                labelEn: 'Jerusalem Post — Order to remove flotilla video',
+                labelAr: 'جيروزاليم بوست — أمر بإزالة فيديو الأسطول',
+                url: 'https://www.jpost.com/israel-news/politics-and-diplomacy/article-899958'
+            }
+        ]
+    };
+    const archivedKatz = {
         id: 'israel-katz-2026-11-27',
         nameEn: 'Israel Katz',
         nameAr: 'يسرائيل كاتس',
@@ -589,7 +653,7 @@
         ]
     };
     previousLosers.unshift({
-        ...currentLoser,
+        ...archivedKatz,
         id: 'yinon-levi-2026-11-19',
         nameEn: 'Yinon Levi',
         nameAr: 'ينون ليفي',
@@ -637,6 +701,9 @@
             { url: 'https://www.amnesty.org.au/wp-content/uploads/2026/06/Amnesty-International-Report-Erasing-anything-Palestinian.pdf', labelEn: 'Amnesty International — Documentation of displacement and outpost activity', labelAr: 'منظمة العفو الدولية — توثيق التهجير ونشاط البؤر الاستيطانية' }
         ]
     });
+    // Keep one trophy per recipient, including consecutive award weeks.
+    archivedKatz.awardDates = ['2026-11-27', '2026-12-04', '2026-12-11'];
+    previousLosers.unshift(archivedKatz);
     const grid = root.querySelector('[data-trophy-grid]');
     const archive = root.querySelector('[data-archived-loser]');
     let activeTrophy = null;
@@ -728,8 +795,9 @@
             const repeatAward = winner === currentLoser ? winner.repeatAward : null;
             if (repeatAward) front.append(element('h3', repeatAward.heading.en, repeatAward.heading.ar));
             front.append(element('h3', winner.frontHeading?.en ?? winner.nameEn, winner.frontHeading?.ar ?? winner.nameAr));
-            front.append(element('p', repeatAward?.dates.en ?? dateLabel(winner, 'en'),
-                repeatAward?.dates.ar ?? dateLabel(winner, 'ar')));
+            if (container === archive) {
+                front.append(element('p', dateLabel(winner, 'en'), dateLabel(winner, 'ar')));
+            }
             winner.frontCopy?.forEach(copy => {
                 const paragraph = document.createElement('p');
                 paragraph.append(element(copy.strong ? 'strong' : 'span', copy.en, copy.ar));
