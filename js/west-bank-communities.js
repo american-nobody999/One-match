@@ -1069,10 +1069,31 @@ window.WEST_BANK_COMMUNITIES = [
             "dateLabelEn": "December 18, 2026",
             "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
             "paragraphs": true,
-            "textEn": "Displaced Residents Await Safe Return\n\nOn December 11, displaced residents of Tulkarm Refugee Camp expressed cautious optimism following the change in Israeli leadership, hoping for an opportunity to return to their homes and rebuild their lives.\n\nDespite these hopes, military restrictions announced on November 29 remain scheduled to continue through January 31, 2027.\n\nPrevious land seizure orders and extensive destruction of civilian infrastructure continue to threaten reconstruction and the restoration of community life.\n\nUNRWA continues to provide education and healthcare services to displaced residents at alternative locations.\n\nAdequate winter accommodation, financial assistance, access to healthcare and education, reconstruction and the safe return of displaced families remain urgent humanitarian priorities.",
-            "textAr": "السكان النازحون ينتظرون العودة الآمنة\n\nفي ١١ ديسمبر، أعرب السكان النازحون من مخيم طولكرم عن تفاؤل حذر عقب التغيير في القيادة الإسرائيلية، آملين أن تتاح لهم فرصة العودة إلى منازلهم وإعادة بناء حياتهم.\n\nورغم هذه الآمال، لا يزال من المقرر أن تستمر القيود العسكرية التي أُعلن عنها في ٢٩ نوفمبر حتى ٣١ يناير ٢٠٢٧.\n\nلا تزال أوامر الاستيلاء السابقة على الأراضي والدمار الواسع الذي لحق بالبنية التحتية المدنية يهددان إعادة الإعمار وعودة الحياة المجتمعية إلى طبيعتها.\n\nتواصل الأونروا تقديم خدمات التعليم والرعاية الصحية للسكان النازحين في مواقع بديلة.\n\nيظل توفير سكن ملائم لفصل الشتاء ومساعدات مالية وضمان الوصول إلى الرعاية الصحية والتعليم وإعادة الإعمار والعودة الآمنة للأسر النازحة من الأولويات الإنسانية العاجلة.",
+            "textEn": "Continued Displacement, Residential Reconstruction and Humanitarian Access\n\nOn December 13, Israeli forces detained 15 Palestinians during residential raids across Tulkarm Governorate, including in Anabta, Qaffin and the Shweikeh suburb, according to WAFA.\n\nPalestinian families displaced from Tulkarm Refugee Camp continue to face restrictions on returning to their homes. A military order reported on November 29 extended operations affecting Tulkarm and Nur Shams refugee camps until January 31, 2027.\n\nAn earlier military land seizure order, reported on November 17, covers roads constructed through demolished residential areas. The Popular Committee for Services in Tulkarm Camp warned that the order threatens residents' ability to return and reconstruct their homes.\n\nUNRWA continues to provide education and healthcare services for displaced Tulkarm residents at alternative locations following the displacement of the camp's population.\n\nSafe return for displaced families, residential reconstruction, secure winter accommodation, legal assistance, healthcare, education and restoration of essential infrastructure remain urgent humanitarian priorities.",
+            "textAr": "استمرار النزوح وإعادة إعمار المساكن والوصول الإنساني\n\nفي ١٣ ديسمبر، احتجزت القوات الإسرائيلية ١٥ فلسطينيًا خلال مداهمات لمنازل في أنحاء محافظة طولكرم، شملت عنبتا وقفين وضاحية شويكة، وفقًا لوكالة وفا.\n\nلا تزال الأسر الفلسطينية النازحة من مخيم طولكرم تواجه قيودًا على عودتها إلى منازلها. ومدّد أمر عسكري أُفيد به في ٢٩ نوفمبر العمليات التي تطال مخيمَي طولكرم ونور شمس حتى ٣١ يناير ٢٠٢٧.\n\nيشمل أمر عسكري سابق بالاستيلاء على أراضٍ، وردت أنباء عنه في ١٧ نوفمبر، طرقًا شُقّت عبر مناطق سكنية هُدمت منازلها. وحذّرت اللجنة الشعبية لخدمات مخيم طولكرم من أن الأمر يهدد قدرة السكان على العودة وإعادة بناء منازلهم.\n\nتواصل الأونروا تقديم خدمات التعليم والرعاية الصحية للنازحين من طولكرم في مواقع بديلة بعد نزوح سكان المخيم.\n\nتظل العودة الآمنة للأسر النازحة وإعادة إعمار المساكن وتوفير المأوى الشتوي الآمن والمساعدة القانونية والرعاية الصحية والتعليم وإعادة تأهيل البنية التحتية الأساسية من الأولويات الإنسانية العاجلة.",
             "emphasizeFinalParagraph": true,
-            "sources": []
+            "sources": [
+                {
+                    "labelEn": "WAFA — December 13, 2026 — Regional raids and detentions",
+                    "labelAr": "وفا — ١٣ ديسمبر ٢٠٢٦ — مداهمات واحتجازات في المحافظة",
+                    "url": "https://english.wafa.ps/Pages/Details/177778"
+                },
+                {
+                    "labelEn": "WAFA — November 29, 2026 — Military order extension",
+                    "labelAr": "وفا — ٢٩ نوفمبر ٢٠٢٦ — تمديد الأمر العسكري",
+                    "url": "https://english.wafa.ps/Pages/Details/177405"
+                },
+                {
+                    "labelEn": "WAFA — November 17, 2026 — Land seizure and reconstruction restrictions",
+                    "labelAr": "وفا — ١٧ نوفمبر ٢٠٢٦ — الاستيلاء على الأراضي وقيود إعادة الإعمار",
+                    "url": "https://english.wafa.ps/Pages/Details/177089"
+                },
+                {
+                    "labelEn": "UNRWA — Tulkarm Refugee Camp — Displacement and humanitarian services",
+                    "labelAr": "الأونروا — مخيم طولكرم — النزوح والخدمات الإنسانية",
+                    "url": "https://www.unrwa.org/where-we-work/our-locations/occupied-west-bank-including-east-jerusalem/tulkarm-camp"
+                }
+            ]
         },
         "locationMap": {
             "embedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=35.02532%2C32.30378%2C35.04532%2C32.32378&layer=mapnik&marker=32.31378%2C35.03532",
