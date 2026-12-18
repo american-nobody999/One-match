@@ -814,49 +814,12 @@ body.west-bank-page {
     .west-bank-page :is(.region-choice, .community-choice):hover { transform: none; }
 }
 
-/* Hebron and Umm al-Khair: individual weekly archive drawers. */
+/* Current weekly report. */
 .west-bank-page .community-current-report {
     margin-block: 1.4rem; padding: 1rem; border: 3px double #b99151; border-radius: .7rem;
     background: linear-gradient(145deg, #fff9e9, #ead9b5); box-shadow: inset 0 2px #fffaf0, 0 4px 9px #303d2930;
 }
 .west-bank-page .community-current-report h4 { margin-top: 0; }
-.west-bank-page .community-report-archive { margin-block: 1.5rem; }
-.west-bank-page .report-tile-grid {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem;
-    /* Let the next calendar fill its row when an inline report starts immediately after a tile. */
-    grid-auto-flow: row dense; align-items: start;
-}
-.west-bank-page .report-date-tile {
-    display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: .35rem .6rem;
-    min-width: 0; min-height: 60px; padding: .6rem .7rem; border: 3px ridge #b99151; border-radius: .55rem;
-    background: linear-gradient(145deg, #657657, #303d29 70%); color: #fff4d6; text-align: start;
-    font: inherit; cursor: pointer; box-shadow: inset 0 2px #f5d99a55, 0 3px #795637, 0 5px 8px #303d2933;
-    transition: box-shadow .18s ease, background .18s ease;
-}
-.west-bank-page .report-date-tile svg { grid-row: span 2; width: 32px; height: 32px; pointer-events: none; }
-.west-bank-page .report-tile-date { min-width: 0; font-weight: 700; overflow-wrap: anywhere; }
-.west-bank-page .report-tile-action { grid-column: 2; color: #f4db9e; font-size: .82rem; }
-.west-bank-page .report-tile-chevron { grid-column: 3; grid-row: 1 / span 2; color: #f4db9e; font-size: 1.4rem; transition: transform .2s ease; }
-.west-bank-page .report-date-tile[aria-expanded="true"] { background: linear-gradient(#81513a, #303d29); box-shadow: inset 0 0 0 1px #f3d79888, 0 3px #795637, 0 0 9px #c49a5177; }
-.west-bank-page .report-date-tile[aria-expanded="true"] .report-tile-chevron { transform: rotate(180deg); }
-.west-bank-page .report-date-tile:hover { box-shadow: inset 0 2px #f5d99a88, 0 3px #795637, 0 0 9px #c49a5188; }
-.west-bank-page .report-date-tile:focus-visible { outline: 3px solid #81362f; outline-offset: 4px; }
-.west-bank-page .report-tile-panel[hidden] { display: none; }
-.west-bank-page .report-tile-grid > .report-tile-panel { grid-column: 1 / -1; }
-.west-bank-page .report-tile-panel {
-    min-width: 0; overflow-wrap: anywhere;
-    margin-top: 1rem; padding: clamp(.85rem, 2vw, 1.25rem); border: 2px solid #b99151; border-radius: .5rem;
-    background: repeating-linear-gradient(0deg, #77543408 0 1px, transparent 1px 7px), linear-gradient(145deg, #fff9e9, #f1e5c8);
-    box-shadow: inset 0 0 0 3px #fff8e466, 0 4px 8px #303d2926; animation: report-panel-appear .2s ease-out;
-}
-.west-bank-page .report-tile-panel h5:first-child { margin-top: 0; color: #6a4229; font-size: 1.2rem; }
-@keyframes report-panel-appear { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
-@media (max-width: 575px) { .west-bank-page .report-tile-grid { grid-template-columns: minmax(0, 1fr); } }
-@media (prefers-reduced-motion: reduce) {
-    .west-bank-page :is(.report-date-tile, .report-tile-chevron) { transition: none; }
-    .west-bank-page .report-tile-panel { animation: none; }
-}
-
 /* Shared pale-blue current reporting panel for every community. */
 .west-bank-page .community-profile .community-current-report {
     border: 2px solid #b99151; border-left: 6px solid #397399;
@@ -867,20 +830,49 @@ body.west-bank-page {
 .west-bank-page .community-profile .community-current-report h5 { color: #244e69; }
 .west-bank-page .community-profile .community-current-report .research-pending { background: #e6f2f8; border-inline-start-color: #6098b7; }
 
-/* Records Room link inside the existing community report. */
+/* Community archive link inside the current report. */
 .west-bank-page .community-profile .community-history-link {
-    display: inline-flex;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
     align-items: center;
-    max-width: 100%;
-    margin-block-start: .65rem;
-    padding: .4rem .75rem;
-    border: 1px solid #91713e;
-    border-radius: .3rem;
-    background: #eee1bf;
-    color: #493317;
-    font-size: .95rem;
+    column-gap: .65rem;
+    box-sizing: border-box;
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    margin: 1rem auto 0;
+    padding: .55rem clamp(.65rem, 3vw, 1.35rem);
+    border: 2px solid #b69254;
+    border-radius: .45rem;
+    background: #303d24;
+    color: #fff3d7;
+    box-shadow: inset 0 0 0 2px #192415, 0 3px 5px #30270f35;
+    font-size: 1rem;
     font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    overflow-wrap: anywhere;
     text-decoration: none;
 }
-.west-bank-page .community-history-link:hover { text-decoration: underline; }
+.west-bank-page .community-profile .community-history-link::before {
+    content: "";
+    grid-row: 1 / 3;
+    grid-column: 1;
+    width: 1rem;
+    height: .8rem;
+    border: 2px solid #d6b879;
+    border-top: 5px double #d6b879;
+    border-radius: 2px;
+    background: linear-gradient(#d6b879, #d6b879) center 30% / 45% 2px no-repeat;
+}
+.west-bank-page .community-history-link small {
+    color: #e2c38a;
+    font-size: .85em;
+}
+.west-bank-page .community-profile .community-history-link:any-link {
+    text-decoration: none;
+}
+.west-bank-page .community-profile .community-history-link:hover {
+    background: #40522f;
+    box-shadow: inset 0 0 0 2px #192415, 0 3px 8px #80591d55;
+}
 .west-bank-page .community-history-link:focus-visible { outline: 3px solid #493317; outline-offset: 3px; }
