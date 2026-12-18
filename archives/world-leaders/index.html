@@ -1,20 +1,24 @@
 <!--
    Archive page for the American Nobody project.
    Author: Leslie Brockman
-   Date: 10-21-2026
+   Date: 10-19-2026
    Date Modified: 12-18-2026
 -->
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="American Nobody Archives — West Bank, Gaza, OK Series, Friday Prayers, World Leaders, Love Letters for Palestine, and Transmissions.">
-  <title>American Nobody Archives — American Nobody</title>
+  <meta name="description" content="American Nobody written archives — World Leaders.">
+  <title>World Leaders — American Nobody Archives</title>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles/styles2.css">
-  <link rel="stylesheet" href="../styles/archive.css">
-  <link rel="stylesheet" href="../styles/archive-landing.css">
-  <script src="../js/main.js" defer></script>
+  <link rel="stylesheet" href="../../styles/styles2.css">
+  <link rel="stylesheet" href="../../styles/archive.css">
+  <link rel="stylesheet" href="../../styles/world-leaders-archive.css">
+  <!-- Shared chrome first, then archive-specific navigation and content loading. -->
+  <script src="../../js/main.js" defer></script>
+  <script src="../../js/archive.js" defer></script>
 </head>
 <body class="archive-page home-page">
   <a class="archive-skip-link" href="#archive-main"><span class="lang-en" lang="en">Skip to archive</span><span class="lang-ar hidden" lang="ar" dir="rtl">انتقل إلى الأرشيف</span></a>
@@ -32,15 +36,15 @@
               </h1>
               <nav class="main-nav" aria-label="Main navigation">
                 <ul class="nav-menu">
-                  <li><a href="../index.html" class="nav-btn">
+                  <li><a href="../../index.html" class="nav-btn">
                         <span class="lang-en">Home</span>
                         <span class="lang-ar">الرئيسية</span>
                   </a></li>
-                  <li><a href="../mpga.html" class="nav-btn">
+                  <li><a href="../../mpga.html" class="nav-btn">
                           <span class="lang-en">MPGA</span>
                           <span class="lang-ar">MPGA</span>
                   </a></li>
-                  <li><a href="../contact.html" class="nav-btn">
+                  <li><a href="../../contact.html" class="nav-btn">
                         <span class="lang-en">Contact Us</span>
                         <span class="lang-ar">اتصل بنا</span>
                   </a></li>
@@ -57,80 +61,162 @@
         </div>
   </header>
 
+  <main data-archive-collection="world-leaders" id="archive-main" class="archive-main" tabindex="-1" aria-labelledby="archive-title">
+    <div class="archive-shell">
+      <div class="archive-body">
+        <nav class="archive-breadcrumb" aria-label="Archives"><a class="site-button" href="../index.html"><span class="lang-en" lang="en">All collections</span><span class="lang-ar hidden" lang="ar" dir="rtl">جميع المجموعات</span></a></nav>
+        <section class="archive-intro" aria-labelledby="archive-title">
+          <svg class="network-assembly" viewBox="0 0 900 272" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="network-aura">
+                <stop stop-color="#55D6D2" stop-opacity=".32"/><stop offset=".66" stop-color="#55D6D2" stop-opacity=".12"/>
+                <stop offset=".84" stop-color="#B58AFF" stop-opacity=".08"/><stop offset="1" stop-color="#B58AFF" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="network-ocean" cx=".35" cy=".3" r=".72">
+                <stop stop-color="#22515b"/><stop offset="1" stop-color="#101C25"/>
+              </radialGradient>
+              <linearGradient id="network-wire">
+                <stop stop-color="#72523f"/><stop offset=".32" stop-color="#D8B18A"/><stop offset=".74" stop-color="#B78D69"/><stop offset="1" stop-color="#72523f"/>
+              </linearGradient>
+              <g id="network-bolt">
+                <circle r="5" fill="#131B24" stroke="#B78D69"/><circle r="3" fill="#D8B18A"/>
+                <path d="M-2 2L2-2" stroke="#242E38" stroke-width="1.4"/>
+              </g>
+              <g id="network-node">
+                <circle r="8" fill="currentColor" opacity=".14"/><circle r="3.6" fill="currentColor" stroke="#101C25"/>
+              </g>
+              <g id="network-turn">
+                <rect x="-23" width="46" height="6" rx="3" fill="url(#network-wire)" stroke="#131B24"/>
+                <path d="M-18 1.5H17" stroke="#D8B18A" stroke-width=".7"/>
+              </g>
+              <g id="network-coil">
+                <ellipse cy="135" rx="85" ry="125" fill="url(#network-aura)"/>
+                <g stroke="#B78D69" fill="#242E38">
+                  <path d="M-60 228V212H-47L-37 195H37L47 212H60V228Z"/>
+                  <rect x="-50" y="205" width="100" height="17" rx="4"/>
+                  <path d="M-35 196V95H-28V188H28V95H35V196Z"/>
+                  <rect x="-14" y="62" width="28" height="134" rx="4" fill="#101C25"/>
+                  <path stroke="#AABBCB" stroke-width="5" d="M-20 80H20M-21 87H21M-24 94H24M-24 177H24M-25 184H25"/>
+                  <rect x="-30" y="97" width="60" height="6" rx="3"/>
+                  <rect x="-32" y="165" width="64" height="8" rx="4"/>
+                </g>
+                <use href="#network-turn" y="104"/>
+                <use href="#network-turn" y="110"/>
+                <use href="#network-turn" y="116"/>
+                <use href="#network-turn" y="122"/>
+                <use href="#network-turn" y="128"/>
+                <use href="#network-turn" y="134"/>
+                <use href="#network-turn" y="140"/>
+                <use href="#network-turn" y="146"/>
+                <use href="#network-turn" y="152"/>
+                <use href="#network-turn" y="158"/>
+                <use href="#network-turn" y="164"/>
+                <rect x="-40" y="51" width="80" height="24" rx="12" fill="url(#network-wire)" stroke="#D8B18A"/>
+                <ellipse cy="57" rx="32" ry="5" fill="#242E38" stroke="#D8B18A"/>
+                <circle cy="53" r="9" fill="url(#network-wire)" stroke="#D8B18A"/>
+                <path fill="none" stroke="#B58AFF" stroke-width="1.6" d="M3 44L15 27L21 35L42 20L38 32L55 29L73 49L81 43L94 60M55 29L64 23L75 27M-38 61L-56 74L-50 81L-67 90L-62 101"/>
+                <use href="#network-bolt" x="-40" y="214"/><use href="#network-bolt" x="40" y="214"/>
+                <use href="#network-bolt" x="-33" y="100"/><use href="#network-bolt" x="33" y="100"/>
+                <use href="#network-node" x="-12" y="214" color="#A6F578"/><use href="#network-node" x="12" y="214" color="#E9BB72"/>
+              </g>
+              <g id="network-bus" fill="none" stroke="#B78D69">
+                <path d="M0 118H54L83 147H122L153 178H294L324 148H354M0 126H50L79 155H118L149 186H297L327 156H363M0 134H46L75 163H114L145 194H302L332 164H365"/>
+                <path stroke="#55D6D2" d="M12 100H73L105 132H135M195 135H263L288 110H335"/>
+                <path stroke="#B58AFF" d="M34 206H88L117 235H262L281 216H339"/>
+                <path stroke="#A6F578" d="M15 88H87L111 112H176M197 103H273L302 74H337"/>
+                <path stroke-dasharray="1 5" stroke-width="3" d="M14 143H44M255 246H335M6 215H71"/>
+                <g fill="#101C25">
+                  <circle cx="54" cy="118" r="4"/><circle cx="117" cy="235" r="4"/><circle cx="281" cy="216" r="4"/>
+                  <rect x="236" y="128" width="15" height="14" rx="2"/><rect x="76" y="197" width="9" height="18" rx="2"/>
+                  <rect x="273" y="174" width="19" height="8" rx="3"/>
+                </g>
+                <path stroke="#E9BB72" stroke-width="2" d="M278 174V182M283 174V182M288 174V182M239 126V144M247 126V144"/>
+                <use href="#network-node" x="87" y="88" color="#A6F578"/><use href="#network-node" x="262" y="235" color="#B58AFF"/>
+                <use href="#network-node" x="288" y="110" color="#55D6D2"/>
+              </g>
+              <g id="network-side">
+                <use class="peripheral-bus" href="#network-bus"/>
+                <use href="#network-coil" x="165"/>
+              </g>
+            </defs>
+            <use href="#network-side"/><use href="#network-side" transform="translate(900 0) scale(-1 1)"/>
+            <g transform="translate(450 128)">
+              <ellipse rx="193" ry="128" fill="url(#network-aura)"/>
+              <g fill="none" stroke="#B78D69">
+                <circle r="119"/><circle r="113" stroke-width="6" stroke-dasharray="1 4"/>
+                <circle r="107" stroke="#D8B18A" stroke-width="2"/>
+                <ellipse rx="161" ry="52" transform="rotate(-19)" stroke-width="2"/>
+                <ellipse rx="156" ry="47" transform="rotate(-19)"/>
+                <ellipse rx="145" ry="61" transform="rotate(24)" stroke="#B58AFF"/>
+              </g>
+              <circle r="96" fill="url(#network-ocean)" stroke="#B78D69" stroke-width="3"/>
+              <circle r="92" fill="none" stroke="#55D6D2"/>
+              <!-- Simplified coastlines in an Atlantic-facing orthographic projection. -->
+              <path fill="#55D6D2" fill-opacity=".48" stroke="#83ded8" stroke-width=".65" d="M-7.7,-23.8 -6.0,-33.0 -1.4,-41.8 2.8,-46.0 7.8,-54.1 15.5,-54.1 27.5,-55.4 30.1,-50.1 42.2,-46.0 44.8,-48.8 54.8,-47.4 61.5,-37.4 73.7,-19.1 80.2,-19.1 80.0,-9.6 74.4,1.6 71.2,8.0 71.2,17.6 64.3,26.9 61.9,35.9 49.6,50.1 38.8,52.8 36.5,44.6 35.6,28.4 38.0,19.1 32.8,8.0 32.9,-6.4 26.8,-8.0 20.6,-9.6 8.0,-6.4 -1.6,-12.8Z M3.9,-54.1 3.5,-62.7 11.5,-63.9 7.5,-68.4 14.0,-71.5 19.4,-74.4 16.7,-78.0 20.4,-77.2 23.7,-74.4 30.3,-75.4 30.2,-79.7 25.1,-79.7 23.4,-83.4 23.0,-79.7 23.1,-75.4 15.1,-78.0 13.3,-81.2 15.6,-85.3 18.8,-87.0 27.5,-85.3 28.0,-83.4 29.4,-84.7 27.3,-86.5 31.5,-85.9 26.3,-88.0 28.4,-87.5 91.1,-12.8 87.2,-28.4 82.8,-37.4 79.3,-38.9 76.5,-41.8 69.7,-46.0 74.9,-38.9 76.7,-40.3 80.7,-34.5 80.2,-25.4 74.3,-20.7 66.7,-33.0 58.3,-46.0 55.3,-54.1 46.2,-55.4 43.7,-60.4 47.5,-61.6 50.7,-63.9 43.6,-66.2 43.2,-62.7 40.8,-60.4 42.7,-54.1 37.9,-57.9 29.5,-65.1 26.5,-65.1 35.2,-59.1 34.0,-56.6 24.8,-63.9 18.5,-62.7 14.4,-60.4 9.1,-54.1Z M-31.5,-86.5 -34.0,-85.3 -40.5,-82.0 -49.5,-77.2 -53.2,-72.5 -47.0,-76.3 -39.8,-81.2 -40.2,-78.9 -35.6,-80.5 -40.2,-74.4 -39.3,-72.5 -50.4,-68.4 -47.5,-66.2 -54.2,-63.9 -58.6,-61.6 -66.3,-54.1 -73.6,-47.4 -77.3,-38.9 -77.5,-41.8 -75.8,-46.0 -78.7,-44.6 -82.4,-40.3 -86.5,-30.0 -85.6,-28.4 -82.4,-34.5 -85.0,-25.4 -84.0,-23.8 -85.7,-16.0 -83.0,-14.4 -84.1,-11.2 -86.4,-14.4 -86.6,-20.7 -87.6,-25.4 -86.5,-31.5Z M-83.0,-14.4 -78.7,-19.1 -68.4,-16.0 -57.8,-6.4 -55.4,-0.0 -47.4,3.2 -35.8,9.6 -40.3,23.8 -41.4,34.5 -49.0,38.9 -50.6,50.1 -54.2,52.8 -54.0,59.1 -51.7,66.2 -46.2,71.5 -43.2,75.4 -49.5,72.5 -58.0,65.1 -64.5,54.1 -71.3,37.4 -80.2,22.3 -85.6,8.0 -85.3,-1.6 -83.1,-8.0Z M-17.9,-89.6 -17.4,-88.9 -21.7,-85.3 -24.4,-79.7 -17.7,-83.4 -6.2,-87.0 -2.0,-90.0 -2.3,-91.3 -5.7,-91.5 -11.2,-90.9Z M4.1,-70.5 7.9,-72.5 5.1,-78.0 7.4,-78.9 12.7,-72.5 12.3,-70.5Z M2.0,-71.5 1.9,-74.4 5.5,-75.4 5.9,-72.5Z M-8.4,-82.7 -5.6,-84.7 -1.3,-84.0 -2.1,-82.7Z M68.3,38.9 72.9,26.9 79.5,19.1 76.5,28.4 70.7,38.9Z M-81.6,-34.5 -79.1,-35.9 -76.3,-31.5 -79.6,-31.5Z M-76.8,-30.0 -72.1,-30.0 -75.4,-26.9Z M-45.9,-67.3 -40.2,-71.5 -41.2,-67.3Z M-26.4,-87.5 -33.6,-84.0 -33.4,-82.0 -27.5,-84.7 -24.1,-87.5 -23.2,-88.4Z"/>
+              <g stroke="#55D6D2" stroke-width=".65" opacity=".57" fill="none">
+                <ellipse rx="24" ry="92"/><ellipse rx="46" ry="92"/><ellipse rx="65" ry="92"/><ellipse rx="80" ry="92"/>
+                <path d="M0-92V92M-92 0H92M-89-24H89M-89 24H89M-79-46H79M-79 46H79M-65-65H65M-65 65H65M-46-79H46M-46 79H46"/>
+              </g>
+              <g fill="none">
+                <path stroke="#E5E9EE" stroke-dasharray="2 4" d="M-60-48Q-27-94 10-69Q56-61 74-28Q50-24 49 34Q-12-18-40 31Q-89-7-60-48M-40 31Q-53-38 10-69"/>
+                <path stroke="#D8B18A" stroke-width="1.5" transform="rotate(-19)" d="M-161 0A161 52 0 0 0 161 0"/>
+                <path stroke="#B58AFF" transform="rotate(24)" d="M-145 0A145 61 0 0 0 145 0"/>
+              </g>
+              <g color="#A6F578"><use href="#network-node" x="-60" y="-48"/><use href="#network-node" x="49" y="34"/><use href="#network-node" x="10" y="-69"/></g>
+              <g color="#B58AFF"><use href="#network-node" x="-40" y="31"/><use href="#network-node" x="74" y="-28"/></g>
+              <use href="#network-bolt" x="-113"/><use href="#network-bolt" x="113"/><use href="#network-bolt" y="-113"/>
+              <rect x="-43" y="106" width="86" height="18" rx="8" fill="#101C25" stroke="#B78D69"/>
+              <use href="#network-node" x="-24" y="115" color="#55D6D2"/><use href="#network-node" y="115" color="#A6F578"/><use href="#network-node" x="24" y="115" color="#B58AFF"/>
+            </g>
+          </svg>
+          <h2 id="archive-title"><span class="lang-en" lang="en">World Leaders</span><span class="lang-ar hidden" lang="ar" dir="rtl">قادة العالم</span></h2>
+          <p id="archive-phase-note" class="archive-phase-note" role="status" aria-live="polite" aria-atomic="true"><span class="lang-en" lang="en">Loading the archive index…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل فهرس الأرشيف…</span></p>
+          <noscript><p>JavaScript is required to browse archive entries. / يلزم تفعيل JavaScript لتصفّح إدخالات الأرشيف.</p></noscript>
+        </section>
 
-  <main id="archive-main" class="archive-main" tabindex="-1" aria-labelledby="archive-title">
-    <div class="archive-shell"><div class="archive-body">
-      <section class="archive-intro" aria-labelledby="archive-title">
-        <div class="instrument" aria-hidden="true"><i class="dial"></i><i class="gear"></i></div>
-        <div class="engine-plate">
-          <h2 id="archive-title"><span class="lang-en" lang="en">American Nobody Archives</span><span class="lang-ar hidden" lang="ar" dir="rtl">أرشيف أمريكان نوبودي</span></h2>
-          <div class="engine-id"><span class="lang-en" lang="en">ARCHIVE ENGINE</span><span class="lang-ar hidden" lang="ar" dir="rtl">محرّك الأرشيف</span></div>
-          <p class="inscription"><span class="lang-en" lang="en">Preserving the past. Documenting the present. Protecting the memory.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نحفظ الماضي. نوثّق الحاضر. نصون الذاكرة.</span></p>
-          <p><span class="lang-en" lang="en">Browse community records, weekly writing and past Command Center transmissions.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تصفّح سجلات المجتمعات المحلية والكتابات الأسبوعية والإرسالات السابقة من مركز القيادة.</span></p>
-        </div>
-        <div class="instrument" aria-hidden="true"><i class="dial"></i><i class="gear"></i></div>
-      </section>
-      <section id="collections" class="archive-section" aria-labelledby="collections-title">
-        <h2 id="collections-title"><span class="lang-en" lang="en">Select a collection</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر مجموعة</span></h2>
-        <div class="directory-display"><span class="lang-en" lang="en">ARCHIVE DIRECTORY</span><span class="lang-ar hidden" lang="ar" dir="rtl">دليل الأرشيف</span></div>
-        <ul class="archive-series-grid archive-card-list">
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="west-bank/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">01</span>
-              <span class="lang-en" lang="en">West Bank</span><span class="lang-ar hidden" lang="ar" dir="rtl">الضفة الغربية</span>
-            </a>
-          </li>
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="gaza/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">02</span>
-              <span class="lang-en" lang="en">Gaza</span><span class="lang-ar hidden" lang="ar" dir="rtl">غزة</span>
-            </a>
-          </li>
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="ok-series/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">03</span>
-              <span class="lang-en" lang="en">OK Series</span><span class="lang-ar hidden" lang="ar" dir="rtl">سلاسل OK</span>
-            </a>
-          </li>
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="friday-prayers/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">04</span>
-              <span class="lang-en" lang="en">Friday Prayers</span><span class="lang-ar hidden" lang="ar" dir="rtl">صلوات الجمعة</span>
-            </a>
-          </li>
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="world-leaders/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">05</span>
-              <span class="lang-en" lang="en">World Leaders</span><span class="lang-ar hidden" lang="ar" dir="rtl">قادة العالم</span>
-            </a>
-          </li>
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="love-letters-palestine/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">06</span>
-              <span class="lang-en" lang="en">Love Letters for Palestine</span><span class="lang-ar hidden" lang="ar" dir="rtl">رسائل حب لفلسطين</span>
-            </a>
-          </li>
-          <li>
-            <span class="feed" aria-hidden="true"></span>
-            <a class="archive-choice archive-series-card" href="other-communications/index.html">
-              <span class="module-id" aria-hidden="true" dir="ltr">07</span>
-              <span class="lang-en" lang="en">Transmissions</span><span class="lang-ar hidden" lang="ar" dir="rtl">الإرسالات</span><small><span class="lang-en" lang="en">Explore past transmissions from the Command Center.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تصفّح الإرسالات السابقة من مركز القيادة.</span></small>
-            </a>
-          </li>
-        </ul>
-      </section>
-    </div></div>
+        <section id="archive-series" class="archive-section archive-section--series" aria-labelledby="archive-series-title">
+          <h2 id="archive-series-title"><span class="lang-en" lang="en">Select a series</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر سلسلة</span></h2>
+          <ul class="archive-series-grid archive-card-list"></ul>
+        </section>
+
+        <section id="archive-months" class="archive-section archive-section--months" aria-labelledby="archive-months-title">
+          <h2 id="archive-months-title"><span class="lang-en" lang="en">Select a month</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر شهرًا</span></h2>
+          <p id="archive-month-note"><span class="lang-en" lang="en">Available months, newest first.</span><span class="lang-ar hidden" lang="ar" dir="rtl">الأشهر المتاحة، من الأحدث إلى الأقدم.</span></p>
+          <ul class="archive-month-grid archive-card-list"></ul>
+        </section>
+
+        <section id="archive-entries" class="archive-section archive-section--entries" aria-labelledby="archive-entries-title">
+          <h2 id="archive-entries-title"><span class="lang-en" lang="en">Select an entry</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر إدخالًا</span></h2>
+          <p id="archive-demo-note"><span class="lang-en" lang="en">Choose a month to view its entries.</span><span class="lang-ar hidden" lang="ar" dir="rtl">اختر شهرًا لعرض إدخالاته.</span></p>
+          <ul class="archive-entry-list archive-card-list" aria-busy="false"></ul>
+        </section>
+      </div>
+    </div>
   </main>
+
+  <!-- Closed by default; populated only from validated monthly fragments. -->
+  <dialog id="archive-entry-dialog" class="archive-dialog" aria-labelledby="archive-entry-title" aria-describedby="archive-entry-date archive-entry-sample-note">
+    <div class="archive-dialog-panel">
+      <header class="archive-dialog-header">
+        <div>
+          <h2 id="archive-entry-title"><span class="lang-en" lang="en">Archive entry</span><span class="lang-ar hidden" lang="ar" dir="rtl">إدخال أرشيفي</span></h2>
+          <p id="archive-entry-date"></p>
+        </div>
+        <button type="button" class="site-button archive-dialog-close"><span class="lang-en" lang="en">Close</span><span class="lang-ar hidden" lang="ar" dir="rtl">إغلاق</span></button>
+      </header>
+      <p id="archive-entry-sample-note" class="archive-dialog-note"><span class="lang-en" lang="en">Demonstration record only. This is not a historical publication.</span><span class="lang-ar hidden" lang="ar" dir="rtl">سجل توضيحي فقط. هذا ليس منشورًا تاريخيًا.</span></p>
+      <h3 id="archive-writing-title" class="archive-writing-title"><span class="lang-en" lang="en">Writing</span><span class="lang-ar hidden" lang="ar" dir="rtl">النص</span></h3>
+      <div id="archive-entry-writing" class="archive-dialog-writing" role="region" tabindex="0" aria-labelledby="archive-writing-title">
+        <div id="archive-entry-en" class="lang-en" lang="en" dir="ltr"></div>
+        <div id="archive-entry-ar" class="lang-ar hidden" lang="ar" dir="rtl"></div>
+      </div>
+    </div>
+  </dialog>
+
   <footer class="site-footer" data-global-chrome>
         <div class="footer-container">
         <div class="footer-row">
-          <a href="../legal.html" class="footer-btn footer-btn-left">
+          <a href="../../legal.html" class="footer-btn footer-btn-left">
             <span class="lang-en">Legal</span>
             <span class="lang-ar">قانوني</span>
           </a>
@@ -165,13 +251,12 @@
               <span class="lang-ar">&copy; 2026 <span class="footer-name">أمريكان نوبودي</span>999 ✌️ 🇵🇸 🧭 👈</span>
             </p>
           </div>
-          <a href="../contact.html" class="footer-btn footer-btn-right">
+          <a href="../../contact.html" class="footer-btn footer-btn-right">
             <span class="lang-en">Contact Us</span>
             <span class="lang-ar">اتصل بنا</span>
           </a>
             </div>
         </div>
   </footer>
-
 </body>
 </html>
