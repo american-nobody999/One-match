@@ -1,7 +1,7 @@
 /* Author: Leslie Brockman */
-/* Date: 11-18-2026 
-   Date modified: 12-11-2026
-*/
+/* Date: 11-18-2026 */
+/* Date modified: 12-18-2026 */
+/* Code review tasked: 12-18-2026 */
 .west-bank-page #your-famous .hero-gallery-block,
 .west-bank-page #your-famous .hero-gallery-block :is(.scrollable-gallery, .gallery-card, figure, img) {
 border-color: transparent;
@@ -866,3 +866,21 @@ body.west-bank-page {
 .west-bank-page .community-profile .community-current-report h4,
 .west-bank-page .community-profile .community-current-report h5 { color: #244e69; }
 .west-bank-page .community-profile .community-current-report .research-pending { background: #e6f2f8; border-inline-start-color: #6098b7; }
+
+/* Records Room link inside the existing community report. */
+.west-bank-page .community-profile .community-history-link {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    margin-block-start: .65rem;
+    padding: .4rem .75rem;
+    border: 1px solid #91713e;
+    border-radius: .3rem;
+    background: #eee1bf;
+    color: #493317;
+    font-size: .95rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.west-bank-page .community-history-link:hover { text-decoration: underline; }
+.west-bank-page .community-history-link:focus-visible { outline: 3px solid #493317; outline-offset: 3px; }
