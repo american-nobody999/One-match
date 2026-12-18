@@ -120,8 +120,8 @@
     "other-communications": {
       "collection": "other-communications",
       "title": {
-        "en": "Other Communications",
-        "ar": "مراسلات أخرى"
+        "en": "Transmissions",
+        "ar": "الإرسالات"
       },
       "directory": "other-communications",
       "months": {}
@@ -145,8 +145,8 @@
       "ar": "رسائل حب لفلسطين"
     },
     "other-communications": {
-      "en": "Other Communications",
-      "ar": "مراسلات أخرى"
+      "en": "Transmissions",
+      "ar": "الإرسالات"
     }
   }
 }
