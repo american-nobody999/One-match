@@ -1,0 +1,236 @@
+
+/* Author: Leslie Brockman */
+/* Date Modified: 12-18-2026 */
+/* Only the selector console. The shared page artwork and reading dialog stay intact. */
+[data-archive-collection="ok-series"] {
+    --sage: #a4b098;
+    --olive: #78866d;
+    --brass: #b6a582;
+    --paper: #f4ebd7;
+    --copper: #ac8972;
+    --crimson: #85434a;
+    --ink: #374633;
+    --rim: #725945;
+    --pin: radial-gradient(circle, #554836 0 16%, var(--brass) 19% 43%, #725945 46% 56%, transparent 59%);
+    --pipe: linear-gradient(90deg, #795945, #c59c7d 40%, var(--copper) 65%, #795945);
+    --joint: 1.25rem;
+    width: min(54rem, calc(100% - 1.75rem));
+    margin-block: clamp(1rem, 3vw, 2.25rem);
+}
+
+[data-archive-collection="ok-series"] .archive-shell {
+    padding: .38rem;
+    border: 1px solid var(--rim);
+    background: var(--brass);
+    box-shadow: inset 0 0 0 2px #d7c7a4, 0 3px 0 var(--rim);
+}
+
+[data-archive-collection="ok-series"] .archive-body {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: clamp(.95rem, 2.6vw, 1.65rem);
+    border: 1px solid var(--olive);
+    background: var(--pin) left top, var(--pin) right top,
+        var(--pin) left bottom, var(--pin) right bottom, var(--sage);
+    background-repeat: no-repeat;
+    background-size: 1.2rem 1.2rem;
+    box-shadow: inset 0 0 0 3px #bbc4ac;
+    color: var(--ink);
+}
+
+[data-archive-collection="ok-series"] :is(.console-label, .archive-selected-label) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+[data-archive-collection="ok-series"] .archive-breadcrumb { margin: 0; min-width: 0; }
+[data-archive-collection="ok-series"] .site-button {
+    padding: .35rem .75rem;
+    gap: .45rem;
+    border: 1px solid var(--rim);
+    border-inline-start: .32rem solid var(--copper);
+    background: var(--brass);
+    color: #283522;
+    box-shadow: inset 0 0 0 2px #d2c3a2, 0 2px 0 #605a44;
+    font-size: .94rem;
+    transform: none;
+    transition: none;
+}
+[data-archive-collection="ok-series"] .site-button::before {
+    content: "";
+    width: .48rem;
+    height: .48rem;
+    flex: none;
+    border-block-end: 2px solid currentColor;
+    border-inline-start: 2px solid currentColor;
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+html[lang="ar"] [data-archive-collection="ok-series"] .site-button::before { transform: rotate(-45deg); }
+
+[data-archive-collection="ok-series"] .archive-intro { padding: 0; min-width: 0; }
+[data-archive-collection="ok-series"] #archive-title {
+    margin: 0;
+    color: #303e2d;
+    font-size: clamp(1.75rem, 4vw, 2.4rem);
+    text-shadow: 0 1px #dfe4d5;
+}
+
+[data-archive-collection="ok-series"] .archive-section {
+    grid-column: 1 / -1;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    color: var(--ink);
+}
+[data-archive-collection="ok-series"] .archive-section--series { margin-top: 1rem; }
+[data-archive-collection="ok-series"] .archive-series-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--joint);
+    grid-auto-rows: 1fr;
+    background: var(--pipe) center / .48rem 100% no-repeat,
+        linear-gradient(#795945, #c59c7d, #795945) center / 100% .48rem no-repeat;
+}
+[data-archive-collection="ok-series"] .archive-series-grid::after {
+    content: "";
+    position: absolute;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
+    width: .95rem;
+    height: .95rem;
+    border: 1px solid var(--rim);
+    border-radius: 50%;
+    background: var(--pin) center / 100% 100%, var(--brass);
+    pointer-events: none;
+}
+
+/* Retain the shared scroll background-image on each series button. */
+[data-archive-collection="ok-series"] .archive-series-card {
+    position: relative;
+    isolation: isolate;
+    min-height: 6.25rem;
+    padding: 1.25rem 1rem;
+    border: .26rem solid var(--brass);
+    background-color: var(--paper);
+    color: #542e30;
+    font-size: clamp(1.12rem, 2.5vw, 1.4rem);
+    box-shadow: 0 0 0 1px var(--rim), 0 3px 0 #75634f;
+}
+[data-archive-collection="ok-series"] .archive-series-card .lang-en {
+    font-family: Cinzel, Georgia, serif;
+    font-weight: 600;
+}
+[data-archive-collection="ok-series"] .archive-series-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--pin) left top, var(--pin) right top,
+        var(--pin) left bottom, var(--pin) right bottom, rgb(244 235 215 / 35%);
+    background-repeat: no-repeat;
+    background-size: 1.05rem 1.05rem;
+    box-shadow: inset 0 0 0 1px var(--rim);
+    pointer-events: none;
+}
+[data-archive-collection="ok-series"] .archive-series-card::after {
+    content: "";
+    position: absolute;
+    bottom: .4rem;
+    width: .6rem;
+    height: .6rem;
+    border-radius: 50%;
+    border: 1px solid #514b38;
+    background: #827866;
+    box-shadow: 0 0 0 2px var(--brass);
+    pointer-events: none;
+}
+[data-archive-collection="ok-series"] .archive-series-card[aria-pressed="true"] {
+    border-color: var(--crimson);
+    box-shadow: 0 0 0 1px var(--rim), inset 0 2px 5px #64493966;
+}
+[data-archive-collection="ok-series"] .archive-series-card[aria-pressed="true"]::after {
+    background: #d7f6a2;
+    box-shadow: 0 0 0 2px #58704a, 0 0 .45rem #a8ce75;
+}
+
+/* Empty lists take no space until archive.js supplies the real choices. */
+[data-archive-collection="ok-series"] :is(.archive-month-grid, .archive-entry-list):not(:empty) {
+    margin-top: var(--joint);
+    padding: .55rem;
+    gap: .55rem;
+    border: 1px solid var(--rim);
+    border-radius: .45rem;
+    background: var(--brass);
+    box-shadow: inset 0 2px 3px #624c3859, 0 1px #d5daca;
+}
+[data-archive-collection="ok-series"] :is(.archive-month-grid, .archive-entry-list):not(:empty)::before {
+    content: "";
+    position: absolute;
+    bottom: calc(100% - var(--joint));
+    left: calc(50% - .25rem);
+    width: .5rem;
+    height: var(--joint);
+    background: var(--pipe);
+    box-shadow: inset 0 .2rem var(--rim), inset 0 -.2rem var(--rim);
+    pointer-events: none;
+}
+[data-archive-collection="ok-series"] .archive-section :is(.archive-month-card, .archive-entry-card) {
+    min-height: 2.85rem;
+    padding: .5rem .65rem;
+    gap: .18rem;
+    border: 1px solid var(--olive);
+    border-radius: .28rem;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.4;
+    box-shadow: inset 0 2px 3px #65573c33;
+}
+[data-archive-collection="ok-series"] .archive-section .archive-month-card[aria-pressed="true"] {
+    border-color: var(--crimson);
+    background: #e5eadb;
+    box-shadow: inset 0 -3px var(--crimson);
+}
+[data-archive-collection="ok-series"] .archive-section .archive-month-card:disabled {
+    border-style: dashed;
+    color: #53584b;
+}
+[data-archive-collection="ok-series"] .archive-entry-card strong { font-size: .92rem; font-weight: 600; }
+[data-archive-collection="ok-series"] .archive-entry-card time { color: #733840; }
+[data-archive-collection="ok-series"] :is(.site-button, .archive-choice):not(:disabled):hover {
+    box-shadow: inset 0 0 0 2px #ffedbd, 0 0 .52rem #fff0bf;
+}
+[data-archive-collection="ok-series"] :is(.site-button, .archive-choice):focus-visible {
+    outline: 3px solid #582733;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--paper), 0 0 .55rem #fff0bf;
+}
+[data-archive-collection="ok-series"] :is(.site-button, .archive-choice):not(:disabled):active {
+    box-shadow: inset 0 3px 5px #52403366;
+}
+@media (prefers-reduced-motion: no-preference) {
+    [data-archive-collection="ok-series"] :is(.site-button, .archive-choice):not(:disabled):active {
+        transform: translateY(1px);
+    }
+}
+@media (max-width: 36rem) {
+    [data-archive-collection="ok-series"] .archive-body { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    [data-archive-collection="ok-series"] .archive-breadcrumb { justify-self: center; margin-bottom: .55rem; }
+    [data-archive-collection="ok-series"] .archive-series-grid { gap: 1rem; }
+    [data-archive-collection="ok-series"] .archive-series-card { min-height: 5rem; padding-inline: .6rem; }
+}
+@media (max-width: 25rem) {
+    [data-archive-collection="ok-series"] .archive-series-grid {
+        grid-template-columns: minmax(0, 1fr);
+        background: var(--pipe) center / .48rem 100% no-repeat;
+    }
+    [data-archive-collection="ok-series"] .archive-series-grid::after { content: none; }
+}
