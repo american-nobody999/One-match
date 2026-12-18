@@ -1,6 +1,7 @@
 // Author: Leslie Brockman
-// Date modified: 12-11-2026
+// Date modified: 12-18-2026
 // Homepage only. Changed weekly
+// Begin David Testing 3 and change out next week's entries
 
 'use strict';
 document.addEventListener('DOMContentLoaded', () => {
