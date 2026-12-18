@@ -2,7 +2,7 @@
    Archive page for the American Nobody project.
    Author: Leslie Brockman
    Date: 11-04-2026
-   Date Modified: 11-11-2026
+   Date Modified: 12-18-2026
 -->
 
 <!DOCTYPE html>
@@ -15,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../styles/styles2.css">
   <link rel="stylesheet" href="../../styles/archive.css">
+  <link rel="stylesheet" href="../../styles/friday-prayers-archive.css">
   <!-- Shared chrome first, then archive-specific navigation and content loading. -->
   <script src="../../js/main.js" defer></script>
   <script src="../../js/archive.js" defer></script>
@@ -65,7 +66,66 @@
       <div class="archive-body">
         <nav class="archive-breadcrumb" aria-label="Archives"><a class="site-button" href="../index.html"><span class="lang-en" lang="en">All collections</span><span class="lang-ar hidden" lang="ar" dir="rtl">جميع المجموعات</span></a></nav>
         <section class="archive-intro" aria-labelledby="archive-title">
-          <h2 id="archive-title"><span class="lang-en" lang="en">Friday Prayers</span><span class="lang-ar hidden" lang="ar" dir="rtl">صلوات الجمعة</span></h2>
+          <div class="sanctuary">
+            <svg class="garden-column" viewBox="0 0 88 236" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="candle-light"><stop stop-color="#fff6e7"/><stop offset="1" stop-color="#d5c3a1" stop-opacity="0"/></radialGradient>
+                <g id="garden-rose" stroke="#a47780" stroke-width="1">
+                  <path fill="#d6b4b8" d="M-9 0Q-13-9-4-9Q3-14 7-7Q14-5 9 4Q7 12 0 10Q-10 12-9 0Z"/>
+                  <path fill="none" d="M-9 0Q-2 9 6 2Q11-4 3-7Q-5-9-5-2Q-5 4 2 2Q6-1 1-3Q-2-3 0 0M-5-2Q-10-4-4-9M6 2Q5 9 0 10"/>
+                </g>
+                <g id="garden-spray">
+                  <path fill="#bcc9b6" stroke="#58664f" stroke-width=".8" d="M0 0Q-19 4-19-14Q-5-13 0 0M0 0Q3-19 17-18Q15-4 0 0M0 0Q18-4 21 11Q6 13 0 0"/>
+                  <use href="#garden-rose"/>
+                </g>
+              </defs>
+              <g id="garden-pillar">
+                <g stroke="#b09c77" fill="#e9ddc7">
+                  <path d="M27 25H61L65 209H23Z"/>
+                  <path fill="none" stroke-width="3" opacity=".55" d="M32 32L29 204M40 32L39 204M48 32L49 204M56 32L59 204"/>
+                  <path fill="none" stroke="#fff6e7" stroke-width="3" d="M35 32L32 204M43 32L42 204M51 32L52 204M59 32L62 204"/>
+                  <path fill="#d5c3a1" d="M10 5H78V12Q63 15 61 27H27Q25 15 10 12ZM22 205H66V212L76 220V227H12V220L22 212Z"/>
+                  <path d="M8 2H80V8H8ZM22 24H66V30H22ZM18 209H70V215H18ZM7 225H81V233H7Z"/>
+                  <path fill="none" d="M29 16C29 5 12 8 15 17C17 24 26 19 22 15M59 16C59 5 76 8 73 17C71 24 62 19 66 15"/>
+                </g>
+                <path fill="none" stroke="#58664f" stroke-width="1.6" d="M26 201C-9 133 111 158 58 98S3 54 33 13M58 98Q76 84 68 71M22 164Q7 156 10 143"/>
+                <use href="#garden-spray" transform="translate(31 25) rotate(32)"/>
+                <use href="#garden-spray" transform="translate(21 61) scale(.72)"/>
+                <use href="#garden-spray" transform="translate(59 96) rotate(-22) scale(.9)"/>
+                <use href="#garden-spray" transform="translate(52 140) scale(.62)"/>
+                <use href="#garden-spray" transform="translate(23 164) rotate(20)"/>
+                <g id="garden-candle">
+                  <circle cx="57" cy="177" r="30" fill="url(#candle-light)"/>
+                  <path fill="#fff6e7" stroke="#a47780" d="M49 188Q57 191 65 188V222H49Z"/>
+                  <path fill="#fff6e7" stroke="#bf945a" d="M57 186Q48 183 58 168Q56 175 61 179Q64 184 57 186Z"/>
+                  <path stroke="#58664f" d="M57 189V184"/>
+                  <path fill="#d5c3a1" stroke="#b09c77" d="M42 220H72L67 226H47Z"/>
+                </g>
+              </g>
+            </svg>
+            <div class="garden-arch">
+              <svg class="garden-dove" viewBox="0 0 160 96" aria-hidden="true" focusable="false">
+                <g id="garden-dove">
+                  <g fill="#fff" stroke="#978da5" stroke-width="1.4" stroke-linejoin="round">
+                    <path d="M81 62Q84 23 123 8Q122 18 114 24L126 19Q122 32 111 36L120 34Q112 49 96 56Z"/>
+                    <path d="M87 56Q101 55 108 44Q120 31 131 47L124 51Q122 69 96 73Q75 75 60 69L26 87L29 76L13 75L24 66L12 60Q34 62 55 56Q29 41 23 14Q37 23 49 25L39 9Q63 18 73 33L70 20Q87 33 87 56Z"/>
+                    <path fill="none" d="M42 34Q58 50 76 52M55 32Q67 44 76 45M55 56Q72 65 84 59"/>
+                  </g>
+                  <circle cx="121" cy="45" r="1.8" fill="#58664f"/>
+                  <path fill="#d5c3a1" d="M128 44L138 48L127 51Z"/>
+                  <path stroke="#58664f" fill="#bcc9b6" d="M128 55L145 30M136 43Q126 33 131 28Q137 32 136 43M139 39Q146 31 154 35Q148 41 139 39M144 32Q141 22 149 20Q150 27 144 32"/>
+                </g>
+              </svg>
+              <h2 id="archive-title"><span class="lang-en" lang="en">Friday Prayers</span><span class="lang-ar hidden" lang="ar" dir="rtl">صلوات الجمعة</span></h2>
+              <svg class="garden-divider" viewBox="0 0 240 32" aria-hidden="true" focusable="false">
+                <g id="garden-divider">
+                  <path stroke="#d5c3a1" fill="none" stroke-width="1.5" d="M0 16H75Q92 16 86 9Q79 6 82 14Q89 26 120 16Q151 26 158 14Q161 6 154 9Q148 16 165 16H240"/>
+                  <use href="#garden-spray" transform="translate(120 16) scale(.82)"/>
+                </g>
+              </svg>
+            </div>
+            <svg class="garden-column" viewBox="0 0 88 236" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false"><use href="#garden-pillar"/></svg>
+          </div>
           <p id="archive-phase-note" class="archive-phase-note" role="status" aria-live="polite" aria-atomic="true"><span class="lang-en" lang="en">Loading the archive index…</span><span class="lang-ar hidden" lang="ar" dir="rtl">جارٍ تحميل فهرس الأرشيف…</span></p>
           <noscript><p>JavaScript is required to browse archive entries. / يلزم تفعيل JavaScript لتصفّح إدخالات الأرشيف.</p></noscript>
         </section>
@@ -94,10 +154,22 @@
   <dialog id="archive-entry-dialog" class="archive-dialog" aria-labelledby="archive-entry-title" aria-describedby="archive-entry-date archive-entry-sample-note">
     <div class="archive-dialog-panel">
       <header class="archive-dialog-header">
+        <svg class="prayer-ornament prayer-vine" viewBox="0 0 80 154" aria-hidden="true" focusable="false">
+          <g id="prayer-spray">
+            <path stroke="#58664f" stroke-width="1.4" fill="none" d="M45 142C-15 106 80 84 30 44Q12 28 38 9M34 93Q53 86 59 68"/>
+            <use href="#garden-spray" transform="translate(32 25) scale(.8)"/>
+            <use href="#garden-spray" transform="translate(43 62) rotate(30) scale(.65)"/>
+            <use href="#garden-spray" transform="translate(25 105) scale(.85)"/>
+            <use href="#garden-candle" transform="translate(7 -49) scale(.86)"/>
+          </g>
+        </svg>
         <div>
+          <svg class="prayer-ornament prayer-dove" viewBox="0 0 160 96" aria-hidden="true" focusable="false"><use href="#garden-dove"/></svg>
           <h2 id="archive-entry-title"><span class="lang-en" lang="en">Archive entry</span><span class="lang-ar hidden" lang="ar" dir="rtl">إدخال أرشيفي</span></h2>
           <p id="archive-entry-date"></p>
+          <svg class="prayer-ornament prayer-divider" viewBox="0 0 240 32" aria-hidden="true" focusable="false"><use href="#garden-divider"/></svg>
         </div>
+        <svg class="prayer-ornament prayer-vine" viewBox="0 0 80 154" aria-hidden="true" focusable="false"><use href="#prayer-spray" transform="translate(80 0) scale(-1 1)"/></svg>
         <button type="button" class="site-button archive-dialog-close"><span class="lang-en" lang="en">Close</span><span class="lang-ar hidden" lang="ar" dir="rtl">إغلاق</span></button>
       </header>
       <p id="archive-entry-sample-note" class="archive-dialog-note"><span class="lang-en" lang="en">Demonstration record only. This is not a historical publication.</span><span class="lang-ar hidden" lang="ar" dir="rtl">سجل توضيحي فقط. هذا ليس منشورًا تاريخيًا.</span></p>
