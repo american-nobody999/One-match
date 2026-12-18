@@ -1,0 +1,487 @@
+
+/* Author: Leslie Brockman */
+/* Date Modified: 12-18-2026 */
+/* The reader and shared page chrome are siblings of this collection. */
+[data-archive-collection="friday-prayers"],
+.archive-dialog[data-prayer-reader] {
+    --rose: #D6B4B8;
+    --sage: #BCC9B6;
+    --ivory: #FFF6E7;
+    --gold: #D5C3A1;
+    --lavender: #C9C0D5;
+    --stone: #E9DDC7;
+    --garden: #58664F;
+    --petal: #A47780;
+    --bud: repeating-radial-gradient(ellipse at 45% 44%, var(--rose) 0 2px, var(--petal) 2px 3px, var(--rose) 3px 5px);
+}
+
+[data-archive-collection="friday-prayers"] {
+    width: min(60rem, calc(100% - 1.5rem));
+    margin-block: clamp(.8rem, 2vw, 1.5rem);
+    color: var(--garden);
+}
+
+[data-archive-collection="friday-prayers"] .archive-shell {
+    background: var(--sage);
+    padding: clamp(.3rem, 1vw, .7rem);
+    border: 1px solid var(--gold);
+    box-shadow: none;
+}
+
+[data-archive-collection="friday-prayers"] .archive-body {
+    padding: clamp(.65rem, 2vw, 1.35rem);
+    border: 3px double var(--gold);
+    background: var(--ivory);
+}
+
+[data-archive-collection="friday-prayers"] .archive-breadcrumb {
+    margin: 0 0 .3rem;
+    text-align: start;
+}
+
+[data-archive-collection="friday-prayers"] .archive-breadcrumb .site-button {
+    border: 3px double var(--gold);
+    background: var(--ivory);
+    color: var(--garden);
+    padding: .32rem .9rem;
+    font-size: .95rem;
+    box-shadow: none;
+    transform: none;
+    transition: none;
+}
+
+[data-archive-collection="friday-prayers"] .archive-intro {
+    padding: 0;
+}
+
+[data-archive-collection="friday-prayers"] .sanctuary {
+    display: grid;
+    grid-template-columns: 11% minmax(0, 1fr) 11%;
+    align-items: end;
+    margin: auto;
+    max-width: 46rem;
+    border-bottom: 4px double var(--gold);
+}
+
+[data-archive-collection="friday-prayers"] .sanctuary svg {
+    display: block;
+    pointer-events: none;
+    height: auto;
+    margin-inline: auto;
+}
+
+[data-archive-collection="friday-prayers"] .garden-column {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+[data-archive-collection="friday-prayers"] .garden-column:last-child {
+    transform: scaleX(-1);
+}
+
+[data-archive-collection="friday-prayers"] .garden-arch {
+    margin-inline: -7%;
+    padding: clamp(1rem, 3vw, 1.75rem) 12% clamp(.7rem, 2vw, 1.3rem);
+    border: 5px double var(--gold);
+    border-bottom: 0;
+    border-radius: 50% 50% 0 0 / 48% 48% 0 0;
+    background: radial-gradient(ellipse at 50% 88%, var(--ivory) 32%, #f4edf0 67%, var(--lavender));
+    box-shadow: inset 0 0 0 5px var(--ivory), inset 0 0 0 6px var(--gold);
+}
+
+[data-archive-collection="friday-prayers"] .garden-dove { width: min(40%, 9.5rem); }
+[data-archive-collection="friday-prayers"] .garden-divider { width: min(75%, 15rem); }
+
+[data-archive-collection="friday-prayers"] #archive-title {
+    margin: .12em 0;
+    font-size: clamp(1.6rem, 5vw, 3.4rem);
+    color: var(--garden);
+    line-height: 1.28;
+    text-align: center;
+}
+
+/* Keep section names and button descriptions available to assistive technology. */
+[data-archive-collection="friday-prayers"] .archive-section > :is(h2, #archive-month-note) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    margin: -1px;
+    padding: 0;
+    white-space: nowrap;
+}
+
+[data-archive-collection="friday-prayers"] .archive-section {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    color: inherit;
+}
+
+/* A malformed URL can clear the automatic selection. Keep a recovery control then. */
+[data-archive-collection="friday-prayers"] .archive-series-card[aria-pressed="true"],
+[data-archive-collection="friday-prayers"] #archive-series:not(:has(.archive-series-card[aria-pressed="false"])) {
+    display: none;
+}
+
+[data-archive-collection="friday-prayers"] .archive-card-list:not(:empty) {
+    margin-top: 1rem;
+    gap: clamp(.55rem, 1.6vw, 1rem);
+}
+
+[data-archive-collection="friday-prayers"] :is(.archive-month-grid, .archive-series-grid) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+[data-archive-collection="friday-prayers"] :is(.archive-month-grid, .archive-series-grid) > li {
+    flex: 0 1 11rem;
+    max-width: 100%;
+}
+
+[data-archive-collection="friday-prayers"] .archive-entry-list:not(:empty) {
+    padding: clamp(.5rem, 1.5vw, 1rem);
+    background: #eef0e5;
+    border: 1px solid var(--sage);
+    border-radius: .6rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+
+[data-archive-collection="friday-prayers"] .archive-choice {
+    gap: .3rem;
+    padding: .6rem;
+    background: var(--ivory);
+    border: 3px double var(--gold);
+    color: var(--garden);
+    box-shadow: none;
+    line-height: 1.35;
+}
+
+[data-archive-collection="friday-prayers"] :is(.archive-choice, .archive-breadcrumb) .lang-en {
+    font-family: Georgia, serif;
+}
+
+[data-archive-collection="friday-prayers"] .archive-month-card {
+    border-radius: 50% 50% .45rem .45rem / 3rem 3rem .45rem .45rem;
+    padding-top: 1rem;
+    background: linear-gradient(var(--ivory), #edf1e6);
+    font-size: 1.08rem;
+}
+
+[data-archive-collection="friday-prayers"] :is(.archive-month-card, .archive-entry-card)::before {
+    content: "";
+    width: .95rem;
+    height: .9rem;
+    border: 1px solid var(--petal);
+    border-radius: 52% 42% 54% 45%;
+    background: var(--bud);
+    box-shadow: -.7rem .16rem 0 -.2rem var(--sage), .7rem .16rem 0 -.2rem var(--sage);
+    pointer-events: none;
+}
+
+[data-archive-collection="friday-prayers"] .archive-entry-card {
+    background: linear-gradient(120deg, var(--ivory), #f6e6e4);
+    min-height: 8.5rem;
+    padding: .85rem;
+}
+
+[data-archive-collection="friday-prayers"] .archive-entry-card time {
+    font-size: 1.1rem;
+}
+
+[data-archive-collection="friday-prayers"] .archive-entry-card strong {
+    font-size: .96rem;
+    font-weight: 500;
+}
+
+/* Open book engraved beneath each title. */
+[data-archive-collection="friday-prayers"] .archive-entry-card::after {
+    content: "";
+    width: 1.6rem;
+    height: .75rem;
+    margin-top: .2rem;
+    border: 1px solid var(--petal);
+    border-radius: 45% 45% 2px 2px;
+    background: linear-gradient(90deg, transparent 47%, var(--petal) 48% 52%, transparent 53%);
+    box-shadow: 0 2px var(--gold);
+    pointer-events: none;
+}
+
+[data-archive-collection="friday-prayers"] .archive-breadcrumb .site-button:hover,
+[data-archive-collection="friday-prayers"] .archive-choice:not(:disabled):hover {
+    border-color: var(--petal);
+    background: #f6e9e5;
+    box-shadow: inset 0 0 0 1px var(--gold);
+}
+
+[data-archive-collection="friday-prayers"] .archive-section .archive-choice:is([aria-pressed="true"], :active:not(:disabled)),
+[data-archive-collection="friday-prayers"] .archive-entry-card:focus {
+    border-color: var(--petal);
+    background: #f8e8e6;
+    box-shadow: inset 0 0 0 2px var(--rose);
+}
+
+[data-archive-collection="friday-prayers"] .archive-choice:disabled {
+    border-style: dashed;
+    background: var(--stone);
+}
+
+[data-archive-collection="friday-prayers"] .archive-section .archive-choice:focus-visible,
+[data-archive-collection="friday-prayers"] .archive-breadcrumb .site-button:focus-visible {
+    outline: 3px solid var(--garden);
+    outline-offset: 3px;
+}
+
+@media (max-width: 48rem) {
+    [data-archive-collection="friday-prayers"] .sanctuary {
+        grid-template-columns: 10% minmax(0, 1fr) 10%;
+    }
+    [data-archive-collection="friday-prayers"] .garden-arch { padding-block: .9rem; }
+    [data-archive-collection="friday-prayers"] .archive-month-grid > li { flex-basis: 9.5rem; }
+}
+
+@media (max-width: 34rem) {
+    [data-archive-collection="friday-prayers"] .sanctuary {
+        grid-template-columns: 9% minmax(0, 1fr) 9%;
+    }
+    [data-archive-collection="friday-prayers"] .garden-arch {
+        margin-inline: -6%;
+        padding-inline: 10%;
+        border-radius: 50% 50% 0 0 / 34% 34% 0 0;
+    }
+    [data-archive-collection="friday-prayers"] .sanctuary .garden-column {
+        align-self: stretch;
+        height: 100%;
+        background: linear-gradient(90deg, transparent 39%, var(--gold) 40% 44%, var(--stone) 45% 55%, var(--gold) 56% 60%, transparent 61%) center bottom / 100% 65% no-repeat;
+    }
+    [data-archive-collection="friday-prayers"] .archive-month-grid > li {
+        flex: 1 1 7.5rem;
+        max-width: 10rem;
+    }
+    [data-archive-collection="friday-prayers"] .archive-month-card { font-size: 1rem; }
+}
+
+/* The Book of Prayers. Only the dialog scrolls, including the title and clasp. */
+.archive-dialog:not([data-prayer-reader]) .prayer-ornament { display: none; }
+
+.archive-dialog[data-prayer-reader] {
+    --ink: #302D27;
+    --corner: radial-gradient(circle, var(--petal) 2px, var(--gold) 3px 5px, transparent 6px);
+    box-sizing: border-box;
+    padding: .4rem;
+    background: var(--ivory);
+    border: 4px double var(--gold);
+    color: var(--ink);
+    font: 1.125rem/1.75 Georgia, "Palatino Linotype", Palatino, Baskerville, serif;
+    overscroll-behavior: contain;
+    box-shadow: none;
+}
+
+.archive-dialog[data-prayer-reader]::backdrop { background: rgb(48 45 39 / 46%); }
+
+[data-prayer-reader] .archive-dialog-panel {
+    box-sizing: border-box;
+    flex: none;
+    display: block;
+    max-height: none;
+    padding: clamp(.45rem, 2vw, 1.25rem);
+    border: 1px solid var(--sage);
+    background:
+        var(--corner) left top / 18px 18px no-repeat,
+        var(--corner) right top / 18px 18px no-repeat,
+        var(--corner) left bottom / 18px 18px no-repeat,
+        var(--corner) right bottom / 18px 18px no-repeat,
+        linear-gradient(135deg, var(--gold) 1rem, transparent 1.05rem),
+        linear-gradient(225deg, var(--gold) 1rem, transparent 1.05rem),
+        linear-gradient(45deg, var(--gold) 1rem, transparent 1.05rem),
+        linear-gradient(315deg, var(--gold) 1rem, transparent 1.05rem),
+        var(--ivory);
+}
+
+[data-prayer-reader] .archive-dialog-header {
+    grid-template-columns: 14% minmax(0, 1fr) 14%;
+    align-items: center;
+    gap: 0;
+    max-width: 38rem;
+    margin-inline: auto;
+}
+
+[data-prayer-reader] .prayer-ornament {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-inline: auto;
+    pointer-events: none;
+}
+[data-prayer-reader] .prayer-dove {
+    width: min(40%, 5.5rem);
+    background: radial-gradient(ellipse, var(--lavender), transparent 71%);
+}
+[data-prayer-reader] .prayer-divider { width: min(80%, 12rem); }
+
+[data-prayer-reader] .archive-dialog-header h2 {
+    margin: 0;
+    font: bold clamp(1.4rem, 4vw, 2.1rem)/1.35 Georgia, Palatino, serif;
+    color: var(--garden);
+}
+
+[data-prayer-reader] .archive-dialog-header p {
+    text-indent: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+[data-prayer-reader] .archive-dialog-writing {
+    overflow: visible;
+    scrollbar-gutter: auto;
+    margin-top: .5rem;
+    padding: clamp(.6rem, 3vw, 2rem);
+    border: 3px double var(--gold);
+    box-shadow: none;
+    color: var(--ink);
+    /* Retain the archive's crumpled sheet at a readable texture scale. */
+    background-color: var(--ivory);
+    background-size: 100% auto;
+    line-height: 1.75;
+}
+
+[data-prayer-reader] .archive-dialog-writing p {
+    margin-block: 0 1em;
+    text-align: start;
+    text-indent: 0;
+}
+[data-prayer-reader] .archive-dialog-writing p:last-child { margin-bottom: 0; }
+
+[data-prayer-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6),
+[data-prayer-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6) span {
+    color: var(--garden);
+    text-align: center;
+}
+
+[data-prayer-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6):lang(en) { font-family: inherit; }
+
+[data-prayer-reader] .archive-dialog-writing :is(h2,h3,h4,h5,h6)::after {
+    content: "";
+    display: block;
+    height: .9rem;
+    margin: .35rem auto;
+    width: min(100%, 12rem);
+    background: var(--corner) center / 1rem 100% no-repeat,
+                linear-gradient(var(--gold), var(--gold)) center / 100% 1px no-repeat;
+}
+
+[data-prayer-reader] .archive-dialog-writing blockquote {
+    border-inline-start: 3px double var(--petal);
+    background: var(--ivory);
+    padding: .75rem 1rem;
+}
+
+[data-prayer-reader] .archive-dialog-writing .archive-photo-link {
+    display: block;
+    box-sizing: border-box;
+    width: min(84%, 560px);
+    margin: 0 auto 1.15rem;
+    padding: .65rem;
+    border: 3px double var(--gold);
+    background:
+        linear-gradient(135deg, var(--rose) .75rem, transparent .8rem),
+        linear-gradient(225deg, var(--rose) .75rem, transparent .8rem),
+        linear-gradient(45deg, var(--rose) .75rem, transparent .8rem),
+        linear-gradient(315deg, var(--rose) .75rem, transparent .8rem),
+        var(--ivory);
+    color: var(--garden);
+    text-align: center;
+    font-size: .95rem;
+    text-underline-offset: .2em;
+}
+
+[data-prayer-reader] .archive-dialog-writing img {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: 0 auto .25rem;
+    border: 0;
+    box-shadow: none;
+    object-fit: contain;
+}
+
+[data-prayer-reader] .archive-dialog-writing :is(iframe,video) {
+    display: block;
+    box-sizing: border-box;
+    width: min(100%, 560px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-inline: auto;
+    border: 3px double var(--gold);
+    background: var(--ivory);
+    outline: 1px solid var(--rose);
+}
+
+[data-prayer-reader] .scrollable-gallery {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: .55rem;
+    gap: .6rem;
+    border: 1px solid var(--gold);
+    box-shadow: none;
+}
+[data-prayer-reader] .scrollable-gallery > * {
+    flex: 0 0 min(100%, 13rem);
+    margin: 0;
+    min-width: 0;
+    border: 0;
+    overflow: visible;
+}
+[data-prayer-reader] .archive-dialog-writing .scrollable-gallery .archive-photo-link {
+    width: 100%;
+    margin: 0;
+}
+[data-prayer-reader] .archive-dialog-writing .scrollable-gallery img { aspect-ratio: 4 / 3; }
+
+[data-prayer-reader] .archive-dialog-close {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    margin: 1rem auto .35rem;
+    background: var(--rose);
+    border: 3px double var(--gold);
+    box-shadow: inset 0 0 0 1px var(--ivory);
+    color: var(--ink);
+    font-weight: bold;
+    transform: none;
+    transition: none;
+}
+[data-prayer-reader] .archive-dialog-close::before,
+[data-prayer-reader] .archive-dialog-close::after {
+    content: "";
+    width: .85rem;
+    height: .85rem;
+    background: var(--bud);
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--ivory);
+}
+[data-prayer-reader] .archive-dialog-close:is(:hover,:focus-visible) {
+    background: var(--stone);
+    border-color: var(--petal);
+    box-shadow: none;
+    transform: none;
+}
+[data-prayer-reader] :is(a,button,h2,[tabindex]):focus-visible {
+    outline: 3px solid var(--garden);
+    outline-offset: 2px;
+}
+
+@media (max-width: 42rem) {
+    .archive-dialog[data-prayer-reader] { padding: .18rem; font-size: 1.05rem; }
+    [data-prayer-reader] .archive-dialog-writing .archive-photo-link {
+        width: min(100%, 560px);
+        padding: .4rem;
+    }
+    [data-prayer-reader] .archive-dialog-header { padding-block: .35rem; }
+}
