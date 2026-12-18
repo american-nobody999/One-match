@@ -1,7 +1,7 @@
 <!--
    Author: Leslie Brockman
    Date: 10-17-2026
-   Date modified: 12/04/2026
+   Date modified: 12/18/2026
 -->
 <!DOCTYPE html>
 <html lang="en">
@@ -108,6 +108,9 @@
       </div>
         <section id="loser-of-the-week" aria-labelledby="loser-week-heading">
           <h2 id="loser-week-heading"><span class="lang-en">Loser of the Week 🏆</span><span class="lang-ar hidden" lang="ar" dir="rtl">خاسر الأسبوع 🏆</span></h2>
+          <!-- Keep this container and fallback text.
+               JavaScript in js/drinking-games.js dynamically
+               renders the current Loser of the Week here. -->
           <div data-current-loser><p class="loser-pending"><span class="lang-en">Next Winner Coming Soon</span><span class="lang-ar hidden" lang="ar" dir="rtl">الفائز التالي قريبًا</span></p></div>
           <details class="loser-trophy-case">
             <summary class="loser-week-button"><span class="lang-en">The Trophy Case</span><span class="lang-ar hidden" lang="ar" dir="rtl">خزانة الجوائز</span></summary>
@@ -123,230 +126,303 @@
                     <span class="lang-ar hidden">مبروك، أنت مشهور!</span>
                   </h3>
 
-                  <div class="scrollable-gallery">
+                  <div class="festival-trim" aria-hidden="true">✿ <b>☮</b> ✿</div>
+                  <div class="scrollable-gallery" role="region" tabindex="0" aria-labelledby="your-famous-heading">
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/ty78.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/ty78.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/yf1.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/yf1.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/yf2.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/yf2.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/yf3.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/yf3.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/fy4.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/fy4.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                      <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/30006.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/30006.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                      <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/291310.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/291310.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                      <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/297920.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/297920.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A34.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A34.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A35.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A35.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A36.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A36.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A37.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A37.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A38.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A38.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A39.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A39.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A9.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A9.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A10.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A10.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A0.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A0.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A1.jpg" alt="Featured hero gallery image 2" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A1.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A2.jpg" alt="Featured hero gallery image 3" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A2.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A3.jpg" alt="Featured hero gallery image 4" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A3.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A4.jpg" alt="Featured hero gallery image 5" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A4.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A5.jpg" alt="Featured hero gallery image 6" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A5.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A6.jpg" alt="Featured hero gallery image 7" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A6.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A7.jpg" alt="Featured hero gallery image 8" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A7.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A8.jpg" alt="Featured hero gallery image 9" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A8.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A11.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A11.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A12.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A12.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A13.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A13.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A14.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A14.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A15.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A15.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A16.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A16.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A17.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A17.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A18.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A18.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A19.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A19.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A20.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A20.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A21.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A21.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A22.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A22.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A23.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A23.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A24.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A24.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A25.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A25.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A26.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A26.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A27.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A27.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A28.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A28.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A29.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A29.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A30.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A30.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A31.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A31.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A32.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A32.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A33.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A33.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
-                  </div>
-                  <div class="scrollable-gallery">
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A40.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A40.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A41.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A41.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A42.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A42.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A43.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A43.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A44.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A44.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A45.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A45.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A46.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A46.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A47.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A47.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A48.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A48.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A49.jpg" alt="Featured hero gallery image 2" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A49.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A50.jpg" alt="Featured hero gallery image 3" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A50.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A51.jpg" alt="Featured hero gallery image 4" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A51.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A52.jpg" alt="Featured hero gallery image 5" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A52.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A53.jpg" alt="Featured hero gallery image 6" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A53.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A54.jpg" alt="Featured hero gallery image 7" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A54.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A55.jpg" alt="Featured hero gallery image 8" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A55.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A56.jpg" alt="Featured hero gallery image 9" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A56.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A57.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A57.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A58.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A58.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A59.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A59.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A60.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A60.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A61.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A61.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A62.jpg" alt="Featured hero gallery image 1" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/A62.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/1030.jpg" alt="Gallery image 1030 / صورة المعرض 1030" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/1030.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/1031.jpg" alt="Gallery image 1031 / صورة المعرض 1031" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/1031.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="gallery-card">
                       <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/1032.jpg" alt="Gallery image 1032 / صورة المعرض 1032" loading="lazy">
+                      <a class="gallery-full" href="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/1032.jpg" target="_blank" rel="noopener noreferrer" aria-label="View full image / عرض الصورة كاملة" title="View full image / عرض الصورة كاملة"><span aria-hidden="true">↗</span></a>
                     </div>
                   </div>
                 </div>
@@ -406,7 +482,7 @@
         <div class="weekly-song-videos">
           <div class="weekly-song-video">
             <h3><span class="lang-en">Action. Rinse. Repeat. Network grows. Action. Rinse. Repeat. See where I'm going with this? Keep moving.</span><span class="lang-ar hidden" lang="ar" dir="rtl">تحرّكوا. كرّروا. واصلوا. الشبكة تكبر. تحرّكوا. كرّروا. واصلوا. هل ترون إلى أين أريد الوصول؟ استمرّوا في التقدّم.</span></h3>
-            <iframe data-src="https://www.youtube-nocookie.com/embed/ICg_xqBBN2g"
+            <iframe data-src="https://www.youtube-nocookie.com/embed/1jwPaKc_WbQ"
                     title="Jukebox — song 1 / صندوق الموسيقى — الأغنية 1"
                     loading="lazy"
                     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -414,8 +490,8 @@
                     allowfullscreen></iframe>
           </div>
           <div class="weekly-song-video">
-            <h3><span class="lang-en">I crashed this week, it took a moment to get off the floor. We keep moving.</span><span class="lang-ar hidden" lang="ar" dir="rtl">انهرتُ هذا الأسبوع، واستغرق الأمر بعض الوقت حتى نهضتُ من جديد. نواصل المسير.</span></h3>
-            <iframe data-src="https://www.youtube-nocookie.com/embed/C5wM9AmkOQQ"
+            <h3><span class="lang-en">I might have overreacted. I might not have overreacted. Either way, I will not be apologizing.</span><span class="lang-ar hidden" lang="ar" dir="rtl">ربما بالغت في رد فعلي، وربما لم أبالغ. في كلتا الحالتين، لن أعتذر.</span></h3>
+            <iframe data-src="https://www.youtube-nocookie.com/embed/BVPrBg03SHE"
                     title="Jukebox — song 2 / صندوق الموسيقى — الأغنية 2"
                     loading="lazy"
                     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -423,8 +499,8 @@
                     allowfullscreen></iframe>
           </div>
           <div class="weekly-song-video">
-            <h3><span class="lang-en">Chasing an Idea is like chasing a ghost. 😘 When the broom falls, expect company.</span><span class="lang-ar hidden" lang="ar" dir="rtl">مطاردة فكرة أشبه بمطاردة شبح. 😘 عندما تسقط المكنسة، توقّع قدوم ضيوف.</span></h3>
-            <iframe data-src="https://www.youtube-nocookie.com/embed/C3OyLYOoFtg"
+            <h3><span class="lang-en">We keep moving. Nothing has changed for Palestine.</span><span class="lang-ar hidden" lang="ar" dir="rtl">نواصل المسير. لم يتغير شيء بالنسبة لفلسطين.</span></h3>
+            <iframe data-src="https://www.youtube-nocookie.com/embed/jRGrNDV2mKc"
                     title="Jukebox — song 3 / صندوق الموسيقى — الأغنية 3"
                     loading="lazy"
                     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -480,6 +556,18 @@
             <stop stop-color="#8aafba"/>
             <stop offset="1" stop-color="#294958"/>
           </linearGradient>
+          <g id="wild-flag-boat">
+            <path d="M-19 2q9 3 19 1t19-1M-12 5q12 2 24 0" fill="none" stroke="#d1edf1" stroke-linecap="round" opacity=".75"/>
+            <g class="wheel-boat-hull">
+              <path d="M-7-5V-29" stroke="#422b19" stroke-width="2"/>
+              <path fill="#101214" d="M-6-28h21v4H-6z"/>
+              <path fill="#fff" d="M-6-24h21v4H-6z"/>
+              <path fill="#008346" d="M-6-20h21v4H-6z"/>
+              <path fill="#ce2333" d="M-6-28l8 6-8 6z"/>
+              <path d="M-16-7Q0-4 16-7L10 0H-10Z" fill="#703e26" stroke="#301c16"/>
+              <path d="M-16-7Q0-4 16-7" fill="none" stroke="#f5cf8b" stroke-width="2"/>
+            </g>
+          </g>
         </defs>
         <ellipse cx="170" cy="187" rx="144" ry="25" fill="url(#wild-water-surface)"/>
         <path d="M101 188l-7 11m19-11 2 7m108-7-2 7m14-7 7 11" stroke="#dbc291" stroke-width="4" stroke-linecap="round" opacity=".3"/>
@@ -515,6 +603,11 @@
           <circle cx="84" cy="152" r="4"/><circle cx="119" cy="162" r="3"/>
           <circle cx="216" cy="158" r="3.5"/><circle cx="248" cy="148" r="4"/>
           <ellipse cx="281" cy="166" rx="3" ry="6" transform="rotate(34 281 166)"/>
+        </g>
+        <g class="wheel-boats" aria-hidden="true" pointer-events="none">
+          <use href="#wild-flag-boat" transform="translate(55 191) scale(.86)"/>
+          <use href="#wild-flag-boat" transform="translate(170 205)"/>
+          <use href="#wild-flag-boat" transform="translate(285 191) scale(.9)"/>
         </g>
       </svg>
       <button type="button" class="lounge-button" id="surprise-back"><span class="lang-en">Back to the wheel</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى العجلة</span></button>
