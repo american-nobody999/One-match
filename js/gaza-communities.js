@@ -4,6 +4,7 @@
 // Preliminary directory in north-to-south governorate order.
 // Add researched fields and dated sources to the relevant record when verified.
 // Keep the current recap separate from the dated archive.
+// Date Modified: 12-18-2026
 window.GAZA_COMMUNITIES = [
     // North Gaza
     {
