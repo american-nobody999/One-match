@@ -1,8 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date:11-01-2026
-//Date modified: 12-11-2026
-//cannot believe I got this to work--
+//Date modified: 12-18-2026
 // regionId is navigation grouping; original IDs/governorates remain stable.
 // Sources support only their listed fields. Dates are ISO; verification means source review, not field investigation.
 // Legacy sourceUrl/sourcePublicationDate mirror the first source; unsupported fields remain null.
