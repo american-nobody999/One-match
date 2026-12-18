@@ -80,7 +80,7 @@
         }
         parent.append(paragraph);
     }
-    function renderReportTiles(community) {
+    function renderCurrentReport(community) {
         const current = community.weeklyRecap;
         const currentReady = current && /^\d{4}-\d{2}-\d{2}$/.test(current.date) && current.textEn && current.textAr
             && Array.isArray(current.sources) && current.sources.length > 0
@@ -111,50 +111,11 @@
             currentPanel.append(textElement('p', community.pendingReport?.textEn || (community.pendingReport ? 'Unpublished: the report and sources are awaiting approval.' : 'Reporting pending: verified updates and sources have not yet been supplied.'), community.pendingReport?.textAr || (community.pendingReport ? 'غير منشور: التقرير والمصادر بانتظار الاعتماد.' : 'التغطية قيد الانتظار: لم تُقدَّم بعد تحديثات ومصادر موثوقة.'), 'research-pending'));
         }
         profile.append(currentPanel);
-
-        const history = Array.isArray(community.previousReports)
-            ? community.previousReports.filter(report => report && /^\d{4}-\d{2}-\d{2}$/.test(report.date) && report.textEn && report.textAr)
-            : [];
-        history.sort((a, b) => b.date.localeCompare(a.date));
-        const section = document.createElement('section');
-        section.className = 'community-report-archive';
-        section.append(textElement('h4', 'Previous Reports', 'التقارير السابقة'));
-        if (!history.length) {
-            section.append(textElement('p', 'Previous reports will appear here.', 'ستظهر التقارير السابقة هنا.'));
-            profile.append(section);
-            return;
-        }
-        const grid = document.createElement('div'); grid.className = 'report-tile-grid';
-        history.forEach((recap, index) => {
-            const button = document.createElement('button'); button.type = 'button';
-            button.className = 'report-date-tile'; button.id = `gaza-report-tile-${community.id}-${index}`;
-            button.setAttribute('aria-expanded', 'false');
-            const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-            icon.setAttribute('viewBox', '0 0 32 32'); icon.setAttribute('aria-hidden', 'true'); icon.setAttribute('focusable', 'false');
-            icon.innerHTML = '<rect x="3" y="5" width="26" height="23" rx="3" fill="#304F59" stroke="#d4b46a" stroke-width="2"/><path d="M8 3v5m16-5v5M4 12h24" stroke="#e3c487" stroke-width="2"/><circle cx="16" cy="20" r="5" fill="none" stroke="#f3dfae"/><path d="M16 15v10m0-5-3.5 3.5M16 20l3.5 3.5" fill="none" stroke="#f3dfae"/><path d="M5 27h5" stroke="#d84d4d" stroke-width="2"/><path d="M10 27h5" stroke="#e6e6dd" stroke-width="2"/><path d="M15 27h5" stroke="#1d251e" stroke-width="2"/><path d="M20 27h5" stroke="#6ea67a" stroke-width="2"/>';
-            button.append(icon, textElement('span', recap.dateLabelEn || recap.date, recap.dateLabelAr || recap.date, 'report-tile-date'));
-            const action = textElement('span', 'View Report', 'عرض التقرير', 'report-tile-action'); button.append(action);
-            const chevron = document.createElement('span'); chevron.className = 'report-tile-chevron'; chevron.setAttribute('aria-hidden', 'true'); chevron.textContent = '⌄'; button.append(chevron);
-            const ownPanel = document.createElement('article');
-            ownPanel.className = 'report-tile-panel';
-            ownPanel.id = `gaza-report-panel-${community.id}-${index}`;
-            ownPanel.hidden = true;
-            ownPanel.setAttribute('aria-labelledby', button.id);
-            button.setAttribute('aria-controls', ownPanel.id);
-            ownPanel.append(textElement('h5', recap.dateLabelEn || recap.date, recap.dateLabelAr || recap.date));
-            ownPanel.append(textElement('p', recap.textEn, recap.textAr));
-            if (Array.isArray(recap.sources) && recap.sources.length) ownPanel.append(textElement('h5', 'Weekly recap sources', 'مصادر الملخص الأسبوعي'));
-            (Array.isArray(recap.sources) ? recap.sources : []).forEach(source => appendSource(ownPanel, source));
-            button.addEventListener('click', () => {
-                const opening = ownPanel.hidden;
-                ownPanel.hidden = !opening;
-                button.setAttribute('aria-expanded', String(opening));
-                action.replaceChildren(bilingual(opening ? 'Close Report' : 'View Report', opening ? 'إغلاق التقرير' : 'عرض التقرير'));
-            });
-            grid.append(button, ownPanel);
-        });
-        section.append(grid);
-        profile.append(section);
+    }
+    function archiveUrl(id) {
+        const params = new URLSearchParams({ community: id });
+        if (isArabic()) params.set('lang', 'ar');
+        return 'archives/gaza/index.html?' + params;
     }
     function selectCommunity(community) {
         communityButtons.forEach((button, id) => {
@@ -239,7 +200,7 @@
         } else {
             profile.append(textElement('p', 'Location pending: a reliable map link has not yet been confirmed.', 'الموقع قيد البحث: لم يُؤكَّد بعد رابط خريطة موثوق.', 'research-pending'));
         }
-        renderReportTiles(community);
+        renderCurrentReport(community);
         // Prefer multiple claim-specific references; preserve older single-source entries.
         const sources = Array.isArray(community.sources) && community.sources.length
             ? community.sources
@@ -254,8 +215,14 @@
                 profile.append(textElement('p', `Supports: ${source.supportEn}`, `يدعم: ${source.supportAr}`));
             }
         });
-        // Keep each existing archive separate and below the community source list.
-        profile.append(profile.querySelector('.community-report-archive'));
+        const records = document.createElement('a');
+        records.className = 'community-history-link';
+        records.href = archiveUrl(community.id);
+        records.append(
+            textElement('span', 'Nobody Archives', 'أرشيف نوبودي'),
+            textElement('small', 'Past Reports', 'التقارير السابقة')
+        );
+        profile.append(records);
     }
     function selectRegion(region) {
         regionButtons.forEach((button, id) => {
@@ -289,6 +256,8 @@
         explorer.querySelectorAll('.lang-en, .lang-ar').forEach(span => {
             span.classList.toggle('hidden', span.classList.contains('lang-ar') !== ar);
         });
+        const records = profile.querySelector('.community-history-link');
+        if (records) records.href = archiveUrl(profile.dataset.communityId);
         profile.lang = ar ? 'ar' : 'en';
         profile.dir = ar ? 'rtl' : 'ltr';
     }
