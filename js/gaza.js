@@ -1,6 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date: 12-11-2026
+// Date Modified: 12-18-2026
 // Explorer only: main.js remains responsible for shared language and navigation.
 (() => {
     const explorer = document.querySelector('.gaza-page .community-explorer');
