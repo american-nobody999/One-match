@@ -2,31 +2,9 @@
 /*
    Author: Leslie Brockman
    Date: 11-25-2026
-   Modified: 12-04-2026
+   Modified: 12-18-2026
 */
 /* Drinking Games shell and Weekly Song Dedication. */
-:where(.drinking-games-page) main {
-display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2.5rem 1.5rem;
-    min-height: calc(100vh - 300px);
-}
-
-:where(.drinking-games-page) main img {
-max-width: 300px;
-    width: 100%;
-    margin-bottom: 2rem;
-    border-radius: 12px;
-}
-
-:where(.drinking-games-page) main p {
-max-width: 600px;
-    font-size: 1.3rem;
-    line-height: 1.6;
-}
 
 :where(.drinking-games-page) h2 {
 text-align: center;
@@ -37,156 +15,48 @@ text-align: center;
     color: var(--dark);
 }
 
-:where(.drinking-games-page) main h2 {
-text-align: center;
-    font-size: 2rem;
-    margin: 2rem auto 1rem;
-    max-width: 1200px;
-    padding: 0 1.5rem;
-    color: var(--dark);
-}
-
-@media (min-width: 1600px) {
-:where(.drinking-games-page) main p {
-font-size: 1.35rem;
-            max-width: 720px;
-}
-
-}
-
-@media (max-width: 768px) {
-:where(.drinking-games-page) main {
-min-height: auto;
-            padding: 1.5rem 0.85rem;
-}
-
-:where(.drinking-games-page) main p {
-max-width: 100%;
-            font-size: 1.05rem;
-            line-height: 1.55;
-}
-
-:where(.drinking-games-page) main h2 {
-font-size: 1.5rem;
-            margin: 1.5rem auto 0.75rem;
-            padding: 0 1rem;
-}
-
-}
-
-@media (min-width: 576px) and (max-width: 768px) {
-:where(.drinking-games-page) main p {
-font-size: 1rem;
-}
-
-}
-
-@media (max-width: 480px) {
-:where(.drinking-games-page) main p {
-font-size: 0.98rem;
-            line-height: 1.5;
-}
-
-}
-
-body.drinking-games-page {
---ok-parchment-image: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/paperbg.jpg");
-    min-height: 100vh;
-    background-color: #ddc49a;
-    background-image: var(--ok-parchment-image);
-    background-position: center top;
-    
-    background-size: 100% auto;
-    background-repeat: repeat-y;
-    background-attachment: scroll;
-}
-
-@media (min-width: 769px) {
-body.drinking-games-page {
-background-size: cover;
-        background-repeat: no-repeat;
-}
-
-}
-
-:where(.drinking-games-page).ok-page .ok-main {
-box-sizing: border-box;
+body.drinking-games-page { min-height: 100vh; }
+/* Entertainment console. Dialogs are siblings of main. */
+.drinking-games-page > main.ok-main {
+    --iron: #111619;
+    --charcoal: #24282C;
+    --brass: #B68B50;
+    --pink: #FF59B0;
+    --mint: #65DFB1;
+    --violet: #B68BF0;
+    --gold: #E8C584;
+    --cyan: #63CFE4;
+    --cream: #fff1d8;
+    --plate: linear-gradient(115deg, #af7a40, #f7d99b 32%, #c39455 64%, #efd29a);
+    --pin: radial-gradient(circle at 34% 30%, #fff0be, #bc8849 40%, #422818 65%, transparent 71%);
+    --bulbs: radial-gradient(circle, #fff1be 1px, #ffb652 2px, #ffae4233 3px, transparent 6px);
+    --bezel: inset 0 0 0 2px #0a0d0f, inset 0 0 0 3px #97623f, inset 0 0 18px #0009, 0 4px 9px #0007;
+    box-sizing: border-box;
     width: 100%;
-    min-width: 0;
-    margin-inline: auto;
-    padding: 1.5rem .75rem;
-    color: #49301e;
+    padding: clamp(.45rem, 2vw, 2rem);
+    background: repeating-linear-gradient(125deg, #ffffff03 0 1px, transparent 1px 5px), var(--iron);
+    color: var(--cream);
+    text-align: center;
 }
-
-:where(.drinking-games-page).ok-page .ok-content {
-box-sizing: border-box;
-    width: 100%;
-    max-width: 52rem;
-    min-width: 0;
+.drinking-games-page main .drinking-games-content {
+    box-sizing: border-box;
+    width: min(100%, 78rem);
     margin-inline: auto;
-    padding: clamp(1rem, 3vw, 3rem);
-    border: 1px solid #a57c49;
-    border-block: 4px double #987044;
-    border-radius: .5rem;
-    background: rgba(255, 250, 235, .86);
-    box-shadow: 0 .6rem 1.8rem rgba(81, 48, 21, .18);
+    padding: clamp(.6rem, 2vw, 1.6rem);
+    border: 5px ridge var(--brass);
+    border-radius: 1rem;
+    background: linear-gradient(125deg, #ffffff06, transparent 35%), var(--iron);
+    box-shadow: var(--bezel);
     overflow-wrap: anywhere;
 }
+.drinking-games-content *, .drinking-games-content *::before, .drinking-games-content *::after { box-sizing: border-box; }
+.drinking-games-content:lang(ar) { direction: rtl; }
+.drinking-games-content .lang-ar { font-family: var(--font-ar); direction: rtl; letter-spacing: normal; }
+.drinking-games-content p { margin: 0 auto; max-width: 65ch; line-height: 1.65; }
+.drinking-games-content [hidden] { display: none !important; }
 
-:where(.drinking-games-page).ok-page .ok-content p {
-width: 100%;
-    max-width: 42rem;
-    margin: 0 auto;
-    font-size: clamp(1.05rem, 1rem + .25vw, 1.25rem);
-    line-height: 1.85;
-    text-align: start;
-}
 
-:where(.drinking-games-page).ok-page .ok-content .lang-ar {
-font-family: var(--font-ar);
-    direction: rtl;
-    text-align: right;
-    display: block;
-    overflow-wrap: anywhere;
-    word-break: normal;
-    letter-spacing: normal;
-}
-
-:where(.drinking-games-page).ok-page .ok-content:lang(ar) {
-direction: rtl;
-}
-
-@media (min-width: 48rem) {
-:where(.drinking-games-page).ok-page .ok-main {
-padding: 2.5rem 1.5rem;
-}
-
-}
-
-@media (min-width: 64rem) {
-:where(.drinking-games-page).ok-page .ok-main {
-padding: 3rem 2rem;
-}
-
-}
-
-@media (min-width: 90rem) {
-:where(.drinking-games-page).ok-page .ok-main {
-padding-block: 4rem;
-}
-
-}
-
-@media (min-width: 120rem) {
-:where(.drinking-games-page).ok-page .ok-main {
-padding-block: 5rem;
-}
-
-}
-
-.drinking-games-page .drinking-games-content {
-max-width: 78rem;
-}
+.drinking-games-content :is(.lounge-feature, .content-warning, #your-famous-heading) .lang-ar { text-align: center; }
 
 .drinking-games-page .weekly-songs {
 margin-block: clamp(1.5rem, 3vw, 2.5rem);
@@ -254,66 +124,136 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
 
 }
 
-.drinking-games-page .drinking-games-content { background-color: #D9E2CE; }
-
-@media (max-width: 575px) {
-.drinking-games-page.ok-page .ok-main {
-        padding: 1.5rem .75rem;
-    }
-
-.drinking-games-page.ok-page .ok-content {
-        padding: 1rem;
-    }
-
-.drinking-games-page .ok-content > h2 {
-        padding-inline: 0;
-    }
-
+/* Warning plate and room entrances */
+.drinking-games-content .content-warning {
+    padding: .65rem clamp(.7rem, 2vw, 1.5rem);
+    border: 1px solid #a96149;
+    border-inline: 5px double #c67b5e;
+    border-radius: .4rem;
+    background: linear-gradient(90deg, #a342261c, transparent 50%, #a342261c), #211c1c;
+    box-shadow: inset 0 2px 9px #0008;
 }
-
-
-/* Bilingual content warning: only the border pulses, for five seconds. */
-.drinking-games-page .content-warning {
-    box-sizing: border-box;
-    min-width: 0;
-    padding: 1rem;
-    border: 1px solid #b3261e;
-    border-radius: .5rem;
-    background: transparent;
-    color: #252a20;
-    text-align: center;
-    animation: content-warning-border 1s ease-in-out 5;
-}
-.drinking-games-page .content-warning #page-heading {
-    margin: 0 0 .75rem;
+.drinking-games-content #page-heading {
+    color: #ffba98;
+    margin: 0 0 .3rem;
     padding: 0;
-    font-size: clamp(1.05rem, 2vw, 1.3rem);
-    line-height: 1.5;
-    color: inherit;
+    font-size: clamp(1rem, 2vw, 1.22rem);
+    letter-spacing: .04em;
 }
-.drinking-games-page.ok-page .content-warning p {
+.drinking-games-content .content-warning p {
+    max-width: 100ch;
     font-size: 1rem;
-    line-height: 1.65;
+    line-height: 1.45;
     text-align: center;
+    text-indent: 0;
+    color: var(--cream);
 }
-.drinking-games-page.ok-page .content-warning p + p { margin-top: .75rem; }
-.drinking-games-page.ok-page .content-warning .lang-ar { text-align: center; }
-@keyframes content-warning-border {
-    0%, 100% { border-color: #b3261e; }
-    50% { border-color: transparent; }
+.drinking-games-content .content-warning p + p { margin-top: .2rem; }
+.drinking-games-content .lounge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(.85rem, 1.6vw, 1.4rem);
+    margin-block: 1.5rem;
 }
-@media (prefers-reduced-motion: reduce) {
-    .drinking-games-page .content-warning { animation: none; }
+.drinking-games-content .lounge-arcade { --signal: var(--pink); }
+.drinking-games-content .lounge-jukebox { --signal: var(--mint); }
+.drinking-games-content .lounge-carnival { --signal: var(--violet); }
+.drinking-games-page .drinking-games-content .lounge-feature {
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-rows: subgrid;
+    grid-row: span 5;
+    justify-items: center;
+    align-items: center;
+    min-width: 0;
+    padding: 1.2rem clamp(.8rem, 1.4vw, 1.2rem);
+    border: 3px double var(--brass);
+    border-radius: .8rem;
+    background:
+        var(--pin) left 8px top 8px / 10px 10px no-repeat,
+        var(--pin) right 8px top 8px / 10px 10px no-repeat,
+        var(--pin) left 8px bottom 8px / 10px 10px no-repeat,
+        var(--pin) right 8px bottom 8px / 10px 10px no-repeat,
+        linear-gradient(#ffffff07, transparent 40%, #0003), var(--charcoal);
+    box-shadow: var(--bezel);
+    color: var(--cream);
+}
+.drinking-games-content .feature-mark {
+    display: flex;
+    width: 90%;
+    align-items: center;
+    justify-content: center;
+    gap: .7rem;
+    color: var(--signal);
+}
+.drinking-games-content .feature-mark svg { width: 2.3rem; height: 2.3rem; }
+.drinking-games-content .feature-mark::before,
+.drinking-games-content .feature-mark::after {
+    content: "";
+    width: 28%;
+    height: 4px;
+    border-block: 1px solid var(--brass);
+}
+.drinking-games-content .lounge-jukebox .feature-mark::before,
+.drinking-games-content .lounge-jukebox .feature-mark::after {
+    height: 1.45rem;
+    border: 0;
+    background: repeating-linear-gradient(90deg, transparent 0 3px, var(--charcoal) 3px 6px),
+        linear-gradient(var(--gold), var(--mint));
+    clip-path: polygon(0 74%, 18% 30%, 31% 59%, 50% 0, 67% 66%, 80% 32%, 100% 82%, 100% 100%, 0 100%);
+}
+.drinking-games-content .lounge-feature h3 {
+    margin: 0;
+    color: var(--signal);
+    font: bold clamp(1.55rem, 2.35vw, 2rem)/1.1 'Cormorant Garamond', Georgia, serif;
+    text-wrap: balance;
+}
+.drinking-games-content .lounge-feature h3 .lang-ar { line-height: 1.45; }
+.drinking-games-content .wheel-artwork-frame { width: 100%; }
+.drinking-games-content .lounge-feature img {
+    width: 100%;
+    height: clamp(13rem, 23vw, 18rem);
+    display: block;
+    object-fit: contain;
+    margin: 0;
+    background: var(--iron);
+    padding: .35rem;
+    border: 1px solid var(--brass);
+    border-radius: .45rem;
+    box-shadow: inset 0 0 16px #0009, 0 2px #070909;
+}
+.drinking-games-content .lounge-feature p { text-indent: 0; text-align: center; color: var(--cream); }
+.drinking-games-page .drinking-games-content .lounge-feature > .lounge-button {
+    grid-row: 5;
+    align-self: stretch;
+    width: 100%;
+    padding: .65rem .9rem;
+    border: 4px double var(--brass);
+    background: linear-gradient(#303438, #101416);
+    box-shadow: inset 0 1px #ffffff30, 0 3px #080909, inset 0 -2px var(--signal);
+    color: var(--signal);
+    text-shadow: 0 0 10px color-mix(in srgb, var(--signal) 30%, transparent);
+}
+.drinking-games-page .drinking-games-content .lounge-feature > button:is(:hover,:focus-visible) {
+    box-shadow: inset 0 -2px var(--signal), 0 0 12px color-mix(in srgb, var(--signal) 32%, transparent);
+    outline: 2px solid var(--signal);
+    outline-offset: 3px;
+}
+@media (max-width: 54rem) {
+    .drinking-games-content .lounge-grid { grid-template-columns: minmax(0, 1fr); }
+    .drinking-games-page .drinking-games-content .lounge-feature {
+        grid-row: auto;
+        grid-template-rows: auto;
+        gap: .85rem;
+    }
+    .drinking-games-page .drinking-games-content .lounge-feature > .lounge-button {
+        grid-row: auto;
+        max-width: 26rem;
+    }
+    .drinking-games-content .lounge-feature img { height: clamp(12rem, 60vw, 20rem); }
 }
 
-/* Three doors into the lounge. All additions stay within this page. */
-.drinking-games-page .lounge-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
-    margin-block: 2rem;
-}
-.drinking-games-page :is(.lounge-feature, .game-card) {
+.drinking-games-page .game-card {
     min-width: 0;
     padding: clamp(1.1rem, 2.5vw, 2rem);
     border: 1px solid var(--lounge-accent, #c9aa65);
@@ -323,21 +263,7 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
 .drinking-games-page .lounge-arcade { --lounge-accent: #8ce9bb; background: #171e22; color: #f5f2e8; }
 .drinking-games-page .lounge-jukebox { --lounge-accent: #e9bd69; background: #502425; color: #fff5df; }
 .drinking-games-page .lounge-carnival { --lounge-accent: #eec876; background: #303c22; color: #fff5df; }
-.drinking-games-page .lounge-feature {
-    display: flex;
-    flex-direction: column;
-    text-align: start;
-    box-shadow: 0 .5rem 1rem #15151526;
-    transition: transform .2s ease, box-shadow .2s ease;
-}
-.drinking-games-page .lounge-feature:is(:hover, :focus-within) {
-    transform: translateY(-4px);
-    box-shadow: 0 .5rem 1.5rem #15151555;
-}
-.drinking-games-page .feature-mark { display: flex; justify-content: space-between; font-size: 3.5rem; color: var(--lounge-accent); }
-.drinking-games-page .feature-mark > span { font: 700 1rem monospace; padding-top: 1rem; }
-.drinking-games-page .lounge-feature h3 { font-size: clamp(1.5rem, 2.5vw, 2rem); color: var(--lounge-accent); line-height: 1.25; margin-block: 1rem; }
-.drinking-games-page .ok-content .lounge-feature p { font-size: 1.05rem; line-height: 1.65; margin-bottom: 1.5rem; }
+
 .drinking-games-page .lounge-button {
     display: inline-flex;
     justify-content: center;
@@ -357,120 +283,7 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
     overflow-wrap: anywhere;
     cursor: pointer;
 }
-.drinking-games-page .lounge-feature .lounge-button { margin-top: auto; }
-
-/* Game Room artwork card only. */
-.drinking-games-page .lounge-arcade #game-room-card-title,
-.drinking-games-page .lounge-arcade #game-room-card-title .lang-ar { text-align: center; }
-.drinking-games-page .lounge-arcade .game-room-artwork {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    margin: 0 auto 1.5rem;
-    border-radius: .75rem;
-}
 .drinking-games-page .lounge-arcade .lounge-button { align-self: center; }
-
-/* Jukebox landing card only; popup and songs retain their existing styles. */
-.drinking-games-page .lounge-feature.lounge-jukebox,
-.drinking-games-page .lounge-feature.lounge-jukebox:is(:hover, :focus-within) {
-    box-shadow: 0 8px 24px rgba(95, 115, 45, .35);
-}
-.drinking-games-page .lounge-feature.lounge-jukebox .feature-mark { justify-content: flex-start; }
-.drinking-games-page .lounge-feature.lounge-jukebox .jukebox-note {
-    display: block;
-    width: 3.5rem;
-    height: 3.5rem;
-    color: var(--lounge-accent);
-}
-.drinking-games-page .lounge-feature.lounge-jukebox #jukebox-card-title,
-.drinking-games-page .lounge-feature.lounge-jukebox #jukebox-card-title .lang-ar { text-align: center; }
-.drinking-games-page .lounge-feature.lounge-jukebox .jukebox-artwork {
-    border: 0;
-    outline: 0;
-    background: transparent;
-    box-shadow: none;
-    display: block;
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-    margin: 0 auto 1.5rem;
-}
-.drinking-games-page .lounge-feature.lounge-jukebox > .lounge-button {
-    width: 100%;
-    align-self: center;
-    text-align: center;
-}
-.drinking-games-page .lounge-feature.lounge-jukebox > .lounge-button .lang-ar { text-align: center; }
-
-/* Vintage carnival artwork: Wheel landing card only. */
-.drinking-games-page .lounge-feature.lounge-carnival {
-    --lounge-accent: #F2C56E;
-    border-color: #F2C56E;
-}
-.drinking-games-page .lounge-feature.lounge-carnival,
-.drinking-games-page .lounge-feature.lounge-carnival:is(:hover, :focus-within) { box-shadow: 0 8px 24px rgba(95, 115, 45, .35); }
-.drinking-games-page .lounge-feature.lounge-carnival .feature-mark { justify-content: flex-start; }
-.drinking-games-page .lounge-feature.lounge-carnival .wheel-peace { display: block; width: 3.5rem; height: 3.5rem; color: #F2C56E; }
-.drinking-games-page .lounge-feature.lounge-carnival #wheel-card-title {
-    text-align: center;
-    font-family: 'Cormorant Garamond', 'Amiri', Georgia, serif;
-    text-shadow: 0 0 .6rem rgba(242, 197, 110, .25);
-}
-.drinking-games-page .lounge-feature.lounge-carnival #wheel-card-title .lang-ar { text-align: center; }
-.drinking-games-page .lounge-feature.lounge-carnival > p {
-    color: #C65A5A;
-    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.75);
-    text-align: center;
-}
-.drinking-games-page .lounge-feature.lounge-carnival > p .lang-ar { text-align: center; }
-.drinking-games-page .lounge-feature.lounge-carnival .wheel-artwork-frame {
-    width: 100%;
-    max-width: 500px;
-    min-width: 0;
-    margin: 0 auto 1.5rem;
-    background: transparent;
-    animation: wheel-card-float 4s ease-in-out infinite;
-}
-.drinking-games-page .lounge-feature.lounge-carnival .wheel-artwork {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    margin: 0;
-    border: 0;
-    outline: 0;
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
-    filter: drop-shadow(0 0 .65rem rgba(95, 115, 45, .35)) drop-shadow(0 .2rem .3rem rgba(242, 197, 110, .2));
-    transition: transform .3s ease;
-}
-.drinking-games-page .lounge-feature.lounge-carnival .wheel-artwork-frame:hover .wheel-artwork { transform: scale(1.03); }
-.drinking-games-page .lounge-feature.lounge-carnival > .lounge-button { width: 100%; align-self: center; text-align: center; }
-.drinking-games-page .lounge-feature.lounge-carnival > .lounge-button .lang-ar { text-align: center; }
-@keyframes wheel-card-float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-4px); }
-}
-@media (prefers-reduced-motion: reduce) {
-    .drinking-games-page .lounge-feature.lounge-carnival .wheel-artwork-frame { animation: none; }
-    .drinking-games-page .lounge-feature.lounge-carnival .wheel-artwork,
-    .drinking-games-page .lounge-feature.lounge-carnival .wheel-artwork-frame:hover .wheel-artwork { transform: none; transition: none; }
-}
-
-/* Pink accents belong only to the Game Room landing card. */
-.drinking-games-page .lounge-feature.lounge-arcade .game-room-die {
-    display: block;
-    width: 3.5rem;
-    height: 3.5rem;
-    color: #FF4FA3;
-}
-.drinking-games-page .lounge-feature.lounge-arcade #game-room-card-title { color: #FF4FA3; }
-.drinking-games-page .lounge-feature.lounge-arcade > .lounge-button { background: #FF4FA3; color: #151515; }
-
-
 .drinking-games-page .lounge-button:hover { border-color: currentColor; }
 .drinking-games-page .lounge-button:focus-visible { outline: 3px solid #fff5df; outline-offset: 4px; box-shadow: 0 0 0 6px #151515; }
 .drinking-games-page .lounge-button:disabled { opacity: .6; cursor: wait; }
@@ -716,10 +529,7 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
-.drinking-games-page .lounge-feature:last-child { grid-column: 1 / -1; }
-@media (max-width: 768px) {
-    .drinking-games-page .lounge-grid { grid-template-columns: minmax(0, 1fr); }
-}
+
 @media (max-width: 600px) {
         .drinking-games-page .lounge-dialog { width: calc(100% - 1rem); max-width: calc(100% - 1rem); max-height: calc(100dvh - 1rem); }
     .drinking-games-page .dialog-close { width: 100%; }
@@ -949,6 +759,17 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
     border-color: var(--result-teal);
 }
 .drinking-games-page #wheel-dialog #wheel-surprise #surprise-back .lang-ar { text-align: center; }
+
+/* Foreground boats stay independent of the table and splash transforms. */
+@media (prefers-reduced-motion: no-preference) {
+    #wheel-surprise .wheel-boats use { animation: wheel-boat-bob 3.8s ease-in-out infinite alternate; }
+    #wheel-surprise .wheel-boats use:nth-child(2) { animation-delay: -2.6s; }
+    #wheel-surprise .wheel-boats use:nth-child(3) { animation-delay: -4.9s; }
+}
+@keyframes wheel-boat-bob {
+    from { translate: 0 -1.3px; }
+    to { translate: 0 1.3px; }
+}
 
 /* Wheel result dictionary and statement typography. */
 .drinking-games-page #wheel-dialog #surprise-description[hidden] { display: none; }
@@ -1421,19 +1242,109 @@ min-width: 0;
 .drinking-games-page #loser-of-the-week :is([data-current-loser], [data-archived-loser]) .loser-source-link:hover { color: #fff5df; background: #3b462a; border-color: #ffe2a0; }
 .drinking-games-page #loser-of-the-week :is([data-current-loser], [data-archived-loser]) .loser-source-link:focus-visible { outline: 3px solid #ffe2a0; outline-offset: 4px; color: #fff5df; background: #3b462a; }
 
-/* Relocated West Bank gallery: preserve its original display. */
-.drinking-games-page #umm-al-khair { min-width: 0; scroll-margin-top: 2rem; }
-.drinking-games-page #umm-al-khair:focus-visible { outline: 3px solid #81362f; outline-offset: 4px; }
-.drinking-games-page #your-famous { box-sizing: border-box; width: 100%; max-width: 1200px; min-width: 0; margin: 2rem auto 0; padding: clamp(1.5rem, 3vw, 2.5rem); border: 2px solid #b38b4f; border-radius: 12px; box-shadow: 0 5px 14px #303d2933; text-align: center; }
-.drinking-games-page #your-famous .hero-gallery-block { width: min(100%, 980px); max-width: 100%; margin-inline: auto; border-color: transparent; box-shadow: none; }
-.drinking-games-page #your-famous .scrollable-gallery { display: flex; width: 100%; min-width: 0; max-width: 100%; gap: 1.5rem; padding: 1rem 0 1.25rem; overflow-x: auto; overflow-y: hidden; border: 5px solid transparent; border-radius: 12px; box-shadow: none; margin: 1.5rem auto; scroll-behavior: smooth; scroll-snap-type: x mandatory; }
-.drinking-games-page #your-famous .gallery-card { flex: 0 0 200px; width: 200px; height: 200px; aspect-ratio: 1; border: 0; border-radius: 0; box-shadow: none; }
-.drinking-games-page #your-famous .gallery-card a { display: block; width: 100%; height: 100%; }
-.drinking-games-page #your-famous .gallery-card img { display: block; width: 100%; max-width: 100%; height: 100%; margin: 0; object-fit: cover; border-radius: 12px; border-color: transparent; box-shadow: none; }
-.drinking-games-page #your-famous :is(h2, h3, p) > .lang-ar { text-align: center; }
-@media (max-width: 1199px) { .drinking-games-page #your-famous .scrollable-gallery { padding: .9rem 0 1.1rem; gap: 1.25rem; } }
-@media (max-width: 991px) { .drinking-games-page #your-famous .gallery-card { flex: 0 0 min(200px, 100%); width: min(200px, 100%); max-width: 100%; min-width: 0; height: auto; } }
-@media (max-width: 767px) { .drinking-games-page #your-famous .scrollable-gallery { padding: .75rem 0 1rem; gap: 1rem; } }
+/* Hall of Infamy */
+.drinking-games-content #umm-al-khair { min-width: 0; scroll-margin-top: 2rem; }
+.drinking-games-content #your-famous {
+    padding: clamp(.7rem, 2vw, 1.5rem);
+    border: 4px double var(--brass);
+    border-radius: .85rem;
+    background: radial-gradient(ellipse at 0 0, #ff59b019, transparent 27rem),
+        radial-gradient(ellipse at 100% 0, #63cfe41c, transparent 27rem),
+        repeating-radial-gradient(circle at 50% 0, #b68bf009 0 2px, transparent 3px 15px), #15141f;
+    box-shadow: var(--bezel);
+}
+.drinking-games-content #your-famous-heading { color: var(--mint); }
+.drinking-games-content .festival-trim {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .7rem;
+    font: 1.5rem/1.3 system-ui, sans-serif;
+    color: var(--pink);
+    margin: .7rem auto;
+}
+.drinking-games-content .festival-trim b { color: var(--cyan); font-weight: 400; }
+.drinking-games-content .festival-trim::before,
+.drinking-games-content .festival-trim::after {
+    content: "";
+    width: min(18%, 6rem);
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--violet), var(--gold));
+}
+.drinking-games-content .festival-trim::after { transform: scaleX(-1); }
+.drinking-games-content #your-famous .scrollable-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+    gap: clamp(.5rem, 1vw, .85rem);
+    max-height: min(28rem, 65vh);
+    max-height: min(28rem, 65svh);
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scrollbar-gutter: stable both-edges;
+    scrollbar-color: var(--brass) #090d10;
+    padding: .5rem;
+}
+.drinking-games-content #your-famous .scrollable-gallery:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 2px;
+}
+.drinking-games-content #your-famous .scrollable-gallery::-webkit-scrollbar { width: .65rem; }
+.drinking-games-content #your-famous .scrollable-gallery::-webkit-scrollbar-track {
+    background: #090d10;
+    box-shadow: inset 0 0 5px #000;
+}
+.drinking-games-content #your-famous .scrollable-gallery::-webkit-scrollbar-thumb {
+    background: var(--brass);
+    border: 2px solid #090d10;
+    border-radius: 1rem;
+}
+.drinking-games-content .gallery-card:nth-child(5n+1) { --edge: var(--pink); }
+.drinking-games-content .gallery-card:nth-child(5n+2) { --edge: var(--mint); }
+.drinking-games-content .gallery-card:nth-child(5n+3) { --edge: var(--violet); }
+.drinking-games-content .gallery-card:nth-child(5n+4) { --edge: var(--gold); }
+.drinking-games-content .gallery-card:nth-child(5n) { --edge: var(--cyan); }
+.drinking-games-content .gallery-card {
+    min-width: 0;
+    padding: .6rem;
+    background: var(--bulbs) center top / 18px 9px repeat-x, var(--iron);
+    border: 4px ridge var(--brass);
+    border-radius: .55rem;
+    box-shadow: 0 3px 8px #0009, inset 0 0 0 1px #060808;
+}
+.drinking-games-content .gallery-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    background: #080b10;
+    border: 2px solid var(--edge);
+    border-radius: .2rem;
+    box-shadow: 0 0 8px color-mix(in srgb, var(--edge) 30%, transparent);
+}
+.drinking-games-content #your-famous .gallery-full {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin: .2rem auto -.35rem;
+    color: var(--brass);
+    font: bold 1.25rem/1 system-ui, sans-serif;
+    border-radius: .3rem;
+    text-decoration: none;
+}
+.drinking-games-content #your-famous .gallery-full:is(:hover, :focus-visible) {
+    color: var(--gold);
+    background: var(--charcoal);
+}
+.drinking-games-content #your-famous .gallery-full:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: -2px;
+}
+.drinking-games-content :is(button, summary, a, #umm-al-khair):focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 4px;
+}
 
 /* Israel Katz weekly card: natural-height illustration and compact sources. */
 .drinking-games-page #loser-of-the-week .loser-week-card-doomsday [data-loser-face="back"] > h3 {
@@ -1490,4 +1401,174 @@ min-width: 0;
 .drinking-games-page #loser-of-the-week .loser-week-card-doomsday .loser-week-sources .loser-source-link {
     min-height: 0;
     padding: .45rem .6rem;
+}
+
+/* Weekly stage */
+.drinking-games-content #loser-of-the-week {
+    padding: clamp(.65rem, 2vw, 1.6rem);
+    margin: 1.5rem auto;
+    border: 5px ridge var(--brass);
+    border-radius: .8rem;
+    color: var(--cream);
+    background: radial-gradient(ellipse at top, #49325c, transparent 24rem), var(--iron);
+    box-shadow: var(--bezel);
+}
+.drinking-games-content #loser-of-the-week h2,
+.drinking-games-content #your-famous-heading {
+    margin: 0 auto;
+    padding: .85rem .35rem;
+    color: var(--gold);
+    font: bold clamp(1.8rem, 4vw, 3.2rem)/1.2 'Cormorant Garamond', Georgia, serif;
+    text-align: center;
+    text-wrap: balance;
+    text-shadow: 0 2px 3px #000;
+    background: var(--bulbs) center top / 21px 10px repeat-x,
+        var(--bulbs) center bottom / 21px 10px repeat-x;
+}
+.drinking-games-content #loser-of-the-week h2::after { content: none; }
+.drinking-games-content #loser-of-the-week .loser-week-card {
+    margin: 1rem auto 0;
+    background: radial-gradient(ellipse at 50% 0%, #b68bf01a, transparent 60%), #13181c;
+    border: 3px double var(--brass);
+    box-shadow: inset 0 0 24px #0009;
+}
+.drinking-games-content #loser-of-the-week [data-loser-face="front"] > :is(p,h3) {
+    text-align: center;
+    text-indent: 0;
+    margin: .4rem auto;
+}
+.drinking-games-content #loser-of-the-week [data-loser-face="front"] > h3 {
+    color: var(--gold);
+    font-size: clamp(1.45rem, 3vw, 2.3rem);
+    line-height: 1.3;
+}
+.drinking-games-content #loser-of-the-week [data-loser-face="front"] > h3:first-child:not(:last-of-type) {
+    color: var(--violet);
+    font-size: 1.18rem;
+}
+.drinking-games-content #loser-of-the-week [data-loser-face="front"] h3 .lang-ar { color: inherit; }
+.drinking-games-content #loser-of-the-week [data-loser-face="front"] .loser-week-images {
+    margin: 1.2rem auto .25rem;
+    max-width: 52rem;
+}
+.drinking-games-content #loser-of-the-week .loser-week-images img {
+    background: #080d10;
+    border: 5px ridge var(--brass);
+    box-shadow: inset 0 0 0 2px #402417, 0 4px 12px #0009;
+}
+.drinking-games-content #loser-of-the-week [data-loser-face="front"] img:only-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 29rem);
+    height: auto;
+    max-height: 31rem;
+    padding: .45rem;
+    box-shadow: 0 0 0 2px #372342, 0 0 0 3px var(--violet), 0 0 24px #b68bf029;
+}
+.drinking-games-content #loser-of-the-week .loser-week-button {
+    color: var(--gold);
+    border: 3px double var(--brass);
+    background: linear-gradient(#35393d, #111619);
+    box-shadow: inset 0 1px #ffffff24, 0 3px #080a0d;
+}
+.drinking-games-content #loser-of-the-week .loser-week-button:hover { border-color: var(--violet); }
+
+/* Trophy cabinet */
+.drinking-games-content #loser-of-the-week .loser-trophy-case {
+    margin-top: 1.25rem;
+    padding: clamp(.65rem, 2vw, 1.25rem);
+    background: linear-gradient(115deg, #c7efff0c 16%, transparent 16% 55%, #d6ffff06 55% 62%, transparent 62%),
+        linear-gradient(#b1773338, transparent 6rem), #101618;
+    border: 5px ridge var(--brass);
+    box-shadow: var(--bezel);
+}
+.drinking-games-content #loser-of-the-week .loser-trophy-case > summary {
+    display: flex;
+    gap: .8rem;
+    margin: 0 auto;
+    background: var(--plate);
+    color: #231607;
+    border-color: #563415;
+}
+.drinking-games-content .loser-trophy-case > summary::after {
+    content: "";
+    width: .6rem;
+    height: .6rem;
+    border-right: 2px solid;
+    border-bottom: 2px solid;
+    transform: translateY(-2px) rotate(45deg);
+}
+.drinking-games-content .loser-trophy-case[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+.drinking-games-content #loser-of-the-week .loser-trophy-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.4rem .65rem;
+    margin-bottom: .65rem;
+}
+.drinking-games-content #loser-of-the-week .loser-trophy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    align-content: start;
+    background: linear-gradient(112deg, #d3f7ff0c 26%, transparent 26% 80%, #d3f7ff09 80%),
+        radial-gradient(ellipse at top, #b57a3640, transparent 75%), #101518;
+    border: 1px solid #947049;
+    border-bottom: 7px ridge var(--brass);
+    border-radius: .3rem;
+    box-shadow: inset 0 3px 12px #000b, 0 6px 7px #0009;
+    padding: .85rem;
+    color: var(--gold);
+}
+.drinking-games-content #loser-of-the-week .loser-trophy:is(:hover,[aria-expanded="true"]) {
+    border-color: var(--gold);
+    box-shadow: inset 0 0 22px #ffbb4933, 0 4px 10px #000a;
+}
+.drinking-games-content #loser-of-the-week .loser-trophy svg { width: 2.6rem; height: 2.9rem; }
+.drinking-games-content .loser-trophy > * { grid-column: 1 / -1; }
+/* The renderer prepends newer awards. Count from the oldest end and
+   keep each record's two front images together in their original order. */
+.drinking-games-content .loser-trophy:nth-last-child(1) {
+    --left-art: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-2.jpg");
+    --right-art: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/Andrey/l-1.jpg");
+}
+.drinking-games-content .loser-trophy:nth-last-child(2) {
+    --left-art: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/l-2-2.jpg");
+    --right-art: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/1-2-3.jpg");
+}
+.drinking-games-content .loser-trophy:nth-last-child(3) {
+    --left-art: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/l1.jpg");
+    --right-art: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/l2.jpg");
+}
+/* Katz has one front portrait. Keep the editorial artwork on the reverse. */
+.drinking-games-content .loser-trophy:nth-last-child(4)::before {
+    content: "";
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: calc((100% - .5rem) / 2);
+    aspect-ratio: 4 / 5;
+    border: 4px ridge var(--brass);
+    background: url("https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/loser/loser34.jpg") center / contain no-repeat, #090c0e;
+    box-shadow: 0 3px 7px #0009;
+}
+.drinking-games-content .loser-trophy:nth-last-child(-n+3)::before,
+.drinking-games-content .loser-trophy:nth-last-child(-n+3)::after {
+    content: "";
+    grid-row: 1;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border: 4px ridge var(--brass);
+    background: linear-gradient(120deg, #fff1 18%, transparent 18% 67%, #fff1 67% 73%, transparent 73%),
+        var(--art) center / contain no-repeat, #090c0e;
+    box-shadow: 0 3px 7px #0009;
+}
+.drinking-games-content .loser-trophy::before { --art: var(--left-art); grid-column: 1; }
+.drinking-games-content .loser-trophy::after { --art: var(--right-art); grid-column: 2; }
+.drinking-games-content #loser-of-the-week .loser-trophy-name {
+    width: fit-content;
+    max-width: 100%;
+    margin-top: auto;
+    padding: .3rem .8rem;
+    border: 3px ridge var(--brass);
+    background: var(--plate);
+    color: #271808;
+    text-shadow: 0 1px #fff4ce;
 }
