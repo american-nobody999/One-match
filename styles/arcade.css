@@ -1,7 +1,7 @@
 /**
  * Author: Leslie Brockman
  * Arcade Page
- * Date modified: 12-11-2026
+ * Date modified: 12-19-2026
  * Description: CSS styling for the arcade page.
  */
 body.arcade-page {
@@ -28,8 +28,735 @@ body.arcade-page {
     font-size: clamp(1.8rem, 5vw, 3rem);
 }
 
-.arcade-page .arcade-game-grid {
+/* Phase 2 — four powered cabinets and a centered fifth bay */
+.arcade-page main:has(.arcade-game-grid) {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+}
+.arcade-page main .arcade-game-grid {
+    --bay-gap: clamp(.8rem, 1.4vw, 1.3rem);
+    --bay-count: 1;
+    --tiles: linear-gradient(transparent 14%, #060710 15% 17%, transparent 18% 39%, #060710 40% 42%, transparent 43% 75%, #060710 76% 79%, transparent 80%),
+        repeating-conic-gradient(from -5deg at 50% -180%, #05050e 0 .6deg, transparent .6deg 10deg);
+    container-type: inline-size;
+    overflow-x: clip;
     display: grid;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 84rem;
+    margin-inline: auto;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+    gap: var(--bay-gap);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card[class] {
+    box-sizing: border-box;
+    grid-column: auto;
+    grid-row: auto;
+    min-width: 0;
+    width: 100%;
+    max-width: 26rem;
+    justify-self: center;
+    margin-inline: auto;
+}
+
+@media (min-width: 40rem) {
+    .arcade-page main .arcade-game-grid {
+        --bay-count: 2;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (min-width: 70rem) {
+    .arcade-page main .arcade-game-grid {
+        --bay-count: 4;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Phase 6A — the lounge occupies its own row. */
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) {
+    --lounge-brass: linear-gradient(105deg, #72401f, #f2ce82 19%, #a36a32 38%, #ffe0a2 63%, #85512d 90%);
+    --lounge-bolt: radial-gradient(circle, #ffe4a1 1px, #bd8244 2px, #321c14 3px, transparent 4px);
+    --lounge-light: #ff9c384d;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 29rem);
+    max-width: 100%;
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .8rem;
+    position: relative;
+    overflow: visible;
+    margin: .85rem auto 4rem;
+    padding: 1rem clamp(.85rem, 3vw, 1.65rem) 1.25rem;
+    background:
+        var(--lounge-bolt) top left / 20px 20px no-repeat,
+        var(--lounge-bolt) top right / 20px 20px no-repeat,
+        var(--lounge-bolt) bottom left / 20px 20px no-repeat,
+        var(--lounge-bolt) bottom right / 20px 20px no-repeat,
+        radial-gradient(ellipse at top, #73152a, #30121e 55%, #181519 96%) padding-box,
+        var(--lounge-brass) border-box;
+    border: 4px solid transparent;
+    border-radius: 2rem 2rem .5rem .5rem;
+    color: #fff0d5;
+    box-shadow: inset 0 0 0 3px #20171a, inset 0 0 0 4px #ae7838,
+        0 6px #4a2c21, 0 14px 17px -6px #040307;
+    text-align: center;
+    overflow-wrap: anywhere;
+    transform: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway)::before {
+    content: "";
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    width: 100cqi;
+    height: 4rem;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse min(15rem, 50%) 25% at top, #070509 55%, transparent),
+        var(--tiles),
+        radial-gradient(ellipse min(19rem, 60%) 110% at top, #ffad51a6, var(--lounge-light) 48%, transparent),
+        linear-gradient(#252534, #101019);
+    mask-image: linear-gradient(black 60%, transparent);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway)::after { content: none; }
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) h3 {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: .48rem .75rem;
+    border: 3px double #daa55b;
+    border-radius: 1.25rem 1.25rem .35rem .35rem;
+    background: radial-gradient(ellipse, #84112c, #380916 85%);
+    color: #fff2ce;
+    font-size: clamp(1.45rem, 3vw, 2rem);
+    line-height: 1.25;
+    text-align: center;
+    text-shadow: 0 0 5px #ff354e, 0 0 14px #ff254c99;
+    box-shadow: inset 0 0 10px #fd294d44, 0 0 9px #ff12333b;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway {
+    box-sizing: border-box;
+    width: min(100%, 20rem);
+    position: relative;
+    perspective: 48rem;
+    overflow: hidden;
+    padding: 3px;
+    margin-bottom: .35rem;
+    border: 7px ridge #cc9554;
+    border-bottom: 11px ridge #c98c48;
+    border-radius: 3.4rem 3.4rem .3rem .3rem;
+    background: repeating-linear-gradient(90deg, #fff1b324 0 2px, transparent 2px 10px),
+        radial-gradient(ellipse at right, #fff7ce, #ffaf40 42%, #9a3b17 95%);
+    box-shadow: 0 0 17px var(--lounge-light), 0 6px 0 #40241a, 0 12px 9px -4px #090406;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway .arcade-game-media {
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    height: clamp(10rem, 42vw, 12rem);
+    min-height: 0;
+    margin: 0;
+    padding: .75rem 15%;
+    background: repeating-linear-gradient(90deg, #0002 0 1px, transparent 1px 13px),
+        linear-gradient(105deg, #20191d, #6c1223 23%, #490e1e 75%, #20191d);
+    border: 2px solid #36221b;
+    border-radius: 2.9rem 2.9rem 0 0;
+    box-shadow: inset 0 0 0 2px #ab7540, inset 0 0 0 6px #26151a,
+        inset 0 0 20px var(--lounge-light), 5px 0 10px #431804;
+    transform-origin: left center;
+    transform: none;
+    overflow: visible;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway .arcade-game-media img {
+    display: block;
+    position: static;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    max-height: clamp(8rem, 32vw, 10rem);
+    min-height: 0;
+    padding: .25rem;
+    margin: 0;
+    object-fit: contain;
+    background: radial-gradient(ellipse, #793819, #1d1416);
+    border: 3px double #dba659;
+    border-radius: .35rem;
+    box-shadow: 0 0 12px var(--lounge-light);
+    transform: none;
+}
+/* Twin hinge straps with inset pins */
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway .arcade-game-media::before {
+    content: "";
+    position: absolute;
+    inset: 24% auto auto -3px;
+    width: 13%;
+    height: .85rem;
+    border-radius: 2px 50% 50% 2px;
+    background: var(--lounge-bolt) 70% center / 12px 12px no-repeat,
+        linear-gradient(90deg, #663519, #efbc72 14%, #673815 24%, transparent 25%),
+        var(--lounge-brass);
+    box-shadow: 0 2px #1d0e0b, 0 5rem #b87e42, 0 calc(5rem + 2px) #1d0e0b;
+    pointer-events: none;
+}
+/* The spindle stays fixed to the swinging door. */
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway .arcade-game-media::after {
+    content: "";
+    position: absolute;
+    inset: 56% 4% auto auto;
+    width: 10%;
+    height: .54rem;
+    border-radius: 5px;
+    background: var(--lounge-brass);
+    box-shadow: 0 2px 2px #15070a, 0 0 6px #ffa33280;
+    transform-origin: 88% center;
+    transform: rotate(0);
+    pointer-events: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) :is(p, small, strong, .lang-en, .lang-ar) {
+    color: inherit;
+    text-shadow: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) p {
+    margin: 0 auto;
+    line-height: 1.5;
+    color: #fff0d5;
+    background-color: #2b121b;
+    border-radius: .4rem;
+    padding: .35rem .6rem;
+    box-sizing: border-box;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) h3 :is(.lang-en, .lang-ar) { text-shadow: inherit; }
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .arcade-launch {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: .15rem 0;
+    padding: .6rem 1.35rem;
+    color: #fff2d1;
+    background: linear-gradient(#941f36, #52091d);
+    border: 2px solid #e0ad60;
+    border-radius: .55rem;
+    box-shadow: inset 0 1px #ffdab966, 0 3px #78441e, 0 0 10px #e41d4055;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: normal;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway):is(:hover, :focus-within) { --lounge-light: #ffac47ab; transform: none; }
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .arcade-launch:is(:hover,:focus-visible) { background: #921731; color: #fff6db; }
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .arcade-launch:focus-visible { outline: 3px solid #fff0bd; outline-offset: 4px; }
+.arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .arcade-launch:active { box-shadow: inset 0 3px 6px #19060c; }
+@media (prefers-reduced-motion: no-preference) {
+    .arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway .arcade-game-media { transition: transform .42s ease; }
+    .arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .lounge-doorway .arcade-game-media::after { transition: transform .2s ease; }
+    .arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway):is(:hover,:focus-within) .lounge-doorway .arcade-game-media { transform: rotateY(14deg); }
+    .arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway):is(:hover,:focus-within) .lounge-doorway .arcade-game-media::after { transform: rotate(-24deg); }
+    .arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .arcade-launch:active { transform: translateY(2px); }
+}
+
+/* Cabinet finishes follow the existing game order. */
+.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(1 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+    --cab-accent: #39FF14;
+    --cab-depth: #064b36;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(2 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+    --cab-accent: #FF6633;
+    --cab-depth: #651628;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(3 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+    --cab-accent: #A855F7;
+    --cab-depth: #462669;
+    --cab-metal: #88849f;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(4 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+    --cab-accent: #00E5FF;
+    --cab-depth: #063962;
+    --cab-metal: #d5a651;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) {
+    --rail: var(--cab-metal, #B87333);
+    --light: color-mix(in srgb, var(--cab-accent) 32%, transparent);
+    --bolt: radial-gradient(circle, #ffe5b4 0 1px, var(--rail) 1.5px 3px, #090810 3.5px 4px, transparent 4.5px);
+    --wire: linear-gradient(transparent, var(--cab-accent) 16%, var(--cab-depth) 48%, var(--cab-accent) 82%, transparent);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: .65rem;
+    --flank: linear-gradient(90deg, #090914, var(--rail) 9%, #ffffff63 15%, #464657 24%, #191928 65%, var(--cab-depth) 81%, #060610 95%);
+    --bezel: inset 0 8px 12px #000e, inset 0 0 0 5px #060610, inset 0 -7px 0 #393947, 0 2px #656575;
+    padding: .35rem 1.18rem 5.85rem;
+    margin-block: 3.9rem 3.75rem;
+    overflow: visible;
+    isolation: isolate;
+    height: auto;
+    min-height: 0;
+    overflow-wrap: anywhere;
+    text-align: center;
+    color: #f0edf8;
+    border: 2px solid var(--rail);
+    border-radius: 1rem 1rem .45rem .45rem;
+    background:
+        var(--bolt) top left / 17px 17px no-repeat,
+        var(--bolt) top right / 17px 17px no-repeat,
+        var(--bolt) bottom left / 17px 17px no-repeat,
+        var(--bolt) bottom right / 17px 17px no-repeat,
+        var(--wire) left 5px center / 2px 94% no-repeat,
+        var(--wire) right 5px center / 2px 94% no-repeat,
+        var(--flank) left center / 1rem 100% no-repeat,
+        linear-gradient(270deg, #080811, var(--rail) 9%, #383747 18%, #141522 64%, var(--cab-depth) 81%, #060610 95%) right center / 1rem 100% no-repeat,
+        repeating-linear-gradient(125deg, #ffffff04 0 1px, transparent 1px 5px),
+        linear-gradient(105deg, #101019, #303040 16%, #191924 55%, #101019);
+    box-shadow: inset 0 0 0 3px #080810, inset 0 0 18px var(--light), 0 5px #292935, 0 9px #06070a, 0 13px 14px #04040ccc;
+    transform: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"]))::before {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    z-index: -1;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    width: calc((100cqi + var(--bay-gap)) / var(--bay-count));
+    height: 4rem;
+    background:
+        radial-gradient(ellipse 49% 27% at 50% 8%, #02030a 55%, transparent),
+        var(--tiles),
+        linear-gradient(100deg, transparent 13%, var(--light) 20%, transparent 32% 68%, var(--light) 80%, transparent 87%),
+        radial-gradient(ellipse at 50% 0, var(--cab-accent), var(--light) 38%, transparent 72%),
+        linear-gradient(#252534, #101019);
+    mask-image: linear-gradient(black 60%, transparent);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"]))::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -.3rem;
+    height: 1.55rem;
+    border: 1px solid var(--rail);
+    border-radius: .15rem .15rem .38rem .38rem;
+    background:
+        var(--bolt) left center / 18px 18px no-repeat,
+        var(--bolt) right center / 18px 18px no-repeat,
+        linear-gradient(90deg, transparent, var(--cab-accent), transparent) center / 80% 2px no-repeat,
+        linear-gradient(#717180, #363646 18%, #101019 24% 76%, #393948 80%, #050510);
+    box-shadow: inset 0 1px #ffe6bc66, 0 3px #07070c, 0 5px var(--cab-accent), 0 7px 12px var(--light);
+    pointer-events: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-housing {
+    position: absolute;
+    inset: auto 1rem 1.65rem;
+    height: 3.45rem;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background:
+        var(--bolt) left top / 14px 14px no-repeat,
+        var(--bolt) right bottom / 14px 14px no-repeat,
+        linear-gradient(115deg, #161621, #444451 45%, #171722);
+    border: 2px solid #080811;
+    border-radius: .3rem;
+    box-shadow: inset 0 2px #ffffff35, inset 0 -5px #0006, 0 1px var(--rail);
+    pointer-events: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-vent {
+    width: 52%;
+    height: 1.5rem;
+    border: 2px solid #11111b;
+    border-radius: .2rem;
+    background: repeating-linear-gradient(#05050b 0 3px, #666675 3px 4px, #222230 4px 6px);
+    box-shadow: 0 1px #ffffff40;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-coin {
+    width: 1.6rem;
+    height: 2rem;
+    border: 1px solid #43270d;
+    border-radius: .25rem;
+    background:
+        linear-gradient(#09060a 0 0) center / 4px 64% no-repeat,
+        linear-gradient(115deg, #85511e, #ffde88 38%, #ab6b27 72%, #f7c573);
+    box-shadow: inset 0 1px #fff3bc, inset 0 -3px #6a3c17, 0 2px 4px #000c;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) h3 {
+    order: -2;
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
+    min-height: 3.65em;
+    margin: 0 -1.12rem .65rem;
+    padding: .3em;
+    position: relative;
+    z-index: 1;
+    border: 1px solid var(--rail);
+    border-block: 2px solid var(--cab-accent);
+    border-radius: .65rem .65rem .18rem .18rem;
+    background:
+        linear-gradient(transparent 70%, var(--light)),
+        radial-gradient(ellipse at bottom, var(--cab-depth), #090912 95%);
+    box-shadow: inset 0 3px #ffffff38, inset 0 0 14px var(--light),
+        0 3px var(--rail), 0 8px #262433, 0 10px #06060e, 0 14px 9px #000b, 0 0 12px var(--light);
+    color: #fff;
+    text-shadow: 0 2px 2px #000, 0 0 .45em var(--cab-accent);
+    font-size: clamp(1.18rem, 1.6vw, 1.5rem);
+    line-height: 1.25;
+    text-align: center;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) :is(h3, .arcade-launch) > :is(.lang-en, .lang-ar) {
+    color: inherit;
+    text-align: center;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-info {
+    background: #0c0d17;
+    border: 1px solid #494958;
+    border-radius: .4rem;
+    box-shadow: inset 0 2px 5px #000a;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-info summary {
+    padding: .65rem .4rem;
+    cursor: pointer;
+    color: #faf6ff;
+    font-weight: 600;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-info summary::marker { color: var(--cab-accent); }
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-info summary:focus-visible {
+    outline: 2px solid var(--cab-accent);
+    outline-offset: 2px;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .cabinet-info p { padding: 0 .7rem .7rem; }
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) p {
+    margin: 0 auto;
+    color: #eeeaf7;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-align: start;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-game-media {
+    order: -1;
+    display: grid;
+    place-items: center;
+    position: relative;
+    box-sizing: border-box;
+    margin: 0;
+    width: 100%;
+    min-width: 0;
+    height: clamp(8.125rem, 13vw, 10rem);
+    min-height: 0;
+    padding: .72rem .62rem .62rem;
+    aspect-ratio: auto;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    background: radial-gradient(ellipse, var(--cab-depth), #04050b 85%);
+    border: 2px solid var(--rail);
+    border-radius: 11% / 14%;
+    box-shadow: var(--bezel), 0 0 8px var(--light);
+    overflow: hidden;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-game-media img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-game-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(transparent 0 3px, #0001 3px 4px);
+    pointer-events: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-control-panel {
+    position: relative;
+    display: flex;
+    direction: ltr;
+    align-items: center;
+    justify-content: space-evenly;
+    box-sizing: border-box;
+    width: auto;
+    height: 3.1rem;
+    min-height: 0;
+    margin: .32rem -1.1rem .88rem;
+    padding: 0 .6rem;
+    border: 1px solid var(--rail);
+    border-radius: .42rem;
+    background: var(--bolt) left center / 14px 14px no-repeat,
+        var(--bolt) right center / 14px 14px no-repeat,
+        linear-gradient(#666574, #353342 38%, #191824 95%);
+    box-shadow: inset 0 2px #fff3, inset 0 -3px var(--rail), 0 11px 8px #0009;
+    transform: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-control-panel::after {
+    content: "";
+    position: absolute;
+    inset: 100% 0 auto;
+    height: .78rem;
+    clip-path: polygon(0 0, 100% 0, 96% 100%, 4% 100%);
+    background:
+        linear-gradient(90deg, transparent, var(--cab-accent), transparent) center / 85% 2px no-repeat,
+        linear-gradient(#59596b, #252532 30%, #11111a 85%, #050509);
+    pointer-events: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-control-panel[aria-hidden="true"] { pointer-events: none; }
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) span.arcade-joystick {
+    position: relative;
+    inset: auto;
+    width: 2rem;
+    height: .7rem;
+    margin: 1rem 0 0;
+    background: #15151c;
+    border: 2px solid var(--rail);
+    border-radius: 50%;
+    box-shadow: 0 3px #090811;
+    transform: none;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) span.arcade-joystick::before {
+    content: "";
+    position: absolute;
+    inset: auto auto 50% 38%;
+    width: .42rem;
+    height: 1.4rem;
+    background: linear-gradient(90deg, #565562, #eee, #514958);
+    transform-origin: bottom;
+    transform: rotate(-14deg);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-control-buttons {
+    display: flex;
+    gap: clamp(.25rem, .65vw, .55rem);
+    transform: rotate(-7deg);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-control-buttons > span,
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) span.arcade-joystick::after {
+    display: block;
+    box-sizing: border-box;
+    width: 1.24rem;
+    height: 1.24rem;
+    border-radius: 50%;
+    border: 1px solid #151421;
+    background: radial-gradient(circle at 32% 22%, #fff 2%, var(--cab-accent) 26%, var(--cab-depth) 86%);
+    box-shadow: 0 3px #0a0913, 0 0 6px var(--light);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) span.arcade-joystick::after {
+    content: "";
+    position: absolute;
+    inset: auto auto 1.15rem -.12rem;
+    width: 1.48rem;
+    height: 1.48rem;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-launch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    align-self: stretch;
+    min-height: 44px;
+    height: auto;
+    width: 100%;
+    margin: auto 0 0;
+    padding: .55rem .6rem;
+    border: 2px solid var(--cab-accent);
+    border-radius: .5rem;
+    color: #fff;
+    background: linear-gradient(#272534, #090910 60%, var(--cab-depth));
+    box-shadow: inset 0 2px #fff3, 0 3px var(--rail), 0 0 10px var(--light);
+    font-weight: 800;
+    line-height: 1.35;
+    text-decoration: none;
+    white-space: normal;
+    text-align: center;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])):is(:hover, :focus-within) {
+    --light: color-mix(in srgb, var(--cab-accent) 62%, transparent);
+    border-color: var(--cab-accent);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])):is(:hover, :focus-within) .arcade-game-media { border-color: var(--cab-accent); }
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])):is(:hover, :focus-within) .arcade-control-buttons > span { filter: brightness(1.25); }
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-launch:is(:hover, :focus-visible) {
+    color: #fff;
+    background: var(--cab-depth);
+    box-shadow: inset 0 0 10px var(--light), 0 3px var(--rail), 0 0 14px var(--light);
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-launch:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+.arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-launch:active { box-shadow: inset 0 3px 6px #000b; }
+@media (prefers-reduced-motion: reduce) {
+    .arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])), .arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) * { animation: none; transition: none; }
+}
+
+/* Phase 5B — only enhanced panels accept input. */
+/* Keep the games section labelled for assistive technology. */
+.arcade-page #arcade-games-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+.arcade-page .arcade-game-grid .arcade-game-card.playful-controls .arcade-control-panel {
+    pointer-events: auto;
+    overflow: visible;
+    user-select: none;
+}
+.arcade-page .playful-controls .arcade-control-panel .arcade-control-buttons {
+    display: flex;
+    gap: 0;
+    pointer-events: auto;
+}
+.arcade-page .playful-controls .arcade-control-panel button {
+    appearance: none;
+    box-sizing: border-box;
+    position: relative;
+    display: grid;
+    place-items: center;
+    flex: none;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    box-shadow: none;
+    pointer-events: auto;
+    cursor: pointer;
+    width: clamp(28px, 2.8vw, 38px);
+    height: 36px;
+    touch-action: manipulation;
+}
+.arcade-page .playful-controls .arcade-control-panel button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -2px;
+}
+.arcade-page .playful-controls .arcade-control-panel button.arcade-joystick {
+    width: 44px;
+    height: 44px;
+    touch-action: none;
+    cursor: grab;
+    transform: none;
+}
+.arcade-page .playful-controls button.arcade-joystick.is-guided { cursor: grabbing; }
+.arcade-page .playful-controls button.arcade-joystick::before {
+    content: "";
+    position: absolute;
+    box-sizing: border-box;
+    inset: auto auto 5px 50%;
+    width: 2rem;
+    height: .7rem;
+    background: #15151c;
+    border: 2px solid var(--rail);
+    border-radius: 50%;
+    box-shadow: 0 3px #090811;
+    transform: translateX(-50%);
+}
+.arcade-page .playful-controls button.arcade-joystick::after { content: none; }
+.arcade-page .playful-controls .stick-shaft {
+    position: absolute;
+    bottom: 10px;
+    left: calc(50% - 3px);
+    width: 6px;
+    height: 22px;
+    background: linear-gradient(90deg, #565562, #eee, #514958);
+    transform-origin: 50% 100%;
+    transform: rotate(var(--stick-angle, 0deg)) scaleY(var(--stick-reach, 1));
+    pointer-events: none;
+}
+.arcade-page .playful-controls .stick-shaft::before,
+.arcade-page .playful-controls .cabinet-lamp::before {
+    content: "";
+    display: block;
+    box-sizing: border-box;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    border: 1px solid #151421;
+    background: radial-gradient(circle at 32% 22%, #fff 2%, var(--cab-accent) 26%, var(--cab-depth) 86%);
+    box-shadow: 0 3px #0a0913, 0 0 6px var(--light);
+    pointer-events: none;
+}
+.arcade-page .playful-controls .stick-shaft::before {
+    position: absolute;
+    top: -11px;
+    left: -9px;
+    width: 24px;
+    height: 24px;
+}
+.arcade-page .arcade-game-grid .arcade-game-card.playful-controls:is(:hover,:focus-within) .arcade-game-media {
+    box-shadow: var(--bezel), 0 0 12px var(--light);
+}
+.arcade-page .playful-controls:is(:hover,:focus-within) .arcade-game-media img { filter: brightness(1.08); }
+.arcade-page .playful-controls:is(:hover,:focus-within) .cabinet-lamp::before {
+    filter: brightness(1.25);
+    box-shadow: 0 3px #0a0913, 0 0 10px var(--cab-accent);
+}
+.arcade-page .playful-controls .arcade-control-panel .cabinet-lamp:active::before {
+    transform: translateY(3px);
+    filter: brightness(1.65);
+    box-shadow: inset 0 2px 4px #0007, 0 0 14px var(--cab-accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .arcade-page .playful-controls .arcade-joystick:not(.is-guided) .stick-shaft {
+        transition: transform .22s ease-out;
+    }
+    .arcade-page .playful-controls .cabinet-lamp::before {
+        transition: transform .08s ease-out, box-shadow .14s ease-out;
+    }
+    .arcade-page .playful-controls .cabinet-lamp:nth-child(2) { --step: .26s; }
+    .arcade-page .playful-controls .cabinet-lamp:nth-child(3) { --step: .52s; }
+    .arcade-page .playful-controls:is(:hover,:focus-within,:active) .cabinet-lamp:not(:active)::before {
+        animation: arcade-chase .5s ease-in-out var(--step, 0s);
+    }
+    .arcade-page .playful-controls:is(:hover,:focus-within,:active) .stick-shaft {
+        animation: arcade-wiggle .46s ease-in-out;
+    }
+    .arcade-page .playful-controls .cabinet-lamp.is-lit {
+        animation: arcade-tap .32s ease-out;
+    }
+    .arcade-page .arcade-game-grid .playful-controls button.arcade-joystick.is-nudged .stick-shaft {
+        animation: arcade-nudge .32s ease-out;
+    }
+    .arcade-page .playful-controls button.arcade-joystick.is-guided .stick-shaft {
+        /* Keep decorative rotation out of the direct manipulation path. */
+        rotate: 0deg !important;
+    }
+}
+@keyframes arcade-chase {
+    50% { filter: brightness(1.65); box-shadow: 0 3px #0a0913, 0 0 14px var(--cab-accent); }
+}
+@keyframes arcade-wiggle {
+    0%, 100% { rotate: 0deg; }
+    28% { rotate: 15deg; }
+    67% { rotate: -12deg; }
+}
+@keyframes arcade-nudge { 50% { rotate: 22deg; } }
+@keyframes arcade-tap { 30% { filter: brightness(1.45); } }
+
+.arcade-page .arcade-game-grid {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
     gap: 1.5rem;
 }
@@ -249,3 +976,458 @@ body.arcade-page {
     .arcade-page .arcade-game-grid { grid-template-columns: minmax(0, 1fr); }
     .arcade-page .arcade-main::before, .arcade-page .arcade-main::after { opacity: .12; width: 150px; }
 }
+/* Arcade hall — brushed wall plates and twin power conduits */
+html body:has(main .arcade-intro .little-david) {
+    background:
+        radial-gradient(circle at 10px 10px, #ffe4a8 1px, #ac7132 2px, #49301c 3px, #070810 4px, transparent 5px) left bottom / 14rem 9rem,
+        linear-gradient(115deg, #ffffff08, transparent 35%, #02030a40) left bottom / 14rem 9rem,
+        radial-gradient(ellipse at top, #754db633, transparent 50rem),
+        repeating-linear-gradient(90deg, #080810 0 3px, #ffffff14 3px 4px, transparent 4px 14rem),
+        repeating-linear-gradient(0deg, #070912 0 3px, #ffffff18 3px 4px, transparent 4px 9rem),
+        repeating-linear-gradient(118deg, #ffffff04 0 1px, transparent 1px 5px),
+        linear-gradient(90deg, #101019, #29283a 50%, #101019);
+}
+body main:has(.arcade-intro .little-david) {
+    --arcade-pipe: linear-gradient(90deg, #271926, #B87333 28%, #ffd39a 40%, #86401d 68%, #301d29);
+    background:
+        var(--arcade-pipe) left .25rem top / .38rem 100% no-repeat,
+        var(--arcade-pipe) right .25rem top / .38rem 100% no-repeat,
+        radial-gradient(ellipse at top, #00e5ff12, transparent 40rem);
+}
+.arcade-page .arcade-power-rail {
+    --tube: linear-gradient(#482516, #ffc389 28%, #ba6932 46%, #492216 85%, #100e17);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    width: calc((100cqi + var(--bay-gap)) / var(--bay-count));
+    height: 3.9rem;
+    background:
+        var(--tube) center .45rem / 100% .55rem no-repeat,
+        var(--tube) center 1.48rem / 100% .42rem no-repeat,
+        var(--arcade-pipe) center bottom / .55rem 75% no-repeat,
+        linear-gradient(#060711, #272531, #090914) center .25rem / 100% 1.9rem no-repeat;
+    pointer-events: none;
+}
+.arcade-page .arcade-power-rail::before {
+    content: "";
+    display: block;
+    margin-inline: auto;
+    width: 1.35rem;
+    height: 2.4rem;
+    border-radius: .28rem;
+    background:
+        radial-gradient(circle, white 2px, var(--cab-accent) 3px, #10111b 6px, transparent 7px),
+        var(--arcade-pipe);
+    box-shadow: inset 0 3px #ffe4ae66, inset 0 -4px #27171b, 0 0 14px var(--light);
+}
+.arcade-page .arcade-power-rail::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    margin: auto;
+    width: 1.8rem;
+    height: .6rem;
+    background: var(--arcade-pipe);
+    border-top: 2px solid var(--cab-accent);
+    box-shadow: 0 -3px 10px var(--light);
+}
+body main .arcade-intro:has(.little-david) {
+    --ac-copper: linear-gradient(105deg, #68361e, #f6bd81 26%, #B87333 54%, #65311c 80%, #d89150);
+    --ac-bolt: radial-gradient(circle, #fff1cb 1px, #B87333 2px 3px, #140e1b 4px 5px, transparent 6px);
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .55rem;
+    inline-size: min(100%, 76rem);
+    min-inline-size: 0;
+    min-block-size: 0;
+    block-size: auto;
+    margin: 1rem auto 1.65rem;
+    padding: 1.55rem clamp(1rem, 3vw, 2.25rem);
+    border: 5px solid transparent;
+    border-radius: 1.4rem;
+    background:
+        var(--ac-bolt) left top / 26px 26px no-repeat,
+        var(--ac-bolt) right top / 26px 26px no-repeat,
+        var(--ac-bolt) left bottom / 26px 26px no-repeat,
+        var(--ac-bolt) right bottom / 26px 26px no-repeat,
+        repeating-linear-gradient(135deg, #ffffff04 0 2px, transparent 2px 7px) padding-box,
+        radial-gradient(ellipse, #29243B, #101019 85%) padding-box,
+        var(--ac-copper) border-box;
+    box-shadow: inset 0 0 0 3px #101019, inset 0 0 0 4px #A855F7,
+        inset 0 0 1.3rem #a855f744, 0 0 0 2px #101019, 0 .45rem 1rem #08051099;
+    text-align: center;
+    color: #f5edff;
+    overflow-wrap: anywhere;
+    container-type: inline-size;
+    min-height: 10rem;
+}
+body main .arcade-intro:has(.little-david)::before,
+body main .arcade-intro:has(.little-david)::after {
+    content: "";
+    position: absolute;
+    inset: .62rem 9% auto;
+    height: 3px;
+    border-block: 1px solid #B87333;
+    border-radius: 1rem;
+    background: linear-gradient(90deg, transparent, #00E5FF, transparent) 0 0 / 24% 100% no-repeat, #12414e;
+    box-shadow: 0 0 6px #00e5ff55;
+    pointer-events: none;
+}
+body main .arcade-intro:has(.little-david)::after {
+    inset-block: auto .62rem;
+    transform: rotate(180deg);
+}
+body main .arcade-intro:has(.little-david) :is(h1,h2,h3) {
+    margin: 0 auto;
+    padding: 0;
+    font-size: clamp(1.8rem, 5vw, 3.65rem);
+    font-weight: 900;
+    line-height: 1.24;
+    text-align: center;
+    color: #efffff;
+    text-shadow: 0 2px #51278b, 0 4px #101019, 0 0 .22em #00E5FF, 0 0 .48em #A855F7;
+}
+body main .arcade-intro :is(h1,h2,h3,.arcade-online) :is(.lang-en,.lang-ar) {
+    color: inherit;
+    text-align: center;
+}
+.arcade-intro .arcade-online {
+    order: 1;
+    font: 700 .8rem/1.5 monospace;
+    color: #39FF14;
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+}
+.arcade-intro .arcade-online::before {
+    content: "";
+    width: .48rem;
+    height: .48rem;
+    border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 8px currentColor;
+}
+/* David and the terminal share a bay, with a separate motion toggle. */
+.arcade-intro .arcade-attendant {
+    order: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    justify-items: center;
+    gap: .55rem;
+    width: min(100%, 29rem);
+    min-width: 0;
+}
+.arcade-intro .david-terminal {
+    box-sizing: border-box;
+    position: relative;
+    width: min(100%, 19rem);
+    padding: .6rem .85rem;
+    border: 1px solid #00E5FF;
+    border-radius: .85rem;
+    background: #090d19;
+    box-shadow: inset 0 0 12px #00e5ff19, 0 0 9px #00e5ff23;
+    color: #c9fcff;
+    font: .9rem/1.5 monospace;
+    text-align: start;
+}
+.arcade-intro .david-terminal::before {
+    content: "";
+    position: absolute;
+    top: -7px;
+    inset-inline-start: calc(50% - 6px);
+    width: 12px;
+    height: 12px;
+    background: #090d19;
+    border-top: 1px solid #00E5FF;
+    border-left: 1px solid #00E5FF;
+    transform: rotate(45deg);
+}
+.arcade-intro :is(.david-terminal,.arcade-online) .lang-ar {
+    font-family: var(--font-ar, sans-serif);
+    font-size: 1rem;
+}
+@container (min-width: 22rem) {
+    .arcade-intro .arcade-attendant {
+        grid-template-columns: 144px minmax(0, 1fr);
+        gap: 1rem;
+    }
+    .arcade-intro .david-terminal::before {
+        top: calc(50% - 6px);
+        inset-inline-start: -7px;
+        transform: rotate(-45deg);
+    }
+    .arcade-intro .david-terminal:dir(rtl)::before { transform: rotate(135deg); }
+}
+@media (min-width: 54rem) {
+    body main .arcade-intro:has(.little-david) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        justify-items: center;
+        align-content: center;
+        column-gap: 1.25rem;
+    }
+    .arcade-intro:has(.little-david) > :not(.arcade-attendant) { grid-column: 1; }
+    .arcade-intro .arcade-online { align-self: start; }
+    body main .arcade-intro:has(.little-david) :is(h1,h2,h3) {
+        align-self: end;
+        font-size: clamp(2rem, 4.3vw, 3.6rem);
+    }
+    .arcade-intro .arcade-attendant { grid-column: 2; grid-row: 1 / 3; }
+}
+.arcade-intro :is(.little-david, .david-motion) {
+    appearance: none;
+    box-sizing: border-box;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    box-shadow: none;
+    border-radius: .65rem;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+.arcade-intro :is(.little-david, .david-motion):focus-visible {
+    outline: 3px solid #00E5FF;
+    outline-offset: 2px;
+}
+.arcade-intro .david-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+.arcade-intro .little-david {
+    grid-area: 1 / 1;
+    position: relative;
+    width: 144px;
+    max-width: 100%;
+    height: 156px;
+    color: #00E5FF;
+}
+.arcade-intro .david-motion {
+    display: none;
+    grid-area: 1 / 1;
+    align-self: end;
+    justify-self: end;
+    z-index: 3;
+    width: 28px;
+    height: 28px;
+    color: #ffe0a3;
+}
+.arcade-intro .david-motion::before {
+    content: "";
+    display: block;
+    margin: auto;
+    box-sizing: content-box;
+    width: 4px;
+    height: 12px;
+    border-inline: 3px solid currentColor;
+}
+.arcade-intro .david-motion[aria-pressed="true"]::before {
+    width: 0;
+    height: 0;
+    border: 7px solid transparent;
+    border-left: 10px solid currentColor;
+    border-right: 0;
+}
+.arcade-intro .david-machine,
+.arcade-intro .david-machine span,
+.arcade-intro .david-machine span::before,
+.arcade-intro .david-machine span::after {
+    position: absolute;
+    box-sizing: border-box;
+    display: block;
+}
+.arcade-intro .david-machine {
+    width: 120px;
+    height: 156px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+.arcade-intro .david-head {
+    left: 13px; top: 21px; width: 94px; height: 60px;
+    border: 4px solid #B87333;
+    border-radius: 38px 38px 26px 26px;
+    background: linear-gradient(#304356, #070d1d 65%);
+    box-shadow: inset 0 4px #dce5ed77, inset 0 -3px #101827, 0 2px #060810;
+    transform-origin: 50% 95%;
+    z-index: 2;
+}
+.arcade-intro .david-head::before {
+    content: ""; top: -19px; left: 40px; width: 6px; height: 16px;
+    background: var(--ac-copper);
+}
+.arcade-intro .david-head::after {
+    content: ""; top: -24px; left: 37px; width: 12px; height: 12px;
+    border-radius: 50%; background: #39FF14; box-shadow: 0 0 9px #39FF14;
+}
+.arcade-intro .david-eyes {
+    left: 18px; top: 19px; width: 14px; height: 19px;
+    border-radius: 50%; background: currentColor;
+    box-shadow: 36px 0 currentColor, 0 0 9px currentColor, 36px 0 9px currentColor;
+}
+.arcade-intro .david-brows { inset: 0; }
+.arcade-intro .david-brows::before,
+.arcade-intro .david-brows::after {
+    content: ""; top: 11px; width: 18px; height: 4px;
+    border-radius: 5px; background: #ffcf83;
+}
+.arcade-intro .david-brows::before { left: 16px; transform: var(--brow-left, rotate(-7deg)); }
+.arcade-intro .david-brows::after { right: 16px; transform: var(--brow-right, rotate(7deg)); }
+.arcade-intro .david-smile {
+    left: 33px; top: 35px; width: 20px; height: 10px;
+    border-bottom: 3px solid #c0faff; border-radius: 50%;
+}
+.arcade-intro [data-response="worried"] { --brow-left: rotate(-22deg); --brow-right: rotate(22deg); }
+.arcade-intro [data-response="wired"] { --brow-left: translateY(-3px); --brow-right: translateY(-3px); }
+.arcade-intro [data-response="depleted"] .david-eyes { height: 10px; top: 25px; }
+.arcade-intro [data-response="skeptical"] { --brow-left: translateY(-3px) rotate(16deg); --brow-right: rotate(-13deg); }
+.arcade-intro [data-response="curious"] { --brow-right: translateY(-4px) rotate(-10deg); }
+.arcade-intro .david-body {
+    top: 82px; left: 28px; width: 64px; height: 48px;
+    border-radius: 12px 12px 17px 17px;
+    background: var(--ac-copper);
+    box-shadow: inset 0 0 0 3px #a26335, inset 0 -5px #462619;
+}
+.arcade-intro .david-keffiyeh {
+    left: 24px; top: 77px; width: 72px; height: 16px;
+    z-index: 2;
+    border-radius: 6px 6px 50% 50%;
+    border-block: 3px double #15151b;
+    background:
+        repeating-linear-gradient(45deg, transparent 0 4px, #111 4px 6px),
+        repeating-linear-gradient(-45deg, #faf9ed 0 4px, #111 4px 6px);
+}
+.arcade-intro .david-keffiyeh::after {
+    content: ""; right: -5px; top: 5px; width: 11px; height: 24px;
+    transform: rotate(-17deg);
+    background: inherit;
+    border-bottom: 4px dotted #fff;
+}
+.arcade-intro .david-flag {
+    left: 7px; top: 14px; width: 22px; height: 12px;
+    background: linear-gradient(#000 33.33%, #fff 33.33% 66.67%, #009639 66.67%);
+    box-shadow: 0 0 0 1px #34211a;
+}
+.arcade-intro .david-flag::before {
+    content: ""; inset: 0; background: #e4312b;
+    clip-path: polygon(0 0, 36% 50%, 0 100%);
+}
+.arcade-intro .david-charge {
+    left: 33px; top: 14px; width: 24px; height: 12px;
+    border: 3px solid #171725; border-radius: 3px;
+    background: repeating-linear-gradient(90deg, #39FF14 0 4px, #151626 4px 6px);
+}
+.arcade-intro .david-plate {
+    left: 10px; top: 29px; width: 44px;
+    color: #271911; background: linear-gradient(#ffebad, #d59947);
+    font: bold 10px/13px monospace;
+    letter-spacing: 1px; text-align: center; border-radius: 3px;
+    box-shadow: 0 1px 2px #1a1010;
+}
+.arcade-intro .david-arm {
+    top: 86px; left: 16px; width: 14px; height: 23px;
+    transform-origin: 50% 6px; transform: rotate(22deg);
+    background: var(--ac-copper); border-radius: 8px;
+}
+.arcade-intro .david-arm::before,
+.arcade-intro .david-forearm::before {
+    content: ""; left: -1px; top: -2px; width: 16px; height: 16px;
+    background: radial-gradient(#ffe3a1 15%, #34313e 20% 46%, #b87333 50%);
+    border-radius: 50%;
+}
+.arcade-intro .david-forearm {
+    top: 16px; left: 0; width: 14px; height: 24px;
+    background: repeating-linear-gradient(#59596f 0 3px, #222334 3px 5px);
+    transform-origin: 50% 6px; transform: rotate(-25deg);
+    border-radius: 7px;
+}
+.arcade-intro .david-forearm::after {
+    content: ""; top: 20px; left: -3px; width: 20px; height: 18px;
+    border: 5px solid #df9651; border-bottom-color: transparent;
+    border-radius: 50%;
+}
+.arcade-intro .david-wave-arm {
+    left: 90px; transform: rotate(-78deg);
+}
+.arcade-intro .david-wave-arm .david-forearm { transform: rotate(-92deg); }
+.arcade-intro .david-boots { inset: 127px 0 auto; }
+.arcade-intro .david-boots::before,
+.arcade-intro .david-boots::after {
+    content: ""; width: 28px; height: 18px;
+    background: var(--ac-copper);
+    border-radius: 10px 10px 4px 4px;
+    border-top: 4px solid #494954;
+    border-bottom: 3px solid #4d2718;
+    box-shadow: inset 0 2px #ffd09980;
+}
+.arcade-intro .david-boots::before { left: 29px; }
+.arcade-intro .david-boots::after { right: 29px; }
+.arcade-intro .david-platform {
+    left: 19px; top: 145px; height: 10px; width: 82px;
+    background: linear-gradient(#b87333, #3e3848 45%, #141421);
+    border-radius: 50% 50% 4px 4px;
+    border-bottom: 2px solid #00e5ff;
+    box-shadow: 0 2px 8px #00e5ff55;
+}
+@media (prefers-reduced-motion: no-preference) {
+    body main .arcade-intro:has(.little-david)::before,
+    body main .arcade-intro:has(.little-david)::after { animation: arcade-conduit 7s ease-in-out 3 alternate; }
+    .arcade-intro .little-david[data-david-ready] ~ .david-motion { display: block; }
+    .arcade-intro .little-david[data-david-ready] .david-wave-arm .david-forearm {
+        animation: david-wave 3s ease-in-out infinite;
+    }
+    .arcade-intro .little-david[data-david-ready] .david-eyes { animation: david-blink 9s ease-in-out infinite; }
+    .arcade-intro .little-david[data-david-ready] .david-head { animation: david-tilt 11s ease-in-out infinite; }
+    .arcade-intro .little-david[data-response] .david-head::after {
+        animation: david-signal .8s ease-out;
+    }
+    .arcade-intro .little-david[data-response] + .david-terminal {
+        animation: david-reply .85s ease-out;
+    }
+    .arcade-intro .david-charge { animation: david-pulse 3s ease-in-out 6; }
+    .arcade-intro .little-david[data-response="depleted"] .david-charge {
+        animation: david-empty 1.65s ease-in-out;
+    }
+    body main .arcade-intro:has(.david-motion[aria-pressed="true"])::before,
+    body main .arcade-intro:has(.david-motion[aria-pressed="true"])::after,
+    body main .arcade-intro .arcade-attendant:has(.david-motion[aria-pressed="true"]) .little-david :is(.david-head, .david-eyes, .david-charge, .david-forearm) {
+        animation-play-state: paused;
+    }
+}
+@keyframes arcade-conduit { to { background-position: 100% 0; } }
+@keyframes david-blink {
+    0%, 28%, 32%, 86%, 90%, 100% { transform: scaleY(1); }
+    30%, 88% { transform: scaleY(.08); }
+}
+@keyframes david-tilt {
+    0%, 31%, 53%, 100% { transform: rotate(0); }
+    39%, 44% { transform: rotate(-5deg); }
+}
+@keyframes david-wave {
+    0%, 26.67%, 100% { transform: rotate(-92deg); }
+    6%, 19% { transform: rotate(-114deg); }
+    13% { transform: rotate(-82deg); }
+}
+@keyframes david-signal {
+    36% { box-shadow: 0 0 6px white, 0 0 16px #39FF14; }
+}
+@keyframes david-reply {
+    30% { box-shadow: inset 0 0 16px #00e5ff38, 0 0 14px #00e5ff77; }
+}
+@keyframes david-empty {
+    10%, 77% { background: #24302d; box-shadow: none; }
+}
+@keyframes david-pulse { 50% { background-position: 6px 0; box-shadow: 0 0 8px #39FF14; } }
+/* End of electric arcade entrance */
+
