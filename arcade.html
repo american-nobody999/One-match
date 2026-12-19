@@ -1,7 +1,7 @@
 <!--
    Author: Leslie Brockman
    Date: 10-21-2026
-   Date modified: 12-11-2026
+   Date modified: 12-18-2026
 -->
 <!DOCTYPE html>
 <html lang="en">
@@ -55,6 +55,46 @@
   </header>
   <main class="arcade-main" aria-labelledby="arcade-title">
     <section class="arcade-intro">
+        <!-- David and the entrance status -->
+        <div class="arcade-attendant">
+          <button type="button" class="little-david" aria-controls="david-dialogue">
+            <span class="david-label">
+              <span class="lang-en" lang="en" dir="ltr">Talk to Little David</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">تحدّث مع ديفيد الصغير</span>
+            </span>
+            <span class="david-machine" aria-hidden="true" dir="ltr">
+              <span class="david-head">
+                <span class="david-brows"></span>
+                <span class="david-eyes"></span>
+                <span class="david-smile"></span>
+              </span>
+              <span class="david-arm"><span class="david-forearm"></span></span>
+              <span class="david-arm david-wave-arm"><span class="david-forearm"></span></span>
+              <span class="david-body">
+                <span class="david-flag"></span>
+                <span class="david-charge"></span>
+                <span class="david-plate">DAVID</span>
+              </span>
+              <span class="david-keffiyeh"></span>
+              <span class="david-boots"></span>
+              <span class="david-platform"></span>
+            </span>
+          </button>
+          <div class="david-terminal" id="david-dialogue" role="status" aria-live="polite" aria-atomic="true">
+            <span class="lang-en" lang="en" dir="ltr">Unlimited play. Unlimited ridiculousness. Limited AI credits.</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">لعب بلا حدود. عبث بلا حدود. رصيد ذكاء اصطناعي محدود.</span>
+          </div>
+          <button class="david-motion" type="button" aria-pressed="false">
+            <span class="david-label">
+              <span class="lang-en" lang="en" dir="ltr">Pause arcade entrance motion</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">إيقاف حركة مدخل الصالة مؤقتًا</span>
+            </span>
+          </button>
+        </div>
+        <div class="arcade-online">
+          <span class="lang-en" lang="en" dir="ltr">SYSTEM ONLINE.</span>
+          <span class="lang-ar hidden" lang="ar" dir="rtl">النظام متصل.</span>
+        </div>
       <h1 id="arcade-title">
         <span class="lang-en">Leslie's Arcade</span>
         <span class="lang-ar hidden" lang="ar" dir="rtl">ألعاب ليزلي</span>
@@ -76,14 +116,25 @@
           <div class="arcade-game-media">
             <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/flip.jpg" alt="Flipping the World for Palestine arcade game artwork" loading="lazy">
           </div>
+          <div class="arcade-power-rail" aria-hidden="true"></div>
           <div class="arcade-control-panel" aria-hidden="true">
             <span class="arcade-joystick"></span>
             <span class="arcade-control-buttons"><span></span><span></span><span></span></span>
           </div>
-          <p>
+          <details class="cabinet-info">
+            <summary>
+              <span class="lang-en" lang="en">Game info</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">معلومات اللعبة</span>
+            </summary>
+            <p>
             <span class="lang-en">A card-guessing game that takes players on a journey around the world, exploring countries and landmarks. This game is brought to you by the Myuz Center for Psychological Support — Gaza.</span>
             <span class="lang-ar hidden" lang="ar" dir="rtl">لعبة تخمين بطاقات تأخذ اللاعبين في رحلة حول العالم لاستكشاف البلدان والمعالم. هذه اللعبة مقدّمة لكم من مركز ميوز للدعم النفسي — غزة.</span>
-          </p>
+            </p>
+          </details>
+          <div class="cabinet-housing" aria-hidden="true">
+            <span class="cabinet-vent"></span>
+            <span class="cabinet-coin"></span>
+          </div>
           <a class="site-button arcade-launch" href="flip.html" aria-labelledby="arcade-game-01-play arcade-game-01-title">
             <span id="arcade-game-01-play"><span class="lang-en">PLAY GAME</span><span class="lang-ar hidden" lang="ar" dir="rtl">العب الآن</span></span>
           </a>
@@ -97,14 +148,25 @@
           <div class="arcade-game-media">
             <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/rock.jpg" alt="Rocks arcade game artwork featuring a slingshot" loading="lazy">
           </div>
+          <div class="arcade-power-rail" aria-hidden="true"></div>
           <div class="arcade-control-panel" aria-hidden="true">
             <span class="arcade-joystick"></span>
             <span class="arcade-control-buttons"><span></span><span></span><span></span></span>
           </div>
-          <p>
+          <details class="cabinet-info">
+            <summary>
+              <span class="lang-en" lang="en">Game info</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">معلومات اللعبة</span>
+            </summary>
+            <p>
             <span class="lang-en">Rock out with the Humanitarians!</span>
             <span class="lang-ar hidden" lang="ar" dir="rtl">انطلقوا بحماس مع أصحاب المبادرات الإنسانية!</span>
-          </p>
+            </p>
+          </details>
+          <div class="cabinet-housing" aria-hidden="true">
+            <span class="cabinet-vent"></span>
+            <span class="cabinet-coin"></span>
+          </div>
           <a class="site-button arcade-launch" href="rocks.html" aria-labelledby="arcade-game-02-play arcade-game-02-title">
             <span id="arcade-game-02-play"><span class="lang-en">PLAY GAME</span><span class="lang-ar hidden" lang="ar" dir="rtl">العب الآن</span></span>
           </a>
@@ -118,14 +180,25 @@
           <div class="arcade-game-media">
             <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/cosmos.png" alt="Cosmic Free Advice arcade game artwork" loading="lazy">
           </div>
+          <div class="arcade-power-rail" aria-hidden="true"></div>
           <div class="arcade-control-panel" aria-hidden="true">
             <span class="arcade-joystick"></span>
             <span class="arcade-control-buttons"><span></span><span></span><span></span></span>
           </div>
-          <p>
+          <details class="cabinet-info">
+            <summary>
+              <span class="lang-en" lang="en">Game info</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">معلومات اللعبة</span>
+            </summary>
+            <p>
             <span class="lang-en">Consult the cosmos! Receive mysterious advice from a Victorian fortune machine. Questionable qualifications. Absolutely no refunds.</span>
             <span class="lang-ar hidden" lang="ar" dir="rtl">استشر الكون! احصل على نصائح غامضة من آلة تنبؤات فيكتورية. مؤهلات مشكوك فيها، ولا استرداد للأموال إطلاقًا.</span>
-          </p>
+            </p>
+          </details>
+          <div class="cabinet-housing" aria-hidden="true">
+            <span class="cabinet-vent"></span>
+            <span class="cabinet-coin"></span>
+          </div>
           <a class="site-button arcade-launch" href="cosmic-oracle.html" aria-labelledby="arcade-game-03-play arcade-game-03-title">
             <span id="arcade-game-03-play"><span class="lang-en">PLAY GAME</span><span class="lang-ar hidden" lang="ar" dir="rtl">العب الآن</span></span>
           </a>
@@ -139,14 +212,25 @@
           <div class="arcade-game-media">
             <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/sail.png" alt="Sailing to Gaza humanitarian adventure arcade game artwork." loading="lazy">
           </div>
+          <div class="arcade-power-rail" aria-hidden="true"></div>
           <div class="arcade-control-panel" aria-hidden="true">
             <span class="arcade-joystick"></span>
             <span class="arcade-control-buttons"><span></span><span></span><span></span></span>
           </div>
-          <p>
+          <details class="cabinet-info">
+            <summary>
+              <span class="lang-en" lang="en">Game info</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">معلومات اللعبة</span>
+            </summary>
+            <p>
             <span class="lang-en">Choose your boat, collect peace signs, and navigate the Mediterranean to deliver humanitarian aid to Gaza. All aboard, Captain!</span>
             <span class="lang-ar hidden" lang="ar" dir="rtl">اختر قاربك، واجمع رموز السلام، وأبحر عبر البحر الأبيض المتوسط لإيصال المساعدات الإنسانية إلى غزة. هيا بنا يا قبطان!</span>
-          </p>
+            </p>
+          </details>
+          <div class="cabinet-housing" aria-hidden="true">
+            <span class="cabinet-vent"></span>
+            <span class="cabinet-coin"></span>
+          </div>
           <a class="site-button arcade-launch" href="sailing-gaza.html" aria-labelledby="arcade-game-04-play arcade-game-04-title">
             <span id="arcade-game-04-play"><span class="lang-en">PLAY GAME</span><span class="lang-ar hidden" lang="ar" dir="rtl">العب الآن</span></span>
           </a>
@@ -157,12 +241,10 @@
             <span class="lang-en">Drinking Games</span>
             <span class="lang-ar hidden" lang="ar" dir="rtl">ألعاب الشرب</span>
           </h3>
-          <div class="arcade-game-media">
+          <div class="lounge-doorway">
+            <div class="arcade-game-media">
             <img src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/shots.png" alt="Drinking Games / ألعاب الشرب" loading="lazy">
-          </div>
-          <div class="arcade-control-panel" aria-hidden="true">
-            <span class="arcade-joystick"></span>
-            <span class="arcade-control-buttons"><span></span><span></span><span></span></span>
+            </div>
           </div>
           <p>
             <span class="lang-en">Political satire, questionable humor, music, and a little ridiculousness.</span>
@@ -227,5 +309,6 @@
         </div>
   </footer>
   <script src="js/main.js"></script>
+  <script src="js/arcade.js" defer></script>
 </body>
 </html>
