@@ -1,7 +1,7 @@
 
 /* Author: Leslie Brockman
-   Date modified: 12-18-2026 */
-/* Index only. Keep the shared mobile menu above the machinery. */
+   Date modified: 12-20-2026 */
+/* Description: CSS for styling the main index page and shared elements. */
 
 @media (max-width: 768px) {
     .home-page .site-header[data-global-chrome] .menu-toggle {
@@ -632,6 +632,10 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
     --corner: radial-gradient(circle at top left, #ae773b 4px, transparent 5px 10px, #d9a35f 11px 12px, transparent 13px);
     background: var(--corner) top left / 16px 16px no-repeat,
         radial-gradient(circle at top right, #ae773b 4px, transparent 5px 10px, #d9a35f 11px 12px, transparent 13px) top right / 16px 16px no-repeat,
+        linear-gradient(135deg,
+            rgba(50, 213, 204, 0.28),
+            rgba(66, 107, 206, 0.12) 50%,
+            rgba(177, 138, 255, 0.28)),
         linear-gradient(#100604c9, #33110777 55%, #150503a6), var(--wood);
     box-shadow: inset 0 7px 15px #050100d9, 0 2px #ba7c49;
     text-decoration: none;
@@ -1002,6 +1006,40 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
 .headquarters .weekly-dispatch-image { height: clamp(14rem, 24vw, 21rem); object-fit: contain; }
 .headquarters .weekly-dispatch-description { margin-block: .55rem; }
 .headquarters .weekly-dispatch-headline { color: #fff3d2; }
+
+/* Keep the logo box the same size in the height probe and the live card. */
+.headquarters [data-dispatch-card="gaza-center"] {
+    direction: inherit;
+}
+.headquarters [data-dispatch-card="gaza-center"] .weekly-dispatch-info {
+    min-width: 0;
+    text-align: center;
+}
+.headquarters [data-dispatch-card="gaza-center"] .weekly-dispatch-headline {
+    text-align: center;
+    text-wrap: balance;
+    margin-block: 0 .65rem;
+}
+.headquarters [data-dispatch-card="gaza-center"] .weekly-dispatch-logo {
+    display: block;
+    width: min(100%, 9rem);
+    height: clamp(5rem, 10vw, 8rem);
+    object-fit: contain;
+    margin: 0 auto .85rem;
+    filter: drop-shadow(0 3px 4px #130c0870);
+}
+.headquarters [data-dispatch-card="gaza-center"] .weekly-dispatch-links {
+    justify-content: center;
+}
+.headquarters [data-dispatch-card="gaza-center"] .weekly-dispatch-link {
+    border: 2px solid #c5a45d;
+    min-height: 44px;
+    padding-inline: 1.4rem;
+}
+.headquarters [data-dispatch-card="gaza-center"] .weekly-dispatch-link:focus-visible {
+    outline: 3px solid #ffdf94;
+    outline-offset: 4px;
+}
 .headquarters :is(.weekly-dispatch-week,.weekly-dispatch-organization) { color: #95f3bd; }
 .headquarters .dispatch-controls { margin-block: .85rem .25rem; gap: .8rem; }
 .headquarters .dispatch-controls button {
