@@ -1,7 +1,7 @@
 'use strict';
 //Author: Leslie Brockman
 //Date: 12-11-2026
-// Date Modified: 12-18-2026
+// Date Modified: 12-20-2026
 document.addEventListener('DOMContentLoaded', () => {
     const main = document.querySelector('.home-page .headquarters');
     if (!main) return;
