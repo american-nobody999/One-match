@@ -1,0 +1,886 @@
+
+<!-- Author: Leslie Brockman -->
+<!-- Date modified: 12-20-2026 -->
+<!-- Description: Gaza Center for Psychological Support main page HTML -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="American Nobody999">
+  <title>Gaza Center for Psychological Support | MPGA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Amiri:wght@700&amp;family=Cinzel+Decorative:wght@700&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;600;700&amp;family=Uncial+Antiqua&amp;family=Orbitron:wght@400;700;900&amp;family=Rye&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles2.css">
+  <link rel="stylesheet" href="styles/gaza-center.css">
+</head>
+<body class="gaza-center arcade-page">
+  <header class="site-header" data-global-chrome>
+    <div class="header-container">
+      <div class="header-logo mpga-wordmark">
+        <svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg><span>MPGA</span><svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg>
+      </div>
+      <div class="header-center">
+        <h1 class="site-title state-title">
+          <span class="lang-en" lang="en" dir="ltr">State of Palestine</span>
+          <span class="lang-ar" lang="ar" dir="rtl">دولة فلسطين</span>
+        </h1>
+        <nav id="gc-navigation" class="main-nav" aria-label="Main navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-btn">
+              <span class="lang-en" lang="en" dir="ltr">Home</span>
+          <span class="lang-ar" lang="ar" dir="rtl">الرئيسية</span>
+            </a></li>
+            <li><a href="mpga.html" class="nav-btn">
+              <span class="lang-en" lang="en" dir="ltr">MPGA</span>
+          <span class="lang-ar" lang="ar" dir="rtl">MPGA</span>
+            </a></li>
+            <li><a href="about.html" class="nav-btn">
+              <span class="lang-en" lang="en" dir="ltr">About Us</span>
+          <span class="lang-ar" lang="ar" dir="rtl">من نحن</span>
+            </a></li>
+          </ul>
+        </nav>
+      </div>
+      <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+        English | العربية
+      </button>
+      <button id="menu-toggle" class="menu-toggle" aria-controls="gc-navigation" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main class="gc-room">
+    <div class="gc-interior">
+    <div class="gc-drape" aria-hidden="true">
+          <svg class="gc-david" viewBox="0 0 158 166" aria-hidden="true" focusable="false">
+            <path d="M71 26V10"/>
+            <circle cx="71" cy="10" r="7" fill="#79bdb5"/>
+            <g fill="#e1a16e">
+              <path d="M45 98Q16 100 22 134L33 132Q30 114 47 112"/>
+              <g class="gc-wave">
+                <path d="M97 98L125 109L134 76L122 73L116 93L100 86Z"/>
+                <circle cx="121" cy="101" r="7" fill="#f4d66d"/>
+                <path d="M121 77Q108 62 116 60L123 65L128 51Q135 47 134 63L142 56Q152 56 135 78Z"/>
+              </g>
+              <rect x="40" y="83" width="65" height="61" rx="14"/>
+              <path d="M64 144V159H33Q32 143 49 143ZM80 144V159H112Q113 143 96 143Z"/>
+              <rect x="21" y="22" width="100" height="66" rx="26"/>
+            </g>
+            <rect x="28" y="29" width="86" height="52" rx="20" fill="#283f57"/>
+            <path d="M44 42l12-3m30 0 12 3" stroke="#f4d66d"/>
+            <path d="M50 52v5m42-5v5" stroke="#acf1dc" stroke-width="9"/>
+            <path d="M60 65q11 12 22 0" stroke="#fff4df"/>
+            <path fill="#fff4df" d="M36 86Q70 93 106 86L99 99L84 100L59 110L39 98Z"/>
+            <path d="M43 91l12 11 10-10 10 9 11-10 8 6M48 98l7-6 11 10"/>
+            <g stroke="none">
+              <path fill="#222" d="M54 113h36v6H54z"/>
+              <path fill="#fff" d="M54 119h36v6H54z"/>
+              <path fill="#007a3d" d="M54 125h36v6H54z"/>
+              <path fill="#ce1126" d="M54 113l18 9-18 9Z"/>
+              <path fill="#fff4df" d="M14 24q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11"/>
+            </g>
+          </svg>
+      <div class="gc-fabric">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+          <path d="M100 0 94 18 81 36 60 52 33 62 58 81 86 98" fill="none" stroke="#E5C47B" stroke-width="5" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
+      <svg class="gc-tassel" viewBox="0 0 32 64" fill="none" stroke-linecap="round" focusable="false">
+        <path d="M8 3Q2 14 16 28M17 3Q24 16 16 28" stroke="#E5C47B" stroke-width="3"/>
+        <path d="M12 31Q11 43 4 57Q15 63 28 57Q21 42 20 31Z" fill="#E5C47B"/>
+        <path d="M15 36L11 56M18 36L20 57" stroke="#F4D995" stroke-width="2"/>
+        <circle cx="16" cy="28" r="6" fill="#F4D995"/>
+        <path d="M11 34H21" stroke="#B28548" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="gc-drape gc-right" aria-hidden="true">
+      <div class="gc-fabric">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+          <path d="M100 0 94 18 81 36 60 52 33 62 58 81 86 98" fill="none" stroke="#E5C47B" stroke-width="5" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
+      <svg class="gc-tassel" viewBox="0 0 32 64" fill="none" stroke-linecap="round" focusable="false">
+        <path d="M8 3Q2 14 16 28M17 3Q24 16 16 28" stroke="#E5C47B" stroke-width="3"/>
+        <path d="M12 31Q11 43 4 57Q15 63 28 57Q21 42 20 31Z" fill="#E5C47B"/>
+        <path d="M15 36L11 56M18 36L20 57" stroke="#F4D995" stroke-width="2"/>
+        <circle cx="16" cy="28" r="6" fill="#F4D995"/>
+        <path d="M11 34H21" stroke="#B28548" stroke-width="3"/>
+      </svg>
+    </div>
+    <section class="gc-wall" aria-labelledby="gc-title">
+      <div class="gc-welcome-sign">
+        <svg class="gc-trim" aria-hidden="true" focusable="false">
+          <rect width="200%" height="8" transform="scale(.5)" fill="url(#gc-stitches)"/>
+        </svg>
+        <svg class="gc-trim gc-trim-bottom" aria-hidden="true" focusable="false">
+          <rect width="200%" height="8" transform="scale(.5)" fill="url(#gc-stitches)"/>
+        </svg>
+        <img class="gc-logo" src="https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/center/center.jpg" alt="" fetchpriority="high">
+        <h2 id="gc-title">
+          <span class="lang-en" lang="en" dir="ltr">Gaza Center for Psychological Support</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">مركز غزة للدعم النفسي</span>
+        </h2>
+        <svg class="gc-welcome-sprig" viewBox="-1 -21 38 25" aria-hidden="true" focusable="false">
+          <use href="#gc-sprig"/>
+        </svg>
+        <p class="gc-motto">
+          <span class="lang-en" lang="en" dir="ltr">Every Child Deserves a Childhood</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">لكل طفل الحق في أن يعيش طفولته</span>
+        </p>
+        <details class="gc-booklet">
+          <summary>
+            <svg viewBox="0 0 36 18" aria-hidden="true" focusable="false">
+              <use href="#gc-flag"/>
+            </svg>
+            <span class="lang-en" lang="en" dir="ltr">(Click me!)</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">(اضغط هنا!)</span>
+          </summary>
+          <div class="gc-pages">
+            <svg class="gc-welcome-sprig" viewBox="-1 -21 38 25" aria-hidden="true" focusable="false">
+              <use href="#gc-sprig"/>
+            </svg>
+          <p class="gc-intro">
+            <span class="lang-en" lang="en" dir="ltr">Inspired by the work of Ahmed Myuz and the Gaza Center for Psychological Support, American Nobody is developing a virtual children's center where children can learn, play, explore and express themselves at their own pace. Our goal is to complement the center's work through accessible educational activities, creative expression and gentle sensory play.</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">استلهامًا من عمل أحمد ميوز ومركز غزة للدعم النفسي، تعمل أمريكان نوبودي على تطوير مركز افتراضي للأطفال، يتيح لهم التعلم واللعب والاستكشاف والتعبير عن أنفسهم بالوتيرة التي تناسبهم. ويهدف المشروع إلى دعم جهود المركز من خلال أنشطة تعليمية ميسّرة والتعبير الإبداعي واللعب الحسي الهادئ.</span>
+          </p>
+          </div>
+        </details>
+      </div>
+      <div class="gc-spaces">
+        <svg class="gc-paint gc-dolphin" viewBox="0 0 150 90" aria-hidden="true" focusable="false">
+          <path fill="#83b8d1" d="M28 63C35 48 39 36 57 25Q63 10 80 6L77 20C96 15 118 19 126 37L143 41Q149 52 121 53Q104 67 76 55Q52 44 32 70L17 83L18 69Q6 65 4 52Q18 51 28 63Z"/>
+          <path fill="#fff4df" stroke="none" d="M39 59Q57 34 92 48Q108 54 126 47Q108 65 76 53Q55 44 39 59"/>
+          <path fill="#6098ae" d="M85 47Q81 67 60 70L68 49"/>
+          <path d="M112 44q7 7 19 2"/>
+          <circle cx="109" cy="34" r="5" fill="#233e51"/>
+          <g stroke="none">
+            <path d="M39 52Q59 17 96 23Q65 24 39 52M58 33Q80 21 94 28Q77 25 58 33" fill="#bfdfeb" opacity=".8"/>
+            <path d="M47 53q14-13 34-7Q60 45 47 53M89 53q11 5 24 0-12 8-24 0" fill="#fff4df" opacity=".65"/>
+            <path d="M24 40Q9 36 16 27Q22 25 24 40M31 31Q22 14 32 15Q39 17 31 31M39 36q4-13 10-9 3 5-10 9" fill="#609ab7"/>
+            <path d="M17 30l4 6m9-18 1 8m11 7 4-4" stroke="#fff4df" stroke-width="1.6"/>
+          <g fill="#67c9eb" stroke="#41677b" stroke-width="1.1">
+            <path d="M8 41Q0 39 4 32Q11 34 8 41M44 18Q41 9 49 8Q52 15 44 18M126 23Q126 13 134 14Q136 21 126 23"/>
+            <circle cx="119" cy="14" r="2" fill="#c9f3ff"/>
+          </g>
+          </g>
+        </svg>
+        <figure class="gc-discovery">
+          <svg class="gc-furniture" viewBox="-10 0 280 168" aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round">
+            <defs>
+              <!-- Shared matte materials, all in local illustration coordinates. -->
+              <pattern id="gc-grain" patternUnits="userSpaceOnUse" width="72" height="16">
+                <path d="M0 4Q12 2 23 5T50 5L72 4M0 12Q16 14 34 11T72 12M16 8q9 3 20 0t23 0" fill="none" stroke="#815034" stroke-opacity=".27" stroke-width=".85"/>
+                <path d="M4 6q8-2 17 1m22 6 24-1" stroke="#fff4df" stroke-opacity=".48" fill="none"/>
+              </pattern>
+              <linearGradient id="gc-timber" x2="0" y2="1">
+                <stop stop-color="#f1cfa2"/><stop offset=".68" stop-color="#ddb78c"/><stop offset="1" stop-color="#c99364"/>
+              </linearGradient>
+              <linearGradient id="gc-padding" x2="0" y2="1">
+                <stop stop-color="#fff4df" stop-opacity=".35"/><stop offset=".4" stop-color="#fff4df" stop-opacity="0"/>
+                <stop offset="1" stop-color="#412856" stop-opacity=".23"/>
+              </linearGradient>
+              <radialGradient id="gc-contact">
+                <stop stop-color="#302038" stop-opacity=".44"/><stop offset="1" stop-color="#302038" stop-opacity="0"/>
+              </radialGradient>
+              <g id="gc-platform">
+                <path d="M-8 148H268v9q0 6-6 6H-2q-6 0-6-6Z" fill="#956c4d"/>
+                <rect x="-7" y="149" width="274" height="10" rx="3" fill="#bf9367"/>
+                <path d="M-8 149l24-28h228l24 28Z" fill="url(#gc-timber)"/>
+                <path d="M-5 146l18-21h234l19 21v12H-5Z" fill="url(#gc-grain)"/>
+                <path d="M-5 149h270" stroke="#fff4df" stroke-width="2"/>
+                <path d="M8 137h244M74 150v9m112-9v9" stroke="#956c4d" stroke-opacity=".45"/>
+              </g>
+              <g id="gc-flag">
+                <path fill="#000" d="M0 0h36v6H0z"/>
+                <path fill="#fff" d="M0 6h36v6H0z"/>
+                <path fill="#007a3d" d="M0 12h36v6H0z"/>
+                <path fill="#ce1126" d="M0 0l12 9-12 9Z"/>
+              </g>
+              <!-- Original stepped diamonds with alternating cross stitches. -->
+              <pattern id="gc-stitches" width="16" height="8" patternUnits="userSpaceOnUse">
+                <path fill="#FFF4DF" d="M0 0h16v8H0Z"/>
+                <path fill="#C95155" d="M3 0h2v2h2v1h1v2H7v1H5v2H3V6H1V5H0V3h1V2h2Z"/>
+                <path fill="#25282A" d="M3 3h2v2H3Z"/>
+                <path stroke="#34815B" stroke-width="1.5" d="M10 2l4 4m0-4-4 4"/>
+              </pattern>
+              <g id="gc-sprig">
+                <path d="M0 0Q15-3 27-16" stroke="#596C43" stroke-width="1.6" fill="none"/>
+                <path fill="#788B58" d="M7-2Q1-7 3-13Q10-10 7-2M18-8Q13-14 17-19Q22-14 18-8M23-12Q29-22 35-19Q33-13 23-12"/>
+                <path fill="#A4B58B" d="M9-3Q17-5 21 1Q13 4 9-3M20-10Q28-12 33-6Q25-4 20-10"/>
+                <circle cx="13" cy="-7" r="2" fill="#414C36"/>
+              </g>
+              <radialGradient id="gc-earth-light" cx=".34" cy=".26" r=".76">
+                <stop stop-color="#fff4df" stop-opacity=".35"/>
+                <stop offset=".56" stop-color="#fff4df" stop-opacity="0"/>
+                <stop offset="1" stop-color="#163853" stop-opacity=".5"/>
+              </radialGradient>
+              <clipPath id="gc-earth-edge"><circle cx="65" cy="33" r="29"/></clipPath>
+            </defs>
+            <!-- MPGA Quarters navigation chart from ticket.html -->
+            <g transform="translate(105 23) rotate(-4 40 22.5)">
+              <rect x="-4" y="-2" width="88" height="53" rx="5" fill="#21577a"/>
+              <rect x="-4" y="-4" width="88" height="53" rx="5" fill="#369DD8"/>
+              <path d="M0-2Q32-3 78-2M-2 3V42" fill="none" stroke="#a3e4fa"/>
+              <path d="M1 47h.1M79 47h.1" stroke="#F8D447" stroke-width="2"/>
+              <svg class="desk-chart-map" width="80" height="45" viewBox="0 0 320 180" aria-hidden="true" focusable="false">
+                <rect class="desk-map-sea" x="1" y="1" width="318" height="178" rx="2"/>
+                <g class="desk-map-land">
+                  <!-- Southern Italy, the Adriatic, Greece, Anatolia and the Levant. -->
+                  <path d="M1 1H319V147L301 157Q303 147 309 139L312 117L316 102L309 91L311 76L301 82L294 71L277 76L258 72L245 76L234 71L226 68L219 56L212 53L209 41L198 35L184 40L179 48L169 43L163 49L165 59L174 65L170 77L162 72L154 80L149 73L142 70L151 61L143 58L134 48L126 38L119 30L102 20L88 7L73 1H56L63 12L76 23L91 31L102 39L107 51L98 47L91 42L88 53L78 64L74 59L82 48L77 39L67 32L58 23L49 13L44 1Z"/>
+                  <!-- North African coast, from Tunisia to the Nile Delta and Sinai. -->
+                  <path d="M1 91L13 82L24 82L19 94L25 102L23 114L35 125L50 128L61 136L72 136L85 143L98 148L115 147L127 133L140 130L156 135L175 137L195 143L214 144L235 147L250 141L263 141L277 148L286 149L301 157L319 147V179H1Z"/>
+                  <path d="M43 62L57 58L76 61L69 70L65 79L58 75L49 70Z M172 96L184 94L194 97L206 96L214 101L200 104L186 102L177 104Z M264 104L274 101L286 102L297 96L291 105L280 111L269 109Z"/>
+                  <path class="desk-map-minor" d="M187 72L191 70L194 74L190 77Z M202 78L207 77L208 81L203 83Z M221 87L227 85L227 89L222 91Z"/>
+                </g>
+                <path class="desk-map-grid" d="M40 2V178M80 2V178M120 2V178M160 2V178M200 2V178M240 2V178M280 2V178M2 36H318M2 72H318M2 108H318M2 144H318"/>
+                <path class="desk-map-rhumbs" d="M39 82L244 132M39 82L118 8M39 82L109 157M39 82L225 67"/>
+                <g class="desk-map-rose" transform="translate(39 82)">
+                  <circle r="15" fill="none"/>
+                  <path d="M0-19L3-3L19 0L3 3L0 19L-3 3L-19 0L-3-3Z"/>
+                  <circle r="2.3"/>
+                </g>
+                <g class="desk-map-gaza">
+                  <circle cx="301" cy="157" r="8.5" fill="none"/>
+                  <path d="M301 157L301 143L308 145L301 148M294 150L281 128" fill="none"/>
+                  <text class="lang-en" lang="en" x="278" y="126" text-anchor="end">Gaza</text>
+                  <text class="lang-ar hidden" lang="ar" x="256" y="126" text-anchor="start" direction="rtl">غزة</text>
+                </g>
+              </svg>
+            </g>
+            <use href="#gc-platform"/>
+            <ellipse cx="130" cy="138" rx="121" ry="10" fill="url(#gc-contact)"/>
+            <defs>
+              <path id="gc-story-front" d="M23 82Q126 88 237 81L232 129Q225 141 197 136Q133 146 63 136Q24 143 26 128Z"/>
+              <path id="gc-story-lip" d="M18 75Q82 77 127 75T242 75C254 74 254 88 242 88Q124 94 18 88C6 88 7 74 18 75Z"/>
+              <path id="gc-story-star" d="M0-7L2-2L7-2L3 1L4 6L0 3L-5 6L-3 1L-7-2L-2-2Z" fill="#F8D447" stroke="#fff1a0"/>
+            </defs>
+            <g id="gc-story-shelf">
+              <use href="#gc-story-front" fill="#663921" stroke="#914f29" stroke-width="4"/>
+              <use href="#gc-story-front" fill="url(#gc-grain)" opacity=".65"/>
+              <path d="M34 129Q125 144 226 128" fill="none" stroke="#65B94F" stroke-width="5"/>
+              <path d="M39 128Q131 141 221 127" fill="none" stroke="#c3ed80"/>
+              <g fill="url(#gc-timber)" stroke="#90552d" stroke-width="2">
+                <path d="M19 83Q28 106 17 129C9 144 44 146 39 131Q33 110 43 83Z"/>
+                <path d="M217 83Q230 109 219 132C215 146 250 142 242 128Q231 109 243 82Z"/>
+              </g>
+              <path d="M26 92Q31 108 24 129M233 92Q226 111 235 130" stroke="#fff1bb" fill="none" stroke-width="2"/>
+              <path d="M22 133l12 1M225 134l12-2" stroke="#369DD8" stroke-width="7"/>
+              <use href="#gc-story-lip" fill="url(#gc-timber)" stroke="#90552d" stroke-width="2"/>
+              <use href="#gc-story-lip" fill="url(#gc-grain)"/>
+              <path d="M17 85Q129 91 243 85" stroke="#369DD8" stroke-width="5" fill="none"/>
+              <path d="M17 78Q127 80 243 77" stroke="#fff3ba" stroke-width="2" fill="none"/>
+              <use href="#gc-story-star" transform="translate(29 105) rotate(-13)"/>
+              <use href="#gc-story-star" transform="translate(231 103) rotate(16)"/>
+              <use href="#gc-story-star" transform="translate(128 82) scale(.7)"/>
+            </g>
+            <!-- Brass meridian, turned wooden foot and shaded globe. -->
+            <g transform="translate(24.4 17) scale(.8)">
+            <ellipse cx="65" cy="74" rx="30" ry="3" fill="url(#gc-contact)"/>
+            <path d="M65 64v8" stroke="#805b44" stroke-width="7"/>
+            <path d="M42 74q23-10 46 0Z" fill="url(#gc-timber)" stroke="#805b44" stroke-width="2"/>
+            <path d="M77 2C34-12 10 48 53 64M77 2L53 64" stroke="#966837" stroke-width="3.5" fill="none"/>
+            <path d="M75 2C36-10 14 46 53 63" stroke="#f4d995" stroke-width="1.3" fill="none"/>
+            <g clip-path="url(#gc-earth-edge)">
+              <circle cx="65" cy="33" r="29" fill="#5097b9"/>
+              <g class="gc-land-scroll">
+                <g id="gc-land-strip">
+                  <path fill="#a9c779" d="M34 21l8-10 9-1 4 6-6 5-4 6 2 5-6-4Z M44 32l7 1 8 6-5 7-3 10-4-13-5-5Z M51 6l10-3 2 7-6 5Z M62 23l3-6 6-2 3-7 12 3 11 9-4 12-6-3-4 8-4-10-7-3-5 2Z"/>
+                  <path fill="#d8c77e" d="M62 26l11 1 4 7 6 1-6 7-2 8-6 4-3-13-7-2-2-7Z M80 43l2 2-2 5Z"/>
+                  <path fill="#a9c779" d="M90 45l8-5 6 7-3 5-6-2-5 1Z M95 35l7 2-1 2-6-1Z"/>
+                </g>
+                <use href="#gc-land-strip" x="83"/>
+              </g>
+              <g fill="none" stroke="#fff4df" opacity=".55" transform="rotate(21 65 33)">
+                <ellipse cx="65" cy="33" rx="15" ry="29"/>
+                <path d="M35 33h60M39 18q26 8 52 0M39 48q26-8 52 0M65 3v60"/>
+              </g>
+              <circle cx="65" cy="33" r="29" fill="url(#gc-earth-light)"/>
+            </g>
+            <circle cx="65" cy="33" r="29" fill="none" stroke="#285d77" stroke-width="1.5"/>
+            <path d="M210 73V35m-10 38h20" stroke="#805b44" stroke-width="3"/>
+            <g transform="translate(211 36)">
+              <use class="gc-shelf-cloth" href="#gc-flag"/>
+            </g>
+            </g>
+          </svg>
+          <figcaption class="gc-plaque">
+            <button type="button" class="gc-shelf-trigger" data-announcement="globe">
+              <span class="lang-en" lang="en" dir="ltr">Flipping 🌍 for 🇵🇸</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">نقلب 🌍 من أجل 🇵🇸</span>
+            </button>
+          </figcaption>
+        </figure>
+        <div class="gc-backdrop">
+          <figure class="gc-chalk">
+            <a class="gc-big-top" href="circus.html">
+              <svg viewBox="0 0 360 212" aria-hidden="true" focusable="false" fill="none" stroke="#fff4df" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                <defs>
+                  <pattern id="gc-chalk-dust" width="17" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+                    <path d="M1 2h10m-5 4h9M2 10h5" stroke-width="1.3" opacity=".43"/>
+                    <path d="M3 6h1m10 5h1" stroke-width="2" opacity=".7"/>
+                  </pattern>
+                  <pattern id="gc-dry-chalk" patternUnits="userSpaceOnUse" width="21" height="15" patternTransform="rotate(-32)">
+                    <rect width="21" height="15" fill="#fff" opacity=".48" stroke="none"/>
+                    <path d="M-1 2l14 1m3-1h6M2 7l18-1M-1 12l9-1m5 1 9 1" stroke="#fff" stroke-width="3.4"/>
+                    <path d="M5 5h3m7 5h4M2 14h2" stroke="#000" stroke-width="1.2"/>
+                  </pattern>
+                  <mask id="gc-powder" maskUnits="userSpaceOnUse" x="0" y="0" width="360" height="212">
+                    <rect width="360" height="212" fill="url(#gc-dry-chalk)" stroke="none"/>
+                  </mask>
+                  <path id="gc-star" d="M0-12 3-3 13-4 5 2 8 12 0 6-10 11-6 1-13-5-3-4Z"/>
+                </defs>
+                <!-- Loose balloon strings and juggling arc -->
+                <g class="gc-chalk-marks" mask="url(#gc-powder)">
+                <path d="M37 86c22 18-18 23 9 48s-4 28 1 41M60 75q-12 13-4 25t-7 39" stroke-width="2"/>
+                <path d="M35 85C6 75 13 41 31 44S55 68 35 85l4 5-8 1Z" fill="#db837b"/>
+                <path d="M60 76C41 65 40 37 59 35S85 59 60 76l4 4-8 1Z" fill="#9956b6"/>
+                <path d="M23 64q-2-7 5-12m24 1q0-7 6-9" stroke-dasharray="6 3"/>
+                <path d="M20 62l12-12m-10 21 19-17m11 4 14-17m-8 22 13-15" stroke-width="1.6" opacity=".58"/>
+                </g>
+                <path d="M270 90Q318 5 342 120" stroke-width="2" stroke-dasharray="3 7 9 6"/>
+                <circle cx="283" cy="69" r="10" fill="#9956b6"/>
+                <circle cx="315" cy="56" r="11" fill="#f4d66d"/>
+                <circle cx="337" cy="95" r="9" fill="#db837b"/>
+                <path d="M277 69q1-5 5-6m26-7 4-5m20 44 3-4" stroke-width="2"/>
+                <g class="gc-stars gc-chalk-marks" mask="url(#gc-powder)" fill="#f4d66d" stroke-width="2">
+                  <use href="#gc-star" transform="translate(107 43) rotate(-13)"/>
+                  <use href="#gc-star" transform="translate(251 35) scale(.75) rotate(16)"/>
+                  <use href="#gc-star" transform="translate(311 144) rotate(21)"/>
+                  <use href="#gc-star" transform="translate(73 115) scale(.65)"/>
+                </g>
+                <!-- Flag at the hoist, kept in the same orientation in both languages -->
+                <path d="M178 50l-1-43" stroke="#45545b" stroke-width="4"/>
+                <g stroke="none">
+                  <path d="M178 7q13-4 26 0t27 0v9q-14 4-27 0t-26 0Z" fill="#171717"/>
+                  <path d="M178 16q13-4 26 0t27 0v9q-14 4-27 0t-26 0Z" fill="#fff"/>
+                  <path d="M178 25q13-4 26 0t27 0v9q-14 4-27 0t-26 0Z" fill="#007a3d"/>
+                  <path d="M178 7l26 14-26 13Z" fill="#ce1126"/>
+                </g>
+                <!-- Tent walls, open curtains and footpath -->
+                <g class="gc-chalk-marks" mask="url(#gc-powder)">
+                <path d="M99 100l-9 73q91-6 181 0l-11-74Z" fill="#C95155"/>
+                <path d="M134 102l-7 68q52-4 105 0l-6-68Z" fill="#34815B" stroke="none"/>
+                <path d="M113 102l-7 69 21-1 7-68m92 0 6 68 21 2-8-71" fill="#FFF4DF"/>
+                <path d="M141 111l-6 58m83-56 7 57" stroke-width="7" stroke-dasharray="14 8 21 9"/>
+                <path d="M156 168c-6 16 63 8 39 20-15 8-54 2-79 20m86-40c-2 10 55 12 31 26-14 8-38 6-49 14" stroke-dasharray="16 5 8 4 22 6"/>
+                <path d="M174 170c8 9 58 11 36 21s-43 4-63 16" stroke="#f4d66d" stroke-width="5" stroke-dasharray="3 8"/>
+                <path d="M166 172q24 12 49 11m-8 11-39 9m-21-4 23-5m32 10 20-6" stroke-width="2" opacity=".65"/>
+                <path class="gc-doorway" d="M145 169q30-21 34-62 7 42 37 62Z" fill="#25282A" stroke="#FFF4DF" stroke-width="4"/>
+                <path d="M92 105 63 173m204-68 28 68M58 173h11m221 0h10"/>
+                <!-- A second broken pencil line follows the uneven roof edge. -->
+                <g fill="#C95155">
+                  <path id="gc-canopy" d="M78 101q65-16 100-58 42 46 105 57-8 24-33 8-17 22-38 2-16 17-33-1-18 19-35 1-23 21-35-2-21 15-31-7Z"/>
+                </g>
+                <path d="M178 44q-31 45-69 64 13 22 35 2 24-34 34-66m1 0q13 44 33 66 20 20 38-2-45-25-71-64" fill="#fff4df"/>
+                <path d="M178 45l-13 64q7 8 14 0 8 8 15 2Z" fill="#34815B"/>
+                <path d="M104 115l-5 48m157-48 6 49M179 61v42" stroke="#25282A" stroke-width="2" stroke-dasharray="8 4 13 2" opacity=".65"/>
+                <use href="#gc-canopy" fill="none" stroke-dasharray="9 5 18 3" transform="translate(-1 2)" opacity=".32"/>
+                <path d="M80 102q62-17 98-58 45 47 103 57l-20 11 10 59-54-2-38-60-34 60-55 4 9-64Z" fill="url(#gc-chalk-dust)" stroke="none"/>
+                <path d="M84 180q23-4 40-3m119 2 37 2M94 96q35-10 64-34" stroke-width="2" stroke-dasharray="15 5 4 3"/>
+                <path d="M93 166l7-58m163 58-5-51M85 102q61-18 94-57 36 43 98 57" stroke-width="5" stroke-dasharray="8 7 20 6" opacity=".35"/>
+                </g>
+              </svg>
+              <span class="lang-en" lang="en" dir="ltr"><span>Come</span> See the <span>Circus!</span></span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl"><span>تعالوا</span> لمشاهدة <span>السيرك!</span></span>
+            </a>
+          </figure>
+        </div>
+        <svg class="gc-paint gc-cat" viewBox="0 0 174 121" aria-hidden="true" focusable="false">
+          <path d="M104 102Q151 106 146 72Q143 56 131 65" stroke="#91512f" stroke-width="16"/>
+          <path d="M104 102Q151 106 146 72Q143 56 131 65" stroke="#e39551" stroke-width="10"/>
+          <path fill="#e39551" d="M55 67Q28 89 45 110Q84 116 115 107Q119 81 97 64Z"/>
+          <path fill="#fff4df" stroke="none" d="M56 78Q74 67 98 77L93 83Q103 91 93 108Q75 117 61 108Q54 94 61 84Z"/>
+          <path d="M43 86l12 6-15-1m69-6-9 8 13-3m10 7 4 10m10-17 8 7m-3-19 9-2" stroke="#ad5428" stroke-width="4"/>
+          <path fill="#efa85f" d="M35 42Q30 24 31 7Q41 4 60 21Q75 17 93 21Q111 5 123 8Q124 21 118 42C132 95 24 101 35 42Z"/>
+          <path fill="#e8a3a8" stroke="none" d="M40 34L37 15L54 26ZM100 26L116 15L112 34Z"/>
+          <path d="M65 22l3 10m9-11v12m12-11-3 10" stroke="#b55c28" stroke-width="5"/>
+          <path fill="#b55c28" stroke="none" d="M35 46l12 5-11 1m2 4 10 1-7 4m77-15-11 5 11 1m-2 4-10 1 7 4"/>
+          <path fill="#fff4df" stroke="none" d="M77 55C57 45 53 74 72 72L77 70Q94 76 95 62Q94 50 77 55"/>
+          <path d="M43 23l10 6m55-4 7-6M47 99l7 3m45-3 8-2" stroke="#fff4df" opacity=".5" stroke-width="2"/>
+          <g fill="#f4d66d"><circle cx="56" cy="47" r="8"/><circle cx="97" cy="47" r="8"/></g>
+          <path d="M56 44v6m41-6v6M71 56h11l-5 5Z M77 61q-6 10-12 4m12-4q5 10 12 4M47 59l-26-5m26 11-25 4m84-10 23-5m-23 11 20 4"/>
+          <g fill="#fff4df"><ellipse cx="57" cy="109" rx="13" ry="7"/><ellipse cx="98" cy="109" rx="13" ry="7"/></g>
+        </svg>
+        <figure class="gc-art">
+          <svg class="gc-furniture" viewBox="-10 0 280 168" aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round">
+            <use href="#gc-platform"/>
+            <ellipse class="gc-shadow" cx="130" cy="138" rx="121" ry="10"/>
+            <use href="#gc-story-shelf"/>
+            <g transform="translate(15 3) scale(.52)">
+              <path d="M35 139L84 9l47 130M84 9l9 113" fill="none" stroke="#956c4d" stroke-width="10"/>
+              <path d="M33 138L82 8l47 130" stroke="#ddb78c" stroke-width="6" fill="none"/>
+              <rect x="26" y="17" width="115" height="81" rx="3" fill="#fff4df" stroke="#bf9367" stroke-width="3"/>
+              <rect x="33" y="24" width="101" height="66" rx="2" fill="#86d6ef"/>
+              <circle cx="54" cy="44" r="10" fill="#F8D447"/>
+              <path d="M54 28v3m0 26v3M38 44h3m26 0h3M43 33l2 2m18 18 2 2M43 55l2-2m18-18 2-2" stroke="#fff097" stroke-width="3"/>
+              <path d="M90 40q-5-7 5-7 7-13 15-1 10-2 11 8Z" fill="#fffdf1"/>
+              <path d="M33 69Q57 46 91 69T134 59V90H33Z" fill="#65B94F"/>
+              <path d="M33 81Q59 84 85 68T134 65V90H33Z" fill="#268559"/>
+              <path d="M89 71Q72 77 91 82L99 90H77Q56 78 89 71" fill="#ffe49e"/>
+              <path d="M78 56L93 44L108 56V72H78Z" fill="#fff1cc"/>
+              <path d="M74 57L93 42L112 57Z" fill="#dc5043"/>
+              <path d="M85 72V61H92V72M97 61H104V67H97Z" fill="#27688c"/>
+              <path d="M118 71V53" stroke="#835134" stroke-width="4"/>
+              <circle cx="118" cy="53" r="8" fill="#579a39"/>
+              <path d="M42 76h.1M57 82h.1M114 81h.1M126 76h.1" stroke="#F8D447" stroke-width="5"/>
+              <path d="M51 72h.1M107 85h.1M122 84h.1" stroke="#ff92a4" stroke-width="4"/>
+              <path d="M35 137l10-29m82 28-9-28M79 15l4-5 4 5" stroke="#956c4d" stroke-width="1.1" fill="none"/>
+              <rect x="17" y="97" width="131" height="9" rx="3" fill="#bf9367"/>
+              <path d="M20 99h125" stroke="#ddb78c" stroke-width="3"/>
+              <rect x="18" y="98" width="129" height="8" rx="3" fill="url(#gc-grain)"/>
+              <path d="M48 102h.1m68 0h.1" stroke="#805038" stroke-width="3"/>
+            </g>
+            <g transform="translate(10 -5) scale(.6)">
+              <path d="M156 133l5-36h24l6 36" stroke="#956c4d" stroke-width="7" fill="none"/>
+              <path d="M154 132l5-33m24 0 6 32" stroke="#ddb78c" stroke-width="2"/>
+              <ellipse cx="173" cy="98" rx="25" ry="9" fill="#439d9d"/>
+              <ellipse cx="173" cy="94" rx="25" ry="8" fill="#79bdb5"/>
+            </g>
+            <g transform="translate(80 -11) scale(.64)">
+              <path d="M211 91l-9-46m26 42 17-33" stroke="#956c4d" stroke-width="4"/>
+              <path d="M202 48q-10-3-4-17 13 11 4 17" fill="#9956b6"/>
+              <g class="gc-brush-wiggle">
+                <path d="M219 91l5-55" stroke="#956c4d" stroke-width="4"/>
+                <path d="M224 41q-10-5 1-19 9 14-1 19" fill="#9956b6"/>
+              </g>
+              <path d="M239 57l6-14 9 5-8 12Z" fill="#e58265"/>
+              <path d="M199 77h49l-6 36h-38Z" fill="#83b8d1"/>
+              <path d="M193 119l-9-22m20 20-3-24m12 27 6-25" stroke="#f4d66d" stroke-width="6"/>
+              <path d="M199 116l-7-25m18 26 3-29" stroke="#9956b6" stroke-width="6"/>
+              <path d="M174 110h79l-6 31h-66Z" fill="#bf9367"/>
+              <path d="M175 111h77m-73 10h69m-67 10h66" stroke="#ddb78c" stroke-width="5"/>
+              <path d="M189 115v24m12-24v24m12-24v24m12-24v24m12-24v24" stroke="#956c4d" stroke-width="2"/>
+              <rect width="80" height="8" rx="2" transform="translate(181 122) scale(.84)" fill="url(#gc-stitches)"/>
+            </g>
+            <g transform="translate(96.5 -90)">
+              <g transform="translate(8 119)"><rect width="19" height="22" rx="4" fill="#9956b6"/><ellipse cx="9.5" rx="9" ry="4" fill="#9956b6" stroke="#fff4df" stroke-width="2"/></g>
+            </g>
+            <g transform="translate(102 -66)">
+              <g transform="translate(30 119)"><rect width="19" height="22" rx="4" fill="#f4d66d"/><ellipse cx="9.5" rx="9" ry="4" fill="#f4d66d" stroke="#fff4df" stroke-width="2"/></g>
+              <g transform="translate(52 119)"><rect width="19" height="22" rx="4" fill="#439d9d"/><ellipse cx="9.5" rx="9" ry="4" fill="#439d9d" stroke="#fff4df" stroke-width="2"/></g>
+            </g>
+            <path d="M124 12L211 40" stroke="#975324" stroke-width="6"/>
+            <path d="M124 11L210 39" stroke="#F8D447" stroke-width="3"/>
+            <path d="M124 12L130 14" stroke="#b7dbe6" stroke-width="7"/>
+            <path d="M122 8Q112 5 114 16Q117 12 121 15Z" fill="#9956b6"/>
+            <g transform="translate(114 15)">
+              <path class="gc-paint-drop" d="M0 0C-1 2-5 7 0 7S1 2 0 0" fill="#9956b6" opacity="0"/>
+            </g>
+          </svg>
+          <figcaption class="gc-plaque">
+            <button type="button" class="gc-shelf-trigger" data-announcement="makers">
+              <span class="lang-en" lang="en" dir="ltr">Little <span role="img" aria-label="World">🌍</span> Makers</span>
+              <span class="lang-ar hidden" lang="ar" dir="rtl">صُنّاع <span role="img" aria-label="العوالم">🌍</span> الصغيرة</span>
+            </button>
+          </figcaption>
+        </figure>
+        <div class="gc-hillside" aria-hidden="true">
+          <svg class="gc-mural" viewBox="0 -68 800 244" aria-hidden="true" focusable="false">
+            <circle cx="488" cy="69" r="44" fill="#F4D66D"/>
+            <path d="M0 110Q148 4 306 79T600 74Q712 22 800 110" fill="#439D9D"/>
+            <path d="M0 110Q96 64 221 93T449 83Q571 42 800 110" fill="#286f74"/>
+            <g fill="#FFF4DF">
+              <path id="gc-cloud" d="M94 47a13 13 0 0 1 13-18 22 22 0 0 1 43 3 11 11 0 0 1 13 15Z"/>
+              <use href="#gc-cloud" transform="translate(506 -10)"/>
+              <path d="M270 11q0 15 13 15-13 0-13 15 0-15-13-15 13 0 13-15M511 30q0 11 10 11-10 0-10 11 0-11-10-11 10 0 10-11"/>
+            </g>
+            <g class="gc-olive-tree">
+              <path d="M723 83Q739 67 726 46Q718 34 723 23Q726 40 736 45L748 28Q738 51 740 62Q741 77 751 84Z" fill="#80634D"/>
+              <path d="M736 62Q717 49 697 51M714 51L705 35M736 58Q756 51 770 33M749 52L771 54M732 46L738 16" fill="none" stroke="#80634D" stroke-width="3" stroke-linecap="round"/>
+              <g fill="#788B58">
+                <ellipse cx="704" cy="46" rx="18" ry="10"/>
+                <ellipse cx="722" cy="27" rx="16" ry="13"/>
+                <ellipse cx="747" cy="22" rx="21" ry="15"/>
+                <ellipse cx="763" cy="42" rx="21" ry="14"/>
+              </g>
+              <g fill="#A4B58B">
+                <ellipse cx="710" cy="33" rx="15" ry="8" transform="rotate(-26 710 33)"/>
+                <ellipse cx="738" cy="17" rx="16" ry="9"/>
+                <ellipse cx="758" cy="34" rx="16" ry="9" transform="rotate(-15 758 34)"/>
+                <ellipse cx="720" cy="44" rx="12" ry="7"/>
+              </g>
+              <g fill="#384934">
+                <ellipse cx="704" cy="49" rx="3" ry="4"/>
+                <ellipse cx="729" cy="29" rx="3" ry="4"/>
+                <ellipse cx="755" cy="40" rx="3" ry="4"/>
+                <ellipse cx="766" cy="51" rx="3" ry="4"/>
+              </g>
+            </g>
+            <defs>
+              <linearGradient id="gc-water-light" x2="0" y2="1">
+                <stop stop-color="#69d8dc"/>
+                <stop offset="1" stop-color="#3289b6"/>
+              </linearGradient>
+              <path id="gc-hull" d="M277 98Q389 118 523 95Q501 143 460 145H336Q302 143 277 98Z"/>
+            </defs>
+            <path d="M0 110Q184 111 275 94T534 96Q651 109 800 110Q674 121 625 145T408 166Q185 163 157 140T0 110Z" fill="url(#gc-water-light)"/>
+            <g fill="none" stroke="#e2ffff" stroke-width="3" stroke-linecap="round">
+              <path class="gc-ripple" d="M162 122q21 6 46 0t43 0M559 115q16 5 35 0t28 0M319 156q37 4 71 0"/>
+              <path class="gc-ripple" d="M220 137q30 6 56 0M517 138q17 4 42-1M428 158q24 3 45-2"/>
+            </g>
+            <ellipse cx="400" cy="145" rx="106" ry="7" fill="#235575" opacity=".36"/>
+            <g class="gc-sailboat" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M342 110V-53" stroke="#754731" stroke-width="7"/>
+              <path d="M341 90V-52" stroke="#e6b77b" stroke-width="2"/>
+              <circle cx="342" cy="-54" r="5" fill="#f8d447" stroke="#754731" stroke-width="2"/>
+              <g transform="translate(345 -50) scale(1.55)">
+                <use class="gc-pennant" href="#gc-flag"/>
+              </g>
+              <path d="M336-33Q270 1 261 82Q297 68 336 82Z" fill="#fff4df" stroke="#986640" stroke-width="3"/>
+              <path d="M328-16Q289 13 277 68Q303 62 328 71Z" fill="none" stroke="#d6a668" stroke-dasharray="4 6" stroke-width="2"/>
+              <path d="M288 54Q306 23 335 14L335 25Q305 30 288 54" fill="#f4d66d"/>
+              <path d="M280 100Q400 78 520 97Q409 136 280 100Z" fill="#784629"/>
+              <g class="gc-paint gc-frog" transform="translate(318 27)">
+                <path fill="#91c979" d="M47 84Q12 58 39 54L57 62H106Q144 38 126 76Q117 91 47 84Z"/>
+                <path d="M52 63Q54 41 83 40Q108 41 110 66Q108 87 80 87Q54 85 52 63" fill="#f4edbd" stroke="none"/>
+                <path d="M69 71q9 7 24 1m-19 6 11 1" stroke="#fff4df" opacity=".68"/>
+                <path fill="#a7d989" d="M41 33Q35 3 59 6Q70 6 74 18H89Q104-5 120 15Q125 23 121 33C144 71 95 65 81 66C62 67 20 61 41 33Z"/>
+                <g fill="#fff4df"><circle cx="58" cy="24" r="12"/><circle cx="105" cy="24" r="12"/></g>
+                <g fill="#284854"><circle cx="59" cy="25" r="5"/><circle cx="104" cy="25" r="5"/></g>
+                <path d="M64 42Q81 58 99 42M59 65L55 83H44M103 65L107 83H118" stroke-width="3"/>
+                <path d="M41 61l7 6m74-7-5 7M76 24q6-3 11-1" opacity=".65" stroke="#d9eeae" stroke-width="3"/>
+                <path d="M47 42h6m56 0h6" stroke="#eb9994" stroke-width="6"/>
+              </g>
+              <use href="#gc-hull" fill="url(#gc-timber)" stroke="#73432a" stroke-width="4"/>
+              <use href="#gc-hull" fill="url(#gc-grain)"/>
+              <path d="M282 102Q391 120 518 99" fill="none" stroke="#ffe699" stroke-width="5"/>
+              <path d="M306 129Q401 143 493 126" fill="none" stroke="#a75c32" stroke-width="4"/>
+              <g fill="#a7d989" stroke="#46664c" stroke-width="2.4">
+                <path d="M375 93l-3 16h-10m59-16 4 16h11" fill="none"/>
+                <ellipse cx="369" cy="109" rx="10" ry="5"/>
+                <ellipse cx="430" cy="109" rx="10" ry="5"/>
+              </g>
+              <g fill="#369dd8" stroke="#73432a" stroke-width="2">
+                <circle cx="327" cy="117" r="5"/><circle cx="471" cy="116" r="5"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="gc-foreground">
+        <div class="gc-floor" aria-hidden="true">
+          <svg width="100%" height="100%" focusable="false">
+            <defs>
+              <path id="gc-tile-edge"
+                d="M0 0H36C46 0 29-17 50-17S54 0 64 0H100V36C100 46 117 29 117 50S100 54 100 64V100H64C54 100 71 83 50 83S46 100 36 100H0V64C0 54 17 71 17 50S0 46 0 36Z"/>
+              <g id="gc-piece">
+                <use href="#gc-tile-edge" stroke="#28545b" stroke-width="2.2" stroke-opacity=".42"/>
+                <path d="M2 98V64C2 56 19 72 19 50S2 44 2 36V2H36C49 2 31-15 50-15S51 2 64 2H98" stroke="#fff4df" stroke-width="1.6" stroke-opacity=".45" fill="none"/>
+              </g>
+              <pattern id="gc-foam" patternUnits="userSpaceOnUse" width="19" height="15">
+                <path d="M2 3h2m7 7h1m5-7h1M5 12h1" stroke="#264858" stroke-opacity=".12" stroke-width="1.4"/>
+                <path d="M8 5h1m6 8h2M2 9h1" stroke="#fff4df" stroke-opacity=".3" stroke-width="1.4"/>
+              </pattern>
+              <pattern id="gc-tiles" patternUnits="userSpaceOnUse" width="300" height="300">
+                <use href="#gc-piece" x="-100" y="0" fill="#83B8D1"/>
+                <use href="#gc-piece" x="0" y="0" fill="#F4D66D"/>
+                <use href="#gc-piece" x="100" y="0" fill="#79BDB5"/>
+                <use href="#gc-piece" x="200" y="0" fill="#83B8D1"/>
+                <use href="#gc-piece" x="-100" y="100" fill="#F4D66D"/>
+                <use href="#gc-piece" x="0" y="100" fill="#83B8D1"/>
+                <use href="#gc-piece" x="100" y="100" fill="#bd91cf"/>
+                <use href="#gc-piece" x="200" y="100" fill="#F4D66D"/>
+                <use href="#gc-piece" x="-100" y="200" fill="#439D9D"/>
+                <use href="#gc-piece" x="0" y="200" fill="#79BDB5"/>
+                <use href="#gc-piece" x="100" y="200" fill="#F4D66D"/>
+                <use href="#gc-piece" x="200" y="200" fill="#439D9D"/>
+                <use href="#gc-piece" x="-100" y="300" fill="#83B8D1"/>
+                <use href="#gc-piece" x="0" y="300" fill="#F4D66D"/>
+                <use href="#gc-piece" x="100" y="300" fill="#79BDB5"/>
+                <use href="#gc-piece" x="200" y="300" fill="#83B8D1"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#gc-tiles)"/>
+            <rect width="100%" height="100%" fill="url(#gc-foam)" fill-opacity=".4"/>
+          </svg>
+        </div>
+        <figure class="gc-sensory">
+          <span id="gc-fidget-name"><span class="lang-en" lang="en">Fidget Spinner</span><span class="lang-ar hidden" lang="ar" dir="rtl">الدوّامة اليدوية</span></span>
+          <svg class="gc-furniture" viewBox="0 0 260 150" role="group" focusable="false" stroke-linejoin="round" stroke-linecap="round">
+            <defs>
+              <radialGradient id="gc-toy-gloss" cx=".32" cy=".23" r=".8">
+                <stop stop-color="#fff" stop-opacity=".54"/>
+                <stop offset=".48" stop-color="#fff" stop-opacity="0"/>
+                <stop offset="1" stop-color="#311840" stop-opacity=".38"/>
+              </radialGradient>
+              <g id="gc-spin-arm">
+                <path d="M-10 2L-13-17a13 13 0 1 1 26 0L10 2Z" fill="currentColor"/>
+                <circle cy="-17" r="13" fill="url(#gc-toy-gloss)"/>
+                <path d="M-10-20Q-8-27 0-27" fill="none" stroke="#fff" stroke-opacity=".67" stroke-width="1.5"/>
+                <circle cy="-17" r="7" fill="#fff4df" stroke="#392759" stroke-opacity=".45"/>
+                <circle cy="-17" r="4" fill="#34476b"/>
+                <circle cx="-1" cy="-18" r="1.4" fill="#96cde5"/>
+              </g>
+              <g id="gc-spinner">
+                <use href="#gc-spin-arm"/>
+                <use href="#gc-spin-arm" transform="rotate(120)"/>
+                <use href="#gc-spin-arm" transform="rotate(240)"/>
+                <circle r="10" fill="currentColor"/>
+                <circle r="7" fill="#ffcf37" stroke="#fff4df" stroke-width="2"/>
+                <circle r="7" fill="url(#gc-toy-gloss)"/>
+              </g>
+              <g id="gc-stool">
+                <path d="M-14 4l-4 29M14 4l4 29M0 4v20" stroke="#956c4d" stroke-width="6"/>
+                <path d="M-15 6l-4 25M13 6l4 25" stroke="#ddb78c" stroke-width="2"/>
+                <path d="M-17 14l-1 9m32-4 1 6" stroke="#805038"/>
+                <ellipse cy="4" rx="26" ry="10" fill="#956c4d"/>
+                <ellipse rx="26" ry="10" fill="currentColor"/>
+                <ellipse rx="26" ry="10" fill="url(#gc-padding)"/>
+                <path d="M-18 1q17 8 36 0" fill="none" stroke="#fff4df" stroke-width="2"/>
+              </g>
+            </defs>
+            <ellipse class="gc-shadow" cx="130" cy="132" rx="126" ry="15"/>
+            <g fill="url(#gc-contact)">
+              <ellipse cx="36" cy="135" rx="32" ry="6"/>
+              <ellipse cx="224" cy="139" rx="32" ry="6"/>
+              <ellipse cx="130" cy="128" rx="77" ry="7"/>
+              <ellipse cx="130" cy="145" rx="38" ry="5"/>
+            </g>
+            <path d="M77 69l-6 56m111-56 7 56M128 70v38" stroke="#307b82" stroke-width="18"/>
+            <path d="M73 75l-6 47m111-47 7 47" stroke="#79bdb5" stroke-width="8"/>
+            <path d="M22 49v11a108 32 0 0 0 216 0V49Z" fill="#956c4d"/>
+            <ellipse cx="130" cy="52" rx="108" ry="32" fill="#bf9367"/>
+            <ellipse cx="130" cy="48" rx="108" ry="32" fill="url(#gc-timber)" stroke="#fff4df" stroke-width="2"/>
+            <ellipse cx="130" cy="48" rx="107" ry="31" fill="url(#gc-grain)"/>
+            <path d="M42 75Q131 106 218 75" fill="none" stroke="#ddb78c" opacity=".65"/>
+            <path d="M37 50q35-13 105-9t79-1M62 63q33-7 83-3" stroke="#bf9367" fill="none"/>
+            <g fill="url(#gc-contact)">
+              <ellipse cx="46" cy="60" rx="18" ry="5"/>
+              <ellipse cx="104" cy="52" rx="38" ry="23"/>
+              <ellipse cx="167" cy="49" rx="27" ry="17"/>
+              <ellipse cx="213" cy="61" rx="18" ry="5"/>
+            </g>
+            <!-- Keep the focus target stationary while the bearings turn. -->
+            <g class="gc-fidget" transform="translate(104 47) scale(1.16)" tabindex="0" role="button" data-announcement="fidget" aria-labelledby="gc-fidget-name">
+              <circle class="gc-fidget-halo" r="31" fill="transparent"/>
+              <g transform="rotate(12)">
+                <use class="gc-purple-spin" href="#gc-spinner" color="#a24cd4"/>
+              </g>
+            </g>
+            <g transform="translate(167 43) scale(.8) rotate(-20)">
+              <use class="gc-turquoise-spin" href="#gc-spinner" color="#12bcb5"/>
+            </g>
+            <g transform="translate(46 44) scale(1.16)">
+              <g class="gc-ball-rock">
+                <circle r="13" fill="#ff6851"/>
+                <path d="M-5-12Q-14 3 2 12M2-12Q-4 0 8 8" fill="none" stroke="#ffdf46" stroke-width="3"/>
+                <circle r="13" fill="url(#gc-toy-gloss)"/>
+                <ellipse cx="-5" cy="-7" rx="3" ry="1.7" fill="#fff" opacity=".76"/>
+              </g>
+            </g>
+            <g transform="translate(213 61) scale(1.17)">
+              <g class="gc-stack-wobble">
+                <ellipse cy="-5" rx="12" ry="6" fill="#13bbb3"/>
+                <ellipse cy="-5" rx="12" ry="6" fill="url(#gc-padding)"/>
+                <ellipse cy="-11" rx="10" ry="5" fill="#ad55d7"/>
+                <ellipse cy="-11" rx="10" ry="5" fill="url(#gc-padding)"/>
+                <path d="M-8-6q3 2 8 2M-6-11q2 1 5 1" stroke="#fff" opacity=".65" fill="none"/>
+                <circle cy="-18" r="5" fill="#ffd63c"/>
+                <circle cy="-18" r="5" fill="url(#gc-toy-gloss)"/>
+              </g>
+            </g>
+            <use href="#gc-stool" x="36" y="102" color="#f4d66d"/>
+            <use href="#gc-stool" x="224" y="106" color="#c29bd6"/>
+            <g transform="translate(130 119) rotate(-6)">
+              <path d="M-38 0Q-31 33 0 29Q32 31 38 0Z" fill="#34815B"/>
+              <path d="M-35 0Q-28 24 0 24Q28 24 35 0Z" fill="#FFF4DF"/>
+              <path d="M-32 0Q0-6 32 0Q26 20 0 20Q-26 20-32 0" fill="#C95155"/>
+              <path d="M-32 0Q0-6 32 0Q26 20 0 20Q-26 20-32 0" fill="url(#gc-padding)"/>
+              <path d="M-33 5Q0 47 33 5" stroke="#fff4df" stroke-dasharray="2 3" fill="none"/>
+              <path d="M-21 4l2 2m7 3 1 3M0 5v3m10 4 1-3m8-3 2-2" stroke="#25282A" stroke-width="2"/>
+            </g>
+          </svg>
+        </figure>
+        <figure class="gc-parkour">
+          <span id="gc-parkour-name">
+            <span class="lang-en" lang="en">Parkour</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">الباركور</span>
+          </span>
+          <span id="gc-dreams-name">
+            <span class="lang-en" lang="en">Help Build Their Dreams</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">ساعدوا في تحقيق أحلامهم</span>
+          </span>
+          <svg viewBox="0 0 340 196" role="group" focusable="false" stroke-linejoin="round" stroke-linecap="round">
+            <ellipse cx="170" cy="170" rx="165" ry="22" fill="#17435340"/>
+            <defs>
+              <pattern id="gc-fabric" width="4" height="4" patternUnits="userSpaceOnUse">
+                <path d="M0 1h4M1 2v2" stroke="#fff" stroke-opacity=".19" stroke-width=".8"/>
+                <path d="M3 0v2M0 3h4" stroke="#442c58" stroke-opacity=".1" stroke-width=".7"/>
+              </pattern>
+              <linearGradient id="gc-mat-sheen">
+                <stop stop-color="#27163c" stop-opacity=".25"/>
+                <stop offset=".3" stop-color="#fff" stop-opacity=".27"/>
+                <stop offset="1" stop-color="#27163c" stop-opacity=".32"/>
+              </linearGradient>
+            </defs>
+            <!-- Wooden wall bars -->
+            <g fill="none">
+              <path d="M61 17h106M61 33h106M61 49h106M61 65h106M61 81h106M61 97h106" stroke="#956c4d" stroke-width="9"/>
+              <path d="M61 15h106M61 31h106M61 47h106M61 63h106M61 79h106M61 95h106" stroke="#ddb78c" stroke-width="6"/>
+              <path d="M59 10v99m110-99v99" stroke="#956c4d" stroke-width="15"/>
+              <path d="M56 9v97M166 9v97" stroke="#bf9367" stroke-width="10"/>
+              <path d="M54 12v90M164 12v90" stroke="#ddb78c" stroke-width="3"/>
+              <path d="M61 15h106M61 31h106M61 47h106M61 63h106M61 79h106M61 95h106" stroke="url(#gc-grain)" stroke-width="6"/>
+              <path d="M59 17q-3 16 0 34t-1 43m110-80q-2 20 0 35t0 46" stroke="#805038" stroke-width="1.2"/>
+              <path d="M56 15h.1M56 47h.1M56 79h.1M166 15h.1M166 47h.1M166 79h.1" stroke="#79563f" stroke-width="4"/>
+            </g>
+            <path d="M59 10v99m110-99v99" stroke="url(#gc-grain)" stroke-width="13"/>
+            <path d="M65 13h96M65 45h96M65 77h96" stroke="#fff0c2" opacity=".72"/>
+            <!-- Folded landing mats and stitched seams -->
+            <path d="M8 161l48-60h238l38 60v13l-12 6H17l-9-6Z" fill="#71428b"/>
+            <path d="M8 161l48-60h238l38 60-11 6H18Z" fill="#c7a6df" stroke="#9956b6" stroke-width="3"/>
+            <path d="M10 161l46-59h238l36 59-9 5H18Z" fill="url(#gc-padding)"/>
+            <path d="M10 161l46-59h238l36 59-9 5H18Z" fill="url(#gc-fabric)"/>
+            <path d="M18 166h303" stroke="#fff4df" stroke-opacity=".55" stroke-width="2"/>
+            <ellipse cx="229" cy="128" rx="81" ry="9" fill="url(#gc-contact)"/>
+            <ellipse cx="72" cy="133" rx="48" ry="9" fill="url(#gc-contact)"/>
+            <path d="M110 103l-20 62m141-62 18 62M19 172h302" fill="none" stroke="#fff4df" stroke-dasharray="5 5" stroke-width="2"/>
+            <!-- Exercise rolls -->
+            <defs>
+              <g id="gc-roll-body">
+                <path id="gc-cylinder" d="M0 0v56c0 12 32 12 32 0V0Z" fill="inherit"/>
+                <use href="#gc-cylinder" fill="url(#gc-mat-sheen)"/>
+                <path d="M5 12v42" stroke="#fff4df" stroke-opacity=".45" stroke-width="4"/>
+                <path d="M27 12v42" stroke="#fff4df" stroke-dasharray="2 3" fill="none"/>
+              </g>
+              <g id="gc-roll-end">
+                <circle r="16" fill="#fff4df" stroke="currentColor" stroke-width="3"/>
+                <path d="M0 0q5 5 7-2c0-9-16-9-17 0q0 14 24 9" fill="none" stroke="currentColor" stroke-width="2"/>
+              </g>
+            </defs>
+            <g class="gc-mat">
+              <g transform="translate(47 67) rotate(12)" color="#439d9d">
+                <use href="#gc-roll-body" fill="currentColor"/>
+                <use href="#gc-roll-end" transform="translate(16 0) scale(1 .5625)"/>
+              </g>
+            </g>
+            <!-- Padded steps -->
+            <g class="gc-step" transform="translate(166 127)" fill="#f4d66d">
+              <rect y="-30" width="45" height="30" rx="5"/>
+              <rect y="-30" width="45" height="30" rx="5" fill="url(#gc-padding)"/>
+              <rect y="-30" width="45" height="30" rx="5" fill="url(#gc-fabric)"/>
+              <path d="M5-30V-6Q5-4 8-4H39V-30" fill="none" stroke="#fff4df" stroke-opacity=".65" stroke-dasharray="2 3"/>
+              <path d="M0-30l10-9h44l-9 9Z" />
+              <path d="M3-31l8-7h40" fill="none" stroke="#fff4df" stroke-width="2" opacity=".7"/>
+              <path d="M45-30l9-9v30L45 0Z" fill="#305469" fill-opacity=".45"/>
+              <path d="M5-26h34" stroke="#fff4df" stroke-width="3"/>
+            </g>
+            <g class="gc-step gc-middle-step" transform="translate(211 127)" fill="#79bdb5">
+              <rect y="-52" width="45" height="52" rx="5"/>
+              <rect y="-52" width="45" height="52" rx="5" fill="url(#gc-padding)"/>
+              <rect y="-52" width="45" height="52" rx="5" fill="url(#gc-fabric)"/>
+              <path d="M5-52V-6Q5-4 8-4H39V-52" fill="none" stroke="#fff4df" stroke-opacity=".65" stroke-dasharray="2 3"/>
+              <path d="M0-52l10-9h44l-9 9Z" />
+              <path d="M3-53l8-7h40" fill="none" stroke="#fff4df" stroke-width="2" opacity=".7"/>
+              <path d="M45-52l9-9v52L45 0Z" fill="#305469" fill-opacity=".45"/>
+              <path d="M5-48h34" stroke="#fff4df" stroke-width="3"/>
+            </g>
+            <g class="gc-step gc-high-step" tabindex="0" role="img" aria-labelledby="gc-parkour-name" transform="translate(256 127)" fill="#83b8d1">
+              <rect y="-74" width="45" height="74" rx="5"/>
+              <rect y="-74" width="45" height="74" rx="5" fill="url(#gc-padding)"/>
+              <rect y="-74" width="45" height="74" rx="5" fill="url(#gc-fabric)"/>
+              <path d="M5-74V-6Q5-4 8-4H39V-74" fill="none" stroke="#fff4df" stroke-opacity=".65" stroke-dasharray="2 3"/>
+              <path d="M0-74l10-9h44l-9 9Z" />
+              <path d="M3-75l8-7h40" fill="none" stroke="#fff4df" stroke-width="2" opacity=".7"/>
+              <path d="M45-74l9-9v74L45 0Z" fill="#305469" fill-opacity=".45"/>
+              <path d="M5-70h34" stroke="#fff4df" stroke-width="3"/>
+            </g>
+            <g transform="translate(75 81) scale(.86)" color="#9956b6">
+              <g class="gc-travel">
+                <use class="gc-tip" href="#gc-roll-body" fill="currentColor"/>
+                <g transform="translate(16 0)">
+                  <g class="gc-end-view">
+                    <use class="gc-unwind" href="#gc-roll-end"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <!-- Low padded balance beam -->
+            <ellipse cx="144" cy="164" rx="93" ry="7" fill="#34234b40"/>
+            <path d="M84 141v20m122-20v20M69 161h30m92 0h30" stroke="#956c4d" stroke-width="9"/>
+            <path d="M70 159h28m94 0h28M83 146v10m122-10v10" stroke="#ddb78c" stroke-width="2"/>
+            <rect x="48" y="128" width="193" height="17" rx="7" fill="#307b82"/>
+            <rect x="48" y="125" width="193" height="13" rx="6" fill="#79bdb5"/>
+            <rect x="48" y="125" width="193" height="13" rx="6" fill="url(#gc-padding)"/>
+            <rect x="48" y="125" width="193" height="17" rx="7" fill="url(#gc-fabric)"/>
+            <path d="M54 141h181" stroke="#fff4df" stroke-dasharray="3 4" opacity=".6"/>
+            <path d="M56 129h175" stroke="#fff4df" stroke-width="2"/>
+            <a class="gc-dreams-link" href="gaza-center-support.html" aria-labelledby="gc-dreams-name">
+              <rect x="47" y="98" width="196" height="28" fill="transparent"/>
+              <g class="lang-en" lang="en" direction="ltr" aria-hidden="true">
+                <text x="51" y="123" textLength="36" lengthAdjust="spacingAndGlyphs" transform="rotate(-3 69 123)">Help</text>
+                <text x="92" y="123" textLength="39" lengthAdjust="spacingAndGlyphs" transform="rotate(2 112 123)" fill="#78d4ff">Build</text>
+                <text x="136" y="123" textLength="40" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 156 123)" fill="#9bea68">Their</text>
+                <text x="181" y="123" textLength="57" lengthAdjust="spacingAndGlyphs" transform="rotate(2 209 123)">Dreams</text>
+              </g>
+              <g class="lang-ar hidden" lang="ar" direction="rtl" aria-hidden="true">
+                <text x="238" y="121" textLength="54" lengthAdjust="spacingAndGlyphs" transform="rotate(2 211 121)">ساعدوا</text>
+                <text x="178" y="121" textLength="16" lengthAdjust="spacingAndGlyphs" fill="#78d4ff">في</text>
+                <text x="156" y="121" textLength="46" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 133 121)" fill="#9bea68">تحقيق</text>
+                <text x="104" y="121" textLength="53" lengthAdjust="spacingAndGlyphs" transform="rotate(2 78 121)">أحلامهم</text>
+              </g>
+            </a>
+          </svg>
+        </figure>
+      </div>
+    </section>
+      <div class="gc-speech">
+        <div class="gc-speech-message" role="status" aria-live="polite" aria-atomic="true"></div>
+        <button type="button" class="gc-speech-close" aria-label="Close David’s message" hidden>
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-global-chrome>
+    <div class="footer-container">
+      <div class="footer-row">
+        <a href="legal.html" class="footer-btn footer-btn-left">
+          <span class="lang-en" lang="en" dir="ltr">Legal</span>
+          <span class="lang-ar" lang="ar" dir="rtl">قانوني</span>
+        </a>
+        <div class="footer-content">
+          <svg class="footer-flourish" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
+            <g fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+              <g>
+              <path d="M70 25Q38 27 10 9" fill="none"/>
+              <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+              <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+              <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+              <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+              <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+              </g>
+              <g transform="translate(140 0) scale(-1 1)">
+              <path d="M70 25Q38 27 10 9" fill="none"/>
+              <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+              <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+              <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+              <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+              <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+              </g>
+            </g>
+          </svg>
+          <p class="footer-text">
+            <span class="lang-en" lang="en" dir="ltr">From the Ashes, a State Rises</span>
+          <span class="lang-ar" lang="ar" dir="rtl">من الرماد، تنهض دولة</span>
+          </p>
+          <p class="copyright">
+            <span class="lang-en" lang="en" dir="ltr">&copy; 2026 <span class="footer-name">American Nobody</span>999 ✌️ 🇵🇸 🧭 👈</span>
+          <span class="lang-ar" lang="ar" dir="rtl">&copy; 2026 <span class="footer-name">أمريكان نوبودي</span>999 ✌️ 🇵🇸 🧭 👈</span>
+          </p>
+        </div>
+        <a href="contact.html" class="footer-btn footer-btn-right">
+          <span class="lang-en" lang="en" dir="ltr">Contact Us</span>
+          <span class="lang-ar" lang="ar" dir="rtl">اتصل بنا</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/gaza-center.js"></script>
+</body>
+</html>
