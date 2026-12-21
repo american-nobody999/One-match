@@ -799,6 +799,140 @@
       }
     },
     {
+      "id": "planned-gaza-center",
+      "page": "gaza-center.html",
+      "label": [
+        "Gaza Center for Psychological Support",
+        "مركز غزة للدعم النفسي"
+      ],
+      "status": "active",
+      "phases": [
+        {
+          "id": "gc-phase-3",
+          "label": [
+            "Phase 3 — Current phase",
+            "المرحلة ٣ — المرحلة الحالية"
+          ],
+          "tasks": [
+            {
+              "id": "gc:room",
+              "label": [
+                "Interactive room",
+                "الغرفة التفاعلية"
+              ]
+            },
+            {
+              "id": "gc:david",
+              "label": [
+                "David’s communication system",
+                "نظام رسائل ديفيد"
+              ]
+            },
+            {
+              "id": "gc:support",
+              "label": [
+                "Adult support page",
+                "صفحة الدعم المخصصة للبالغين"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gc-phase-4",
+          "label": [
+            "Phase 4 — Fidget game and Center Documentation",
+            "المرحلة ٤ — لعبة التململ وتوثيق أنشطة المركز"
+          ],
+          "tasks": [
+            {
+              "id": "gc:fidget",
+              "label": [
+                "Develop the fidget game.",
+                "تطوير لعبة التململ."
+              ]
+            },
+            {
+              "id": "gc:documentation",
+              "label": [
+                "Add Center Documentation.",
+                "إضافة توثيق أنشطة المركز."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gc-phase-5",
+          "label": [
+            "Phase 5 — Flipping the World for Palestine and Little World Makers",
+            "المرحلة ٥ — نقلب العالم من أجل فلسطين وصُنّاع العوالم الصغيرة"
+          ],
+          "tasks": [
+            {
+              "id": "gc:flip",
+              "label": [
+                "Build Flipping the World for Palestine.",
+                "تطوير لعبة نقلب العالم من أجل فلسطين."
+              ]
+            },
+            {
+              "id": "gc:makers",
+              "label": [
+                "Build Little World Makers.",
+                "تطوير لعبة صُنّاع العوالم الصغيرة."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gc-phase-6",
+          "label": [
+            "Phase 6 — Parkour, accessibility, testing and optimization",
+            "المرحلة ٦ — الباركور وإمكانية الوصول والاختبار والتحسين"
+          ],
+          "tasks": [
+            {
+              "id": "gc:parkour",
+              "label": [
+                "Develop the parkour game.",
+                "تطوير لعبة الباركور."
+              ]
+            },
+            {
+              "id": "gc:access",
+              "label": [
+                "Review accessibility.",
+                "مراجعة إمكانية الوصول."
+              ]
+            },
+            {
+              "id": "gc:responsive",
+              "label": [
+                "Test responsive layouts.",
+                "اختبار التصميم على مختلف أحجام الشاشات."
+              ]
+            },
+            {
+              "id": "gc:optimize",
+              "label": [
+                "Complete final optimization.",
+                "إجراء التحسينات النهائية."
+              ]
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "files": [
+          "styles/gaza-center.css",
+          "js/gaza-center.js",
+          "gaza-center-support.html",
+          "styles/gaza-center-support.css"
+        ],
+        "shared": [],
+        "planned": []
+      }
+    },
+    {
       "id": "planned-dolly",
       "page": "dolly.html",
       "label": [
