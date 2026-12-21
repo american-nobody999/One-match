@@ -1,0 +1,1147 @@
+
+/* Author: Leslie Brockman */
+/* Date modified: 12-20-2026 */
+/* Description: CSS for styling the Gaza Center virtual room. */
+.gaza-center .gc-room {
+  --sea: #79BDB5;
+  --sky: #83B8D1;
+  --teal: #439D9D;
+  --purple: #9956B6;
+  --sun: #F4D66D;
+  --cream: #FFF4DF;
+  --weave: repeating-linear-gradient(0deg, #fff4df06 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, #341b5107 0 1px, transparent 1px 3px);
+  --board-grain: repeating-linear-gradient(177deg, #74452622 0 1px, transparent 1px 4px,
+    #fff4df38 4px 5px, transparent 5px 9px);
+  --wing: clamp(22px, 13vw, 240px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin-inline: auto;
+  background: var(--sea);
+  color: #103a42;
+}
+
+.gaza-center .gc-wall {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  padding: 2.5rem max(var(--wing), (100% - 74rem) / 2) 0;
+  text-align: center;
+  background:
+    linear-gradient(90deg, #14556332, transparent 18% 82%, #14556332),
+    linear-gradient(var(--sky) 12%, var(--sea) 82%);
+  --inset: max(var(--wing), (100vw - 74rem) / 2);
+}
+
+.gaza-center .gc-wall::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 34px;
+  background:
+    radial-gradient(ellipse 32px 31px at top, var(--teal) 90%, var(--cream) 92% 98%, transparent) center top / 64px 100%;
+  filter: drop-shadow(0 2px 2px #1646521c);
+}
+
+.gaza-center .gc-welcome-sign {
+  position: relative;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(.4rem, 1.25vw, .85rem);
+  justify-self: center;
+  max-width: 100%;
+  min-width: 0;
+  padding: .3rem .85rem;
+  border: 4px solid transparent;
+  border-radius: .8rem .65rem .85rem .7rem;
+  background:
+    radial-gradient(circle at 7px 50%, #835f40 2px, transparent 3px) padding-box,
+    radial-gradient(circle at calc(100% - 7px) 50%, #835f40 2px, transparent 3px) padding-box,
+    linear-gradient(#fff4dfde 0 100%) padding-box,
+    var(--board-grain), linear-gradient(#ddb78c, #bf9367) border-box;
+  box-shadow: 0 2px #956c4d, 0 5px 7px #17435329;
+  overflow-wrap: anywhere;
+}
+
+.gaza-center .gc-trim {
+  position: absolute;
+  left: 4%;
+  width: 92%;
+  height: 4px;
+  top: -2px;
+  pointer-events: none;
+}
+
+.gaza-center .gc-trim-bottom {
+  top: auto;
+  bottom: -2px;
+}
+
+.gaza-center .gc-welcome-sprig {
+  position: absolute;
+  width: 1.25rem;
+  height: auto;
+  pointer-events: none;
+}
+
+/* Paint the sprig in the sign's outer margin, clear of the mounting pin. */
+.gaza-center .gc-welcome-sign .gc-welcome-sprig {
+  inset-inline-end: -.2rem;
+  bottom: .65rem;
+  transform: rotate(-60deg);
+}
+
+.gaza-center .gc-logo {
+  grid-row: 1 / 4;
+  width: clamp(3.64rem, 7.8vw, 4.9725rem);
+  height: auto;
+  border: 0;
+  border-radius: 0;
+}
+
+.gaza-center #gc-title {
+  align-self: end;
+  margin: 0;
+  font: 700 clamp(1.05rem, 1.7vw, 1.32rem)/1.15 Georgia, serif;
+  text-wrap: balance;
+  color: #143854;
+}
+
+.gaza-center .gc-motto {
+  align-self: start;
+  margin: .15rem auto 0;
+  width: fit-content;
+  max-width: 100%;
+  padding: .1em .6em;
+  background: var(--sun);
+  border-radius: 55% 42% 52% 38% / 19% 32% 21% 30%;
+  color: #492953;
+  font: bold italic .95rem/1.25 Georgia, serif;
+}
+
+.gaza-center .gc-booklet {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.gaza-center .gc-booklet summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  width: fit-content;
+  min-height: 1.75rem;
+  margin-inline: auto;
+  padding-inline: .35rem;
+  list-style: none;
+  color: #18484b;
+  font: bold italic .825rem/1.25 Georgia, serif;
+  cursor: pointer;
+}
+
+.gaza-center .gc-booklet summary::-webkit-details-marker {
+  display: none;
+}
+
+.gaza-center .gc-booklet summary svg {
+  width: 1.2rem;
+  height: .6rem;
+}
+
+.gaza-center .gc-booklet summary:focus-visible {
+  outline: 2px solid #402451;
+  outline-offset: 1px;
+}
+
+html:lang(ar) .gaza-center .gc-booklet {
+  --gc-binding: 270deg;
+}
+
+
+.gaza-center .gc-pages {
+  position: relative;
+  max-width: 68ch;
+  margin: .75rem auto 0;
+  background: linear-gradient(var(--gc-binding, 90deg), #dfc49e, var(--cream) 1rem);
+  border-inline-start: .25rem solid #286469;
+  border-start-start-radius: .3rem;
+  border-end-start-radius: .3rem;
+  border-start-end-radius: 1.6rem .65rem;
+  border-end-end-radius: 1.6rem .85rem;
+  box-shadow: 0 2px #d2b58d, 0 4px var(--cream), 0 5px #286469;
+  font: 400 1rem/1.5 Inter, sans-serif;
+}
+
+.gaza-center .gc-pages::before {
+  content: "";
+  position: absolute;
+  inset: .32rem .45rem;
+  border: 1px solid #788b5870;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.gaza-center .gc-pages .gc-welcome-sprig {
+  inset-inline-end: 1.2rem;
+  bottom: -.05rem;
+  width: 1.1rem;
+  background: var(--cream);
+}
+
+.gaza-center .gc-intro {
+  margin: 0;
+  padding: .8rem 1.1rem;
+  font: 400 1rem/1.5 Inter, sans-serif;
+  text-align: start;
+  text-wrap: pretty;
+  color: #10363b;
+}
+
+.gaza-center .gc-wall .lang-ar {
+  font-family: Amiri, serif;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.gaza-center .gc-intro .lang-ar {
+  font-size: 1.18em;
+  line-height: 1.6;
+}
+
+.gaza-center .gc-hillside {
+  grid-area: 3 / 1 / 4 / -1;
+  min-width: 0;
+  margin-bottom: 8px;
+  position: relative;
+  isolation: isolate;
+  pointer-events: none;
+}
+
+.gaza-center .gc-hillside .gc-mural {
+  display: block;
+  width: min(100%, max(62%, 32rem));
+  height: auto;
+  margin: 0 auto;
+}
+
+@keyframes gc-boat-rock {
+  0%, 100% { transform: rotate(-1.8deg); }
+  50% { transform: translateY(-2px) rotate(1.8deg); }
+}
+
+@keyframes gc-water-drift {
+  0%, 100% { transform: translateX(-5px); opacity: .45; }
+  50% { transform: translateX(5px); opacity: .9; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-sailboat {
+    transform-box: fill-box;
+    transform-origin: 53% 95%;
+    animation: gc-boat-rock 6s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-pennant {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: gc-shelf-breeze 4.5s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-ripple { animation: gc-water-drift 5s ease-in-out infinite; }
+  .gaza-center .gc-ripple + .gc-ripple { animation-delay: -2.5s; }
+}
+
+.gaza-center .gc-hillside::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(-1 * var(--inset));
+  background: linear-gradient(transparent 65%, #1743530e 96%, #17435320);
+  z-index: -1;
+}
+
+/* Mirror the whole scene so the frog stays centered in the hull. */
+html:lang(ar) .gaza-center .gc-mural {
+  transform: scaleX(-1);
+}
+
+.gaza-center .gc-wall .gc-paint,
+.gaza-center .gc-drape .gc-david {
+  display: block;
+  fill: none;
+  stroke: #345361;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  height: auto;
+  max-width: 100%;
+  pointer-events: none;
+}
+
+.gaza-center .gc-wall .gc-paint {
+  stroke-width: 2.4;
+  stroke-opacity: .88;
+  opacity: .96;
+}
+
+.gaza-center .gc-wall .gc-dolphin { stroke: #41677b; }
+.gaza-center .gc-wall .gc-cat { stroke: #79452e; }
+.gaza-center .gc-wall .gc-frog { stroke: #46664c; }
+
+.gaza-center .gc-spaces > .gc-dolphin {
+  width: min(92.4%, 11.025rem);
+  grid-area: 1 / 1;
+}
+
+.gaza-center .gc-spaces > .gc-cat {
+  width: min(100%, 13.65rem);
+  grid-area: 1 / 3;
+}
+
+.gaza-center .gc-spaces > .gc-paint {
+  place-self: center;
+}
+
+.gaza-center .gc-welcome-sign:has(.gc-booklet[open]) .gc-logo {
+  align-self: start;
+}
+
+html:lang(ar) .gaza-center .gc-spaces > .gc-paint {
+  transform: scaleX(-1);
+}
+
+.gaza-center .gc-drape {
+  --plum: #64337D;
+  --lilac: #B980C9;
+  --lavender: #D5ACDF;
+  --gold: #E5C47B;
+  --pale-gold: #F4D995;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: var(--wing);
+  height: 100%;
+  pointer-events: none;
+}
+
+.gaza-center .gc-right {
+  left: auto;
+  right: 0;
+  transform: scaleX(-1);
+}
+
+/* The later fabric layer covers David's outer shoulder, clear of his wave. */
+.gaza-center .gc-drape .gc-david {
+  position: absolute;
+  top: 57%;
+  left: 34%;
+  width: min(78%, 7rem);
+}
+
+.gaza-center .gc-wave {
+  transform-box: view-box;
+  transform-origin: 100px 94px;
+}
+
+.gaza-center .gc-fabric {
+  position: absolute;
+  inset: 0 0 11%;
+  transform-origin: left center;
+  filter: drop-shadow(4px 5px 5px #30233c2b);
+}
+
+.gaza-center .gc-fabric svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background:
+    var(--weave),
+    linear-gradient(175deg, transparent 38%, #32104930 61%, transparent 82%),
+    linear-gradient(88deg, var(--plum), var(--purple) 8%, var(--lilac) 14%, #80469c 22%,
+      #723d8c 25%, var(--lilac) 36%, #904faa 44%, var(--plum) 51%, var(--purple) 61%,
+      var(--lavender) 69%, #874ba1 79%, #784192 83%, var(--lilac) 96%);
+  clip-path: polygon(0 0, 100% 0, 94% 18%, 81% 36%, 60% 52%, 33% 62%, 58% 81%, 86% 98%, 62% 100%, 42% 98%, 19% 100%, 0 99%);
+}
+
+.gaza-center .gc-drape::after {
+  content: "";
+  position: absolute;
+  top: 54%;
+  left: -6%;
+  width: 49%;
+  height: clamp(10px, 2vw, 26px);
+  transform: rotate(-14deg);
+  border-radius: .6rem;
+  background: var(--weave), linear-gradient(var(--pale-gold), var(--gold) 60%, #d5ab60);
+  box-shadow: inset 0 -2px #86532330, 0 2px 3px #37134035;
+}
+
+.gaza-center .gc-tassel {
+  position: absolute;
+  top: 54%;
+  left: 12%;
+  width: clamp(9px, 16%, 23px);
+  height: auto;
+}
+
+@media (max-width: 760px) {
+  .gaza-center .gc-drape .gc-david {
+    top: auto;
+    bottom: calc(var(--gc-floor-depth, 0px) - .45rem);
+    left: 44%;
+    width: clamp(3rem, 14vw, 5.25rem);
+    max-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-fabric {
+    animation: gc-curtain-sway 4.8s ease-in-out 1;
+  }
+
+  .gaza-center .gc-wave {
+    animation: gc-david-wave 3s ease-in-out infinite;
+  }
+}
+
+@keyframes gc-curtain-sway {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(.978); }
+}
+
+@keyframes gc-david-wave {
+  0%, 15%, 50%, 100% { transform: rotate(0); }
+  32%, 68% { transform: rotate(9deg); }
+}
+
+.gaza-center .gc-floor {
+  position: absolute;
+  inset: 0;
+  border-top: 12px solid var(--teal);
+  box-shadow: 0 -4px #fff4dfdb, 0 -8px #407f80, 0 -10px 7px #17435318;
+  overflow: hidden;
+  perspective: 950px;
+  perspective-origin: center top;
+  background: var(--teal);
+}
+
+.gaza-center .gc-floor svg {
+  display: block;
+  transform-origin: center top;
+  transform: rotateX(58deg);
+  height: 200%;
+}
+
+.gaza-center .gc-floor::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#163d503d, transparent 22%),
+    radial-gradient(ellipse at top center, #fff4df1c, transparent 68%),
+    linear-gradient(90deg, #133b5017, transparent 30% 70%, #133b5017);
+}
+
+@media (max-width: 660px) {
+  .gaza-center .gc-room { --wing: 7vw; }
+}
+
+.gaza-center .gc-interior {
+  position: relative;
+}
+
+.gaza-center .gc-room p {
+  text-indent: 0;
+}
+
+html:lang(ar) .gaza-center .gc-room {
+  direction: rtl;
+}
+
+.gaza-center .gc-room :is(.lang-en, .lang-ar) {
+  text-align: inherit;
+}
+
+.gaza-center :is(.gc-spaces, .gc-foreground) {
+  grid-column: 1 / -1;
+  display: grid;
+  align-items: end;
+  color: #10363b;
+  font: 600 .95rem/1.4 Inter, sans-serif;
+}
+
+.gaza-center .gc-spaces {
+  grid-template-columns: 3fr 4fr 3fr;
+  margin-block: .35rem 0;
+}
+
+.gaza-center .gc-backdrop {
+  grid-area: 1 / 2;
+  min-width: 0;
+  padding-inline: 3%;
+  align-self: start;
+}
+
+/* One third of a 30% outer track moves the whole shelf by 10% of the wall. */
+.gaza-center .gc-spaces .gc-discovery {
+  grid-area: 2 / 1;
+  inset-inline-start: 33.333%;
+}
+
+.gaza-center .gc-spaces .gc-art {
+  grid-area: 2 / 3;
+  inset-inline-end: 33.333%;
+}
+
+.gaza-center .gc-big-top {
+  display: block;
+  width: min(85%, 15.3rem);
+  margin: 0 auto;
+  color: #402451;
+  text-align: center;
+  text-decoration: none;
+}
+
+.gaza-center .gc-big-top > span {
+  color: #202020;
+  font: 400 .864rem/1.35 Rye, Georgia, serif;
+  text-shadow: -1px 0 #fff8eb, 1px 0 #fff8eb, 0 -1px #fff8eb, 0 1px #fff8eb;
+}
+
+.gaza-center .gc-big-top > .lang-ar {
+  font: 700 .864rem/1.6 Amiri, Georgia, serif;
+  letter-spacing: normal;
+}
+
+.gaza-center .gc-big-top > span > span:first-child { color: #B92335; }
+.gaza-center .gc-big-top > span > span:last-child { color: #087B42; }
+
+.gaza-center .gc-big-top svg {
+  display: block;
+  width: 80%;
+  height: auto;
+  margin: 0 auto .1rem;
+}
+
+.gaza-center .gc-big-top .gc-chalk-marks {
+  stroke: #fff4df;
+  stroke-opacity: .94;
+  stroke-dasharray: 13 4 5 3.5 19 5 7 4;
+}
+
+.gaza-center .gc-stars {
+  opacity: .82;
+}
+
+.gaza-center .gc-big-top:focus-visible {
+  outline: 3px solid #402451;
+  outline-offset: 3px;
+}
+
+.gaza-center .gc-big-top:is(:hover, :focus-visible) .gc-doorway {
+  filter: drop-shadow(0 0 5px #fff4df);
+  stroke: #fff4df;
+}
+
+.gaza-center .gc-big-top:is(:hover, :focus-visible) .gc-stars {
+  opacity: 1;
+  filter: brightness(1.12);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-big-top :is(.gc-doorway, .gc-stars) {
+    transition: filter .18s ease, opacity .18s ease, stroke .18s ease;
+  }
+}
+
+.gaza-center .gc-foreground {
+  position: relative;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  column-gap: 3%;
+  margin-inline: calc(-1 * var(--inset));
+  padding: 1.2rem var(--inset) .9rem;
+}
+
+.gaza-center .gc-wall figure {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.gaza-center .gc-furniture .gc-shadow {
+  fill: url(#gc-contact);
+}
+
+.gaza-center .gc-wall :is(.gc-furniture, .gc-parkour > svg) {
+  display: block;
+  width: min(80%, 13.6rem);
+  height: auto;
+  margin: .2rem auto 0;
+  filter: drop-shadow(0 3px 2px #17435330);
+}
+
+.gaza-center .gc-wall .gc-furniture {
+  pointer-events: none;
+}
+
+/* Match the caption layer to the shelf's -10 0 280 168 viewBox. */
+.gaza-center :is(.gc-discovery, .gc-art) {
+  --gc-shelf-width: min(100%, 13.6rem);
+}
+
+.gaza-center .gc-wall :is(.gc-discovery, .gc-art) .gc-furniture {
+  width: var(--gc-shelf-width);
+}
+
+.gaza-center :is(.gc-discovery, .gc-art) .gc-plaque {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: var(--gc-shelf-width);
+  aspect-ratio: 280 / 168;
+  container-type: inline-size;
+  pointer-events: none;
+  color: var(--cream);
+}
+
+.gaza-center :is(.gc-discovery, .gc-art) .gc-shelf-trigger > span {
+  position: absolute;
+  top: 65.5%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-1deg);
+  width: 63%;
+  text-align: center;
+  color: #F8D447;
+  text-shadow: 0 .07em #174967, .04em .12em #34682c;
+  font: 400 7.3cqi/1.15 "Abril Fatface", ui-rounded, Georgia, serif;
+  white-space: nowrap;
+}
+
+.gaza-center :is(.gc-discovery, .gc-art) .gc-shelf-trigger > .lang-ar {
+  font: 700 7.6cqi/1.35 Amiri, serif;
+}
+
+.gaza-center .gc-discovery .desk-map-sea { fill: #98d9ec; stroke: #7d6649; }
+.gaza-center .gc-discovery .desk-map-land { fill: #ffe1a1; stroke: #726047; stroke-width: 1.25; }
+.gaza-center .gc-discovery .desk-map-grid { fill: none; stroke: #655b45; stroke-width: .6; opacity: .48; }
+.gaza-center .gc-discovery .desk-map-rhumbs { fill: none; stroke: #735338; stroke-dasharray: 2 2; opacity: .62; }
+.gaza-center .gc-discovery .desk-map-rose { fill: #c69956; stroke: #674e32; }
+.gaza-center .gc-discovery .desk-map-gaza { stroke: #852d32; stroke-width: 1.7; }
+.gaza-center .gc-discovery .desk-map-gaza text {
+  fill: #612229;
+  stroke: #fff4df;
+  stroke-width: 3;
+  paint-order: stroke;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+@keyframes gc-shelf-drift {
+  to { transform: translateX(-83px); }
+}
+
+@keyframes gc-shelf-breeze {
+  0%, 100% { transform: skewY(-2deg); }
+  50% { transform: skewY(2.5deg) scaleX(.985); }
+}
+
+.gaza-center .gc-discovery .gc-land-scroll {
+  animation: gc-shelf-drift 24s linear infinite;
+}
+
+.gaza-center .gc-discovery .gc-shelf-cloth {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: gc-shelf-breeze 5s ease-in-out infinite;
+}
+
+.gaza-center .gc-art .gc-shelf-trigger > .lang-en {
+  font-size: 6.1cqi;
+}
+
+@keyframes gc-paint-drip {
+  0%, 30%, 68%, 100% { opacity: 0; transform: scale(0); }
+  36% { opacity: 1; transform: scale(.32); }
+  52% { opacity: 1; transform: scale(1); animation-timing-function: ease-in; }
+  60% { opacity: 1; transform: translateY(8px) scale(.9); }
+  64% { opacity: 0; transform: translateY(14px) scale(.3); }
+}
+
+@keyframes gc-brush-sway {
+  0%, 71%, 88%, 100% { transform: rotate(0); }
+  76% { transform: rotate(-5deg); }
+  82% { transform: rotate(3deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-art .gc-paint-drop {
+    transform-box: fill-box;
+    transform-origin: center top;
+    animation: gc-paint-drip 6s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-art .gc-brush-wiggle {
+    transform-box: fill-box;
+    transform-origin: center bottom;
+    animation: gc-brush-sway 9s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gaza-center .gc-discovery :is(.gc-land-scroll, .gc-shelf-cloth) {
+    animation: none;
+  }
+}
+
+.gaza-center .gc-sensory #gc-fidget-name {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.gaza-center .gc-shelf-trigger {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.gaza-center .gc-shelf-trigger:focus-visible {
+  outline: 3px solid #47265d;
+  outline-offset: 1px;
+  border-radius: 1rem;
+}
+
+.gaza-center .gc-sensory .gc-fidget {
+  pointer-events: auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gaza-center .gc-sensory .gc-fidget:is(:focus, :active) {
+  outline: none;
+}
+
+.gaza-center .gc-sensory .gc-fidget:is(:hover, :focus, :active) .gc-fidget-halo {
+  fill: #fff7c54d;
+  stroke: #fff4ba;
+  stroke-width: 1.5;
+  filter: drop-shadow(0 0 2px #ffda59);
+}
+
+.gaza-center .gc-sensory .gc-fidget:focus-visible .gc-fidget-halo {
+  stroke: #ffdf69;
+  stroke-width: 3;
+  filter: drop-shadow(0 0 1px #633b13) drop-shadow(0 0 3px #ffda59);
+}
+
+.gaza-center .gc-speech {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  box-sizing: border-box;
+  width: min(19rem, 100% - 2rem);
+  opacity: 0;
+  padding: .75rem .85rem;
+  padding-inline-end: 2.8rem;
+  border: 2px solid #e2b756;
+  border-radius: 1.2rem 1.5rem 1.35rem 1rem;
+  background: #fff9e9;
+  color: #372444;
+  box-shadow: 0 4px 8px #40245130;
+  font: 600 .9rem/1.4 Inter, sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.gaza-center .gc-speech.is-open { opacity: 1; }
+.gaza-center .gc-speech:lang(ar) { font: 700 1.1rem/1.45 Amiri, serif; }
+
+.gaza-center .gc-speech.is-open::before {
+  content: "";
+  position: absolute;
+  left: var(--tail-x);
+  top: var(--tail-y);
+  width: 16px;
+  height: 17px;
+  background: #e2b756;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transform-origin: left center;
+  transform: translateY(-50%) rotate(var(--tail-angle));
+}
+
+.gaza-center .gc-speech-close {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #513063;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+.gaza-center .gc-speech-close span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin: auto;
+  border: 1px solid #c5a45d;
+  border-radius: 50%;
+  background: #fff4df;
+  font: bold 16px/1 Arial, sans-serif;
+}
+
+.gaza-center .gc-speech-close:is(:hover, :focus-visible) span {
+  background: #513063;
+  color: #fff4df;
+}
+
+.gaza-center .gc-speech-close:focus-visible {
+  outline: 2px solid #513063;
+  outline-offset: -6px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-speech.is-open { animation: gc-say-hello .22s ease-out; }
+}
+
+@keyframes gc-say-hello {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Each toy's outer group places its pivot at local (0, 0). */
+@keyframes gc-fidget-turn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes gc-fidget-rest-turn {
+  0%, 62% { transform: rotate(0); }
+  96%, 100% { transform: rotate(360deg); }
+}
+
+@keyframes gc-sensory-rock {
+  0%, 100% { transform: translateX(-2px) rotate(-9deg); }
+  50% { transform: translateX(2px) rotate(9deg); }
+}
+
+@keyframes gc-sensory-wobble {
+  0%, 32%, 57%, 100% { transform: rotate(0); }
+  39% { transform: rotate(-4deg); }
+  46% { transform: rotate(3deg); }
+  52% { transform: rotate(-1deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-sensory .gc-purple-spin {
+    animation: gc-fidget-turn 18s linear infinite;
+  }
+
+  .gaza-center .gc-sensory .gc-turquoise-spin {
+    animation: gc-fidget-rest-turn 19s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-sensory .gc-ball-rock {
+    animation: gc-sensory-rock 5s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-sensory .gc-stack-wobble {
+    animation: gc-sensory-wobble 13s ease-in-out infinite;
+  }
+}
+
+/* Offset each complete station within its grid row without resizing the floor.
+   Limit the rise at the mural edge, including when the stations stack. */
+.gaza-center .gc-foreground > :is(.gc-sensory, .gc-parkour) {
+  top: max(-15%, -1.875rem);
+}
+
+.gaza-center .gc-wall .gc-sensory > svg {
+  width: min(100%, 17.68rem);
+}
+
+.gaza-center .gc-wall .gc-parkour > svg {
+  width: min(100%, 23.92rem);
+}
+
+/* Pull the capped illustrations toward the center without crossing the grid gap. */
+@media (width > 760px) {
+  .gaza-center .gc-wall .gc-sensory > svg {
+    margin-inline-end: clamp(0rem, 100% - 17.68rem, 1.5rem);
+  }
+
+  .gaza-center .gc-wall .gc-parkour > svg {
+    margin-inline-start: clamp(0rem, 100% - 23.92rem, 1.5rem);
+  }
+}
+
+.gaza-center .gc-parkour :is(#gc-parkour-name, #gc-dreams-name) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.gaza-center .gc-parkour .gc-high-step:is(:hover, :focus-visible) {
+  filter: brightness(1.08) drop-shadow(0 0 3px #fff0a6);
+}
+
+.gaza-center .gc-parkour .gc-high-step:focus-visible {
+  outline: 2px solid #43285a;
+  outline-offset: 2px;
+}
+
+.gaza-center .gc-parkour .gc-dreams-link {
+  cursor: pointer;
+  text-decoration: none;
+  fill: #F8D447;
+  filter: drop-shadow(0 1px 0 #402757);
+}
+
+.gaza-center .gc-parkour .gc-dreams-link text {
+  font: 400 18px "Abril Fatface", Georgia, serif;
+  stroke: #352247;
+  stroke-width: 3px;
+  paint-order: stroke fill;
+  text-anchor: start;
+}
+
+.gaza-center .gc-parkour .gc-dreams-link .lang-ar text {
+  font: 700 20px Amiri, serif;
+  direction: rtl;
+}
+
+.gaza-center .gc-parkour .gc-dreams-link:is(:hover, :focus-visible) {
+  filter: drop-shadow(0 0 2px #fff4ae);
+}
+
+.gaza-center .gc-parkour .gc-dreams-link:focus-visible {
+  outline: 2px solid #352247;
+  outline-offset: 2px;
+}
+
+.gaza-center .gc-parkour .gc-end-view {
+  transform: scaleY(.5625);
+}
+
+/* The cylinder pivots at y=65. Its end tracks the same projected top edge. */
+@keyframes gc-roll-tip {
+  0%, 15%, 85%, 100% { transform: matrix(1, 0, 0, 1, 0, 0); }
+  30%, 70% { transform: matrix(1, 0, -.45, .5, 29.25, 32.5); }
+}
+
+@keyframes gc-roll-view {
+  0%, 15%, 85%, 100% { transform: translate(0, 0) scaleY(.5625); }
+  30%, 70% { transform: translate(29.25px, 32.5px) scaleY(1); }
+}
+
+@keyframes gc-roll-travel {
+  0%, 30%, 70%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(38px, -9px); }
+}
+
+@keyframes gc-roll-turn {
+  0%, 30%, 70%, 100% { transform: rotate(0); }
+  50% { transform: rotate(136deg); }
+}
+
+@keyframes gc-mat-rock {
+  0%, 100% { rotate: -1.6deg; }
+  50% { rotate: 1.6deg; }
+}
+
+@keyframes gc-step-bounce {
+  0%, 18%, 100% { translate: 0 0; }
+  9% { translate: 0 -3px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gaza-center .gc-parkour .gc-mat {
+    transform-box: fill-box;
+    transform-origin: center bottom;
+    animation: gc-mat-rock 6s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-parkour :is(.gc-tip, .gc-end-view, .gc-travel, .gc-unwind) {
+    animation-duration: 14s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+
+  .gaza-center .gc-parkour .gc-tip { animation-name: gc-roll-tip; }
+  .gaza-center .gc-parkour .gc-end-view { animation-name: gc-roll-view; }
+  .gaza-center .gc-parkour .gc-travel { animation-name: gc-roll-travel; }
+  .gaza-center .gc-parkour .gc-unwind { animation-name: gc-roll-turn; }
+
+  .gaza-center .gc-parkour .gc-step {
+    animation: gc-step-bounce 8s ease-in-out infinite;
+  }
+
+  .gaza-center .gc-parkour .gc-middle-step { animation-delay: .55s; }
+  .gaza-center .gc-parkour .gc-high-step { animation-delay: 1.1s; }
+}
+
+@media (max-width: 760px) {
+  .gaza-center .gc-floor {
+    perspective: 1900px;
+  }
+
+  .gaza-center .gc-wall {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gaza-center .gc-welcome-sign .gc-logo {
+    grid-row: 1;
+  }
+
+  .gaza-center .gc-welcome-sign :is(.gc-motto, .gc-booklet) {
+    grid-column: 1 / -1;
+  }
+
+  .gaza-center .gc-foreground {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .85rem;
+  }
+
+  .gaza-center .gc-spaces {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: .25rem;
+  }
+
+  .gaza-center .gc-spaces > .gc-backdrop {
+    grid-area: 1 / 1 / 2 / -1;
+    padding-inline: 0;
+  }
+
+  .gaza-center .gc-hillside { grid-row: 2; margin-bottom: 0; }
+  .gaza-center .gc-spaces > .gc-dolphin { grid-area: 3 / 1; width: min(96%, 11.025rem); }
+  .gaza-center .gc-spaces > .gc-cat { grid-area: 3 / 2; width: min(96%, 13.65rem); }
+  .gaza-center .gc-spaces > .gc-discovery { grid-area: 4 / 1 / 5 / -1; inset-inline-start: auto; }
+  .gaza-center .gc-spaces > .gc-art { grid-area: 5 / 1 / 6 / -1; inset-inline-end: auto; }
+}
+
+/* Reserve the full shelf width before enlarging the outer decorations. */
+@media (min-width: 32rem) and (max-width: 760px) {
+  .gaza-center .gc-spaces {
+    --animal-track: min(13.65rem, 49%, 100% - 13.6rem);
+    grid-template-columns: var(--animal-track) minmax(0, 1fr) var(--animal-track);
+  }
+
+  .gaza-center .gc-spaces > .gc-discovery { grid-area: 3 / 2 / 4 / -1; }
+  .gaza-center .gc-spaces > .gc-cat { grid-area: 4 / 3; width: 100%; }
+  .gaza-center .gc-spaces > .gc-art { grid-area: 4 / 1 / 5 / 3; }
+}
+
+.gaza-center .gc-notice {
+  --wood: #956c4d;
+  position: relative;
+  padding: 0 max(var(--wing), (100% - 74rem) / 2) 1.5rem;
+  background: var(--sea);
+  font: 400 1rem/1.55 Inter, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+/* Align the sign with the 5fr Parkour side of the 4fr / 5fr floor. */
+.gaza-center .gc-notice .gc-board {
+  display: block;
+  text-decoration: none;
+  width: 52%;
+  max-width: 23rem;
+  margin-inline: auto max(0px, 26% - 11.5rem);
+  position: relative;
+  top: -.5rem;
+  text-align: center;
+  padding: .55rem 1rem;
+  color: #48275b;
+  background: linear-gradient(var(--cream) 0 100%) padding-box,
+    var(--board-grain), linear-gradient(#e3bf92, #bc875d) border-box;
+  border: .55rem solid transparent;
+  border-radius: .45rem;
+  box-shadow: 0 0 0 2px var(--wood), 0 5px var(--wood), 0 9px 10px #10363b40;
+}
+
+.gaza-center .gc-notice .gc-board::before,
+.gaza-center .gc-notice .gc-board::after {
+  content: "";
+  position: absolute;
+  top: .4rem;
+  width: .52rem;
+  height: .52rem;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 2px #245457;
+}
+
+.gaza-center .gc-notice .gc-board::before { left: .4rem; }
+.gaza-center .gc-notice .gc-board::after { right: .4rem; }
+
+.gaza-center .gc-notice :is(.gc-board-flag, .gc-board-stitches) {
+  position: absolute;
+  pointer-events: none;
+}
+
+.gaza-center .gc-board-flag {
+  width: 2rem;
+  height: 1rem;
+  top: -.7rem;
+  left: calc(50% - 1rem);
+}
+
+.gaza-center .gc-board-stitches {
+  bottom: -.5rem;
+  left: 0;
+  height: 8px;
+}
+
+.gaza-center .gc-notice .gc-board :is(strong, h2) {
+  font: bold 1.35rem/1.3 Georgia, serif;
+}
+
+.gaza-center .gc-notice .gc-board small {
+  display: block;
+  font-size: .95rem;
+  color: #19494b;
+  text-decoration: none;
+}
+
+.gaza-center .gc-notice a:focus-visible {
+  outline: 3px solid #10363b;
+  outline-offset: 6px;
+}
+
+@media (max-width: 760px) {
+  .gaza-center .gc-notice .gc-board {
+    width: 100%;
+    margin-inline: auto;
+  }
+}
+
+.gaza-center :is(.gc-notice, .gc-spaces, .gc-foreground) .lang-ar {
+  font: 700 1.15em/1.65 Amiri, serif;
+}
