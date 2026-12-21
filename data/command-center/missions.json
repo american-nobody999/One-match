@@ -96,6 +96,52 @@
           ]
         },
         {
+          "id": "pending-project",
+          "label": [
+            "Pending Project",
+            "مشروع قيد التطوير"
+          ],
+          "page": "index.html",
+          "recurrence": "weekly",
+          "tasks": [
+            {
+              "id": "pending-project:review",
+              "label": [
+                "Review current project development.",
+                "مراجعة تقدم العمل في المشروع الحالي."
+              ]
+            },
+            {
+              "id": "pending-project:phase",
+              "label": [
+                "Update the project phase number.",
+                "تحديث رقم مرحلة المشروع."
+              ]
+            },
+            {
+              "id": "pending-project:card",
+              "label": [
+                "Update the Pending Project destination card on index.html.",
+                "تحديث بطاقة وجهة المشروع قيد التطوير في الصفحة الرئيسية (index.html)."
+              ]
+            },
+            {
+              "id": "pending-project:banner",
+              "label": [
+                "Update the Pending Project banner card.",
+                "تحديث بطاقة المشروع قيد التطوير في الشريط المتحرك."
+              ]
+            },
+            {
+              "id": "pending-project:verify",
+              "label": [
+                "Verify the project destination and bilingual content.",
+                "التحقق من رابط المشروع والمحتوى باللغتين العربية والإنجليزية."
+              ]
+            }
+          ]
+        },
+        {
           "id": "spotlight",
           "label": [
             "Featured Quest",
