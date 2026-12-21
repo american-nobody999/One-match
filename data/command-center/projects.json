@@ -1086,14 +1086,14 @@
               "id": "planned-code-cleanup:html-directory-migration",
               "label": [
                 "HTML directory migration — Plan and create html/ for applicable root-level HTML pages. Before moving pages, identify hosting requirements, entry points, relative paths, navigation links, archive references and catalog dependencies.",
-                "نقل صفحات HTML — خطّط لإنشاء مجلد ⁦html/⁩ مخصّص لصفحات HTML المناسبة في جذر المستودع وأنشئه. قبل نقل الصفحات، حدّد متطلبات الاستضافة ونقاط الدخول والمسارات النسبية وروابط التنقل ومراجع الأرشيف واعتماديات الفهارس."
+                "نقل صفحات HTML — خطّط لإنشاء مجلد \u2066html/\u2069 مخصّص لصفحات HTML المناسبة في جذر المستودع وأنشئه. قبل نقل الصفحات، حدّد متطلبات الاستضافة ونقاط الدخول والمسارات النسبية وروابط التنقل ومراجع الأرشيف واعتماديات الفهارس."
               ]
             },
             {
               "id": "planned-code-cleanup:javascript-directory-migration",
               "label": [
                 "JavaScript directory migration — Plan the move from js/ to script/. Before migration, identify all script references, imports, dynamic paths, references in Python utilities and catalog dependencies.",
-                "نقل ملفات JavaScript — خطّط لنقل الملفات من ⁦js/⁩ إلى ⁦script/⁩. قبل النقل، حدّد جميع مراجع ملفات JavaScript وعمليات الاستيراد والمسارات الديناميكية والمراجع في أدوات Python واعتماديات الفهارس."
+                "نقل ملفات JavaScript — خطّط لنقل الملفات من \u2066js/\u2069 إلى \u2066script/\u2069. قبل النقل، حدّد جميع مراجع ملفات JavaScript وعمليات الاستيراد والمسارات الديناميكية والمراجع في أدوات Python واعتماديات الفهارس."
               ]
             }
           ]
