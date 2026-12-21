@@ -1,0 +1,210 @@
+
+/* Author: Leslie Brockman */
+/* Date modified: 12-20-2026 */
+/* Shared room colors, wood grain and sign come from gaza-center.css. */
+.gaza-center .gc-support-page .gc-notice {
+  padding: 2rem clamp(1rem, 4vw, 3rem);
+}
+
+.gaza-center .gc-support-page .gc-board {
+  margin-inline: auto;
+  top: 0;
+  width: 100%;
+}
+
+.gaza-center .gc-support-page h2 {
+  margin: 0;
+}
+
+.gaza-center .gc-support-page .gc-return {
+  display: block;
+  width: fit-content;
+  margin: 1.5rem auto 0;
+  color: #10363b;
+  font-weight: 700;
+  text-underline-offset: .2em;
+}
+
+.gaza-center .gc-support {
+  max-width: 46rem;
+  margin: 1rem auto 0;
+  padding: clamp(.85rem, 3vw, 2rem);
+  background: linear-gradient(var(--cream) 0 100%) padding-box,
+    var(--board-grain), linear-gradient(#ddb78c, #af7955) border-box;
+  border: .6rem solid transparent;
+  border-radius: .45rem;
+  box-shadow: inset 0 3px 5px #956c4d40, 0 4px var(--wood), 0 8px 14px #17435333;
+  text-align: start;
+}
+
+.gaza-center .gc-center-emblem {
+  display: block;
+  width: min(100%, clamp(7rem, 27vw, 10.5rem));
+  height: auto;
+  margin: 0 auto 1.5rem;
+  filter: drop-shadow(0 4px 5px #80562b38);
+}
+
+.gaza-center .gc-divider {
+  display: block;
+  width: min(75%, 15rem);
+  height: auto;
+  margin: 1.15rem auto;
+}
+
+.gaza-center .gc-meet {
+  display: grid;
+  grid-template-columns: min(39%, 10.4rem) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 1.4rem;
+}
+
+.gaza-center .gc-meet h3 {
+  grid-column: 1 / -1;
+}
+
+.gaza-center .gc-meet img {
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  border: 2px solid #bf9953;
+  padding: .32rem;
+  background: var(--board-grain), linear-gradient(135deg, #dfbd89, #976341);
+  border-radius: .9rem;
+  box-shadow: inset 0 0 0 1px #78502c, 0 3px 7px #693c2430;
+}
+
+.gaza-center .gc-support h3 {
+  font: bold 1.3rem/1.35 Georgia, serif;
+  color: #513063;
+  text-align: center;
+  margin: 0 0 .75rem;
+}
+
+.gaza-center .gc-support p {
+  margin: 0;
+  text-align: start;
+}
+
+.gaza-center .gc-support ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gaza-center .gc-support a:any-link,
+.gaza-center .gc-support a:is(:hover, :focus-visible, :active) {
+  text-decoration: none;
+}
+
+.gaza-center .gc-support li a:any-link {
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  min-height: 44px;
+  border: 1px solid #c5a45d;
+  border-radius: 2rem;
+  background: #fffaf0;
+  color: #513063;
+  font-weight: 700;
+  padding: .35rem 1rem;
+  box-shadow: 0 2px 4px #80562b20;
+}
+
+.gaza-center .gc-support li a:hover {
+  background: #f9e8bf;
+}
+
+.gaza-center .gc-support a img {
+  border: none;
+  border-radius: 5px;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.gaza-center .gc-support .gc-campaign:any-link {
+  display: block;
+  padding: 1rem clamp(.85rem, 4vw, 2rem) 1.2rem;
+  text-align: center;
+  text-wrap: balance;
+  font-weight: 700;
+  background: linear-gradient(145deg, #59376b, #392147);
+  color: var(--cream);
+  border: 3px solid #bd9954;
+  border-radius: 1rem;
+  box-shadow: inset 0 0 0 4px #422851, inset 0 0 0 5px #d9b972,
+    0 4px 9px #42285130;
+}
+
+.gaza-center .gc-support .gc-campaign:hover {
+  border-color: #e8cb85;
+}
+
+.gaza-center .gc-heart {
+  display: block;
+  width: 1.2rem;
+  height: auto;
+  margin: 0 auto .45rem;
+  fill: #e8cb85;
+}
+
+.gaza-center .gc-campaign small {
+  display: block;
+  font-weight: 400;
+  margin-top: .35rem;
+}
+
+.gaza-center .gc-support-page .gc-support a:focus-visible {
+  outline: 3px solid #174e50;
+  outline-offset: 4px;
+}
+
+.gaza-center .gc-documentation {
+  position: relative;
+  padding: 1.15rem clamp(.9rem, 3vw, 1.6rem) 2.5rem;
+  padding-inline-start: clamp(1.65rem, 5vw, 2.6rem);
+  background: repeating-linear-gradient(transparent 0 calc(1.65rem - 1px),
+    #569a961f calc(1.65rem - 1px) 1.65rem), #fffaed;
+  border: 1px solid #e4d2ac;
+  border-radius: .35rem .85rem .85rem .35rem;
+  box-shadow: 0 3px 0 #efdfbf, 0 5px 7px #80562b1c;
+}
+
+.gaza-center .gc-documentation .gc-phase-note,
+.gaza-center .gc-documentation .gc-phase-note > span {
+  text-align: center;
+}
+
+.gaza-center .gc-documentation .gc-phase-note small {
+  display: block;
+  margin-top: .2em;
+  font-size: .9em;
+  font-style: italic;
+}
+
+.gaza-center .gc-documentation::before {
+  content: "";
+  position: absolute;
+  inset-block: .5rem;
+  inset-inline-start: .6rem;
+  width: .55rem;
+  background: radial-gradient(circle, #c7a66b 2px, transparent 3px) center top / 100% 1.65rem;
+  border-inline-end: 1px solid #c5a45d69;
+}
+
+@media (max-width: 760px) {
+  .gaza-center .gc-meet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gaza-center .gc-meet img {
+    width: min(100%, 9.1rem);
+    justify-self: center;
+    margin-bottom: 1rem;
+  }
+}
