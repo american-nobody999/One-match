@@ -1,5 +1,5 @@
 // Author: Leslie Brockman
-// Date modified: 12-18-2026
+// Date modified: 12-20-2026
 // Homepage only. Changed weekly
 // Begin David Testing 3 and change out next week's entries
 
@@ -64,13 +64,26 @@ document.addEventListener('DOMContentLoaded', () => {
             imageAlt: { en: "Leslie's Quests artwork", ar: 'رسم لمهام ليزلي' },
             destinationUrl: 'quests.html',
             destinationLabel: { en: "Explore Leslie's Quests", ar: 'استكشفوا مهام ليزلي' }
+        },
+        {
+            slot: 'Feature slot 4 — Gaza Center', active: true,
+            alignment: 'gaza-center',
+            headline: { en: 'Gaza Center for Psychological Support', ar: 'مركز غزة للدعم النفسي' },
+            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/pending.png',
+            imageAlt: { en: 'Pending Project', ar: 'مشروع قيد التطوير' },
+            logoUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/center/center.jpg',
+            destinationUrl: 'gaza-center.html',
+            destinationLabel: { en: 'Phase 3 of 6', ar: 'المرحلة ٣ من ٦' }
         }
     ];
     // END WEEKLY EDITING AREA
     const filled = value => typeof value === 'string' && value.trim().length > 0;
     const bilingual = value => value && filled(value.en) && filled(value.ar);
     const activeFeatures = discoveries.filter(item => item.active &&
-        ['category', 'headline', 'description', 'imageAlt'].every(key => bilingual(item[key])) &&
+        bilingual(item.headline) && bilingual(item.imageAlt) &&
+        (item.alignment === 'gaza-center'
+            ? filled(item.logoUrl) && bilingual(item.destinationLabel)
+            : bilingual(item.category) && bilingual(item.description)) &&
         filled(item.imageUrl) && filled(item.destinationUrl));
     let currentIndex = 0;
     let timer = null;
@@ -179,12 +192,21 @@ document.addEventListener('DOMContentLoaded', () => {
         const lang = language();
         const dispatchCard = item.alignment || '';
         if (card.dataset.dispatchCard !== dispatchCard) card.dataset.dispatchCard = dispatchCard;
-        ['category', 'headline'].forEach(key => {
-            const element = field(`.weekly-dispatch-${key}`);
-            if (element.textContent !== item[key][lang]) element.textContent = item[key][lang];
-        });
+        const headline = field('.weekly-dispatch-headline');
+        if (headline.textContent !== item.headline[lang]) headline.textContent = item.headline[lang];
+        const category = field('.weekly-dispatch-category');
+        const categoryText = item.category?.[lang] || '';
+        if (category.textContent !== categoryText) category.textContent = categoryText;
+        category.hidden = !categoryText;
+
+        const logo = field('.weekly-dispatch-logo');
+        logo.hidden = !item.logoUrl;
+        if (card === feature && item.logoUrl && logo.getAttribute('src') !== item.logoUrl) {
+            logo.src = item.logoUrl;
+        }
         const description = field('.weekly-dispatch-description');
-        const descriptionText = item.description[lang];
+        const descriptionText = item.description?.[lang] || '';
+        description.hidden = !descriptionText;
         if (description.textContent !== descriptionText.replace(/\*\*([^*]+)\*\*/g, '$1')) {
             const descriptionParts = descriptionText.split(/\*\*([^*]+)\*\*/);
             description.replaceChildren(...descriptionParts.map((part, index) => {
