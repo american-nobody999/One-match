@@ -1,0 +1,1230 @@
+
+/* Author: Leslie Brockman */
+/* Date: 12-22-2026 */
+/* Description: Styles for the interactive fidget toys in the workshop stations. */
+body.fidget {
+  --fidget-parchment: #F5EFE4;
+  --fidget-sage: #A8C5AE;
+  --fidget-lavender: #B9A7D5;
+  --fidget-blue: #9BCBD8;
+  --fidget-apricot: #EAB38D;
+  --fidget-brass: #B99A61;
+  --fidget-walnut: #59483D;
+  background: radial-gradient(#b99a6115 .8px, transparent 1.3px) 0 0 / 23px 23px,
+    radial-gradient(ellipse at 7% 18%, #c9b2ed66, transparent 43%),
+    radial-gradient(ellipse at 95% 24%, #fbd58868, transparent 40%),
+    radial-gradient(ellipse at 85% 86%, #8edbd45c, transparent 42%),
+    radial-gradient(ellipse at 8% 80%, #a8c5ae63, transparent 44%),
+    linear-gradient(125deg, transparent 22%, #fffdf6aa 46%, transparent 68%),
+    var(--fidget-parchment);
+}
+
+.fidget-cabinet {
+  width: min(92%, 52rem);
+  margin: clamp(.9rem, 2vw, 1.5rem) auto 2rem;
+  color: var(--fidget-walnut);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.fidget-cabinet:lang(ar) { direction: rtl; }
+.fidget-cabinet [hidden] { display: none; }
+.fidget-cabinet p { text-indent: 0; margin: .5rem 0; font-size: 1.1rem; }
+
+.fidget-cabinet h2,
+.fidget-cabinet h3,
+.fidget-cabinet button {
+  font: 700 1.45rem/1.35 var(--font-en);
+  color: inherit;
+  margin: 0;
+}
+
+/* Keep display faces on English spans so Arabic retains its own metrics. */
+.fidget-cabinet .lang-ar {
+  font-family: var(--font-ar, Amiri, serif);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+.workshop-sign h2 .lang-en {
+  font-family: "Abril Fatface", ui-rounded, serif;
+  font-weight: 400;
+  letter-spacing: .01em;
+}
+
+.fidget-cabinet :where(button, #david-message, .center-return) .lang-en {
+  font-family: "Bree Serif", ui-rounded, Inter, sans-serif;
+  font-weight: 600;
+}
+
+.fidget-cabinet .station-name .lang-en {
+  font-family: Rye, "Abril Fatface", serif;
+  font-weight: 400;
+  font-size: clamp(1.05rem, 2.4vw, 1.32rem);
+  line-height: 1.4;
+}
+
+.fidget-cabinet :is(#instructions, .workshop-sign p) .lang-en {
+  font-family: Inter, var(--font-en);
+  font-weight: 400;
+}
+
+/* Reserve a separate column for David, including in right-to-left layouts. */
+.workshop-welcome {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(4rem, 13vw, 7.2rem);
+  gap: .6rem;
+  align-items: center;
+}
+
+.workshop-sign {
+  position: relative;
+  padding: .65rem 1rem;
+  border: 3px double #926436;
+  border-radius: 1.35rem;
+  background: repeating-linear-gradient(2deg, transparent 0 5px, #ad77450b 6px 7px),
+    linear-gradient(#ffe9be, #fff5dd 52%, #f1d29d);
+  box-shadow: inset 0 0 0 3px #deb977, inset 0 0 12px #b99a61,
+    0 3px #97683d, 0 6px 10px #59483d26;
+}
+
+.workshop-sign h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  font-size: clamp(1.15rem, 3.25vw, 2rem);
+  line-height: 1.2;
+  text-wrap: balance;
+  text-shadow: 0 1px white, 0 -1px #8d643a45;
+}
+
+.workshop-sign :is(.lang-en, .lang-ar) { text-align: center; }
+.workshop-sign p { margin: .25rem 0 0; line-height: 1.35; }
+.workshop-sign .sign-gear {
+  flex: none;
+  width: clamp(1rem, 3vw, 1.8rem);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 0 #fff9d9);
+}
+
+.fidget-cabinet #workshop-david {
+  padding: 0;
+  border-radius: 1rem;
+  background: transparent;
+}
+
+/* The Center's robot uses these shared outlines and a shoulder pivot. */
+#workshop-david .gc-david {
+  display: block;
+  width: 100%;
+  fill: none;
+  stroke: #345361;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 2px #59483d33);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #workshop-david .gc-wave {
+    transform-box: view-box;
+    transform-origin: 100px 94px;
+    animation: workshop-wave 2.4s ease-in-out 1;
+  }
+}
+
+@keyframes workshop-wave {
+  0%, 50%, 100% { transform: rotate(0); }
+  25%, 75% { transform: rotate(9deg); }
+}
+
+.fidget-cabinet .david-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.fidget-cabinet #david-speech {
+  grid-column: 1 / -1;
+  justify-self: end;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  max-width: min(100%, 29rem);
+  box-sizing: border-box;
+  padding: .35rem .5rem .35rem 1rem;
+  border: 2px solid #a47743;
+  border-radius: 1.4rem;
+  background: #fffaf0;
+  box-shadow: 0 3px 6px #59483d25;
+}
+
+.fidget-cabinet #david-speech[hidden] { display: none; }
+#david-speech::before {
+  content: "";
+  position: absolute;
+  top: -.55rem;
+  inset-inline-end: clamp(1.5rem, 6vw, 3.2rem);
+  width: .9rem;
+  height: .9rem;
+  border-top: inherit;
+  border-left: inherit;
+  background: inherit;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+#david-speech p { margin: 0; line-height: 1.5; }
+#david-speech #david-close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: #f6dfb8;
+  border-radius: 50%;
+}
+
+@media (max-width: 32rem) {
+  .workshop-sign { padding: .65rem .55rem; }
+  .workshop-sign p { font-size: .97rem; }
+  .workshop-sign h2 { gap: .15rem; }
+  .workshop-sign .sign-gear { width: .85rem; }
+}
+
+.fidget-cabinet button {
+  cursor: pointer;
+  border: 0;
+}
+
+.fidget-cabinet :focus-visible {
+  outline: 3px solid #224e65;
+  outline-offset: 4px;
+}
+
+.fidget-controls,
+.fidget-screen {
+  position: relative;
+  margin-top: 1rem;
+  padding: clamp(1rem, 3vw, 1.8rem);
+  border-radius: 2rem;
+  background: repeating-linear-gradient(3deg, transparent 0 6px, #8b502710 7px 8px),
+    linear-gradient(120deg, #efd0a4, #cf9768, #e9be8a);
+  box-shadow: inset 0 0 0 2px #98653888, inset 0 0 0 5px #ffdfaa99, inset 0 0 13px #9a623a55, 0 6px #a06e4d, 0 14px 22px #59483d29;
+}
+
+.fidget-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+/* A station card and its matching screen share the same material and lighting. */
+.fidget-controls [data-id="bubble"], .fidget-screen[data-station="bubble"] {
+  --bench-base: linear-gradient(145deg, #9ce1df, #c3eaf7 46%, #d8caf3 78%, #87d6d4);
+  --bench-detail: repeating-linear-gradient(115deg, transparent 0 8%, #ffffff36 10%, transparent 16%),
+    radial-gradient(ellipse at 0 60%, transparent 36%, #fff7 37%, #b2e7fe66 39%, transparent 44%),
+    radial-gradient(ellipse at 98% 35%, transparent 30%, #dfbaff66 34%, #fff6 35%, transparent 39%);
+}
+
+.fidget-controls [data-id="gear"], .fidget-screen[data-station="gear"] {
+  --bench-base: linear-gradient(120deg, #f7cc89, #f7dfac 42%, var(--fidget-sage));
+  --bench-detail: repeating-linear-gradient(0deg, #45756020 0 1px, transparent 1px 19px),
+    repeating-linear-gradient(90deg, #45756020 0 1px, transparent 1px 19px),
+    repeating-linear-gradient(4deg, #99623210 0 2px, transparent 3px 9px);
+}
+
+.fidget-controls [data-id="toggle"], .fidget-screen[data-station="toggle"] {
+  --bench-base: linear-gradient(135deg, #ffdd91, var(--fidget-apricot), #f6aca0);
+  --bench-detail: radial-gradient(circle at 12% 43%, #fff9beaa, transparent 21%),
+    radial-gradient(circle at 88% 65%, #ffdf9caa, transparent 22%);
+}
+
+.fidget-controls [data-id="slime"], .fidget-screen[data-station="slime"] {
+  --bench-base: linear-gradient(145deg, var(--fidget-lavender), #facee4 55%, #a9ead6);
+  --bench-detail: radial-gradient(ellipse at 9% 98%, #92dfcb99 10%, transparent 11%),
+    radial-gradient(ellipse at 95% 3%, #fff6 15%, transparent 16%),
+    linear-gradient(120deg, transparent, #fff7, transparent);
+}
+
+.bench-drawings, .bench-crest, .bench-art, .bench-scenery {
+  position: absolute;
+  pointer-events: none;
+}
+
+.bench-crest {
+  width: 5.5rem;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -46%);
+  color: #946432;
+  filter: drop-shadow(0 1px 1px #59483d66);
+}
+
+.bench-scenery {
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.bench-art {
+  top: 50%;
+  width: 15%;
+  height: 80%;
+  transform: translateY(-50%);
+  opacity: .75;
+}
+
+.bench-left { left: 2%; }
+.bench-right { right: 2%; transform: translateY(-50%) scaleX(-1); }
+.bench-scenery .bench-art { display: none; }
+.fidget-screen[data-station="bubble"] .scene-bubble,
+.fidget-screen[data-station="gear"] .scene-gear,
+.fidget-screen[data-station="toggle"] .scene-toggle,
+.fidget-screen[data-station="slime"] .scene-slime { display: block; }
+
+@media (max-width: 43rem) {
+  .bench-scenery .bench-art { width: 10%; opacity: .38; }
+}
+
+.fidget-controls button {
+  position: relative;
+  padding: .8rem .6rem 1rem;
+  border-radius: 1.4rem;
+  isolation: isolate;
+  background: radial-gradient(ellipse, #fffbedaa, transparent 75%), var(--bench-detail), var(--bench-base);
+  box-shadow: inset 0 3px 3px #ffffffa8, 0 5px #80533388, 0 7px 10px #59483d40;
+}
+
+.fidget-controls button:active {
+  transform: translateY(3px);
+  box-shadow: inset 0 3px 6px #59483d47;
+}
+
+/* Slotted brass screw heads sit above the toy labels. */
+.workshop-sign::before,
+.workshop-sign::after,
+.fidget-controls button::before,
+.fidget-controls button::after {
+  pointer-events: none;
+  content: "";
+  position: absolute;
+  top: .85rem;
+  left: .85rem;
+  width: .8rem;
+  height: .8rem;
+  border-radius: 50%;
+  background: linear-gradient(45deg, transparent 43%, #835e37 45% 55%, transparent 57%),
+    radial-gradient(at 35% 25%, #fff3bf, var(--fidget-brass) 65%, #946437);
+  box-shadow: 0 1px 2px #59483d88;
+}
+
+.workshop-sign::before,
+.workshop-sign::after { width: .55rem; height: .55rem; top: .45rem; left: .55rem; }
+
+.workshop-sign::after { left: auto; right: .55rem; transform: rotate(90deg); }
+.fidget-controls button::after { left: auto; right: .85rem; transform: rotate(70deg); }
+
+.fidget-controls button > svg:first-child {
+  display: block;
+  width: min(70%, 11rem);
+  margin: 0 auto .6rem;
+  filter: drop-shadow(0 5px 2px #59483d33);
+}
+
+.fidget-controls .station-name,
+.fidget-cabinet #return-stations {
+  display: inline-block;
+  background: #fff8e8;
+  padding: .42rem 1rem;
+  border-radius: 1.4rem;
+  box-shadow: 0 2px 0 #94643788;
+}
+
+.fidget-screen {
+  /* Keep pipes inside the panel even while confetti clipping is active. */
+  --pipe-edge: 0px;
+  isolation: isolate;
+  background: radial-gradient(ellipse at center, #fffdf3f5 0%, #fffdf3b8 37%, transparent 74%),
+    var(--bench-detail, linear-gradient(transparent, transparent)), var(--bench-base, #fff9ec);
+  border: 4px solid var(--fidget-brass);
+  box-shadow: inset 0 0 0 2px #ffe6ae, inset 0 0 14px #b99a6144,
+    0 5px #a06e4d, 0 10px 20px #59483d26;
+}
+
+.fidget-controls .bench-art { z-index: -1; }
+
+/* The pipes stay in the side margins. Brass collars cap both ends. */
+.fidget-cabinet :is(.fidget-controls, .fidget-screen)::before,
+.fidget-cabinet :is(.fidget-controls, .fidget-screen)::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  top: 1.4rem;
+  bottom: 1.4rem;
+  left: var(--pipe-edge, -.42rem);
+  width: var(--pipe-width, .84rem);
+  border-radius: .35rem;
+  background:
+    linear-gradient(90deg, #906139, #ffe4a4 38%, #b88750 76%, #86542e) top / 100% 1.2rem no-repeat,
+    linear-gradient(90deg, #906139, #ffe4a4 38%, #b88750 76%, #86542e) bottom / 100% 1.2rem no-repeat,
+    var(--pipe-body, linear-gradient(90deg, #995934, #ffc798 35%, #b7784c 72%, #88522f)) center / var(--pipe-fill, 70%) 100% no-repeat;
+  filter: drop-shadow(0 2px 1px #59483d40);
+}
+
+.fidget-cabinet :is(.fidget-controls, .fidget-screen)::after { left: auto; right: var(--pipe-edge, -.42rem); }
+
+/* Reflected glass sits above the colored beads, between brass collars. */
+.fidget-screen[data-station="bubble"] {
+  --pipe-width: clamp(.8rem, 2vw, 1.1rem);
+  --pipe-fill: 100%;
+  --pipe-body: linear-gradient(90deg, #407788bd, #84cddd44 14%, #fffe 28%,
+    #ffffff18 41%, #97e8ef22 70%, #39839a99 94%, #fff9);
+}
+
+.glass-tube {
+  position: absolute;
+  display: none;
+  inset-block: 2.6rem;
+  width: var(--pipe-width);
+  overflow: hidden;
+  background: #e5ffff77;
+}
+.fidget-screen[data-station="bubble"] .glass-tube { display: block; }
+.glass-tube:first-child { left: 0; }
+.glass-tube:nth-child(2) { right: 0; }
+.glass-tube::before {
+  content: "";
+  position: absolute;
+  inset: -3rem 0;
+  background:
+    radial-gradient(circle at 55% 12%, #fff 1px, #5fc5c7 2px 4px, transparent 5px),
+    radial-gradient(circle at 49% 50%, #fff 1px, #b69ada 2px 3px, transparent 4px),
+    radial-gradient(circle at 61% 78%, #fff 1px, #daa562 2px, transparent 3px);
+  background-size: 100% 8rem;
+}
+.glass-tube:nth-child(2)::before { background-position-y: 3rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .bench-scenery[data-lift="a"] .glass-tube::before { animation: bench-lift-a .7s ease-out; }
+  .bench-scenery[data-lift="b"] .glass-tube::before { animation: bench-lift-b .7s ease-out; }
+}
+
+/* Alternating names lets consecutive pops restart the same gentle lift. */
+@keyframes bench-lift-a { 60% { transform: translateY(-1.4rem); } }
+@keyframes bench-lift-b { 60% { transform: translateY(-1.4rem); } }
+
+.fidget-controls .station-name,
+.fidget-screen #activity-name,
+.fidget-cabinet .center-return {
+  display: inline-block;
+  padding: .32rem .85rem;
+  border: 1px solid #9d703c;
+  border-radius: .85rem;
+  background: linear-gradient(165deg, #e6bd7e, #fff0c3 38%, #eac889 75%, #f7dda0);
+  color: #513921;
+  text-shadow: 0 1px #fff2cb;
+  box-shadow: inset 0 2px 1px #fff5cf, inset 0 -2px #b68749, 0 2px 3px #59483d40;
+}
+
+/* The Center link follows the chooser and disappears with it during play. */
+.fidget-cabinet .center-return {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 48px;
+  margin: 1.5rem auto 0;
+  padding: .55rem 1.3rem;
+  font-size: clamp(1rem, 3.8vw, 1.15rem);
+  line-height: 1.4;
+  text-decoration: none;
+}
+.fidget-controls[hidden] + .center-return { display: none; }
+.fidget-cabinet .center-return:hover { filter: brightness(1.05); }
+.fidget-cabinet .center-return:active {
+  filter: brightness(.97);
+  box-shadow: inset 0 2px 5px #80533366;
+}
+
+.fidget-cabinet #return-stations {
+  background: #f6dfb8;
+  min-height: 48px;
+  font-size: 1.15rem;
+}
+
+.fidget-cabinet #activity {
+  display: grid;
+  place-items: center;
+  min-height: 13rem;
+  margin: 1rem auto;
+}
+
+/* Keep spoken labels available without covering the toy artwork. */
+.bubble-choices button > :is(.lang-en, .lang-ar),
+.bubble-dot span,
+.bubble-final span,
+.spin-label,
+.spin-choices button > :is(.lang-en, .lang-ar) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Spin Station. Keep the rotation surface stable while the gear count changes. */
+.fidget-screen .spin-workshop {
+  width: 100%;
+  min-width: 0;
+}
+
+.spin-choices, .spin-tools {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+.spin-choices [data-spin="brass-gear"] { --spin-wash: #f5ce88; }
+.spin-choices [data-spin="sage-gear"] { --spin-wash: #b4d6bb; }
+.spin-choices [data-spin="spinner"] { --spin-wash: #c9b9e7; }
+.spin-choices [data-spin="pinwheel"] { --spin-wash: #f4bdab; }
+.spin-choices [data-spin="wheel"] { --spin-wash: #afdfe2; }
+
+.spin-choices button, .spin-tools button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 3rem;
+  padding: .3rem;
+  background: linear-gradient(145deg, #fff6de, var(--spin-wash, #e7c18a));
+  border: 2px solid var(--fidget-brass);
+  border-radius: 1rem;
+  box-shadow: inset 0 2px 1px #fffdf6, inset 0 -3px #e8d1a5, 0 3px #b99a61, 0 5px 6px #59483d24;
+}
+
+.spin-choices button { flex: 0 0 clamp(3rem, calc(20% - .5rem), 6rem); }
+.spin-choices button[aria-pressed="true"] {
+  border-color: #416756;
+  box-shadow: inset 0 0 0 3px #fffde3, 0 0 0 2px #fffbc4, 0 0 12px 3px #fffbd3;
+}
+
+.spin-workshop svg {
+  display: block;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.spin-choices svg { width: min(100%, 4rem); }
+
+.spin-stand {
+  position: relative;
+  width: min(100%, 30rem);
+  margin: 1rem auto 1.5rem;
+  isolation: isolate;
+}
+
+/* A recessed brass plinth and raised wood base sit behind the button. */
+.spin-stand::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset: auto 4% 0;
+  height: 15%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #94653870, #faf1b5 40%, #c8964e 57%, #ffecab 62%, #ac7238 70%);
+  box-shadow: 0 4px #875129, 0 8px #c48d56, 0 11px #88572e, 0 14px 10px #59483d3d, 0 -8px 25px #fff4b7;
+}
+
+.spin-stand .spin-rotor {
+  display: flex;
+  direction: ltr;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  aspect-ratio: 1.5;
+  overflow: clip; /* Rotating SVG corners stay inside the stand on narrow phones. */
+  background: transparent;
+  padding: 0;
+  border-radius: 1.5rem;
+  filter: drop-shadow(0 4px 0 #84512c55) drop-shadow(0 6px 5px #59483d36);
+}
+
+/* Gear centers are 86 drawing units apart, letting the outer teeth interlock. */
+.spin-rotor svg { flex: none; width: 66%; }
+.spin-rotor[data-count="2"] svg { width: 53%; }
+.spin-rotor[data-count="2"] svg + svg { margin-left: -7.42%; }
+.spin-rotor[data-count="3"] svg { width: 36%; }
+.spin-rotor[data-count="3"] svg + svg { margin-left: -5.04%; }
+
+.spin-tools button { gap: .25rem; padding-inline: .65rem; }
+.spin-tools svg { width: 2rem; }
+.spin-tools button:disabled { opacity: .55; cursor: default; }
+
+/* Switch Station. Adjust lighting and movement here. Zero duration is the
+   default so reduced-motion users get fully drawn, still on/off states. */
+.fidget-screen[data-station="toggle"] {
+  --lab-fade: 0s;
+  --lab-open: 0s;
+  --lab-click: 0s;
+  --lab-glow: 7px;
+  --lab-rise: 4.6s;
+  --lab-float: 3.8s;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fidget-screen[data-station="toggle"] {
+    --lab-fade: .65s;
+    --lab-open: 1.25s;
+    --lab-click: .24s;
+  }
+}
+
+.fidget-screen[data-station="toggle"] .bench-scenery .scene-toggle {
+  transition: filter var(--lab-fade), opacity var(--lab-fade);
+}
+.fidget-screen:has(.switch-lab.is-powered) .bench-scenery .scene-toggle {
+  opacity: 1;
+  filter: brightness(1.18) saturate(1.2) drop-shadow(0 0 var(--lab-glow) #ffdf68);
+}
+
+.switch-lab {
+  width: 100%;
+  min-width: 0;
+  --plate: linear-gradient(145deg, #bf874c, #ffe5a5 30%, #cc9451 65%, #ffdc90);
+}
+
+.invention-choices {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+.invention-choices button {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  flex: 0 0 clamp(3rem, calc(20% - .5rem), 6rem);
+  min-width: 0;
+  min-height: 3rem;
+  padding: .3rem;
+  background: linear-gradient(145deg, #fff8df, var(--wash, #ffda92));
+  border: 2px solid var(--fidget-brass);
+  border-radius: 1rem;
+  box-shadow: inset 0 2px #fffdf6, inset 0 -3px #e8d1a5, 0 3px #b99a61, 0 5px 6px #59483d24;
+}
+.invention-choices [data-invention="bubbles"] { --wash: #9eddd6; }
+.invention-choices [data-invention="stars"] { --wash: #cebbed; }
+.invention-choices [data-invention="flower"] { --wash: #c3e0ae; }
+.invention-choices [data-invention="rainbow"] { --wash: #f5b9be; }
+
+.invention-choices button[aria-pressed="true"] {
+  border-color: #416756;
+  box-shadow: inset 0 0 0 3px #fffde3, 0 0 0 2px #fffbc4, 0 0 12px 3px #fffbd3;
+}
+
+.switch-name, .invention-choices button > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.switch-lab svg { display: block; pointer-events: none; }
+.invention-choices svg { width: min(100%, 4.5rem); }
+.invention-stand {
+  position: relative;
+  width: min(100%, 22rem);
+  margin: .65rem auto 1.25rem;
+  isolation: isolate;
+}
+.invention-stand > svg {
+  width: 100%;
+  filter: drop-shadow(0 3px 2px #73442530);
+}
+.invention-stand::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset: auto 5% 0;
+  height: 10%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #956237, #eab76e 48%, #fff1b1 61%, #9f6630 71%);
+  box-shadow: 0 4px #895332, 0 7px #ce9358, 0 10px 9px #59483d47;
+}
+
+/* Previews always show the finished invention. Only the stand responds to power. */
+.invention-stand .lab-effect {
+  opacity: 0;
+  transition: opacity var(--lab-fade);
+}
+.is-powered .invention-stand .lab-effect { opacity: 1; }
+.lab-filament { stroke: #fffce2; }
+.invention-stand .lab-filament {
+  stroke: #94613a;
+  transition: stroke var(--lab-fade), filter var(--lab-fade);
+}
+.is-powered .invention-stand .lab-filament {
+  stroke: #fffdf2;
+  filter: drop-shadow(0 0 var(--lab-glow) #ffe33d);
+}
+.lab-air > g { transform: translateY(var(--rest)); }
+.lab-petal {
+  transform-origin: 100px 61px;
+  transform: rotate(var(--open));
+}
+.invention-stand .lab-petal, .invention-stand .lab-leaf {
+  transition: transform var(--lab-open) ease-in-out;
+}
+.lab-leaf { transform-box: fill-box; transform-origin: right bottom; }
+.lab-leaf + .lab-leaf { transform-origin: left bottom; }
+.switch-lab:not(.is-powered) .invention-stand .lab-petal {
+  transform: rotate(var(--bud)) scale(.65, .72);
+}
+.switch-lab:not(.is-powered) .invention-stand .lab-leaf { transform: scale(.38); }
+
+/* Pause in place while fading out. No new animation is created on a rapid press. */
+@media (prefers-reduced-motion: no-preference) {
+  .invention-stand .lab-air > g {
+    animation: lab-rise var(--lab-rise) linear var(--delay) infinite paused;
+  }
+  .invention-stand .lab-constellation {
+    animation: lab-drift var(--lab-float) ease-in-out infinite alternate paused;
+  }
+  .is-powered .invention-stand .lab-air > g,
+  .is-powered .invention-stand .lab-constellation { animation-play-state: running; }
+}
+@keyframes lab-rise {
+  from { transform: translateY(12px); }
+  to { transform: translateY(-128px); }
+}
+@keyframes lab-drift {
+  from { transform: translateY(5px); }
+  to { transform: translateY(-5px); }
+}
+
+/* All five switch mechanisms sit on a screw-mounted brass plate. */
+.switch-lab .fidget-toggle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 10rem);
+  margin: 0 auto .35rem;
+  min-height: 5.25rem;
+  padding: .45rem 1.3rem;
+  box-sizing: border-box;
+  border-radius: 1.35rem;
+  border: 2px solid #966331;
+  background: var(--plate);
+  box-shadow: inset 0 3px #fff0bd, 0 4px #915731, 0 7px 6px #613d2344;
+}
+.switch-lab .fidget-toggle::before, .switch-lab .fidget-toggle::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - .35rem);
+  left: .45rem;
+  width: .7rem;
+  height: .7rem;
+  border-radius: 50%;
+  background: linear-gradient(45deg, transparent 43%, #6d4228 45% 55%, transparent 57%), var(--plate);
+  box-shadow: 0 1px 2px #81512c;
+}
+.switch-lab .fidget-toggle::after { left: auto; right: .45rem; }
+.switch-part {
+  position: relative;
+  display: block;
+  pointer-events: none;
+  transition: transform var(--lab-click), background-color var(--lab-click), box-shadow var(--lab-click);
+}
+.switch-lab .switch-heart { display: none; }
+.switch-part::before, .switch-part::after {
+  position: absolute;
+  transition: transform var(--lab-click);
+}
+
+/* Sliding switch */
+.switch-lab [data-control="slider"] { width: min(100%, 12rem); border-radius: 4rem; }
+[data-control="slider"] .switch-part {
+  width: 100%;
+  height: 4rem;
+  border-radius: 4rem;
+  background: var(--fidget-apricot);
+  box-shadow: inset 0 4px 7px #59483d88;
+}
+[data-control="slider"] .switch-part::before {
+  content: "";
+  top: .25rem;
+  left: .3rem;
+  transition: left var(--lab-click);
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: radial-gradient(at 32% 20%, #fffef2, #eed099 64%, #aa7337);
+  box-shadow: 0 3px 4px #88592799;
+}
+[data-control="slider"][aria-checked="true"] .switch-part { background-color: var(--fidget-sage); }
+[data-control="slider"][aria-checked="true"] .switch-part::before {
+  left: calc(100% - 3.8rem);
+}
+
+/* Lever, pivot and enamel grip */
+[data-control="lever"] .switch-part {
+  width: 70%;
+  height: 1.25rem;
+  border-radius: 1rem;
+  background: #67452f;
+  box-shadow: inset 0 3px 5px #392416;
+}
+[data-control="lever"] .switch-part::before {
+  content: "";
+  width: 3.25rem;
+  height: 1rem;
+  left: calc(50% - .5rem);
+  top: .125rem;
+  border-radius: .5rem;
+  background: linear-gradient(#81532c, #ffefa8, #aa672d);
+  transform-origin: .5rem 50%;
+  transform: rotate(-150deg);
+}
+[data-control="lever"] .switch-part::after {
+  content: "";
+  width: 2.45rem;
+  height: 2.45rem;
+  border-radius: 50%;
+  top: calc(50% - 1.225rem);
+  left: calc(50% - 1.225rem);
+  background: radial-gradient(at 32% 20%, #e4fcff, #50b9b2 40%, #236566);
+  box-shadow: 0 3px 4px #58352377;
+  transform: rotate(-150deg) translateX(2.75rem) rotate(150deg);
+}
+[data-control="lever"][aria-checked="true"] .switch-part::before { transform: rotate(-30deg); }
+[data-control="lever"][aria-checked="true"] .switch-part::after { transform: rotate(-30deg) translateX(2.75rem) rotate(30deg); }
+.switch-lab [data-control="lever"] { min-height: 6.25rem; padding-top: 2rem; }
+
+/* Two ends of the rocker exchange their raised and recessed edges. */
+[data-control="rocker"] .switch-part {
+  width: 4.6rem;
+  height: 4rem;
+  border-radius: 1rem;
+  background: linear-gradient(#fff8, transparent 48%, #73425444 52%, transparent), #e99396;
+  border: 2px solid #864c55;
+  box-shadow: 0 5px #92535b, inset 0 2px #fff9;
+  transform: perspective(9rem) rotateX(22deg);
+}
+[data-control="rocker"] .switch-part::before {
+  content: "";
+  inset: .42rem auto auto calc(50% - .12rem);
+  width: .24rem;
+  height: .95rem;
+  background: #763746;
+  border-radius: 1rem;
+}
+[data-control="rocker"] .switch-part::after {
+  content: "";
+  left: calc(50% - .5rem);
+  bottom: .4rem;
+  width: .8rem;
+  height: .8rem;
+  border: 2px solid #763746;
+  border-radius: 50%;
+}
+[data-control="rocker"][aria-checked="true"] .switch-part {
+  transform: perspective(9rem) rotateX(-22deg);
+  background-color: #aed9be;
+  box-shadow: 0 -5px #608974, inset 0 -2px #fff9;
+}
+
+/* Rotary dial and heart */
+[data-control="dial"] .switch-part {
+  width: 4.3rem;
+  height: 4.3rem;
+  border-radius: 50%;
+  background: var(--plate);
+  box-shadow: inset 0 0 0 3px #906137, inset 0 0 0 6px #ffe5ad, 0 3px 4px #70482788;
+  transform: rotate(-50deg);
+}
+[data-control="dial"] .switch-part::before {
+  content: "";
+  inset: .35rem 1.48rem;
+  border-radius: .8rem;
+  background: linear-gradient(90deg, #795e9c, #e6d3fa, #9f86bf);
+  box-shadow: 2px 2px 3px #664776;
+}
+[data-control="dial"] .switch-part::after {
+  content: "";
+  top: .5rem;
+  left: calc(50% - .2rem);
+  width: .4rem;
+  height: .4rem;
+  background: #644773;
+  border-radius: 50%;
+}
+[data-control="dial"][aria-checked="true"] .switch-part { transform: rotate(50deg); }
+[data-control="heart"] .switch-heart {
+  display: block;
+  width: 4.9rem;
+  filter: drop-shadow(0 5px #973355) drop-shadow(0 4px 3px #6339386b);
+}
+[data-control="heart"][aria-checked="true"] .switch-part { transform: translateY(5px) scale(.95); }
+[data-control="heart"][aria-checked="true"] .switch-heart { filter: drop-shadow(0 1px #973355); }
+
+@media (max-width: 36rem) {
+  .fidget-controls { grid-template-columns: minmax(0, 1fr); }
+  .fidget-controls button > svg:first-child { width: 8rem; }
+}
+
+/* Bubble Station */
+.fidget-screen .bubble-workshop {
+  width: 100%;
+  min-width: 0;
+}
+
+.bubble-choices {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .6rem;
+}
+
+.bubble-choices [data-toy="dolphin"] { --card-wash: #cceefa, #95dfd7; }
+.bubble-choices [data-toy="cat"] { --card-wash: #fff6de, #f5c29e; }
+.bubble-choices [data-toy="frog"] { --card-wash: #e4f5cc, #b4d6bb; }
+.bubble-choices [data-toy="palestine"] { --card-wash: #fff5d8, #d8dbb1; }
+.bubble-choices [data-toy="peace"] { --card-wash: #e4d2fa, #c9edf6; }
+
+.bubble-choices button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex: 0 0 clamp(3rem, calc(20% - .5rem), 6rem);
+  min-height: 3rem;
+  padding: .3rem;
+  background: linear-gradient(145deg, var(--card-wash));
+  color: #45352d;
+  border: 2px solid var(--fidget-brass);
+  border-radius: 1rem;
+  box-shadow: inset 0 2px 1px #fffdf6, inset 0 -3px #e8d1a5, 0 3px #b99a61, 0 5px 6px #59483d24;
+}
+
+.bubble-choices button[aria-pressed="true"] {
+  border-color: #416756;
+  box-shadow: inset 0 0 0 3px #fffde3, 0 0 0 2px #fffbc4, 0 0 12px 3px #fffbd3;
+}
+
+.bubble-stage {
+  position: relative;
+  width: min(100%, 27rem);
+  margin: .85rem auto .55rem;
+  isolation: isolate;
+}
+
+.fidget-cabinet [data-station="bubble"] #return-stations {
+  display: block;
+  margin-inline: auto;
+}
+
+/* The pedestal occupies the existing bottom margin, behind the toy. */
+.bubble-stage::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  bottom: -.35rem;
+  left: 1%;
+  width: 98%;
+  height: 13%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #76628d4d, #d9fcfa 49%, #fffaed 62%, #c99e57 65%, #ffdc93 69%, #956535 71%);
+  box-shadow: 0 3px #966441, 0 6px #c78b57, 0 8px #8a5a35, 0 11px 10px #59483d36, 0 -8px 24px #eaffff;
+}
+
+/* Physical left/top coordinates keep the flag fixed in both languages. */
+.bubble-board {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  direction: ltr;
+}
+
+.bubble-choices .bubble-board {
+  width: min(100%, 4rem);
+  margin: 0;
+}
+
+.bubble-board svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 3px 0 #59483d52) drop-shadow(0 4px 4px #59483d24);
+}
+
+.bubble-board .bubble-dot,
+.bubble-board .bubble-final {
+  position: absolute;
+  width: var(--diameter);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 32% 22%, #fff9, transparent 34%),
+    linear-gradient(150deg, #ffffff18 40%, #0003), var(--silicone);
+  box-shadow: inset 0 2px 3px #fff8, inset 0 -3px 5px #0003, 0 2px 3px #0005;
+}
+
+.bubble-choices .bubble-dot { box-shadow: inset 0 1px 1px #fff8, 0 1px 1px #0005; }
+
+.bubble-board .bubble-dot[aria-pressed="true"] {
+  background: linear-gradient(145deg, #0004, #fff3), var(--silicone);
+  box-shadow: inset 0 4px 7px #0006, 0 2px 2px #fff9;
+  cursor: default;
+}
+
+.bubble-stage button:focus-visible {
+  z-index: 1;
+  outline: 3px solid #223b4a;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px white;
+}
+
+.bubble-stage[data-phase="merging"] .bubble-board::after,
+.bubble-board .bubble-final {
+  position: absolute;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  width: 58%;
+  background: radial-gradient(ellipse at 30% 22%, white 2%, transparent 15%),
+    radial-gradient(circle, #fff8 10%, transparent 66%, #8368a466),
+    conic-gradient(#f6b5cd, #f9d99d, #bde6bf, #9bcbd8, #b9a7d5, #f6b5cd);
+  box-shadow: inset 0 5px 9px #fff9, inset 0 -8px 14px #70569555, 0 8px 12px #70569544;
+}
+
+/* Keep a burst clipped if the viewport shrinks during its flight. */
+.fidget-screen:has(.bubble-shower) { overflow: clip; }
+
+.bubble-shower {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 2rem;
+  pointer-events: none;
+}
+
+.bubble-confetti {
+  position: absolute;
+  left: var(--origin-x);
+  top: var(--origin-y);
+  translate: -50% -50%;
+  aspect-ratio: 1;
+  pointer-events: none;
+  transform: translate(var(--dx), var(--dy));
+}
+
+.bubble-confetti svg { filter: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .bubble-stage[data-phase="merging"] .bubble-dot {
+    animation: fidget-merge .72s ease-in-out forwards;
+  }
+  .bubble-stage[data-phase="merging"] .bubble-board::after {
+    content: "";
+    pointer-events: none;
+    z-index: 2;
+    animation: fidget-fade .32s .4s ease-out reverse both;
+  }
+  .bubble-stage[data-phase="merging"] svg {
+    animation: fidget-fade .72s ease-in forwards;
+  }
+  .bubble-stage[data-phase="celebrating"] .bubble-final {
+    animation: fidget-burst .5s ease-out forwards;
+  }
+  .bubble-confetti { animation: fidget-scatter var(--flight) linear both; }
+}
+
+@keyframes fidget-merge {
+  to { left: 50%; top: 50%; width: 58%; }
+}
+
+@keyframes fidget-fade {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes fidget-burst {
+  to { transform: translate(-50%, -50%) scale(1.18); opacity: 0; }
+}
+
+@keyframes fidget-scatter {
+  from {
+    transform: translate(0, 0) scale(.35);
+    animation-timing-function: ease-out;
+    opacity: 0;
+  }
+  6% { opacity: 1; }
+  20% {
+    transform: translate(var(--dx), var(--dy)) rotate(calc(var(--spin) * .35));
+    animation-timing-function: ease-in;
+  }
+  48% {
+    transform: translate(calc(var(--dx) + var(--drift)), calc(var(--dy) * .66 + var(--fall) * .34))
+      rotate(calc(var(--spin) * .58)) rotateX(calc(var(--tumble) * .35));
+  }
+  74% {
+    transform: translate(calc(var(--dx) - var(--drift)), calc(var(--dy) * .33 + var(--fall) * .67))
+      rotate(calc(var(--spin) * .8)) rotateX(calc(var(--tumble) * .68));
+    opacity: 1;
+  }
+  to {
+    transform: translate(calc(var(--dx) + var(--drift)), var(--fall))
+      rotate(var(--spin)) rotateX(var(--tumble));
+    opacity: 0;
+  }
+}
+
+/* Reduced motion shows a still spray of decorations. */
+@media (prefers-reduced-motion: reduce) {
+  .bubble-confetti { animation: fidget-still .75s; }
+  .bubble-stage[data-phase="celebrating"] .bubble-final { opacity: .55; }
+}
+
+@keyframes fidget-still {
+  from, to { opacity: 1; }
+}
+
+/* Slime Laboratory */
+.slime-lab {
+  width: 100%;
+  min-width: 0;
+}
+
+.slime-choices {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .6rem;
+}
+
+.slime-choices [data-creature="blob"] { --jelly-wash: #b3eedc; }
+.slime-choices [data-creature="alien"] { --jelly-wash: #d6c4ec; }
+.slime-choices [data-creature="cat"] { --jelly-wash: #ffd1a7; }
+.slime-choices [data-creature="fish"] { --jelly-wash: #b0e4f5; }
+.slime-choices [data-creature="monster"] { --jelly-wash: #ffc5df; }
+
+.slime-choices button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex: 0 0 clamp(3rem, calc(20% - .5rem), 6rem);
+  min-height: 3rem;
+  min-width: 0;
+  padding: .3rem;
+  background: linear-gradient(145deg, #fff9eb, var(--jelly-wash));
+  border: 2px solid var(--fidget-brass);
+  border-radius: 1rem;
+  box-shadow: inset 0 2px #fffdf6, inset 0 -3px #e8d1a5, 0 3px #b99a61, 0 5px 6px #59483d24;
+}
+
+.slime-choices button[aria-pressed="true"] {
+  border-color: #416756;
+  box-shadow: inset 0 0 0 3px #fffde3, 0 0 0 2px #fffbc4, 0 0 12px 3px #fffbd3;
+}
+
+.slime-choices svg {
+  display: block;
+  width: min(100%, 4rem);
+  pointer-events: none;
+  filter: drop-shadow(0 2px 1px #533c6638);
+}
+
+.slime-choices button > span, .slime-name, .slime-lab #slime-help {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  margin: 0;
+}
+
+/* A 60% resting surface leaves 20% on each side for the longest pull. */
+.slime-dish {
+  position: relative;
+  width: min(100%, 27rem);
+  aspect-ratio: 1;
+  margin: .55rem auto 0;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse, #fffef7bd, #e4fff680 44%, transparent 70%);
+}
+
+.slime-dish::before, .slime-dish::after, .slime-trim {
+  position: absolute;
+  pointer-events: none;
+}
+
+.slime-dish::before, .slime-dish::after {
+  content: "";
+  left: 9%;
+  width: 82%;
+  height: 17%;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.slime-dish::before {
+  bottom: 13%;
+  background: linear-gradient(90deg, #7295ab, #e4ffff 9%, #a2d2df 18%, #e3f7ff 55%, #87c3d1 88%, #ffffea 95%, #748ca5);
+  border: 2px solid #ae7838;
+  box-shadow: 0 3px #f8dc92, 0 6px #a06a37, 0 11px 12px #75558e42;
+}
+
+.slime-dish::after {
+  bottom: 16%;
+  border: 3px solid #bd9258;
+  background: radial-gradient(ellipse, #9a7fc160 6%, #a9f1e3 43%, #faffff 61%, #97ccd8 67%, #ffefae 71%);
+  box-shadow: inset 0 3px 4px #52758d6b, 0 2px #fff8cf, 0 -8px 25px #e6fff9;
+}
+
+.slime-trim { inset: 0; width: 100%; height: 100%; }
+
+.slime-dish .slime-surface {
+  position: absolute;
+  z-index: 1;
+  inset: 20%;
+  width: 60%;
+  height: 60%;
+  padding: 0;
+  border-radius: 35%;
+  background: transparent;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+
+.slime-dish .slime-surface.is-grabbed { cursor: grabbing; }
+
+.slime-surface svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 0;
+  filter: drop-shadow(0 4px 1px #63447733) drop-shadow(0 7px 6px #58477528);
+}
