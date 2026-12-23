@@ -1,6 +1,3 @@
-//Author: Leslie Brockman
-//Date Modified: 12-18-2026
-
 window.GAZA_HISTORY = [
   {
     "date": "2026-12-11",
@@ -570,5 +567,620 @@ window.GAZA_HISTORY = [
     "communityId": "al-shaboura",
     "regionId": "rafah",
     "id": "al-shaboura-2026-12-11"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Palestinian Lives Lost, Continued Attacks and Emergency Winter Assistance\n\nIsraeli attacks continued across Jabalia during the reporting period.\n\nOn December 11, brothers Abdullah Abdel Raouf Ismail Kaskeen, 32, and Nour al-Deen Abdel Raouf Ismail Kaskeen, 47, were killed in an Israeli strike.\n\nOn December 12, Mahmoud Taher Ahmed Shehadah, 37, died from injuries sustained during an Israeli attack in Jabalia.\n\nOn December 13, Mohammed Samir Ismail Kullab, 20, Yazan Mohammed Nazmi Abu Qamar, 20, and Ali Hasan Ismail Kullab, 36, were killed in an Israeli strike in Jabalia Refugee Camp.\n\nFurther attacks injured Palestinian residents, including an elderly couple and their son sheltering at an UNRWA clinic, according to the Palestinian Centre for Human Rights.\n\nMeanwhile, humanitarian organizations continue to document severe winter conditions. Earlier assessments identified critically high water levels at the Abu Rashed stormwater lagoon, while flood mitigation efforts included the installation of a drainage pump at Saftawi.\n\nUNICEF reported on December 12 that approximately 48,000 households across Gaza were affected by flooding alerts, with winter shelter assistance remaining severely insufficient.\n\nProtection of Palestinian lives, emergency medical treatment, safe shelter, warm clothing, clean drinking water, sanitation repairs and assistance for bereaved and displaced families remain urgent humanitarian priorities.",
+    "textAr": "فقدان أرواح فلسطينية واستمرار الهجمات والمساعدات الشتوية الطارئة\n\nتواصلت الهجمات الإسرائيلية في أنحاء جباليا خلال فترة التقرير.\n\nفي ١١ ديسمبر، قُتل الشقيقان عبد الله عبد الرؤوف إسماعيل كسكين، ٣٢ عامًا، ونور الدين عبد الرؤوف إسماعيل كسكين، ٤٧ عامًا، في غارة إسرائيلية.\n\nفي ١٢ ديسمبر، توفي محمود طاهر أحمد شحادة، ٣٧ عامًا، متأثرًا بجروح أُصيب بها خلال هجوم إسرائيلي في جباليا.\n\nفي ١٣ ديسمبر، قُتل محمد سمير إسماعيل كلاب، ٢٠ عامًا، ويزن محمد نظمي أبو قمر، ٢٠ عامًا، وعلي حسن إسماعيل كلاب، ٣٦ عامًا، في غارة إسرائيلية على مخيم جباليا للاجئين.\n\nوأسفرت هجمات أخرى عن إصابة سكان فلسطينيين، بينهم زوجان مسنّان وابنهما كانوا يحتمون في عيادة تابعة للأونروا، وفقًا للمركز الفلسطيني لحقوق الإنسان.\n\nوفي غضون ذلك، تواصل المنظمات الإنسانية توثيق ظروف الشتاء القاسية. وأظهرت تقييمات سابقة ارتفاع منسوب المياه إلى مستويات حرجة في بركة أبو راشد لتجميع مياه الأمطار، فيما شملت جهود الحد من الفيضانات تركيب مضخة لتصريف المياه في منطقة الصفطاوي.\n\nأفادت اليونيسف في ١٢ ديسمبر بأن تحذيرات الفيضانات طالت نحو ٤٨٬٠٠٠ أسرة في أنحاء قطاع غزة، فيما لا تزال مساعدات الإيواء الشتوية أقل بكثير من الاحتياجات.\n\nتظل حماية أرواح الفلسطينيين وتوفير العلاج الطبي الطارئ والمأوى الآمن والملابس الدافئة ومياه الشرب النظيفة وإصلاح مرافق الصرف الصحي ومساعدة الأسر المكلومة والنازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "PCHR: Documentation of Palestinian fatalities",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: توثيق مقتل فلسطينيين",
+        "url": "https://pchrgaza.org/eisenkots-government-continues-genocidal-policy-israel-kills-16-palestinians-including-a-couple-and-two-children-in-gaza/",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "PCHR: Further fatalities and injuries",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: مزيد من القتلى والجرحى",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "WAFA: Death following injuries in Jabalia",
+        "labelAr": "وفا: وفاة متأثرًا بإصابات في جباليا",
+        "url": "https://english.wafa.ps/Pages/Details/177773",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "WAFA: Fatal strike in Jabalia Refugee Camp",
+        "labelAr": "وفا: غارة أودت بحياة فلسطينيين في مخيم جباليا",
+        "url": "https://english.wafa.ps/Pages/Details/177806",
+        "publicationDate": "2026-12-13"
+      },
+      {
+        "labelEn": "UN OCHA: Humanitarian situation report",
+        "labelAr": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية: تقرير الوضع الإنساني",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "publicationDate": "2026-12-11"
+      },
+      {
+        "labelEn": "UNICEF: Winter humanitarian response",
+        "labelAr": "اليونيسف: الاستجابة الإنسانية الشتوية",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "jabalia",
+    "regionId": "north-gaza",
+    "id": "jabalia-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Palestinian Lives Lost, Civilian Protection and Emergency Winter Assistance\n\nOn December 11, a Palestinian resident was wounded by Israeli gunfire in Beit Lahia.\n\nOn December 12, Mohammed Jaber Yousif Mushtaha, 37, was killed in an Israeli drone attack, according to the Palestinian Centre for Human Rights.\n\nOn December 13, an elderly Palestinian man was wounded by Israeli gunfire.\n\nThese incidents follow the December 10 killing of three-year-old Mustafa Saber al-Shishi, who was reportedly shot inside his family's displacement tent.\n\nMeanwhile, severe winter weather continues to threaten displaced families across Gaza. United Nations humanitarian reporting documents widespread shelter damage, flooding, inadequate drainage and shortages of essential emergency supplies.\n\nProtection of Palestinian lives, emergency medical treatment, secure winter shelter, warm clothing, clean drinking water, sanitation infrastructure and assistance for bereaved and displaced families remain urgent humanitarian priorities.",
+    "textAr": "فقدان أرواح فلسطينية وحماية المدنيين والمساعدات الشتوية الطارئة\n\nفي ١١ ديسمبر، أُصيب مواطن فلسطيني برصاص إسرائيلي في بيت لاهيا.\n\nفي ١٢ ديسمبر، قُتل محمد جابر يوسف مشتهى، ٣٧ عامًا، في هجوم بطائرة مسيّرة إسرائيلية، وفقًا للمركز الفلسطيني لحقوق الإنسان.\n\nفي ١٣ ديسمبر، أُصيب رجل فلسطيني مسنّ برصاص إسرائيلي.\n\nتأتي هذه الحوادث بعد مقتل الطفل مصطفى صابر الشيشي، البالغ من العمر ثلاث سنوات، في ١٠ ديسمبر، إذ أفادت تقارير بأنه أُصيب بالرصاص داخل خيمة نزوح أسرته.\n\nوفي غضون ذلك، لا يزال الطقس الشتوي القاسي يهدد الأسر النازحة في أنحاء قطاع غزة. وتوثّق التقارير الإنسانية للأمم المتحدة أضرارًا واسعة النطاق لحقت بالمآوي وفيضانات وقصورًا في تصريف المياه ونقصًا في إمدادات الطوارئ الأساسية.\n\nتظل حماية أرواح الفلسطينيين وتوفير العلاج الطبي الطارئ والمأوى الشتوي الآمن والملابس الدافئة ومياه الشرب النظيفة والبنية التحتية للصرف الصحي ومساعدة الأسر المكلومة والنازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "PCHR: Documentation of Mohammed Mushtaha's death",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: توثيق مقتل محمد مشتهى",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "WAFA: Palestinian casualties and injuries",
+        "labelAr": "وفا: قتلى وجرحى فلسطينيون",
+        "url": "https://english.wafa.ps/Pages/Details/177748",
+        "publicationDate": "2026-12-11"
+      },
+      {
+        "labelEn": "Sawa: Civilian injuries",
+        "labelAr": "سوا: إصابات بين المدنيين",
+        "url": "https://palsawa.com/en/palestinian-news/2026/12/13/gaza-youth-dies-of-wounds-others-injured-by-israeli-fire-in-khan-younis-and-deir-al-balah",
+        "publicationDate": "2026-12-13"
+      },
+      {
+        "labelEn": "Palestinian Information Center: Civilian injuries",
+        "labelAr": "المركز الفلسطيني للإعلام: إصابات بين المدنيين",
+        "url": "https://english.palinfo.com/news/2026/12/13/375376/",
+        "publicationDate": "2026-12-13"
+      },
+      {
+        "labelEn": "WAFA: Child killed in Beit Lahia (background)",
+        "labelAr": "وفا: مقتل طفل في بيت لاهيا (خلفية)",
+        "url": "https://english.wafa.ps/Pages/Details/177723",
+        "publicationDate": "2026-12-10"
+      },
+      {
+        "labelEn": "Ash-Shuhada: Named victims",
+        "labelAr": "الشهداء: أسماء الضحايا",
+        "url": "https://www.shuhada.live/en/news?place=gaza"
+      },
+      {
+        "labelEn": "UN OCHA: Humanitarian situation report",
+        "labelAr": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية: تقرير الوضع الإنساني",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "publicationDate": "2026-12-11"
+      }
+    ],
+    "communityId": "beit-lahia",
+    "regionId": "north-gaza",
+    "id": "beit-lahia-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Displacement, Civilian Protection and Emergency Winter Assistance\n\nPalestinian families from Beit Hanoun continue to face humanitarian concerns surrounding displacement, housing security and access to essential services.\n\nBetween December 11 and 15, further Israeli attacks in neighboring northern Gaza communities resulted in Palestinian deaths and injuries, including incidents in Jabalia and Beit Lahia documented by the Palestinian Centre for Human Rights.\n\nUnited Nations humanitarian reporting published on December 11 documented extensive winter storm damage to displacement shelters throughout Gaza, alongside severe shortages of emergency assistance.\n\nGaza's Ministry of Health reported on December 8 that 13 Palestinians had died from causes associated with severe winter weather over the preceding month.\n\nProtection of Palestinian lives, safe return for displaced residents, emergency winter accommodation, medical assistance, clean drinking water and reconstruction of civilian infrastructure remain urgent humanitarian priorities.",
+    "textAr": "النزوح وحماية المدنيين والمساعدات الشتوية الطارئة\n\nلا تزال الأسر الفلسطينية من بيت حانون تواجه تحديات إنسانية تتعلق بالنزوح والاستقرار السكني والوصول إلى الخدمات الأساسية.\n\nبين ١١ و١٥ ديسمبر، أسفرت هجمات إسرائيلية إضافية على تجمعات مجاورة في شمال قطاع غزة عن مقتل وإصابة فلسطينيين، ومن بينها حوادث وثّقها المركز الفلسطيني لحقوق الإنسان في جباليا وبيت لاهيا.\n\nوثّقت التقارير الإنسانية للأمم المتحدة المنشورة في ١١ ديسمبر أضرارًا جسيمة ألحقتها العواصف الشتوية بمآوي النازحين في أنحاء قطاع غزة، إلى جانب نقص حاد في المساعدات الطارئة.\n\nأفادت وزارة الصحة في غزة في ٨ ديسمبر بأن ١٣ فلسطينيًا توفوا لأسباب مرتبطة بالطقس الشتوي القاسي خلال الشهر السابق.\n\nتظل حماية أرواح الفلسطينيين وضمان العودة الآمنة للسكان النازحين وتوفير المأوى الشتوي الطارئ والمساعدة الطبية ومياه الشرب النظيفة وإعادة بناء البنية التحتية المدنية من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "PCHR: Documentation of Palestinian fatalities and injuries",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: توثيق مقتل وإصابة فلسطينيين",
+        "url": "https://pchrgaza.org/eisenkots-government-continues-genocidal-policy-israel-kills-16-palestinians-including-a-couple-and-two-children-in-gaza/",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "PCHR: Continued attacks across Gaza",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: استمرار الهجمات في أنحاء قطاع غزة",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UN OCHA: Humanitarian situation report",
+        "labelAr": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية: تقرير الوضع الإنساني",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "publicationDate": "2026-12-11"
+      }
+    ],
+    "communityId": "beit-hanoun",
+    "regionId": "north-gaza",
+    "id": "beit-hanoun-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Palestinian Lives Lost, Attacks on Displacement Shelters and Civilian Protection\n\nOn December 11, an Israeli strike on an UNRWA school sheltering displaced families in Al-Daraj killed Salah Mohammed Sa'id Abu al-Atta, 45. Hassan Mohammed Rushdi al-Helou, 40, died from his injuries the following morning.\n\nOn December 12, Abdel Aziz Emad al-Huweiti, 22, was killed in central Gaza City.\n\nOn December 14, Abdel Salam Jamal Alian Marshoud, 35, died from injuries sustained during a December 11 attack on Palestinians at a water station. Nour Ali Azmi Abu Halimah, 19, was killed in a separate attack near Firas Market.\n\nFurther attacks injured residents in Al-Tuffah and Al-Rimal. Displacement tents in Tal al-Hawa were also damaged.\n\nFamilies continue to face severe housing insecurity, compounded by winter weather and the dangers posed by previously damaged buildings.\n\nProtection of Palestinian lives, emergency medical treatment, secure winter shelter, clean drinking water, protection of educational facilities and assistance for bereaved and displaced families remain urgent humanitarian priorities.",
+    "textAr": "فقدان أرواح فلسطينية والهجمات على مآوي النازحين وحماية المدنيين\n\nفي ١١ ديسمبر، قُتل صلاح محمد سعيد أبو العطا، ٤٥ عامًا، في غارة إسرائيلية على مدرسة تابعة للأونروا تؤوي أسرًا نازحة في حي الدرج. وتوفي حسن محمد رشدي الحلو، ٤٠ عامًا، متأثرًا بجروحه في صباح اليوم التالي.\n\nفي ١٢ ديسمبر، قُتل عبد العزيز عماد الحويطي، ٢٢ عامًا، وسط مدينة غزة.\n\nفي ١٤ ديسمبر، توفي عبد السلام جمال عليان مرشود، ٣٥ عامًا، متأثرًا بجروح أُصيب بها في هجوم استهدف فلسطينيين عند محطة مياه في ١١ ديسمبر. وقُتل نور علي عزمي أبو حليمة، ١٩ عامًا، في هجوم منفصل قرب سوق فراس.\n\nأُصيب سكان في هجمات أخرى في حيّي التفاح والرمال. كما تضررت خيام للنازحين في تل الهوى.\n\nلا تزال الأسر تعاني من انعدام حاد في الأمن السكني، وتفاقم الأحوال الجوية الشتوية والمخاطر التي تشكّلها المباني المتضررة سابقًا هذه المعاناة.\n\nتظل حماية أرواح الفلسطينيين وتوفير العلاج الطبي الطارئ والمأوى الشتوي الآمن ومياه الشرب النظيفة وحماية المرافق التعليمية ومساعدة الأسر المكلومة والنازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights: Documentation of fatalities and injuries",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: توثيق القتلى والجرحى",
+        "url": "https://pchrgaza.org/?p=39600",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights: Further attacks and fatalities",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: هجمات أخرى ومزيد من القتلى",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "Anadolu: Palestinian fatalities and injuries",
+        "labelAr": "الأناضول: قتلى وجرحى فلسطينيون",
+        "url": "https://aa.com.tr/en/middle-east/9-more-palestinians-fall-prey-to-israels-ongoing-gaza-ceasefire-violations/4156499",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "gaza-city",
+    "regionId": "gaza",
+    "id": "gaza-city-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Residential Security, Displacement and Civilian Protection\n\nPalestinian families from Shujaiyya continue to face concerns surrounding residential security, displacement and access to essential services.\n\nOn December 12, eyewitnesses reported Israeli artillery shelling east of the Shujaiyya and Al-Tuffah neighborhoods.\n\nDuring the current reporting period, further Israeli attacks across Gaza City resulted in Palestinian deaths and injuries. On December 12, an attack in neighboring Al-Tuffah wounded several Palestinians, including one critically injured, according to the Palestinian Centre for Human Rights.\n\nProtection of Palestinian lives, safe accommodation for displaced residents, emergency medical assistance, restoration of essential services and reconstruction of residential infrastructure remain humanitarian priorities.",
+    "textAr": "الأمن السكني والنزوح وحماية المدنيين\n\nلا تزال الأسر الفلسطينية من الشجاعية تواجه تحديات تتعلق بالأمن السكني والنزوح والوصول إلى الخدمات الأساسية.\n\nفي ١٢ ديسمبر، أفاد شهود عيان بوقوع قصف مدفعي إسرائيلي شرقي حيّي الشجاعية والتفاح.\n\nخلال فترة التقرير الحالية، أسفرت هجمات إسرائيلية أخرى في أنحاء مدينة غزة عن مقتل وإصابة فلسطينيين. وفي ١٢ ديسمبر، أُصيب عدد من الفلسطينيين، أحدهم إصابته حرجة، في هجوم في حي التفاح المجاور، وفقًا للمركز الفلسطيني لحقوق الإنسان.\n\nتظل حماية أرواح الفلسطينيين وتوفير مأوى آمن للنازحين والمساعدة الطبية الطارئة وإعادة الخدمات الأساسية وإعمار البنية التحتية السكنية من الأولويات الإنسانية.",
+    "sources": [
+      {
+        "labelEn": "Anadolu: Artillery shelling east of Shujaiyya and Al-Tuffah",
+        "labelAr": "الأناضول: قصف مدفعي شرقي الشجاعية والتفاح",
+        "url": "https://aa.com.tr/en/middle-east/9-more-palestinians-fall-prey-to-israels-ongoing-gaza-ceasefire-violations/4156499",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights: Field documentation",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: توثيق ميداني",
+        "url": "https://pchrgaza.org/?p=39600",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights: Continued attacks and injuries",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: استمرار الهجمات والإصابات",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      }
+    ],
+    "communityId": "shujaiyya",
+    "regionId": "gaza",
+    "id": "shujaiyya-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Abdullah and Aya, Displacement and Civilian Protection\n\nOn December 11, an Israeli strike on a displacement tent in the Zeitoun neighborhood killed Abdullah Mohammed As'ad Malaka, 23, and his wife, Aya Rami Abu Zaid Karim, 22.\n\nThe young couple had been married for only a few months. Their bodies were received at Al-Shifa Medical Complex in Gaza City.\n\nTheir deaths were documented by the Palestinian Centre for Human Rights and reported by multiple news organizations.\n\nThe attack highlights the continuing dangers faced by displaced Palestinian families, including those sheltering in temporary accommodation.\n\nProtection of Palestinian lives, secure shelter, emergency medical assistance, restoration of essential services, reconstruction of residential infrastructure and support for bereaved families remain urgent humanitarian priorities.",
+    "textAr": "في ذكرى عبد الله وآية، والنزوح وحماية المدنيين\n\nفي ١١ ديسمبر، قُتل عبد الله محمد أسعد ملكة، ٢٣ عامًا، وزوجته آية رامي أبو زيد كريم، ٢٢ عامًا، في غارة إسرائيلية على خيمة للنازحين في حي الزيتون.\n\nلم يكن قد مضى على زواج الشابين سوى بضعة أشهر. واستقبل مجمع الشفاء الطبي في مدينة غزة جثمانيهما.\n\nوثّق المركز الفلسطيني لحقوق الإنسان مقتلهما، ونقلت الخبر عدة مؤسسات إعلامية.\n\nيسلّط الهجوم الضوء على المخاطر المستمرة التي تواجهها الأسر الفلسطينية النازحة، بما فيها الأسر التي تلجأ إلى مآوٍ مؤقتة.\n\nتظل حماية أرواح الفلسطينيين وتوفير المأوى الآمن والمساعدة الطبية الطارئة وإعادة الخدمات الأساسية وإعمار البنية التحتية السكنية ودعم الأسر المكلومة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights: Documentation of fatalities",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان: توثيق القتلى",
+        "url": "https://pchrgaza.org/?p=39600",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "WAFA: Confirmation of the couple's deaths",
+        "labelAr": "وفا: تأكيد مقتل الزوجين",
+        "url": "https://english.wafa.ps/Pages/Details/177748",
+        "publicationDate": "2026-12-11"
+      },
+      {
+        "labelEn": "Ahram Online / AFP: Remembering Abdullah and Aya",
+        "labelAr": "الأهرام أونلاين / وكالة فرانس برس: في ذكرى عبد الله وآية",
+        "url": "https://english.ahram.org.eg/NewsContent/58/1262/585678/War-on-Gaza/War-on-Gaza/Newlywed-couple-Abdullah-and-Aya-among-three-kille.aspx",
+        "publicationDate": "2026-12-11"
+      },
+      {
+        "labelEn": "Quds News Network: Al-Shifa medical confirmation",
+        "labelAr": "شبكة قدس الإخبارية: تأكيد طبي من مجمع الشفاء",
+        "url": "https://qudsnen.com/post?id=68735&slug=israeli-attack-on-tent-kills-palestinian-couple-in-gaza-city",
+        "publicationDate": "2026-12-11"
+      }
+    ],
+    "communityId": "zeitoun",
+    "regionId": "gaza",
+    "id": "zeitoun-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Residential Safety, Winter Flooding and Emergency Humanitarian Assistance\n\nFamilies in Al-Shati Refugee Camp continue to face dangers associated with damaged residential infrastructure and inadequate shelter.\n\nOn December 10, two floors of a five-story residential building collapsed within the camp during severe winter weather.\n\nAcross Gaza, UNICEF reported on December 12 that at least six children had died since November from flooding, hypothermia and shelter-related tragedies. Nearly 295,000 households required winter shelter assistance, with only 10 percent of minimum requirements being met.\n\nOn December 17, renewed heavy rainfall flooded displacement shelters and disrupted medical services across the Gaza Strip. Emergency response efforts remain constrained by shortages of equipment and essential supplies.\n\nProtection of Palestinian lives, structural safety assessments, emergency winter accommodation, drainage repairs, clean drinking water, medical assistance and support for displaced families remain urgent humanitarian priorities.",
+    "textAr": "سلامة المساكن وفيضانات الشتاء والمساعدات الإنسانية الطارئة\n\nلا تزال الأسر في مخيم الشاطئ تواجه مخاطر مرتبطة بتضرر البنية التحتية السكنية وعدم كفاية المأوى.\n\nفي ١٠ ديسمبر، انهار طابقان من مبنى سكني مكوّن من خمسة طوابق داخل المخيم خلال موجة من الطقس الشتوي القاسي.\n\nأفادت اليونيسف في ١٢ ديسمبر بأن ستة أطفال على الأقل توفوا في أنحاء قطاع غزة منذ نوفمبر جراء الفيضانات وانخفاض حرارة الجسم ومآسٍ مرتبطة بظروف الإيواء. واحتاجت نحو ٢٩٥٬٠٠٠ أسرة إلى مساعدات للإيواء الشتوي، ولم يُلبَّ سوى ١٠ في المئة من الحد الأدنى للاحتياجات.\n\nفي ١٧ ديسمبر، أدّى تجدّد هطول الأمطار الغزيرة إلى غمر مآوي النازحين بالمياه وتعطّل الخدمات الطبية في أنحاء قطاع غزة. ولا يزال نقص المعدات والإمدادات الأساسية يحدّ من جهود الاستجابة للطوارئ.\n\nتظل حماية أرواح الفلسطينيين وتقييم السلامة الإنشائية للمباني وتوفير المأوى الشتوي الطارئ وإصلاح شبكات تصريف المياه وتوفير مياه الشرب النظيفة والمساعدة الطبية ودعم الأسر النازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Safa: Residential building collapse",
+        "labelAr": "صفا: انهيار مبنى سكني",
+        "url": "https://en.safa.news/post/11800/Rain-Triggered-Building-Collapses-Kill-Four-Palestinians-Including-Child-in-Gaza",
+        "publicationDate": "2026-12-10"
+      },
+      {
+        "labelEn": "Palestine Media Agency: Residential destruction",
+        "labelAr": "وكالة فلسطين للإعلام: تدمير مساكن",
+        "url": "https://pmedia.ps/2026/12/10/palestinian-child-killed-by-israeli-fire-in-gaza-and-four-others-die-in-building-collapses-due-to-severe-weather/?lang=en",
+        "publicationDate": "2026-12-10"
+      },
+      {
+        "labelEn": "UN OCHA: Humanitarian situation report",
+        "labelAr": "مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية: تقرير الوضع الإنساني",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+        "publicationDate": "2026-12-11"
+      },
+      {
+        "labelEn": "UNICEF: Winter humanitarian response",
+        "labelAr": "اليونيسف: الاستجابة الإنسانية الشتوية",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "WAFA: Renewed flooding and medical service disruptions",
+        "labelAr": "وفا: تجدّد الفيضانات وتعطّل الخدمات الطبية",
+        "url": "https://english.wafa.ps/Pages/Details/177906",
+        "publicationDate": "2026-12-17"
+      }
+    ],
+    "communityId": "al-shati-refugee-camp",
+    "regionId": "gaza",
+    "id": "al-shati-refugee-camp-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Palestinian Lives Lost, Civilian Displacement and Emergency Medical Assistance\n\nPCHR documented the death of Ghazal Mohsen Zaki al-Loh, 7, following Israeli gunfire in eastern Deir al-Balah on December 13. Najwa Jehad Mahmoud al-Louh, 38, was seriously injured.\n\nThree Palestinians were killed in further attacks near UNRWA facilities in Al-Berkah:\n\n- Fadel Ismail Hamdan Hamdan, 55.\n\n- Qasem Mohammed Qasem Abu Jumeizeh, 60.\n\n- His son, Mo'men Qasem Abu Jumeizeh, 20.\n\nSeveral injured Palestinians received treatment at Al-Aqsa Martyrs Hospital.\n\nOn December 13, Hammad Soliman Hammad Abu Thaher, 48, a resident of Deir al-Balah, was detained while returning through Rafah Crossing.\n\nOn December 15, neighboring Al-Zawaydah and Al-Musaddar experienced further attacks, resulting in casualties, residential destruction and displacement.\n\nProtection of Palestinian lives, emergency medical treatment, secure winter accommodation and assistance for bereaved and displaced families remain urgent priorities.",
+    "textAr": "فقدان أرواح فلسطينية ونزوح المدنيين والمساعدة الطبية الطارئة\n\nوثّق المركز الفلسطيني لحقوق الإنسان وفاة غزل محسن زكي اللوح، البالغة من العمر ٧ سنوات، إثر إطلاق نار إسرائيلي شرق دير البلح في ١٣ ديسمبر. وأُصيبت نجوى جهاد محمود اللوح، ٣٨ عامًا، بجروح خطيرة.\n\nقُتل ثلاثة فلسطينيين في هجمات أخرى قرب منشآت الأونروا في منطقة البركة:\n\n- فاضل إسماعيل حمدان حمدان، ٥٥ عامًا.\n\n- قاسم محمد قاسم أبو جميزة، ٦٠ عامًا.\n\n- وابنه مؤمن قاسم أبو جميزة، ٢٠ عامًا.\n\nتلقّى عدد من الجرحى الفلسطينيين العلاج في مستشفى شهداء الأقصى.\n\nفي ١٣ ديسمبر، احتُجز حماد سليمان حماد أبو ظاهر، ٤٨ عامًا، من سكان دير البلح، أثناء عودته عبر معبر رفح.\n\nفي ١٥ ديسمبر، شهدت منطقتا الزوايدة والمصدّر المجاورتان هجمات أخرى أسفرت عن وقوع ضحايا وتدمير منازل ونزوح سكان.\n\nتظل حماية أرواح الفلسطينيين وتوفير العلاج الطبي الطارئ والمأوى الشتوي الآمن ومساعدة الأسر المكلومة والنازحة من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "deir-al-balah",
+    "regionId": "deir-al-balah",
+    "id": "deir-al-balah-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Amjad and Hammam, Healthcare Workers and Winter Shelter\n\nOn December 11, Amjad Majed Mohammed Rommanah, 32, was killed in an Israeli strike on a displacement tent in eastern Nuseirat, according to PCHR.\n\nOn December 14, WAFA reported that Palestinian paramedic Hammam Nahid Eid died from injuries sustained in an earlier attack on Nuseirat Refugee Camp.\n\nAl-Awda Hospital also received injured Palestinians from neighboring Bureij on December 12.\n\nUNICEF's winter report documented the experiences of children in Nuseirat whose shelter had flooded, leaving them dependent on improvised fires for warmth.\n\nProtection of Palestinian lives, healthcare workers, medical infrastructure, winter accommodation and assistance for displaced families remain urgent humanitarian priorities.",
+    "textAr": "في ذكرى أمجد وهمام، والعاملون في الرعاية الصحية والمأوى الشتوي\n\nفي ١١ ديسمبر، قُتل أمجد ماجد محمد رمانة، ٣٢ عامًا، في غارة إسرائيلية على خيمة للنازحين شرق النصيرات، وفقًا للمركز الفلسطيني لحقوق الإنسان.\n\nفي ١٤ ديسمبر، أفادت وكالة وفا بوفاة المسعف الفلسطيني همام ناهض عيد متأثرًا بجروح أُصيب بها في هجوم سابق على مخيم النصيرات.\n\nواستقبل مستشفى العودة أيضًا في ١٢ ديسمبر جرحى فلسطينيين من البريج المجاورة.\n\nوثّق تقرير اليونيسف عن الشتاء تجارب أطفال في النصيرات غمرت المياه مأواهم، فاضطروا إلى الاعتماد على ما تيسّر لهم من وسائل لإشعال النار للتدفئة.\n\nتظل حماية أرواح الفلسطينيين والعاملين في الرعاية الصحية والبنية التحتية الطبية وتوفير المأوى الشتوي ومساعدة الأسر النازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/eisenkots-government-continues-genocidal-policy-israel-kills-16-palestinians-including-a-couple-and-two-children-in-gaza/",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "WAFA — Rafah attack and death of Palestinian paramedic",
+        "labelAr": "وفا — الهجوم على رفح ووفاة مسعف فلسطيني",
+        "url": "https://english.wafa.ps/pages/details/177832",
+        "publicationDate": "2026-12-14"
+      },
+      {
+        "labelEn": "UNICEF — Full humanitarian report",
+        "labelAr": "اليونيسف — التقرير الإنساني الكامل",
+        "url": "https://www.unicef.org/media/187441/file/UNICEF-State-of-Palestine-Humanitarian-Situation-Update%28Gaza-Strip-and-West-Bank-Winterization%29-12-December-2026.pdf",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "nuseirat",
+    "regionId": "deir-al-balah",
+    "id": "nuseirat-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Mahmoud, Displacement Shelter Safety and Emergency Medical Assistance\n\nOn December 12, Mahmoud Rajab Abdullah Abu Hajar, 36, was killed in an Israeli strike near the Aa'edoon displacement camp, southwest of Bureij Refugee Camp, according to PCHR.\n\nThree other Palestinians were injured and received treatment at Al-Awda Hospital in Nuseirat.\n\nThe wider humanitarian emergency continues to threaten displaced families through inadequate winter accommodation, flooding and shortages of essential supplies.\n\nProtection of Palestinian lives, emergency medical assistance, secure shelter, clean drinking water and support for bereaved and displaced families remain urgent priorities.",
+    "textAr": "في ذكرى محمود، وسلامة مآوي النازحين والمساعدة الطبية الطارئة\n\nفي ١٢ ديسمبر، قُتل محمود رجب عبد الله أبو حجر، ٣٦ عامًا، في غارة إسرائيلية قرب مخيم العائدون للنازحين جنوب غرب مخيم البريج للاجئين، وفقًا للمركز الفلسطيني لحقوق الإنسان.\n\nوأُصيب ثلاثة فلسطينيين آخرين وتلقّوا العلاج في مستشفى العودة في النصيرات.\n\nلا تزال الأزمة الإنسانية الأوسع تهدد الأسر النازحة في ظل عدم كفاية المأوى الشتوي والفيضانات ونقص الإمدادات الأساسية.\n\nتظل حماية أرواح الفلسطينيين وتوفير المساعدة الطبية الطارئة والمأوى الآمن ومياه الشرب النظيفة ودعم الأسر المكلومة والنازحة من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "bureij",
+    "regionId": "deir-al-balah",
+    "id": "bureij-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Mousa and Mohammed, Palestinian Sporting Heritage and Civilian Protection\n\nOn December 11, Palestinian basketball player Mousa Khaled Omar Mousa, 39, was killed in an Israeli strike near Mekki Intersection in Maghazi Refugee Camp.\n\nMohammed Taleb Mohammed Abu Zaid, 51, was seriously injured in the same attack and died on December 12.\n\nMousa was a basketball player with Al-Maghazi Service Club. His death represents a loss to the Palestinian sporting community.\n\nProtection of Palestinian lives, emergency medical treatment, secure winter accommodation, restoration of community facilities and assistance for bereaved and displaced families remain urgent humanitarian priorities.",
+    "textAr": "في ذكرى موسى ومحمد، والتراث الرياضي الفلسطيني وحماية المدنيين\n\nفي ١١ ديسمبر، قُتل لاعب كرة السلة الفلسطيني موسى خالد عمر موسى، ٣٩ عامًا، في غارة إسرائيلية قرب مفترق مكي في مخيم المغازي.\n\nأُصيب محمد طالب محمد أبو زيد، ٥١ عامًا، بجروح خطيرة في الهجوم نفسه وتوفي في ١٢ ديسمبر.\n\nكان موسى لاعب كرة سلة في نادي خدمات المغازي. ويشكّل رحيله خسارة للأسرة الرياضية الفلسطينية.\n\nتظل حماية أرواح الفلسطينيين وتوفير العلاج الطبي الطارئ والمأوى الشتوي الآمن وإعادة تأهيل المرافق المجتمعية ومساعدة الأسر المكلومة والنازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/eisenkots-government-continues-genocidal-policy-israel-kills-16-palestinians-including-a-couple-and-two-children-in-gaza/",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "maghazi",
+    "regionId": "deir-al-balah",
+    "id": "maghazi-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Abbas and Salam, Continued Attacks and Emergency Medical Assistance\n\nOn December 11, Abbas Mahmoud Masoud al-Aqqad, 45, was killed in an Israeli strike near his temporary shelter in northern Khan Younis. His wife was seriously injured, and his cousin was also wounded.\n\nOn December 13, Salam Mahmoud Yousif al-Hallaq, 35, died from injuries sustained in an Israeli attack in Khan Younis Refugee Camp. Two other Palestinians were seriously injured.\n\nNasser Medical Complex continues to provide emergency treatment amid shortages of medical equipment, supplies and intensive-care capacity.\n\nProtection of Palestinian lives, emergency medical assistance, maternal and neonatal healthcare, secure winter accommodation and assistance for bereaved and displaced families remain urgent priorities.",
+    "textAr": "في ذكرى عباس وسلام، واستمرار الهجمات والمساعدة الطبية الطارئة\n\nفي ١١ ديسمبر، قُتل عباس محمود مسعود العقاد، ٤٥ عامًا، في غارة إسرائيلية قرب مأواه المؤقت شمال خان يونس. وأُصيبت زوجته بجروح خطيرة، كما أُصيب أحد أقاربه من أبناء عمومته.\n\nفي ١٣ ديسمبر، توفي سلام محمود يوسف الحلاق، ٣٥ عامًا، متأثرًا بجروح أُصيب بها في هجوم إسرائيلي في مخيم خان يونس. وأُصيب فلسطينيان آخران بجروح خطيرة.\n\nيواصل مجمع ناصر الطبي تقديم العلاج الطارئ في ظل نقص المعدات والمستلزمات الطبية ومحدودية القدرة الاستيعابية للعناية المركزة.\n\nتظل حماية أرواح الفلسطينيين وتقديم المساعدة الطبية الطارئة والرعاية الصحية للأمهات وحديثي الولادة وتوفير المأوى الشتوي الآمن ومساعدة الأسر المكلومة والنازحة من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/eisenkots-government-continues-genocidal-policy-israel-kills-16-palestinians-including-a-couple-and-two-children-in-gaza/",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Associated Press — Emergency neonatal treatment at Nasser Hospital",
+        "labelAr": "أسوشيتد برس — العلاج الطارئ لحديثي الولادة في مستشفى ناصر",
+        "url": "https://apnews.com/article/6bdfbc70bacaa5632eebc0f22beaee94"
+      }
+    ],
+    "communityId": "khan-younis",
+    "regionId": "khan-younis",
+    "id": "khan-younis-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Karam, Disability Rights and Civilian Protection\n\nOn December 12, the body of Karam Dawi Ali al-Ashqar, 30, arrived at Nasser Medical Complex.\n\nKaram had hearing and speech disabilities. His family identified him after searching for him since December 11.\n\nPCHR attributed his death to an Israeli drone attack near Al-Fajm Street in Bani Suheila.\n\nProtection of Palestinian lives, accessible emergency evacuation, humanitarian assistance for people with disabilities, secure accommodation and support for bereaved and displaced families remain urgent priorities.",
+    "textAr": "في ذكرى كرم، وحقوق الأشخاص ذوي الإعاقة وحماية المدنيين\n\nفي ١٢ ديسمبر، وصل جثمان كرم ضاوي علي الأشقر، ٣٠ عامًا، إلى مجمع ناصر الطبي.\n\nكان كرم من ذوي الإعاقة السمعية والنطقية. وتعرّفت أسرته على جثمانه بعد أن بحثت عنه منذ ١١ ديسمبر.\n\nعزا المركز الفلسطيني لحقوق الإنسان مقتله إلى هجوم بطائرة مسيّرة إسرائيلية قرب شارع الفجم في بني سهيلا.\n\nتظل حماية أرواح الفلسطينيين وتوفير سبل إخلاء طارئ ميسّرة للجميع وتقديم المساعدة الإنسانية للأشخاص ذوي الإعاقة وتوفير المأوى الآمن ودعم الأسر المكلومة والنازحة من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "bani-suheila",
+    "regionId": "khan-younis",
+    "id": "bani-suheila-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Remembering Hamza, Pediatric Healthcare and Civilian Protection\n\nHistorical background: On December 7, Palestinian child Hamza Sami Tabash, from Abasan al-Kabira, died while receiving medical treatment in Jordan for injuries sustained in an Israeli bombardment, according to Gaza News Live.\n\nDuring the current reporting period, neighboring communities in Khan Younis experienced further Israeli attacks resulting in Palestinian deaths and injuries.\n\nUNICEF documented continuing winter shelter shortages, flood risks and interruptions to essential services across Gaza.\n\nProtection of Palestinian lives, medical evacuation, specialized pediatric treatment, secure winter accommodation and assistance for bereaved and displaced families remain urgent humanitarian priorities.",
+    "textAr": "في ذكرى حمزة، والرعاية الصحية للأطفال وحماية المدنيين\n\nخلفية تاريخية: في ٧ ديسمبر، توفي الطفل الفلسطيني حمزة سامي طبش، من عبسان الكبيرة، أثناء تلقّيه العلاج في الأردن من إصابات لحقت به في قصف إسرائيلي، وفقًا لغزة نيوز لايف.\n\nخلال فترة التقرير الحالية، شهدت تجمعات مجاورة في خان يونس هجمات إسرائيلية أخرى أسفرت عن مقتل وإصابة فلسطينيين.\n\nوثّقت اليونيسف استمرار النقص في المآوي الشتوية ومخاطر الفيضانات وانقطاع الخدمات الأساسية في أنحاء قطاع غزة.\n\nتظل حماية أرواح الفلسطينيين والإجلاء الطبي وتوفير العلاج المتخصص للأطفال والمأوى الشتوي الآمن ومساعدة الأسر المكلومة والنازحة من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Gaza News Live — Historical background",
+        "labelAr": "غزة نيوز لايف — خلفية تاريخية",
+        "url": "https://gazanews.live/en/day/2026-12-07",
+        "publicationDate": "2026-12-07"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      }
+    ],
+    "communityId": "abasan-al-kabira",
+    "regionId": "khan-younis",
+    "id": "abasan-al-kabira-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Palestinian Lives Lost, Emergency Neonatal Care and Winter Shelter\n\nOn December 11, Mira Yahia Zuwayed Abdel Hadi, 6, died from injuries sustained in an Israeli attack on a displacement tent. Other Palestinians, including women and children, were injured.\n\nOn December 12, Tawfiq Menwer Atiyah Abu Mousa, 38, and his pregnant wife, Rawiyah Abed Raboh Abu Mousa, 37, were killed in an Israeli attack, according to PCHR.\n\nMedical personnel delivered their baby alive. The newborn sustained shrapnel injuries and required intensive neonatal treatment at Nasser Medical Complex. Associated Press reported that the baby's condition was critical.\n\nOn December 13, Mohammed Atta Issa Jarbou'a, 35, died from injuries sustained in a separate December 11 attack on a displacement tent. Six other Palestinians were wounded in that attack.\n\nOn December 14, WAFA reported another fatal attack on a family's displacement tent in the Al-Mawasi area of Al-Qarara, north of Khan Younis.\n\nAcross Gaza, UNICEF documented extensive winter shelter shortages and continuing flood risks.\n\nProtection of Palestinian lives, maternal and neonatal healthcare, secure winter accommodation, drainage equipment, clean drinking water and medical assistance remain urgent priorities.",
+    "textAr": "فقدان أرواح فلسطينية والرعاية الطارئة لحديثي الولادة والمأوى الشتوي\n\nفي ١١ ديسمبر، توفيت ميرا يحيى زويد عبد الهادي، البالغة من العمر ٦ سنوات، متأثرة بجروح أُصيبت بها في هجوم إسرائيلي على خيمة للنازحين. وأُصيب فلسطينيون آخرون، بينهم نساء وأطفال.\n\nفي ١٢ ديسمبر، قُتل توفيق منور عطية أبو موسى، ٣٨ عامًا، وزوجته الحامل راوية عبد ربه أبو موسى، ٣٧ عامًا، في هجوم إسرائيلي، وفقًا للمركز الفلسطيني لحقوق الإنسان.\n\nتمكّنت الطواقم الطبية من توليد طفلهما حيًا. وأُصيب المولود بشظايا واحتاج إلى علاج مكثّف في قسم حديثي الولادة بمجمع ناصر الطبي. وأفادت وكالة أسوشيتد برس بأن حالته كانت حرجة.\n\nفي ١٣ ديسمبر، توفي محمد عطا عيسى جربوع، ٣٥ عامًا، متأثرًا بجروح أُصيب بها في هجوم منفصل على خيمة للنازحين في ١١ ديسمبر. وأُصيب ستة فلسطينيين آخرين في ذلك الهجوم.\n\nفي ١٤ ديسمبر، أفادت وكالة وفا بوقوع هجوم مميت آخر على خيمة أسرة نازحة في منطقة مواصي القرارة شمال خان يونس.\n\nوثّقت اليونيسف نقصًا واسع النطاق في المآوي الشتوية واستمرار مخاطر الفيضانات في أنحاء قطاع غزة.\n\nتظل حماية أرواح الفلسطينيين وتوفير الرعاية الصحية للأمهات وحديثي الولادة والمأوى الشتوي الآمن ومعدات تصريف المياه ومياه الشرب النظيفة والمساعدة الطبية من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/eisenkots-government-continues-genocidal-policy-israel-kills-16-palestinians-including-a-couple-and-two-children-in-gaza/",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "Associated Press — Emergency neonatal treatment at Nasser Hospital",
+        "labelAr": "أسوشيتد برس — العلاج الطارئ لحديثي الولادة في مستشفى ناصر",
+        "url": "https://apnews.com/article/6bdfbc70bacaa5632eebc0f22beaee94"
+      },
+      {
+        "labelEn": "WAFA — Khan Younis and Rafah attacks",
+        "labelAr": "وفا — الهجمات على خان يونس ورفح",
+        "url": "https://english.wafa.ps/Pages/Details/177836",
+        "publicationDate": "2026-12-14"
+      }
+    ],
+    "communityId": "al-mawasi",
+    "regionId": "khan-younis",
+    "id": "al-mawasi-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Palestinian Lives Lost, Border Crossing Detentions and Humanitarian Access\n\nOn December 12, Hazem Abdel Hay Falah Musleh, 39, was killed by Israeli naval gunfire off Rafah, according to PCHR. Further injuries were documented among displaced Palestinians in western Rafah.\n\nOn December 13, Israeli forces detained Hasan Mohammed Hasan Moqat, 65, from Gaza City, and Hammad Soliman Hammad Abu Thaher, 48, from Deir al-Balah, while they were returning from Egypt through Rafah Crossing. PCHR reported that they were taken to an unknown destination.\n\nOn December 14, an Israeli strike in western Al-Mawasi, Rafah, killed Hasan Mohammed Hasan Arram, identified by PCHR as 22 years old. WAFA reported the victim's age as 23. Five other Palestinians were wounded.\n\nUNICEF documented flooding that obstructed roads and delayed ambulances in Rafah.\n\nProtection of Palestinian lives, safe passage through border crossings, medical evacuation, legal assistance for detainees, emergency shelter and support for bereaved and displaced families remain urgent priorities.",
+    "textAr": "فقدان أرواح فلسطينية والاحتجاز عند المعبر الحدودي والوصول الإنساني\n\nفي ١٢ ديسمبر، قُتل حازم عبد الحي فلاح مصلح، ٣٩ عامًا، بنيران البحرية الإسرائيلية قبالة سواحل رفح، وفقًا للمركز الفلسطيني لحقوق الإنسان. ووُثّقت إصابات أخرى في صفوف النازحين الفلسطينيين غرب رفح.\n\nفي ١٣ ديسمبر، احتجزت القوات الإسرائيلية حسن محمد حسن مقط، ٦٥ عامًا، من مدينة غزة، وحماد سليمان حماد أبو ظاهر، ٤٨ عامًا، من دير البلح، أثناء عودتهما من مصر عبر معبر رفح. وأفاد المركز الفلسطيني لحقوق الإنسان بأنهما نُقلا إلى جهة مجهولة.\n\nفي ١٤ ديسمبر، قُتل حسن محمد حسن عرّام في غارة إسرائيلية غربي منطقة المواصي برفح. وذكر المركز الفلسطيني لحقوق الإنسان أن عمره ٢٢ عامًا، فيما أفادت وكالة وفا بأن عمره ٢٣ عامًا. وأُصيب خمسة فلسطينيين آخرين.\n\nوثّقت اليونيسف فيضانات أعاقت حركة المرور على الطرق وأخّرت وصول سيارات الإسعاف في رفح.\n\nتظل حماية أرواح الفلسطينيين وضمان المرور الآمن عبر المعابر الحدودية والإجلاء الطبي وتقديم المساعدة القانونية للمحتجزين وتوفير المأوى الطارئ ودعم الأسر المكلومة والنازحة من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "WAFA — Rafah attack and death of Palestinian paramedic",
+        "labelAr": "وفا — الهجوم على رفح ووفاة مسعف فلسطيني",
+        "url": "https://english.wafa.ps/pages/details/177832",
+        "publicationDate": "2026-12-14"
+      }
+    ],
+    "communityId": "rafah",
+    "regionId": "rafah",
+    "id": "rafah-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Residential Security, Displacement and Emergency Medical Access\n\nPalestinian families from Tal al-Sultan continue to face humanitarian concerns surrounding displacement, residential security and access to essential services.\n\nDuring the reporting period, Israeli attacks in western Rafah resulted in Palestinian deaths and injuries, including among displaced residents.\n\nUNICEF's December 12 humanitarian update documented flooded roads in Rafah that were delaying ambulances.\n\nThe wider winter emergency continues to threaten displaced families through inadequate accommodation and shortages of essential supplies.\n\nProtection of Palestinian lives, safe return for displaced residents, emergency medical access, drainage repairs, secure winter shelter and residential reconstruction remain urgent humanitarian priorities.",
+    "textAr": "الأمن السكني والنزوح والوصول إلى الرعاية الطبية الطارئة\n\nلا تزال الأسر الفلسطينية من تل السلطان تواجه تحديات إنسانية تتعلق بالنزوح والأمن السكني والوصول إلى الخدمات الأساسية.\n\nخلال فترة التقرير، أسفرت هجمات إسرائيلية غرب رفح عن مقتل وإصابة فلسطينيين، بينهم نازحون.\n\nوثّق التحديث الإنساني لليونيسف الصادر في ١٢ ديسمبر غمر المياه طرقًا في رفح، ما أخّر وصول سيارات الإسعاف.\n\nلا تزال أزمة الشتاء الأوسع تهدد الأسر النازحة بسبب عدم كفاية المأوى ونقص الإمدادات الأساسية.\n\nتظل حماية أرواح الفلسطينيين وضمان العودة الآمنة للنازحين والوصول إلى الرعاية الطبية الطارئة وإصلاح شبكات تصريف المياه وتوفير المأوى الشتوي الآمن وإعادة إعمار المساكن من الأولويات الإنسانية العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "WAFA — Rafah attack and death of Palestinian paramedic",
+        "labelAr": "وفا — الهجوم على رفح ووفاة مسعف فلسطيني",
+        "url": "https://english.wafa.ps/pages/details/177832",
+        "publicationDate": "2026-12-14"
+      }
+    ],
+    "communityId": "tal-al-sultan",
+    "regionId": "rafah",
+    "id": "tal-al-sultan-2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "dateLabelEn": "December 18, 2026",
+    "dateLabelAr": "١٨ ديسمبر ٢٠٢٦",
+    "paragraphs": true,
+    "textEn": "Displaced Families, Winter Shelter and Residential Reconstruction\n\nPalestinian families displaced from Al-Shaboura Refugee Camp continue to face humanitarian challenges surrounding residential security, essential services and safe accommodation.\n\nDuring the reporting period, further Israeli attacks in the Rafah governorate resulted in Palestinian fatalities and injuries.\n\nUNICEF documented emergency medical access difficulties caused by flooded roads in Rafah.\n\nAcross Gaza, approximately 295,000 households required winter shelter assistance as of December 12, with only 10 percent of minimum shelter requirements met.\n\nProtection of Palestinian lives, safe return for displaced families, residential reconstruction, emergency winter accommodation, clean drinking water, sanitation infrastructure and humanitarian access remain urgent priorities.",
+    "textAr": "الأسر النازحة والمأوى الشتوي وإعادة إعمار المساكن\n\nلا تزال الأسر الفلسطينية النازحة من مخيم الشابورة تواجه تحديات إنسانية تتعلق بالأمن السكني والخدمات الأساسية وتوفير مأوى آمن.\n\nخلال فترة التقرير، أسفرت هجمات إسرائيلية أخرى في محافظة رفح عن مقتل وإصابة فلسطينيين.\n\nوثّقت اليونيسف صعوبات في الوصول إلى الرعاية الطبية الطارئة بسبب غمر المياه طرقًا في رفح.\n\nحتى ١٢ ديسمبر، كانت نحو ٢٩٥٬٠٠٠ أسرة في أنحاء قطاع غزة بحاجة إلى مساعدات للإيواء الشتوي، ولم يُلبَّ سوى ١٠ في المئة من الحد الأدنى لاحتياجات الإيواء.\n\nتظل حماية أرواح الفلسطينيين وضمان العودة الآمنة للأسر النازحة وإعادة إعمار المساكن وتوفير المأوى الشتوي الطارئ ومياه الشرب النظيفة والبنية التحتية للصرف الصحي وضمان الوصول الإنساني من الأولويات العاجلة.",
+    "sources": [
+      {
+        "labelEn": "Palestinian Centre for Human Rights",
+        "labelAr": "المركز الفلسطيني لحقوق الإنسان",
+        "url": "https://pchrgaza.org/israel-kills-18-palestinians-including-a-woman-a-girl-and-a-person-with-a-disability-in-gaza-continuing-its-genocidal-campaign/",
+        "publicationDate": "2026-12-17"
+      },
+      {
+        "labelEn": "UNICEF — Winter Situation Update",
+        "labelAr": "اليونيسف — تحديث الوضع الشتوي",
+        "url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+        "publicationDate": "2026-12-12"
+      },
+      {
+        "labelEn": "WAFA — Rafah attack and death of Palestinian paramedic",
+        "labelAr": "وفا — الهجوم على رفح ووفاة مسعف فلسطيني",
+        "url": "https://english.wafa.ps/pages/details/177832",
+        "publicationDate": "2026-12-14"
+      }
+    ],
+    "communityId": "al-shaboura",
+    "regionId": "rafah",
+    "id": "al-shaboura-2026-12-18"
   }
 ];
