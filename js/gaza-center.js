@@ -1,14 +1,10 @@
 //Author: Leslie Brockman
-//Date: 12-20-2026
+//Date: 12-22-2026
 //Description: JavaScript for handling the interactive elements in the Gaza Center virtual room.
 (() => {
   'use strict';
 
   const messages = {
-    fidget: {
-      en: "Beep boop! I'm building a whole world of fidget toys. More spinning, popping and wiggling in our next phase!",
-      ar: "بيب بوب! أصنع لكم عالمًا كاملًا من ألعاب التململ. في المرحلة القادمة، سنُدير الدوّامات ونُفرقع الفقاعات ونُحرّك الألعاب معًا!"
-    },
     globe: {
       en: "I'm programming a trip around the world! Pack your imagination. I haven't programmed the suitcases yet!",
       ar: "أُبرمج رحلة حول العالم! خذوا خيالكم معكم، فلم أُبرمج حقائب السفر بعد!"
@@ -113,15 +109,6 @@
     }
 
     entrance.addEventListener('click', announce);
-
-    // The SVG spinner needs explicit button keys. HTML buttons handle their own.
-    if (entrance.getAttribute('role') === 'button') {
-      entrance.addEventListener('keydown', event => {
-        if (event.key !== 'Enter' && event.key !== ' ') return;
-        event.preventDefault();
-        if (!event.repeat) announce();
-      });
-    }
   }
 
   new MutationObserver(render).observe(document.documentElement, {
@@ -143,3 +130,30 @@
     if (active && event.key === 'Escape') dismiss();
   });
 })();
+
+// Keep the Center–Workshop trip in the chosen language. main.js registers its
+// toggle first, so its own language state and the translated spans stay in sync.
+document.addEventListener("DOMContentLoaded", () => {
+  const link = document.querySelector(".gc-fidget");
+  const destination = link.getAttribute("href");
+  const toggle = document.querySelector("#lang-toggle");
+  if (new URLSearchParams(location.search).get("lang") === "ar" && document.documentElement.lang !== "ar") {
+    toggle.click();
+  }
+
+  // Read the current language after each toggle. Returning to English restores
+  // the plain local path without changing other navigation links.
+  function updateDestination() {
+    const arabic = document.documentElement.lang === "ar";
+    link.setAttribute("href", destination + (arabic ? "?lang=ar" : ""));
+  }
+  updateDestination();
+  toggle.addEventListener("click", updateDestination);
+
+  // The native link handles Enter. Keep the spinner's original Space shortcut too.
+  link.addEventListener("keydown", event => {
+    if (event.key !== " ") return;
+    event.preventDefault();
+    if (!event.repeat) location.assign(link.getAttribute("href"));
+  });
+}, { once: true });
