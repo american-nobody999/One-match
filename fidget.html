@@ -1,0 +1,752 @@
+
+
+<!-- Author: Leslie Brockman -->
+<!-- Date: 12-22-2026 -->
+<!-- Description: The Little Inventor's Fidget Workshop page for MPGA. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="American Nobody999">
+  <title>The Little Inventor's Fidget Workshop | MPGA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Amiri:wght@700&amp;family=Cinzel+Decorative:wght@700&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;600;700&amp;family=Uncial+Antiqua&amp;family=Orbitron:wght@400;700;900&amp;family=Rye&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles2.css">
+  <link rel="stylesheet" href="styles/fidget.css">
+</head>
+<body class="fidget arcade-page">
+  <header class="site-header" data-global-chrome>
+    <div class="header-container">
+      <div class="header-logo mpga-wordmark">
+        <svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg><span>MPGA</span><svg viewBox="0 0 100 80" aria-hidden="true" focusable="false"><path d="M12 69Q47 52 83 12" fill="none" stroke="currentColor" stroke-width="3"/><g fill="currentColor"><ellipse cx="32" cy="49" rx="7" ry="18" transform="rotate(-42 32 49)"/><ellipse cx="57" cy="46" rx="7" ry="18" transform="rotate(55 57 46)"/><ellipse cx="57" cy="23" rx="6" ry="15" transform="rotate(-32 57 23)"/><ellipse cx="80" cy="24" rx="6" ry="15" transform="rotate(50 80 24)"/></g></svg>
+      </div>
+      <div class="header-center">
+        <h1 class="site-title state-title">
+          <span class="lang-en" lang="en" dir="ltr">State of Palestine</span>
+          <span class="lang-ar" lang="ar" dir="rtl">دولة فلسطين</span>
+        </h1>
+        <nav id="workshop-navigation" class="main-nav" aria-label="Main navigation">
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-btn">
+              <span class="lang-en" lang="en" dir="ltr">Home</span>
+          <span class="lang-ar" lang="ar" dir="rtl">الرئيسية</span>
+            </a></li>
+            <li><a href="mpga.html" class="nav-btn">
+              <span class="lang-en" lang="en" dir="ltr">MPGA</span>
+          <span class="lang-ar" lang="ar" dir="rtl">MPGA</span>
+            </a></li>
+            <li><a href="about.html" class="nav-btn">
+              <span class="lang-en" lang="en" dir="ltr">About Us</span>
+          <span class="lang-ar" lang="ar" dir="rtl">من نحن</span>
+            </a></li>
+          </ul>
+        </nav>
+      </div>
+      <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+        English | العربية
+      </button>
+      <button id="menu-toggle" class="menu-toggle" aria-controls="workshop-navigation" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+  </header>
+  <main class="fidget-cabinet">
+    <div class="workshop-welcome">
+      <div class="workshop-sign">
+        <h2>
+          <svg class="sign-gear" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="15" fill="none" stroke="#ab7841" stroke-width="8" stroke-dasharray="5.89 5.89"/>
+            <circle cx="20" cy="20" r="12" fill="#eac47c" stroke="#936537" stroke-width="3"/>
+            <circle cx="20" cy="20" r="5" fill="#8f6031"/>
+          </svg>
+          <span class="lang-en" lang="en" dir="ltr">The Little Inventor's Fidget Workshop</span><span class="lang-ar hidden" lang="ar" dir="rtl">ورشة ألعاب المخترع الصغير</span>
+          <svg class="sign-gear" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <circle cx="20" cy="20" r="15" fill="none" stroke="#ab7841" stroke-width="8" stroke-dasharray="5.89 5.89"/>
+            <circle cx="20" cy="20" r="12" fill="#eac47c" stroke="#936537" stroke-width="3"/>
+            <circle cx="20" cy="20" r="5" fill="#8f6031"/>
+          </svg>
+        </h2>
+        <p><span class="lang-en" lang="en" dir="ltr">A little space to play, explore and relax.</span><span class="lang-ar hidden" lang="ar" dir="rtl">مساحة صغيرة للعب والاستكشاف والاسترخاء.</span></p>
+      </div>
+      <button type="button" id="workshop-david" aria-controls="david-speech" aria-expanded="false">
+        <span class="david-label">
+          <span class="lang-en" lang="en" dir="ltr">Talk to Little David</span>
+          <span class="lang-ar hidden" lang="ar" dir="rtl">تحدّث مع ديفيد الصغير</span>
+        </span>
+        <svg class="gc-david" viewBox="0 0 158 166" aria-hidden="true" focusable="false">
+            <path d="M71 26V10"/>
+            <circle cx="71" cy="10" r="7" fill="#79bdb5"/>
+            <g fill="#e1a16e">
+              <path d="M45 98Q16 100 22 134L33 132Q30 114 47 112"/>
+              <g class="gc-wave">
+                <path d="M97 98L125 109L134 76L122 73L116 93L100 86Z"/>
+                <circle cx="121" cy="101" r="7" fill="#f4d66d"/>
+                <path d="M121 77Q108 62 116 60L123 65L128 51Q135 47 134 63L142 56Q152 56 135 78Z"/>
+              </g>
+              <rect x="40" y="83" width="65" height="61" rx="14"/>
+              <path d="M64 144V159H33Q32 143 49 143ZM80 144V159H112Q113 143 96 143Z"/>
+              <rect x="21" y="22" width="100" height="66" rx="26"/>
+            </g>
+            <rect x="28" y="29" width="86" height="52" rx="20" fill="#283f57"/>
+            <path d="M44 42l12-3m30 0 12 3" stroke="#f4d66d"/>
+            <path d="M50 52v5m42-5v5" stroke="#acf1dc" stroke-width="9"/>
+            <path d="M60 65q11 12 22 0" stroke="#fff4df"/>
+            <path fill="#fff4df" d="M36 86Q70 93 106 86L99 99L84 100L59 110L39 98Z"/>
+            <path d="M43 91l12 11 10-10 10 9 11-10 8 6M48 98l7-6 11 10"/>
+            <g stroke="none">
+              <path fill="#222" d="M54 113h36v6H54z"/>
+              <path fill="#fff" d="M54 119h36v6H54z"/>
+              <path fill="#007a3d" d="M54 125h36v6H54z"/>
+              <path fill="#ce1126" d="M54 113l18 9-18 9Z"/>
+              <path fill="#fff4df" d="M14 24q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11"/>
+            </g>
+          </svg>
+      </button>
+      <div id="david-speech" hidden>
+        <p id="david-message" role="status" aria-atomic="true"></p>
+        <button type="button" id="david-close">
+          <span aria-hidden="true">×</span>
+          <span class="david-label">
+            <span class="lang-en" lang="en" dir="ltr">Close David’s message</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">إغلاق رسالة ديفيد</span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <!-- Shared edge illustrations for the cards and the open workbench. -->
+    <svg width="0" height="0" class="bench-drawings" aria-hidden="true" focusable="false">
+      <defs>
+        <g id="bench-star" fill="#fffae0" stroke="#c99143" stroke-width="1">
+          <path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10Z"/>
+        </g>
+        <g id="bench-wheel" fill="none" stroke="currentColor">
+          <circle r="26" stroke-width="11" stroke-dasharray="7 6.61"/>
+          <circle r="21" stroke-width="4"/>
+          <path d="M-21 0H21M-10-18L10 18M-10 18L10-18" stroke-width="4"/>
+          <circle r="6" fill="#ffe2a6" stroke-width="3"/>
+        </g>
+        <g id="bench-pearl">
+          <circle r="24" fill="#faffff" fill-opacity=".24" stroke="#fff" stroke-width="1.8"/>
+          <path d="M-21 3A21 21 0 0 0 19 9" fill="none" stroke="#b593dc" stroke-width="2"/>
+          <path d="M-16-7Q-13-15-5-17" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="11" cy="14" r="3" fill="#fff9cf"/>
+        </g>
+        <symbol id="scene-bubble" viewBox="0 0 100 240">
+          <path d="M0 232C98 180-25 99 93 9M0 213C68 170 1 91 76 5" stroke="white" stroke-opacity=".5" stroke-width="4" fill="none"/>
+          <use href="#bench-pearl" transform="translate(31 60) scale(.72)"/>
+          <use href="#bench-pearl" transform="translate(65 105) scale(1.2)"/>
+          <use href="#bench-pearl" transform="translate(27 151) scale(.4)"/>
+          <use href="#bench-pearl" transform="translate(59 202) scale(.85)"/>
+          <use href="#bench-star" x="76" y="47"/><use href="#bench-star" x="41" y="175"/>
+        </symbol>
+        <symbol id="scene-gear" viewBox="0 0 100 240">
+          <g stroke="#507667" fill="none" stroke-dasharray="4 4">
+            <circle cx="52" cy="93" r="45"/><path d="M52 15V230M4 93H100M6 166H96"/>
+          </g>
+          <use href="#bench-wheel" x="52" y="93" color="#a77637"/>
+          <use href="#bench-wheel" transform="translate(30 144) scale(.8)" color="#638b79"/>
+          <use href="#bench-wheel" transform="translate(62 182) scale(.68)" color="#ab763d"/>
+          <use href="#bench-star" x="25" y="30"/>
+        </symbol>
+        <symbol id="scene-toggle" viewBox="0 0 100 240">
+          <g fill="none" stroke-width="6" stroke-linecap="round">
+            <path d="M0 28H55Q76 28 76 52V119Q76 136 54 136H29V215" stroke="#43998b"/>
+            <path d="M0 66H29V101Q29 114 42 114H53V193H100" stroke="#c97665"/>
+          </g>
+          <g stroke="#a66535" stroke-width="5">
+            <circle cx="29" cy="66" r="13" fill="#ffdd74"/><circle cx="76" cy="94" r="13" fill="#82d7cf"/>
+            <circle cx="53" cy="193" r="13" fill="#ff9d99"/>
+          </g>
+          <g fill="white"><circle cx="25" cy="61" r="4"/><circle cx="72" cy="89" r="4"/><circle cx="49" cy="188" r="4"/></g>
+          <path fill="#ffe88b" stroke="#bc7e38" d="M57 36L39 65H50L44 88L65 56H53Z"/>
+        </symbol>
+        <symbol id="scene-slime" viewBox="0 0 100 240">
+          <path fill="#b19bda" d="M0 0H99V40Q82 57 78 35T58 43V67Q46 92 38 65V39Q25 20 20 48T0 55Z"/>
+          <g stroke="#846699" stroke-width="3" fill="#fffbfd">
+            <path d="M36 105H60V136C106 172 73 207 48 207S-10 172 36 136Z"/>
+            <rect x="31" y="97" width="34" height="12" rx="5" fill="#f3bc86"/>
+          </g>
+          <path fill="#79cfaf" d="M21 163Q36 153 49 163T76 163C91 215 5 214 21 163Z"/>
+          <path fill="#f5aaca" d="M32 226Q22 216 43 211T64 194Q85 179 94 209Q107 235 32 226"/>
+          <use href="#bench-star" x="78" y="127"/>
+        </symbol>
+        <!-- Spin Station artwork uses the same 100-unit square for cards and toys. -->
+        <linearGradient id="spin-brass" x2=".35" y2="1">
+          <stop stop-color="#ffefaf"/><stop offset=".42" stop-color="#eab45e"/>
+          <stop offset=".7" stop-color="#ffe3a0"/><stop offset="1" stop-color="#ac692f"/>
+        </linearGradient>
+        <linearGradient id="spin-sage" x2=".4" y2="1">
+          <stop stop-color="#d6ecc1"/><stop offset=".5" stop-color="#96c2a6"/><stop offset="1" stop-color="#528577"/>
+        </linearGradient>
+        <linearGradient id="spin-metal" x2="0" y2="1">
+          <stop stop-color="#fffdf6"/><stop offset=".48" stop-color="#99acbc"/><stop offset=".7" stop-color="#edf9ff"/><stop offset="1" stop-color="#708394"/>
+        </linearGradient>
+        <radialGradient id="spin-gloss" cx=".34" cy=".2" r=".8">
+          <stop stop-color="white" stop-opacity=".55"/><stop offset=".62" stop-color="white" stop-opacity="0"/>
+          <stop offset="1" stop-color="#634375" stop-opacity=".24"/>
+        </radialGradient>
+        <g id="spin-hub" stroke="#855423">
+          <circle cx="50" cy="50" r="13" fill="url(#spin-brass)" stroke-width="1.5"/>
+          <circle cx="50" cy="50" r="8" fill="#fff0b6"/>
+          <path d="M46 54l8-8" stroke-width="2.8" stroke-linecap="round"/>
+        </g>
+        <g id="spin-brass-gear" stroke="#895427" stroke-width="1.2" fill="url(#spin-brass)">
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(0 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(30 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(60 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(90 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(120 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(150 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(180 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(210 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(240 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(270 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(300 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="1.6" transform="rotate(330 50 50)"/>
+          <circle cx="50" cy="50" r="38"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="#fff4c5" stroke-width="1.6"/>
+          <circle cx="50" cy="50" r="28" fill="#976032"/>
+          <g transform="rotate(0 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-brass)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(60 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-brass)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(120 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-brass)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(180 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-brass)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(240 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-brass)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(300 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-brass)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <use href="#spin-hub"/>
+        </g>
+        <g id="spin-sage-gear" stroke="#426f61" stroke-width="1.2" fill="url(#spin-sage)">
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(0 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(30 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(60 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(90 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(120 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(150 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(180 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(210 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(240 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(270 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(300 50 50)"/>
+          <rect x="45.5" y="3" width="9" height="13" rx="4" transform="rotate(330 50 50)"/>
+          <circle cx="50" cy="50" r="38"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="#fff4c5" stroke-width="1.6"/>
+          <circle cx="50" cy="50" r="28" fill="#486978"/>
+          <g transform="rotate(0 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-sage)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(60 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-sage)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(120 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-sage)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(180 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-sage)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(240 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-sage)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <g transform="rotate(300 50 50)">
+            <path d="M45 22H55L53 47H47Z" fill="url(#spin-sage)"/>
+            <circle cx="50" cy="16" r="2.2" fill="url(#spin-brass)"/>
+          </g>
+          <use href="#spin-hub"/>
+        </g>
+        <g id="spin-lobe">
+          <path d="M33 23a17 17 0 1 1 34 0L63 51H37Z" fill="#b9a7d5" stroke="#695784" stroke-width="2"/>
+          <path d="M34 23a16 16 0 1 1 32 0L62 50H38Z" fill="url(#spin-gloss)"/>
+          <circle cx="50" cy="23" r="12" fill="url(#spin-metal)" stroke="#526675"/>
+          <circle cx="50" cy="23" r="8" fill="#549eaa" stroke="#3d6a77" stroke-width="2"/>
+          <path d="M44 24q0-7 7-7" stroke="#9bf3df" stroke-width="2" fill="none"/>
+        </g>
+        <g id="spin-spinner">
+          <use href="#spin-lobe"/><use href="#spin-lobe" transform="rotate(120 50 50)"/>
+          <use href="#spin-lobe" transform="rotate(240 50 50)"/>
+          <circle cx="50" cy="50" r="15" fill="url(#spin-metal)" stroke="#695784"/>
+          <circle cx="50" cy="50" r="11" fill="#74c9bf" stroke="#457781" stroke-width="2"/>
+          <circle cx="50" cy="50" r="10" fill="url(#spin-gloss)"/>
+        </g>
+        <g id="spin-blade">
+          <path d="M50 50Q19 36 28 9Q45 2 69 12Q54 20 50 50Z" fill="currentColor" stroke="#926e60"/>
+          <path d="M50 50Q19 36 28 9Q56 18 50 50Z" fill="url(#spin-gloss)"/>
+          <path d="M28 9Q56 18 50 50" fill="none" stroke="#ffffffaa" stroke-width="1.6"/>
+        </g>
+        <g id="spin-pinwheel">
+          <use href="#spin-blade" color="#f5a7b5" transform="rotate(0 50 50)"/>
+          <use href="#spin-blade" color="#9bdad1" transform="rotate(90 50 50)"/>
+          <use href="#spin-blade" color="#f9cc76" transform="rotate(180 50 50)"/>
+          <use href="#spin-blade" color="#bba7de" transform="rotate(270 50 50)"/>
+          <use href="#spin-hub" transform="translate(20 20) scale(.6)"/>
+        </g>
+        <g id="spin-wheel">
+          <circle cx="50" cy="50" r="47" fill="url(#spin-brass)" stroke="#895427" stroke-width="2"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(0 50 50)" fill="#fab2b1" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(45 50 50)" fill="#f7c792" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(90 50 50)" fill="#ffe897" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(135 50 50)" fill="#b9dfab" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(180 50 50)" fill="#8bd4c7" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(225 50 50)" fill="#9bcbd8" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(270 50 50)" fill="#b9a7d5" stroke="#fff4d6" stroke-width=".8"/>
+          <path d="M50 50V9A41 41 0 0 1 78.99 21.01Z" transform="rotate(315 50 50)" fill="#efb4d6" stroke="#fff4d6" stroke-width=".8"/>
+          <circle cx="50" cy="50" r="41" fill="url(#spin-gloss)" stroke="#a77b43"/>
+          <use href="#spin-hub" transform="translate(15 15) scale(.7)"/>
+        </g>
+        <!-- Switch Station materials are shared by the previews and full-size drawings. -->
+        <linearGradient id="lab-brass" x2="1" y2=".2">
+          <stop stop-color="#9d592f"/><stop offset=".2" stop-color="#efbc66"/>
+          <stop offset=".4" stop-color="#fff0b8"/><stop offset=".72" stop-color="#d69645"/><stop offset="1" stop-color="#985327"/>
+        </linearGradient>
+        <linearGradient id="lab-glass" x2=".8" y2="1">
+          <stop stop-color="#fff" stop-opacity=".95"/><stop offset=".45" stop-color="#94d4e8" stop-opacity=".38"/>
+          <stop offset=".8" stop-color="#9fbee8" stop-opacity=".62"/><stop offset="1" stop-color="#fff"/>
+        </linearGradient>
+        <radialGradient id="lab-light">
+          <stop stop-color="#fffce1"/><stop offset=".58" stop-color="#ffdf70"/><stop offset="1" stop-color="#efa338"/>
+        </radialGradient>
+        <radialGradient id="lab-halo">
+          <stop stop-color="#ffdf68"/><stop offset="1" stop-color="#ffd052" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="lab-heart" cx=".3" cy=".18" r=".85">
+          <stop stop-color="#fff1e9"/><stop offset=".28" stop-color="#ff95ae"/><stop offset=".76" stop-color="#e85978"/><stop offset="1" stop-color="#ad335b"/>
+        </radialGradient>
+        <clipPath id="lab-jar"><rect x="49" y="38" width="102" height="105" rx="31"/></clipPath>
+        <g id="lab-screw" stroke="#81542e" stroke-width="1.5">
+          <circle r="5" fill="url(#lab-brass)"/><path d="M-3 3L3-3"/>
+        </g>
+        <path id="lab-star" d="M0-12L3-4L12-3L6 3L8 12L0 7L-8 12L-6 3L-12-3L-3-4Z" stroke="#a16d43" stroke-width="1"/>
+        <path id="lab-cloud" d="M-22 12C-44 10-36-15-20-12C-14-35 15-32 18-12C38-17 44 10 22 12Z" fill="url(#lab-glass)" stroke="#728fac" stroke-width="2"/>
+        <!-- One drawing per slime, shared by its miniature and the glass dish. -->
+        <radialGradient id="jelly-mint" cx=".36" cy=".26" r=".77">
+          <stop stop-color="#d6ffed"/><stop offset=".62" stop-color="#7bdfbb" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#329e92"/>
+        </radialGradient>
+        <radialGradient id="jelly-lilac" cx=".36" cy=".26" r=".77">
+          <stop stop-color="#f6eaff"/><stop offset=".62" stop-color="#c4abe1" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#8a68af"/>
+        </radialGradient>
+        <radialGradient id="jelly-peach" cx=".36" cy=".26" r=".77">
+          <stop stop-color="#ffefd1"/><stop offset=".62" stop-color="#ffbd80" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#d47a56"/>
+        </radialGradient>
+        <radialGradient id="jelly-aqua" cx=".36" cy=".26" r=".77">
+          <stop stop-color="#e4ffff"/><stop offset=".62" stop-color="#77d7e2" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#478ec7"/>
+        </radialGradient>
+        <radialGradient id="jelly-rose" cx=".36" cy=".26" r=".77">
+          <stop stop-color="#ffe5f2"/><stop offset=".62" stop-color="#ffa6c9" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#cd638d"/>
+        </radialGradient>
+        <g id="jelly-eye">
+          <ellipse rx="9" ry="12" fill="#443951"/>
+          <circle cx="-3" cy="-5" r="3.5" fill="white"/>
+          <circle cx="3" cy="4" r="1.7" fill="#e2d9ff"/>
+        </g>
+        <g id="jelly-smile">
+          <use href="#jelly-eye" x="-30"/><use href="#jelly-eye" x="30"/>
+          <path d="M-12 12Q0 29 12 12" fill="none" stroke="#51394e" stroke-width="5" stroke-linecap="round"/>
+          <g fill="#fa8eaa" opacity=".65"><ellipse cx="-43" cy="15" rx="10" ry="6"/><ellipse cx="43" cy="15" rx="10" ry="6"/></g>
+        </g>
+        <g id="jelly-bead">
+          <circle r="7" fill="#ffffff47" stroke="#fffd" stroke-width="1.5"/>
+          <circle cx="-2" cy="-2" r="2" fill="white"/>
+        </g>
+        <g id="slime-blob">
+          <g data-slime-follow="">
+            <path d="M15 117C29 91 18 49 66 44C98 41 104 14 142 36C174 54 156 75 182 106C213 160 155 184 111 175C67 168 50 192 20 165Q1 149 15 117Z" fill="url(#jelly-mint)" stroke="#488f7e" stroke-width="3"/>
+            <path d="M28 150Q70 178 125 156T182 132Q179 172 113 168T28 150" fill="#e7fff9" opacity=".35"/>
+          </g>
+          <path d="M40 83Q43 60 68 57M83 52l6-3" fill="none" stroke="#fffc" stroke-width="9" stroke-linecap="round"/>
+          <use href="#jelly-bead" x="138" y="61"/><use href="#jelly-bead" x="45" y="130"/>
+          <use href="#jelly-bead" transform="translate(152 133) scale(1.35)"/>
+          <use href="#jelly-bead" transform="translate(127 148) scale(.65)"/>
+          <use href="#jelly-smile" x="100" y="98"/>
+        </g>
+        <g id="slime-alien">
+          <g data-slime-follow=""><path d="M72 65Q70 36 48 24M128 65Q130 36 152 24" fill="none" stroke="#9473b6" stroke-width="10" stroke-linecap="round"/></g>
+          <g fill="url(#jelly-lilac)" stroke="#8765a6" stroke-width="3">
+            <g data-slime-follow=""><circle cx="46" cy="22" r="13"/><circle cx="154" cy="22" r="13"/></g>
+            <path d="M26 97C19 25 181 25 174 97Q171 123 151 134C135 149 175 180 131 182Q115 181 100 169Q85 181 69 182C25 180 65 149 49 134Q29 123 26 97Z"/>
+          </g>
+          <path d="M61 64Q72 56 96 55" fill="none" stroke="#fff9" stroke-width="7" stroke-linecap="round"/>
+          <g fill="white"><ellipse cx="69" cy="95" rx="23" ry="27"/><ellipse cx="131" cy="95" rx="23" ry="27"/></g>
+          <use href="#jelly-eye" transform="translate(73 96) scale(1.7)"/>
+          <use href="#jelly-eye" transform="translate(127 96) scale(1.7)"/>
+          <path d="M89 124Q100 137 111 124" stroke="#51394e" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <use href="#bench-star" x="100" y="151"/>
+        </g>
+        <g id="slime-cat">
+          <g data-slime-follow="">
+            <path d="M27 87Q12 2 47 24L76 45Q100 39 124 45L153 24Q188 2 173 87C211 214-11 214 27 87Z" fill="url(#jelly-peach)" stroke="#bd754f" stroke-width="3"/>
+            <path d="M36 71Q28 20 64 53ZM164 71Q172 20 136 53Z" fill="#ffdfd3"/>
+          </g>
+          <path d="M63 66Q78 54 102 55" stroke="#fffa" stroke-width="8" stroke-linecap="round" fill="none"/>
+          <ellipse cx="100" cy="127" rx="44" ry="29" fill="#fff0ce"/>
+          <use href="#jelly-eye" x="68" y="95"/>
+          <path d="M120 98Q131 83 142 98M13 109L49 115M14 130L49 125M187 109L151 115M186 130L151 125" stroke="#704435" stroke-linecap="round" stroke-width="4" fill="none"/>
+          <path d="M89 125Q100 155 111 125" fill="#eb7793"/>
+          <path d="M80 120Q88 135 100 119Q112 135 120 120" stroke="#704435" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M100 120Q79 104 100 107Q121 104 100 120" fill="#94514b"/>
+        </g>
+        <g id="slime-fish">
+          <g data-slime-follow="">
+            <g fill="none" stroke-width="17" stroke-linecap="round">
+              <path d="M52 103C21 134 75 139 41 166M148 103C179 134 125 139 159 166" stroke="#6abbce"/>
+              <path d="M76 107C103 142 50 146 76 178M124 107C97 142 150 146 124 178" stroke="#65d3c7"/>
+              <path d="M100 110Q88 140 104 154T99 183" stroke="#829dd8"/>
+            </g>
+          </g>
+          <path d="M20 100C23-15 177-15 180 100Q179 133 148 116Q124 139 100 118Q76 139 52 116Q21 133 20 100Z" fill="url(#jelly-aqua)" fill-opacity=".93" stroke="#438ead" stroke-width="3"/>
+          <path d="M45 61Q57 33 89 28" fill="none" stroke="#fffd" stroke-width="9" stroke-linecap="round"/>
+          <use href="#jelly-bead" x="136" y="46"/><use href="#jelly-smile" x="100" y="78"/>
+        </g>
+        <g id="slime-monster">
+          <g data-slime-follow="">
+            <path d="M48 69Q22 8 46 16Q61 19 78 58M152 69Q178 8 154 16Q139 19 122 58" fill="url(#jelly-lilac)" stroke="#9267ab" stroke-width="3"/>
+            <path d="M43 135Q8 141 14 109M157 135Q192 141 186 109" fill="none" stroke="#ef8db3" stroke-width="21" stroke-linecap="round"/>
+          </g>
+          <path d="M35 109C24 30 87 58 100 32C113 58 176 30 165 109Q182 188 129 182Q100 169 71 182Q18 188 35 109Z" fill="url(#jelly-rose)" stroke="#c76a91" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M51 83Q54 62 78 61" stroke="white" stroke-opacity=".8" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <use href="#jelly-eye" transform="translate(71 100) scale(1.22)"/>
+          <use href="#jelly-eye" x="129" y="93"/>
+          <path d="M80 117Q101 125 122 112C123 154 80 150 80 117" fill="#633955"/>
+          <path d="M90 134Q101 123 112 134Q103 156 90 134" fill="#ff97aa"/>
+          <use href="#jelly-bead" x="60" y="143"/><use href="#jelly-bead" x="141" y="126"/>
+        </g>
+      </defs>
+    </svg>
+    <div class="fidget-controls">
+      <svg class="bench-crest" aria-hidden="true" focusable="false" viewBox="0 0 120 40">
+        <use href="#bench-star" x="21" y="20"/><use href="#bench-wheel" transform="translate(60 20) scale(.56)"/><use href="#bench-star" x="99" y="20"/>
+      </svg>
+      <button type="button" data-id="bubble">
+        <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+          <g fill="#e2fbff" stroke="#51889b" stroke-width="2">
+            <circle cx="44" cy="60" r="30"/><circle cx="96" cy="30" r="21"/><circle cx="104" cy="77" r="13"/>
+          </g>
+          <path d="M25 57q2-13 15-16M84 28q2-7 9-9M99 74l2-2" stroke="white" stroke-width="7" stroke-linecap="round" fill="none"/>
+        </svg>
+        <svg class="bench-art bench-left scene-bubble" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-bubble"/></svg>
+        <svg class="bench-art bench-right scene-bubble" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-bubble"/></svg>
+        <span class="station-name"><span class="lang-en" lang="en" dir="ltr">Bubble Station</span><span class="lang-ar hidden" lang="ar" dir="rtl">محطة الفقاعات</span></span>
+      </button>
+      <button type="button" data-id="gear">
+        <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+          <g stroke="#885927" fill="#f4cd80" stroke-width="2">
+            <circle cx="70" cy="50" r="39" fill="none" stroke="#bd8846" stroke-width="15" stroke-dasharray="12.25 12.25"/>
+            <circle cx="70" cy="50" r="36"/>
+            <circle cx="70" cy="50" r="25" fill="#8db29b"/>
+            <path d="M70 25v50M48 38l44 24M48 62l44-24" stroke="#f4cd80" stroke-width="8"/>
+            <circle cx="70" cy="50" r="12"/><path d="M65 55l10-10"/>
+          </g>
+        </svg>
+        <svg class="bench-art bench-left scene-gear" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-gear"/></svg>
+        <svg class="bench-art bench-right scene-gear" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-gear"/></svg>
+        <span class="station-name"><span class="lang-en" lang="en" dir="ltr">Spin Station</span><span class="lang-ar hidden" lang="ar" dir="rtl">محطة الدوران</span></span>
+      </button>
+      <button type="button" data-id="toggle">
+        <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+          <rect x="10" y="24" width="120" height="58" rx="29" fill="#996342"/>
+          <rect x="10" y="19" width="120" height="58" rx="29" fill="#ffdfac" stroke="#996342" stroke-width="2"/>
+          <rect x="18" y="27" width="104" height="42" rx="21" fill="#608573"/>
+          <circle cx="95" cy="49" r="25" fill="#b38349"/><circle cx="95" cy="45" r="24" fill="#fff4dd"/>
+          <path d="M90 38v14m10-14v14" stroke="#cba062" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <svg class="bench-art bench-left scene-toggle" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-toggle"/></svg>
+        <svg class="bench-art bench-right scene-toggle" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-toggle"/></svg>
+        <span class="station-name"><span class="lang-en" lang="en" dir="ltr">Switch Station</span><span class="lang-ar hidden" lang="ar" dir="rtl">محطة المفاتيح</span></span>
+      </button>
+      <button type="button" data-id="slime">
+        <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+          <path d="M53 17h34v21l27 39q7 14-9 14H35q-16 0-9-14l27-39Z" fill="#f7efff" stroke="#695381" stroke-width="3"/>
+          <path d="M43 61q14-10 29-2t21-3l16 24q3 6-5 6H36q-8 0-5-6Z" fill="#9871bf"/>
+          <rect x="47" y="9" width="46" height="12" rx="5" fill="#edc27e" stroke="#916238" stroke-width="2"/>
+          <g fill="#dec5fa"><circle cx="55" cy="74" r="6"/><circle cx="79" cy="70" r="3"/><circle cx="69" cy="42" r="5"/></g>
+        </svg>
+        <svg class="bench-art bench-left scene-slime" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-slime"/></svg>
+        <svg class="bench-art bench-right scene-slime" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-slime"/></svg>
+        <span class="station-name"><span class="lang-en" lang="en" dir="ltr">Slime Laboratory</span><span class="lang-ar hidden" lang="ar" dir="rtl">مختبر السلايم</span></span>
+      </button>
+    </div>
+    <a class="center-return" href="gaza-center.html">
+      <span class="lang-en" lang="en" dir="ltr">← Back to Our Center</span>
+      <span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى مركزنا</span>
+    </a>
+    <p id="status" role="status" hidden><span class="lang-en" lang="en" dir="ltr">Please choose a station again.</span><span class="lang-ar hidden" lang="ar" dir="rtl">يرجى اختيار محطة مرة أخرى.</span></p>
+    <section class="fidget-screen" aria-labelledby="activity-name" hidden>
+      <div class="bench-scenery" aria-hidden="true">
+        <span class="glass-tube"></span><span class="glass-tube"></span>
+        <svg class="bench-art bench-left scene-bubble" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-bubble"/></svg>
+        <svg class="bench-art bench-right scene-bubble" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-bubble"/></svg>
+        <svg class="bench-art bench-left scene-gear" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-gear"/></svg>
+        <svg class="bench-art bench-right scene-gear" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-gear"/></svg>
+        <svg class="bench-art bench-left scene-toggle" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-toggle"/></svg>
+        <svg class="bench-art bench-right scene-toggle" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-toggle"/></svg>
+        <svg class="bench-art bench-left scene-slime" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-slime"/></svg>
+        <svg class="bench-art bench-right scene-slime" aria-hidden="true" focusable="false" viewBox="0 0 100 240"><use href="#scene-slime"/></svg>
+      </div>
+      <h3 id="activity-name" tabindex="-1" aria-describedby="instructions"></h3>
+      <p id="instructions"></p>
+      <div id="activity"></div>
+      <!-- Clone this panel only when the Bubble Station opens. -->
+      <template id="slime-panel">
+        <div class="slime-lab">
+          <div class="slime-choices"></div>
+          <div class="slime-dish">
+            <svg class="slime-trim" viewBox="0 0 300 280" aria-hidden="true" focusable="false">
+              <use href="#bench-star" x="32" y="56"/><use href="#bench-star" x="265" y="193"/>
+              <use href="#jelly-bead" x="26" y="185"/><use href="#jelly-bead" x="266" y="54"/>
+              <ellipse cx="40" cy="218" rx="13" ry="8" fill="url(#jelly-mint)" opacity=".75"/>
+              <ellipse cx="248" cy="84" rx="9" ry="13" fill="url(#jelly-rose)" opacity=".65"/>
+            </svg>
+            <button type="button" class="slime-surface" aria-describedby="slime-help">
+              <span class="slime-name"></span>
+            </button>
+          </div>
+          <p id="slime-help">
+            <span class="lang-en" lang="en" dir="ltr">Use the arrow keys to stretch. Press Escape, Enter or Space to reset.</span>
+            <span class="lang-ar hidden" lang="ar" dir="rtl">استخدم مفاتيح الأسهم للتمديد. اضغط على مفتاح الهروب أو الإدخال أو المسافة لإعادة الشكل الأصلي.</span>
+          </p>
+        </div>
+      </template>
+      <template id="switch-panel">
+        <div class="switch-lab">
+          <div class="invention-choices"></div>
+          <div class="invention-stand"></div>
+          <button class="fidget-toggle" type="button" role="switch" aria-checked="false">
+            <span class="switch-name"></span>
+            <span class="switch-part" aria-hidden="true">
+              <svg class="switch-heart" viewBox="0 0 100 86" focusable="false">
+                <path d="M50 81C41 75 4 49 4 28C4 1 36-4 50 17C64-4 96 1 96 28C96 49 59 75 50 81Z" fill="url(#lab-heart)" stroke="#a33e53" stroke-width="3"/>
+                <path d="M16 27Q19 12 33 15" fill="none" stroke="#fff9" stroke-width="7" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </template>
+      <template id="invention-lamp">
+        <svg viewBox="0 0 200 172" aria-hidden="true" focusable="false">
+          <circle class="lab-effect" cx="100" cy="76" r="89" fill="url(#lab-halo)"/>
+          <path d="M76 122C76 104 45 102 45 64A55 55 0 1 1 155 64C155 102 124 104 124 122Z" fill="url(#lab-glass)" stroke="#8c794e" stroke-width="3"/>
+          <path class="lab-effect" d="M78 122C78 104 47 101 47 64A53 53 0 1 1 153 64C153 101 122 104 122 122Z" fill="url(#lab-light)"/>
+          <g fill="none" stroke-linecap="round">
+            <path d="M60 58Q63 34 87 26" stroke="white" stroke-width="7"/>
+            <path d="M91 122L82 68M109 122L118 68" stroke="#89623e" stroke-width="3"/>
+            <path class="lab-filament" d="M82 68q-9-18 0-18t9 16q9-29 18 0q0-16 9-16t0 18" stroke-width="4"/>
+          </g>
+          <g fill="url(#lab-brass)" stroke="#835533" stroke-width="2">
+            <rect x="87" y="149" width="26" height="16" rx="8" fill="#725342"/>
+            <rect x="75" y="119" width="50" height="36" rx="10"/>
+            <path d="M75 131l50-6m-50 17l50-6m-46 16l44-6" fill="none" stroke-width="4"/>
+          </g>
+        </svg>
+      </template>
+      <template id="invention-vessel">
+        <svg viewBox="0 0 200 172" aria-hidden="true" focusable="false">
+          <g stroke="#81542e" stroke-width="3" fill="url(#lab-brass)">
+            <path d="M51 68H26V135H52M149 68H174V135H148" fill="none" stroke-width="10"/>
+            <rect x="42" y="15" width="116" height="24" rx="10"/>
+            <rect x="46" y="34" width="108" height="112" rx="34" fill="url(#lab-glass)" stroke="#659399"/>
+            <rect x="36" y="140" width="128" height="23" rx="9"/>
+          </g>
+          <g clip-path="url(#lab-jar)">
+            <path d="M42 89Q69 74 100 87T159 84V148H42Z" fill="#45bfb9" fill-opacity=".62"/>
+            <path d="M46 112Q70 125 102 111T160 112V149H46Z" fill="#9991dc" fill-opacity=".44"/>
+            <g class="lab-effect lab-air" stroke="#fff" stroke-width="1.8" fill-opacity=".7">
+              <g style="--delay:-0.00s;--rest:-47px"><circle cx="70" cy="150" r="10" fill="#f6b7df"/><circle cx="68" cy="147" r="1.5" fill="white"/></g>
+              <g style="--delay:-0.57s;--rest:-85px"><circle cx="104" cy="150" r="13" fill="#ac9bea"/><circle cx="102" cy="147" r="1.5" fill="white"/></g>
+              <g style="--delay:-1.14s;--rest:-36px"><circle cx="132" cy="150" r="8" fill="#ffe685"/><circle cx="130" cy="147" r="1.5" fill="white"/></g>
+              <g style="--delay:-1.71s;--rest:-24px"><circle cx="88" cy="150" r="6" fill="#95f5da"/><circle cx="86" cy="147" r="1.5" fill="white"/></g>
+              <g style="--delay:-2.28s;--rest:-72px"><circle cx="129" cy="150" r="5" fill="#ffb4bc"/><circle cx="127" cy="147" r="1.5" fill="white"/></g>
+              <g style="--delay:-2.85s;--rest:-92px"><circle cx="75" cy="150" r="7" fill="#f7d27b"/><circle cx="73" cy="147" r="1.5" fill="white"/></g>
+              <g style="--delay:-3.42s;--rest:-53px"><circle cx="111" cy="150" r="9" fill="#b4f3fe"/><circle cx="109" cy="147" r="1.5" fill="white"/></g>
+            </g>
+          </g>
+          <path d="M61 78Q59 56 74 51" stroke="white" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <use href="#lab-screw" x="58" y="27"/><use href="#lab-screw" x="142" y="27"/>
+          <use href="#lab-screw" x="53" y="151"/><use href="#lab-screw" x="147" y="151"/>
+        </svg>
+      </template>
+      <template id="invention-stars">
+        <svg viewBox="0 0 200 172" aria-hidden="true" focusable="false">
+          <g class="lab-effect">
+            <path d="M82 110L36 10Q100 0 164 10L118 110Z" fill="url(#lab-halo)"/>
+            <g class="lab-constellation">
+              <use href="#lab-star" fill="#ffdb69" transform="translate(100 29) scale(1.6)"/>
+              <use href="#lab-star" fill="#b7a1eb" transform="translate(50 48) rotate(-16)"/>
+              <use href="#lab-star" fill="#7cddcd" transform="translate(154 43) scale(1.2)"/>
+              <use href="#lab-star" fill="#ffadc9" transform="translate(129 69) scale(.72)"/>
+              <use href="#lab-star" fill="#aad5a0" transform="translate(75 68) scale(.7)"/>
+              <use href="#bench-star" x="25" y="85"/><use href="#bench-star" x="175" y="83"/>
+            </g>
+          </g>
+          <g fill="url(#lab-brass)" stroke="#795132" stroke-width="2">
+            <path d="M61 124A39 39 0 0 1 139 124Z" fill="url(#lab-glass)"/>
+            <path class="lab-effect" d="M63 124A37 37 0 0 1 137 124Z" fill="url(#lab-light)"/>
+            <path d="M77 105Q82 96 95 94" stroke="white" stroke-width="5" fill="none"/>
+            <rect x="48" y="119" width="104" height="14" rx="6"/>
+            <path d="M56 133H144L156 161H44Z" fill="#8673ab"/>
+            <rect x="37" y="155" width="126" height="10" rx="5"/>
+          </g>
+          <use href="#lab-screw" x="66" y="144"/><use href="#lab-screw" x="134" y="144"/>
+          <use href="#lab-star" fill="#ffdb69" transform="translate(100 144) scale(.73)"/>
+        </svg>
+      </template>
+      <template id="invention-flower">
+        <svg viewBox="0 0 200 172" aria-hidden="true" focusable="false">
+          <path d="M100 131V62" stroke="#517c54" stroke-width="9"/>
+          <g fill="url(#spin-sage)" stroke="#50764c" stroke-width="2">
+            <path class="lab-leaf" d="M100 122Q54 128 42 87Q85 84 100 122Z"/>
+            <path class="lab-leaf" d="M100 112Q124 74 161 83Q154 117 100 112Z"/>
+          </g>
+          <g class="lab-petal" style="--open:0deg;--bud:-28.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#ffa9be" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:45deg;--bud:-20.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#f5c3e8" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:90deg;--bud:-12.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#c0a6e6" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:135deg;--bud:-4.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#ffca97" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:180deg;--bud:4.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#ffa9be" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:225deg;--bud:12.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#f5c3e8" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:270deg;--bud:20.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#c0a6e6" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g class="lab-petal" style="--open:315deg;--bud:28.0deg">
+            <ellipse cx="100" cy="38" rx="14" ry="26" fill="#ffca97" stroke="#b87881" stroke-width="1.5"/>
+            <path d="M93 33Q94 22 100 20" fill="none" stroke="#fff9" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <circle class="lab-effect" cx="100" cy="61" r="17" fill="url(#lab-light)" stroke="#b78543" stroke-width="3"/>
+          <g fill="url(#lab-brass)" stroke="#946137" stroke-width="2">
+            <path d="M64 130H136L127 165H73Z"/><rect x="57" y="121" width="86" height="13" rx="5"/>
+          </g>
+          <use href="#bench-wheel" color="#91653d" transform="translate(100 148) scale(.41)"/>
+        </svg>
+      </template>
+      <template id="invention-rainbow">
+        <svg viewBox="0 0 200 172" aria-hidden="true" focusable="false">
+          <g class="lab-effect" fill="none" stroke-width="9">
+            <path d="M20 110A80 80 0 0 1 180 110" stroke="#ef91ac"/>
+            <path d="M28 110A72 72 0 0 1 172 110" stroke="#ffbb82"/>
+            <path d="M36 110A64 64 0 0 1 164 110" stroke="#ffe378"/>
+            <path d="M44 110A56 56 0 0 1 156 110" stroke="#92d6ab"/>
+            <path d="M52 110A48 48 0 0 1 148 110" stroke="#84cfea"/>
+            <path d="M60 110A40 40 0 0 1 140 110" stroke="#bba2e4"/>
+            <g stroke-width="1"><use href="#bench-star" x="31" y="36"/><use href="#bench-star" x="165" y="24"/><use href="#bench-star" x="100" y="94"/></g>
+          </g>
+          <g stroke="#975d31" fill="url(#lab-brass)" stroke-width="2">
+            <rect x="34" y="109" width="24" height="43" rx="6"/><rect x="142" y="109" width="24" height="43" rx="6"/>
+            <rect x="20" y="138" width="160" height="25" rx="11"/>
+            <circle cx="100" cy="149" r="17" fill="#83bfb6"/>
+          </g>
+          <use href="#lab-cloud" x="46" y="111"/><use href="#lab-cloud" x="154" y="111"/>
+          <use href="#lab-screw" x="41" y="150"/><use href="#lab-screw" x="159" y="150"/>
+          <path d="M100 159Q78 141 94 141L100 145Q109 136 112 145Q114 150 100 159Z" fill="#ffd2d6"/>
+        </svg>
+      </template>
+      <template id="spin-panel">
+        <div class="spin-workshop">
+          <div class="spin-choices"></div>
+          <div class="spin-stand">
+            <button type="button" class="spin-rotor"></button>
+          </div>
+          <div class="spin-tools">
+            <button type="button" class="spin-add"><span aria-hidden="true">+</span></button>
+            <button type="button" class="spin-remove" hidden><span aria-hidden="true">−</span></button>
+          </div>
+        </div>
+      </template>
+      <template id="bubble-panel">
+        <div class="bubble-workshop">
+          <div class="bubble-choices"></div>
+          <div class="bubble-stage"></div>
+        </div>
+      </template>
+      <button type="button" id="return-stations"><span class="lang-en" lang="en" dir="ltr">Back to stations</span><span class="lang-ar hidden" lang="ar" dir="rtl">العودة إلى المحطات</span></button>
+    </section>
+  </main>
+  <footer class="site-footer" data-global-chrome>
+    <div class="footer-container">
+      <div class="footer-row">
+        <a href="legal.html" class="footer-btn footer-btn-left">
+          <span class="lang-en" lang="en" dir="ltr">Legal</span>
+          <span class="lang-ar" lang="ar" dir="rtl">قانوني</span>
+        </a>
+        <div class="footer-content">
+          <svg class="footer-flourish" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
+            <g fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linecap="round">
+              <g>
+              <path d="M70 25Q38 27 10 9" fill="none"/>
+              <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+              <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+              <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+              <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+              <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+              </g>
+              <g transform="translate(140 0) scale(-1 1)">
+              <path d="M70 25Q38 27 10 9" fill="none"/>
+              <ellipse cx="20" cy="12" rx="7" ry="2.5" transform="rotate(25 20 12)"/>
+              <ellipse cx="33" cy="12" rx="7" ry="2.5" transform="rotate(55 33 12)"/>
+              <ellipse cx="37" cy="23" rx="7" ry="2.5" transform="rotate(-10 37 23)"/>
+              <ellipse cx="50" cy="18" rx="7" ry="2.5" transform="rotate(55 50 18)"/>
+              <ellipse cx="56" cy="26" rx="7" ry="2.5"/>
+              </g>
+            </g>
+          </svg>
+          <p class="footer-text">
+            <span class="lang-en" lang="en" dir="ltr">From the Ashes, a State Rises</span>
+          <span class="lang-ar" lang="ar" dir="rtl">من الرماد، تنهض دولة</span>
+          </p>
+          <p class="copyright">
+            <span class="lang-en" lang="en" dir="ltr">&copy; 2026 <span class="footer-name">American Nobody</span>999 ✌️ 🇵🇸 🧭 👈</span>
+          <span class="lang-ar" lang="ar" dir="rtl">&copy; 2026 <span class="footer-name">أمريكان نوبودي</span>999 ✌️ 🇵🇸 🧭 👈</span>
+          </p>
+        </div>
+        <a href="contact.html" class="footer-btn footer-btn-right">
+          <span class="lang-en" lang="en" dir="ltr">Contact Us</span>
+          <span class="lang-ar" lang="ar" dir="rtl">اتصل بنا</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/fidget.js"></script>
+</body>
+</html>
