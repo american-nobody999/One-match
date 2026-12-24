@@ -1,7 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date:11-01-2026
-//Date modified: 12-18-2026
+//Date modified: 12-24-2026
 // Explorer only: main.js remains responsible for shared language and navigation.
 (() => {
     const explorer = document.querySelector('.west-bank-page .community-explorer');
@@ -64,7 +64,7 @@
         const stagedCurrent = community.id === 'hebron-city' || community.id === 'umm-al-khair';
         const currentReady = current && /^\d{4}-\d{2}-\d{2}$/.test(current.date) && (!stagedCurrent || current.date >= '2026-11-19') && current.textEn && current.textAr
             && Array.isArray(current.sources) && current.sources.length > 0
-            && current.sources.every(source => source.labelEn && source.labelAr && source.url);
+            && current.sources.every(source => source.labelEn && source.labelAr && (source.url || source.url === null));
         const currentPanel = document.createElement('section');
         currentPanel.className = 'community-current-report';
         const pendingDateEn = community.pendingReport?.dateLabelEn || community.reportingStart?.labelEn || (stagedCurrent ? 'November 20, 2026' : null);
@@ -88,9 +88,14 @@
             currentPanel.append(textElement('h5', 'Weekly recap sources', 'مصادر الملخص الأسبوعي'));
             current.sources.forEach(source => {
                 const paragraph = document.createElement('p');
-                const link = textElement('a', source.labelEn, source.labelAr);
-                setLinkDestination(link, source.url);
-                paragraph.append(link); currentPanel.append(paragraph);
+                if (source.url) {
+                    const link = textElement('a', source.labelEn, source.labelAr);
+                    setLinkDestination(link, source.url);
+                    paragraph.append(link);
+                } else {
+                    paragraph.append(bilingual(source.labelEn, source.labelAr));
+                }
+                currentPanel.append(paragraph);
             });
         } else {
             currentPanel.append(textElement('p', community.pendingReport?.textEn || (community.pendingReport ? 'Unpublished: the report and sources are awaiting approval.' : 'Reporting pending: verified updates and sources have not yet been supplied.'), community.pendingReport?.textAr || (community.pendingReport ? 'غير منشور: التقرير والمصادر بانتظار الاعتماد.' : 'التغطية قيد الانتظار: لم تُقدَّم بعد تحديثات ومصادر موثوقة.'), 'research-pending'));
