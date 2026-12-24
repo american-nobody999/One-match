@@ -1,5 +1,6 @@
 //Author:Leslie Brockman
-//Date last modified: 2026-12-11
+//Date last modified: 2026-12-23
+//next card is 68
 "use strict";
 
 const creators = [
@@ -71,14 +72,20 @@ const creators = [
   },
   {
     "id": "creator-7",
-    "name": "Myuz Ahmed",
-    "nameHTML": "<span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Myuz Ahmed</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ميوز أحمد</span>",
+    "name": "Ahmed Myuz",
+    "nameHTML": "<span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Ahmed Myuz</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">أحمد ميوز</span>",
     "portraitHTML": "<img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/805.jpg\" alt=\"Card 6\">",
-    "biographyHTML": "<p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Myuz Ahmed is a Palestinian content creator from Gaza who uses his platform to bring smiles to children and share moments of joy amid difficult circumstances. Through his videos and community-focused content, he highlights the resilience, creativity, and humanity of Palestinian families.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ميوز أحمد صانع محتوى فلسطيني من غزة، يستخدم منصاته لرسم الابتسامة على وجوه الأطفال ومشاركة لحظات الفرح رغم الظروف الصعبة. ومن خلال مقاطع الفيديو والمحتوى الذي يقدمه للمجتمع، يسلط الضوء على صمود العائلات الفلسطينية وإبداعها وإنسانيتها.</span></p>",
-    "linksHTML": "<div class=\"creator-support-buttons\">\n          <a class=\"site-button\" href=\"https://gofund.me/ba9b9245\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Support the Creator</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ادعم صانع المحتوى</span></a>\n        </div>\n        <div class=\"social-links\"><a class=\"social-link\" aria-label=\"PayPal / باي بال\" href=\"https://paypal.me/dalalchamma\" target=\"_blank\" rel=\"noopener noreferrer\">{{social:paypal}}</a><a aria-label=\"Facebook / فيسبوك\" href=\"https://www.facebook.com/ahmed.myuz\" class=\"social-link\" target=\"_blank\" \n          rel=\"noopener noreferrer\">{{social:facebook}}</a><a aria-label=\"Instagram / إنستغرام\" href=\"https://www.instagram.com/myuz_gaza/\" class=\"social-link\" target=\"_blank\" \n          rel=\"noopener noreferrer\">{{social:instagram}}</a><a class=\"social-link\" aria-label=\"TikTok / تيك توك\" href=\"https://www.tiktok.com/@myuz_gaza\" target=\"_blank\" rel=\"noopener noreferrer\">{{social:tiktok}}</a></div>",
+    "biographyHTML": "<p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Ahmed Myuz is a Palestinian content creator from Gaza who works alongside his team at the Gaza Center for Psychological Support. Through creative activities, play and community engagement, they work to bring moments of joy, comfort and emotional support to children affected by war.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">أحمد ميوز هو صانع محتوى فلسطيني من غزة، يعمل إلى جانب فريقه في مركز غزة للدعم النفسي. ومن خلال الأنشطة الإبداعية واللعب والمشاركة المجتمعية، يسعون إلى توفير لحظات من الفرح والراحة والدعم النفسي للأطفال المتأثرين بالحرب.</span></p><p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Through his platform, Ahmed shares their work and highlights the resilience, creativity and humanity of Palestinian children and families.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ومن خلال منصته، يشارك أحمد أعمال فريقه ويسلط الضوء على صمود الأطفال والعائلات الفلسطينية وإبداعهم وإنسانيتهم.</span></p>",
+    "linksHTML": "<div class=\"creator-support-buttons\">\n          <a class=\"site-button\" href=\"gaza-center.html\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Gaza Center for Psychological Support</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">مركز غزة للدعم النفسي</span></a>\n          <a class=\"site-button\" href=\"https://gofund.me/ba9b9245\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Support the Creator</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ادعم صانع المحتوى</span></a>\n        </div>\n        <div class=\"social-links\"><a class=\"social-link\" aria-label=\"PayPal / باي بال\" href=\"https://paypal.me/dalalchamma\" target=\"_blank\" rel=\"noopener noreferrer\">{{social:paypal}}</a><a aria-label=\"Facebook / فيسبوك\" href=\"https://www.facebook.com/ahmed.myuz\" class=\"social-link\" target=\"_blank\" \n          rel=\"noopener noreferrer\">{{social:facebook}}</a><a aria-label=\"Instagram / إنستغرام\" href=\"https://www.instagram.com/myuz_gaza/\" class=\"social-link\" target=\"_blank\" \n          rel=\"noopener noreferrer\">{{social:instagram}}</a><a class=\"social-link\" aria-label=\"TikTok / تيك توك\" href=\"https://www.tiktok.com/@myuz_gaza\" target=\"_blank\" rel=\"noopener noreferrer\">{{social:tiktok}}</a></div>",
     "section": "Creators and Daily Voices",
     "sectionHTML": "\n      <span class=\"lang-en\">Creators and Daily Voices</span>\n      <span class=\"lang-ar\">صنّاع المحتوى وأصوات الحياة اليومية</span>\n    ",
-    "nameAr": "ميوز أحمد"
+    "nameAr": "أحمد ميوز",
+    "organization": {
+      "name": "Gaza Center for Psychological Support",
+      "nameAr": "مركز غزة للدعم النفسي",
+      "logo": "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/center/center.jpg",
+      "href": "gaza-center.html"
+    }
   },
   {
     "id": "creator-8",
@@ -757,6 +764,17 @@ const creators = [
     "linksHTML": "<h4><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Follow Abu Tony and the White Hands Team</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">تابعوا أبو توني وفريق الأيادي البيضاء</span></h4><div class=\"creator-support-buttons\"><a class=\"site-button\" href=\"https://chuffed.org/project/183055-support-abu-tony-and-hamdis-family\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Support Abu Tony &amp; the White Hands Team</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ادعموا أبو توني وفريق الأيادي البيضاء</span></a></div><div class=\"social-links\"><a class=\"social-link\" href=\"https://www.facebook.com/omar.mostafa.56211497/photos\" aria-label=\"Abu Tony and the White Hands Team on Facebook / أبو توني وفريق الأيادي البيضاء على فيسبوك\" target=\"_blank\" rel=\"noopener noreferrer\">{{social:facebook}}</a><a class=\"social-link\" href=\"https://www.instagram.com/hamdy_eslam12/\" aria-label=\"Abu Tony and the White Hands Team on Instagram / أبو توني وفريق الأيادي البيضاء على إنستغرام\" target=\"_blank\" rel=\"noopener noreferrer\">{{social:instagram}}</a></div>",
     "section": "Creators and Daily Voices",
     "sectionHTML": "<span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Creators and Daily Voices</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">صنّاع المحتوى وأصوات الحياة اليومية</span>"
+  },
+  {
+    "id": "creator-69",
+    "name": "Abood Project",
+    "nameAr": "مشروع عبود",
+    "nameHTML": "<span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Abood Project 🇵🇸</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">مشروع عبود 🇵🇸</span>",
+    "portraitHTML": "<img src=\"https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/featured/aboodp.jpg\" alt=\"Abood Project 🇵🇸 / مشروع عبود 🇵🇸\" loading=\"lazy\">",
+    "biographyHTML": "<p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Featured Hero of the Week — Abood Project 🇵🇸</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">بطل الأسبوع المميّز — مشروع عبود 🇵🇸</span></p><p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Featured week: <time datetime=\"2026-12-18\">December 18, 2026</time></span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">أسبوع التكريم: <time datetime=\"2026-12-18\">١٨ ديسمبر ٢٠٢٦</time></span></p><h4><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Mending More Than Clothes</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">إصلاح أكثر من مجرد الملابس</span></h4><p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">This week, American Nobody celebrates Abood Project, a small sewing shop in Gaza making a meaningful difference through everyday acts of kindness.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">يحتفي موقع American Nobody هذا الأسبوع بمشروع عبود، وهو محل خياطة صغير في غزة يُحدث فرقًا حقيقيًا من خلال أعمال الخير اليومية.</span></p><p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Abood offers free sewing and repair services to members of his community, helping mend what needs mending without asking for anything in return. In a place where replacing everyday essentials can be incredibly difficult, his skills provide a practical and compassionate service to those around him.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">يقدم عبود خدمات الخياطة والإصلاح مجانًا لأفراد مجتمعه، ويصلح ما يحتاج إلى إصلاح دون طلب أي مقابل. وفي مكان يصعب فيه استبدال المستلزمات اليومية، يقدم بمهاراته خدمة عملية وإنسانية لمن حوله.</span></p><p><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Sometimes being a hero is as simple as taking what you know how to do and using it to help someone else.</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">أحيانًا تكون البطولة ببساطة أن تستخدم ما تتقنه لمساعدة الآخرين.</span></p>",
+    "linksHTML": "<div class=\"creator-support-buttons\"><a class=\"site-button\" href=\"https://www.instagram.com/abood_project/\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Follow Abood Project on Instagram</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">تابع مشروع عبود على إنستغرام</span></a><a class=\"site-button\" href=\"https://www.spotfund.com/story/ac66970e-46c3-4596-92ad-4ab0239fea0a\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Support Campaign 1</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ادعم الحملة الأولى</span></a><a class=\"site-button\" href=\"https://www.spotfund.com/story/932a01d5-8689-4a2e-a763-30c9e5eb0059\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Support Campaign 2</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">ادعم الحملة الثانية</span></a></div>",
+    "section": "Creators and Daily Voices",
+    "sectionHTML": "<span class=\"lang-en\" lang=\"en\" dir=\"ltr\">Creators and Daily Voices</span><span class=\"lang-ar hidden\" lang=\"ar\" dir=\"rtl\">صنّاع المحتوى وأصوات الحياة اليومية</span>"
   }
 ];
 
@@ -796,6 +814,16 @@ function renderSocialIcons(linksHTML) {
     const bilingual = (en, ar) => `<span class="lang-en">${en}</span><span class="lang-ar hidden" lang="ar" dir="rtl">${ar}</span>`;
     const escapeText = value => value.replace(/[&<>"']/g, char => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
 
+    // Only profiles with organization metadata get a link. The visible name labels
+    // the logo in the active language, so the image needs no repeated alt text.
+    function organizationLink(organization) {
+        if (!organization) return '';
+        return `<a class="creator-organization" href="${escapeText(organization.href)}">
+          <img src="${escapeText(organization.logo)}" alt="" loading="lazy">
+          ${bilingual(escapeText(organization.name), escapeText(organization.nameAr))}
+        </a>`;
+    }
+
     const cards = creators.map((creator, index) => {
         const id = creator.id;
         const card = document.createElement('article');
@@ -811,6 +839,7 @@ function renderSocialIcons(linksHTML) {
           <div class="featured-card-inner">
             <div class="featured-card-face featured-card-front" data-featured-face="front" id="${id}-front" aria-hidden="false">
               ${creator.portraitHTML}
+              ${organizationLink(creator.organization)}
               <h3 id="${id}-name">${creator.frontNameHTML || creator.nameHTML}</h3>
               <button type="button" class="featured-flip-button" data-featured-flip="back" aria-controls="${id}-back" aria-expanded="false">${bilingual('More', 'المزيد')}</button>
             </div>
