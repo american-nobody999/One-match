@@ -1,7 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date: 12-11-2026
-// Date Modified: 12-18-2026
+// Date Modified: 12-23-2026
 // Explorer only: main.js remains responsible for shared language and navigation.
 (() => {
     const explorer = document.querySelector('.gaza-page .community-explorer');
@@ -67,11 +67,15 @@
         }
     }
     function appendSource(parent, source) {
-        if (!source?.labelEn || !source.labelAr || !webUrl(source.url)) return;
+        if (!source?.labelEn || !source.labelAr || (source.url !== null && !webUrl(source.url))) return;
         const paragraph = document.createElement('p');
-        const link = textElement('a', source.labelEn, source.labelAr);
-        setLinkDestination(link, source.url);
-        paragraph.append(link);
+        if (source.url === null) {
+            paragraph.append(bilingual(source.labelEn, source.labelAr));
+        } else {
+            const link = textElement('a', source.labelEn, source.labelAr);
+            setLinkDestination(link, source.url);
+            paragraph.append(link);
+        }
         if (source.publicationDate) {
             const date = document.createElement('time');
             date.dateTime = source.publicationDate;
@@ -84,7 +88,7 @@
         const current = community.weeklyRecap;
         const currentReady = current && /^\d{4}-\d{2}-\d{2}$/.test(current.date) && current.textEn && current.textAr
             && Array.isArray(current.sources) && current.sources.length > 0
-            && current.sources.every(source => source?.labelEn && source.labelAr && webUrl(source.url));
+            && current.sources.every(source => source?.labelEn && source.labelAr && (source.url === null || webUrl(source.url)));
         const currentPanel = document.createElement('section');
         currentPanel.className = 'community-current-report';
         const pendingDateEn = community.pendingReport?.dateLabelEn || community.reportingStart?.labelEn;
@@ -209,7 +213,7 @@
                 publicationDate: community.sourcePublicationDate }] : [];
         if (sources.length) profile.append(textElement('h4', 'Community sources', 'مصادر المجتمع'));
         sources.forEach(source => {
-            if (!source?.labelEn || !source.labelAr || !webUrl(source.url)) return;
+            if (!source?.labelEn || !source.labelAr || (source.url !== null && !webUrl(source.url))) return;
             appendSource(profile, source);
             if (source.supportEn && source.supportAr) {
                 profile.append(textElement('p', `Supports: ${source.supportEn}`, `يدعم: ${source.supportAr}`));
