@@ -1,5 +1,5 @@
 // Author: Leslie Brockman
-// Date modified: 12-20-2026
+// Date modified: 12-25-2026
 // Homepage only. Changed weekly
 // Begin David Testing 3 and change out next week's entries
 
@@ -24,8 +24,8 @@ document.addEventListener('DOMContentLoaded', () => {
             headline: { en: 'NO BABY GOES COLD THIS WINTER!', ar: 'لن يبرد أي طفل هذا الشتاء!' },
             organization: { en: 'Ele Elna Elak | إلنا إلك', ar: 'إلنا إلك | Ele Elna Elak' },
             description: {
-                en: "Ele Elna Elak has increased the challenge to 10,000 winter kits. Let's keep going!\n\nEverything is wet in Palestine right now. Everyone is in need of warm, dry clothes.\n\n10,000 WINTER KITS.\n\nTHAT'S OUR CHALLENGE.\n\nLet's keep backing them. Get your debit cards out! ❤️ 🇵🇸",
-                ar: 'رفعت مبادرة إلي إلنا إلك التحدي إلى 10,000 حقيبة شتوية. فلنواصل!\n\nكل شيء مبتلّ في فلسطين الآن، والجميع بحاجة إلى ملابس دافئة وجافة.\n\n10,000 حقيبة شتوية.\n\nهذا هو تحدّينا!\n\nفلنواصل دعمهم. أخرجوا بطاقاتكم المصرفية! ❤️ 🇵🇸'
+                en: "Ele Elna Elak has increased the challenge to **15,000** winter kits. Let's keep going!\n\nEverything is wet in Palestine right now. Everyone is in need of warm, dry clothes.\n\n**15,000** WINTER KITS.\n\nTHAT'S OUR CHALLENGE.\n\nLet's keep backing them. Get your debit cards out! ❤️ 🇵🇸",
+                ar: 'رفعت مبادرة إلي إلنا إلك التحدي إلى **15,000** حقيبة شتوية. فلنواصل!\n\nكل شيء مبتلّ في فلسطين الآن، والجميع بحاجة إلى ملابس دافئة وجافة.\n\n**15,000** حقيبة شتوية.\n\nهذا هو تحدّينا!\n\nفلنواصل دعمهم. أخرجوا بطاقاتكم المصرفية! ❤️ 🇵🇸'
             },
             imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/united/ele1.jpg',
             imageAlt: { en: 'Ele Elna Elak Palestinian humanitarian campaign logo.', ar: 'شعار إلنا إلك، الحملة الإنسانية الفلسطينية.' },
@@ -36,37 +36,28 @@ document.addEventListener('DOMContentLoaded', () => {
             week: { en: '', ar: '' }
         },
         {
-            slot: 'Feature slot 2 — Gaza Circus School Big Top', active: true,
-            alignment: 'circus-school',
-            category: { en: 'GAZA CIRCUS SCHOOL', ar: 'مدرسة سيرك غزة' },
-            headline: { en: 'Help Rebuild Gaza Circus School!', ar: 'ساعدوا في إعادة بناء مدرسة سيرك غزة!' },
+            slot: "Feature slot 2 — Leslie's Quests", active: true,
+            alignment: 'quests',
+            category: { en: "Leslie's Quests", ar: 'مهام ليزلي' },
+            headline: { en: 'New Adventures Await!', ar: 'مغامرات جديدة بانتظاركم!' },
             description: {
-                en: 'The Big Top is open!\n\nEnjoy the games, meet the performers, and help rebuild the circus for the children of Gaza.',
-                ar: 'الخيمة الكبرى مفتوحة!\n\nاستمتعوا بالألعاب، وتعرّفوا إلى الفنانين، وساهموا في إعادة بناء السيرك لأطفال غزة.'
+                en: "Our quest board is growing!\n\nThe Gaza Circus School has found its permanent home in Leslie's Quests.\n\nThe Big Top is open! Enjoy the games, meet the performers, and help rebuild the circus for the children of Gaza.",
+                ar: 'تتوسع لوحة مهامنا!\n\nوجدت مدرسة سيرك غزة مكانها الدائم ضمن مهام ليزلي.\n\nخيمة السيرك الكبرى مفتوحة! استمتعوا بالألعاب، وتعرّفوا على المؤدين، وساعدوا في إعادة بناء السيرك لأطفال غزة.'
             },
-            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/gcs.png',
-            imageAlt: { en: 'Gaza Circus School artwork.', ar: 'لوحة مدرسة سيرك غزة.' },
+            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/quest.png',
+            imageAlt: { en: "Leslie's Quests artwork", ar: 'رسم لمهام ليزلي' },
+            logoUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/gcs.png',
+            logoAlt: { en: 'Gaza Circus School artwork.', ar: 'لوحة مدرسة سيرك غزة.' },
             destinationUrl: 'quests.html#quest-10',
             destinationLabel: { en: 'Big Top in Leslie’s Quests', ar: 'الخيمة الكبرى في مهام ليزلي' },
             secondaryDestinationUrl: 'https://chuffed.org/project/213680-gaza-circus-school',
             secondaryDestinationLabel: { en: 'Help Rebuild the Circus', ar: 'ساعدوا في إعادة بناء السيرك' },
-            week: { en: '', ar: '' }
+            relatedLinks: [
+                { url: 'quests.html', label: { en: "Explore Leslie's Quests", ar: 'استكشفوا مهام ليزلي' }, internalButton: true }
+            ]
         },
         {
-            slot: "Feature slot 3 — Leslie's Quests", active: true,
-            category: { en: "Leslie's Quests", ar: 'مهام ليزلي' },
-            headline: { en: 'New Adventures Await!', ar: 'مغامرات جديدة بانتظاركم!' },
-            description: {
-                en: "Our quest board is growing!\n\n**Quest 15: Gaza Charity Team**\n\nLocal grassroots Palestinian action on the ground. Learn more to support them!",
-                ar: "لوحة مهامنا تكبر!\n\n**المهمة 15: فريق غزة الخيري**\n\nعمل شعبي فلسطيني محلي على أرض الواقع. تعرّفوا أكثر على الفريق لدعمه!"
-            },
-            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/quest.png',
-            imageAlt: { en: "Leslie's Quests artwork", ar: 'رسم لمهام ليزلي' },
-            destinationUrl: 'quests.html',
-            destinationLabel: { en: "Explore Leslie's Quests", ar: 'استكشفوا مهام ليزلي' }
-        },
-        {
-            slot: 'Feature slot 4 — Gaza Center', active: true,
+            slot: 'Feature slot 3 — Gaza Center', active: true,
             alignment: 'gaza-center',
             headline: { en: 'Gaza Center for Psychological Support', ar: 'مركز غزة للدعم النفسي' },
             imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/pending.png',
@@ -201,6 +192,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const logo = field('.weekly-dispatch-logo');
         logo.hidden = !item.logoUrl;
+        // Reset the caption when the shared image slot returns to the decorative center logo.
+        if (card === feature) logo.alt = item.logoAlt?.[lang] || '';
         if (card === feature && item.logoUrl && logo.getAttribute('src') !== item.logoUrl) {
             logo.src = item.logoUrl;
         }
@@ -241,13 +234,18 @@ document.addEventListener('DOMContentLoaded', () => {
             if (secondaryLink.textContent) secondaryLink.textContent = '';
         }
         const links = field('.weekly-dispatch-links');
-        links.querySelectorAll('.dispatch-related').forEach(anchor => anchor.remove());
+        // Clear extra actions before each render so changing languages cannot duplicate them.
+        links.querySelectorAll('.dispatch-related, .dispatch-extra-button').forEach(anchor => anchor.remove());
         for (const related of item.relatedLinks || []) {
             const anchor = document.createElement('a');
-            anchor.className = 'weekly-dispatch-link dispatch-related';
+            anchor.className = related.internalButton
+                ? 'weekly-dispatch-link dispatch-extra-button'
+                : 'weekly-dispatch-link dispatch-related';
             anchor.href = related.url;
-            anchor.target = '_blank';
-            anchor.rel = 'noopener noreferrer';
+            if (!related.internalButton) {
+                anchor.target = '_blank';
+                anchor.rel = 'noopener noreferrer';
+            }
             anchor.textContent = related.label[lang];
             links.append(anchor);
         }
