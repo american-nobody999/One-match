@@ -1,6 +1,6 @@
 
 /* Author: Leslie Brockman
-   Date modified: 12-20-2026 */
+   Date modified: 12-25-2026 */
 /* Description: CSS for styling the main index page and shared elements. */
 
 @media (max-width: 768px) {
@@ -520,6 +520,42 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
 .headquarters .portrait h3 .lang-en { font-family: 'Cormorant Garamond', Georgia, serif; }
 .headquarters .portrait strong { color: #f6d6a0; line-height: 1.45; }
 .headquarters .portrait .hero-action { text-align: center; }
+.headquarters .portrait .hero-center-link {
+    display: block;
+    margin-top: 1rem;
+    color: #ffdf9f;
+    text-align: center;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+.headquarters .portrait .hero-center-link img {
+    display: block;
+    width: min(52%, 5rem);
+    height: auto;
+    margin: 0 auto .5rem;
+    border: 2px solid #c49654;
+    border-radius: .5rem;
+}
+.headquarters .portrait .hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .5rem;
+    margin-block: .75rem;
+}
+.headquarters .portrait .hero-social {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #c49654;
+    border-radius: 50%;
+    color: #ffdf9f;
+}
+.headquarters .portrait :is(.hero-center-link, .hero-social):focus-visible {
+    outline: 3px solid #fff1c4;
+    outline-offset: 3px;
+}
 .headquarters .portrait .lever {
     min-height: 48px;
     border: 3px ridge #d39d54;
@@ -1006,6 +1042,36 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
 .headquarters .weekly-dispatch-image { height: clamp(14rem, 24vw, 21rem); object-fit: contain; }
 .headquarters .weekly-dispatch-description { margin-block: .55rem; }
 .headquarters .weekly-dispatch-headline { color: #fff3d2; }
+
+.headquarters [data-dispatch-card="winter-campaign"] .weekly-dispatch-description strong {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: .12em;
+}
+.headquarters [data-dispatch-card="quests"] .weekly-dispatch-logo {
+    width: min(100%, 17rem);
+    height: clamp(6rem, 13vw, 9rem);
+    object-fit: contain;
+    margin: .35rem auto;
+}
+.headquarters [data-dispatch-card="quests"] .weekly-dispatch-link {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+@media (max-width: 700px) {
+    /* Keep the two rows together inside the height reserved for the tallest card. */
+    .headquarters .weekly-dispatch-feature { align-content: center; }
+    .headquarters [data-dispatch-card="quests"] {
+        gap: .5rem;
+        text-align: center;
+    }
+    .headquarters [data-dispatch-card="quests"] .weekly-dispatch-image {
+        height: clamp(8rem, 36vw, 12rem);
+    }
+    .headquarters [data-dispatch-card="quests"] .weekly-dispatch-info { text-align: center; }
+    .headquarters [data-dispatch-card="quests"] .weekly-dispatch-links { justify-content: center; }
+}
 
 /* Keep the logo box the same size in the height probe and the live card. */
 .headquarters [data-dispatch-card="gaza-center"] {
