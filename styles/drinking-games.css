@@ -2,7 +2,7 @@
 /*
    Author: Leslie Brockman
    Date: 11-25-2026
-   Modified: 12-18-2026
+   Modified: 12-24-2026
 */
 /* Drinking Games shell and Weekly Song Dedication. */
 
@@ -760,6 +760,26 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .drinking-games-page #wheel-dialog #wheel-surprise #surprise-back .lang-ar { text-align: center; }
 
+/* Animate the inner figures so their SVG placement and mirroring stay fixed. */
+@media (prefers-reduced-motion: no-preference) {
+    #wheel-surprise .wheel-leap { animation: wheel-leap 3.6s ease-in-out infinite; }
+    #wheel-surprise .wheel-flight { animation: wheel-flight 4.8s ease-in-out infinite alternate; }
+    #wheel-surprise .wheel-wing { animation: wheel-flutter 1.1s ease-in-out infinite alternate; }
+    #wheel-surprise .wheel-late { animation-delay: -1.8s; }
+}
+@keyframes wheel-leap {
+    0%, 70%, 100% { transform: translate(-5px, 3px) rotate(-8deg); }
+    28% { transform: translate(0, -14px) rotate(4deg); }
+    52% { transform: translate(7px, 1px) rotate(18deg); }
+}
+@keyframes wheel-flight {
+    from { transform: translate(-6px, 4px) rotate(5deg); }
+    to { transform: translate(8px, -5px) rotate(-6deg); }
+}
+@keyframes wheel-flutter {
+    to { transform: scaleY(.35) rotate(-12deg); }
+}
+
 /* Foreground boats stay independent of the table and splash transforms. */
 @media (prefers-reduced-motion: no-preference) {
     #wheel-surprise .wheel-boats use { animation: wheel-boat-bob 3.8s ease-in-out infinite alternate; }
@@ -773,44 +793,68 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
 
 /* Wheel result dictionary and statement typography. */
 .drinking-games-page #wheel-dialog #surprise-description[hidden] { display: none; }
-.drinking-games-page #wheel-dialog #wheel-surprise[data-section-id="3"] #surprise-description {
+#wheel-commitments {
     max-inline-size: 60ch;
-    margin-inline: auto;
+    margin: 0 auto 1.25rem;
     text-align: start;
-    white-space: pre-line;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
 }
-.drinking-games-page #wheel-dialog #surprise-description.wheel-result-statement {
+#wheel-commitments ul { padding-inline-start: 1.4em; }
+#wheel-commitments li { margin-block: .55rem; }
+#wheel-commitments li::marker { color: var(--result-brass); }
+#wheel-commitments a { color: var(--result-teal); text-decoration: underline; }
+#wheel-commitments aside {
+    margin-block-start: 1.25rem;
+    padding: 1rem;
+    border-block: 4px double #872336;
+    background: #fff2d9;
+    color: #80192d;
+    text-align: center;
+}
+#wheel-commitments aside strong { font-size: 1.15em; font-weight: 800; }
+#wheel-commitments aside a { color: #253e35; }
+#wheel-commitments a:focus-visible { outline: 2px solid currentColor; }
+
+
+/* Wild Card only. The secondary line scales with the main statement. */
+.drinking-games-page #wheel-dialog #wheel-surprise[data-section-id="6"] #surprise-title {
+    margin-block: .25rem .4rem;
+    font-size: clamp(1.12rem, 3.2vw, 2.12rem);
+    line-height: 1.3;
+}
+.drinking-games-page #wheel-dialog #wheel-surprise[data-section-id="6"] #surprise-description.wheel-result-statement {
     box-sizing: border-box;
     display: grid;
     place-items: center;
     text-wrap: balance;
     min-width: 0;
     max-width: 100%;
-    padding: clamp(.75rem, 3vw, 1.5rem);
+    gap: .2rem;
+    margin-block: 0 .2rem;
+    padding: 0 clamp(.25rem, 2vw, 1rem);
     text-align: center;
     font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(1.65rem, 5vw, 3.2rem);
-    font-weight: 900;
-    line-height: 1.5;
+    font-size: clamp(1.155rem, 3.5vw, 2.24rem);
+    font-weight: 700;
+    line-height: 1.3;
     letter-spacing: .015em;
     overflow-wrap: anywhere;
     color: #ffe2a0;
     text-shadow: 0 -1px 0 #fff0bf, 0 1px 0 #c7933d, 1px 2px 0 #9b3d37, 2px 3px 0 #742b30, 3px 4px 0 #502425, 4px 6px 5px #151515cc, 0 0 14px #e9bd6938;
 }
-.drinking-games-page #wheel-dialog #surprise-description.wheel-result-statement:lang(ar) {
+.drinking-games-page #wheel-dialog #wheel-surprise[data-section-id="6"] #surprise-description.wheel-result-statement:lang(ar) {
     font-family: var(--font-ar);
     direction: rtl;
     letter-spacing: normal;
 }
-.drinking-games-page #wheel-dialog #surprise-description.wheel-result-statement strong {
-    margin-block-start: .4rem;
+.drinking-games-page #wheel-dialog #wheel-surprise[data-section-id="6"] #surprise-description.wheel-result-statement strong {
     color: #fff0b6;
-    font-size: 1.35em;
+    font-size: 1.4464em;
     font-weight: 900;
-    line-height: 1.2;
 }
 @supports (background-clip: text) or (-webkit-background-clip: text) {
-    .drinking-games-page #wheel-dialog #surprise-description.wheel-result-statement {
+    .drinking-games-page #wheel-dialog #wheel-surprise[data-section-id="6"] #surprise-description.wheel-result-statement {
         background: linear-gradient(#fff8df 0%, #ffe8a3 18%, #f2c56e 42%, #df8b45 70%, #b8443d 100%);
         background-clip: text;
         -webkit-background-clip: text;
