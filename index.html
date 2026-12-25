@@ -28,9 +28,219 @@ Still here. I am not going Anywhere. Reference above comments.
 
    <link rel="stylesheet" href="styles/styles2.css">
    <link rel="stylesheet" href="styles/index.css">
+   <link rel="stylesheet" href="styles/intro.css">
+   <script defer src="js/intro.js"></script>
 </head>
 
 <body class="home-page">
+  <div id="cinematic-intro" role="region" aria-label="2027 — Year of Palestine" hidden>
+      <div class="intro-world" aria-hidden="true">
+      <svg class="intro-monument" viewBox="0 0 1000 460" focusable="false">
+          <defs>
+              <linearGradient id="intro-stone" x2="0" y2="1">
+                  <stop stop-color="#575652"/><stop offset=".45" stop-color="#918e85"/>
+                  <stop offset=".88" stop-color="#bab0a0"/><stop offset="1" stop-color="#d2ad78"/>
+              </linearGradient>
+              <radialGradient id="intro-rim" cx=".5" cy="1" r=".62">
+                  <stop stop-color="#edba72"/><stop offset="1" stop-color="#49423a"/>
+              </radialGradient>
+              <pattern id="intro-grain" width="137" height="93" patternUnits="userSpaceOnUse">
+                  <filter id="intro-noise" x="0" y="0" width="100%" height="100%">
+                      <feTurbulence type="fractalNoise" baseFrequency=".14" numOctaves="4" stitchTiles="stitch"/>
+                      <feColorMatrix type="saturate" values="0"/>
+                      <feComponentTransfer>
+                          <feFuncR type="linear" slope="3" intercept="-1"/>
+                          <feFuncG type="linear" slope="3" intercept="-1"/>
+                          <feFuncB type="linear" slope="3" intercept="-1"/>
+                      </feComponentTransfer>
+                  </filter>
+                  <rect width="137" height="93" filter="url(#intro-noise)" opacity=".64"/>
+                  <path d="M31 0l-5 14 7 6-3 9 12 13-6 8m-3-30 11-5 7 2M112 93l-6-9 2-13-9-7" fill="none" stroke="#211d19" opacity=".62" stroke-width="1.6"/>
+                  <path d="M27 14l7 6-3 9 12 13M107 84l2-13" fill="none" stroke="#ead7b5" opacity=".55"/>
+                  <path d="M72 32l5 1-3 3zM9 70l3-2 1 4zM93 10l2 4-4-1z" fill="#36312a"/>
+              </pattern>
+              <radialGradient id="intro-dust">
+                  <stop stop-color="#c5ac89" stop-opacity=".5"/><stop offset="1" stop-color="#997957" stop-opacity="0"/>
+              </radialGradient>
+              <g id="intro-chips" fill="#a69882">
+                  <path d="M-81 0l8-4 3 6-9 2zM-37 2l4-7 6 6zM34 0l6-4 2 6zM72 1l4-6 5 5-6 3z"/>
+              </g>
+              <g id="intro-specks" fill="#cfb78e">
+                  <circle cx="-96" r="1.5"/><circle cx="-61" cy="4" r="2"/><circle cx="-14" cy="-4" r="1.4"/>
+                  <circle cx="48" cy="2" r="1.8"/><circle cx="88" cy="-3" r="1.3"/>
+              </g>
+              <text id="intro-glyph-year" x="500" y="149" text-anchor="middle" font-size="186" textLength="510" lengthAdjust="spacingAndGlyphs">2027</text>
+              <text id="intro-glyph-of" x="500" y="242" text-anchor="middle" font-size="90" textLength="384" lengthAdjust="spacingAndGlyphs">YEAR OF</text>
+              <text id="intro-glyph-palestine" x="500" y="408" text-anchor="middle" font-size="180" textLength="954" lengthAdjust="spacingAndGlyphs">PALESTINE</text>
+          </defs>
+          <!-- The nested viewport masks the pole and cloth as they rise. -->
+          <svg x="380" y="-155" width="240" height="201" overflow="hidden" aria-hidden="true">
+              <defs>
+                  <linearGradient id="intro-pole">
+                      <stop stop-color="#433c35"/><stop offset=".45" stop-color="#b3ab99"/>
+                      <stop offset="1" stop-color="#735838"/>
+                  </linearGradient>
+                  <linearGradient id="intro-folds">
+                      <stop stop-color="#000" stop-opacity=".32"/>
+                      <stop offset=".2" stop-color="#fff" stop-opacity=".13"/>
+                      <stop offset=".42" stop-color="#000" stop-opacity=".24"/>
+                      <stop offset=".7" stop-color="#ffe7b6" stop-opacity=".17"/>
+                      <stop offset=".94" stop-color="#000" stop-opacity=".19"/>
+                      <stop offset="1" stop-color="#fff" stop-opacity=".06"/>
+                  </linearGradient>
+              </defs>
+              <g id="intro-flag">
+                  <rect x="20" y="12" width="7" height="146" fill="url(#intro-pole)"/>
+                  <rect x="20" y="12" width="7" height="146" fill="url(#intro-grain)"/>
+                  <circle cx="23.5" cy="12" r="6" fill="#aa9474"/>
+                  <path d="M23 155V201" fill="none" stroke="#827564" stroke-width="7" stroke-linejoin="round"/>
+                  <path d="M16 178H31L37 194H10Z" fill="#70685b" stroke="#403931"/>
+                  <g id="intro-cloth" transform="translate(27 26)">
+                      <path fill="#111214" d="M0 0H200V100H0Z"/>
+                      <path fill="#faf8f0" d="M0 33.33H200V67H0Z"/>
+                      <path fill="#007a3d" d="M0 66.67H200V100H0Z"/>
+                      <path fill="#ce1126" d="M0 0L67 50 0 100Z"/>
+                      <path fill="url(#intro-folds)" stroke="#e6c998" stroke-opacity=".55" stroke-width="1.5" d="M0 0H200V100H0Z"/>
+                  </g>
+              </g>
+          </svg>
+          <g id="intro-year" class="intro-slab">
+              <use href="#intro-glyph-year" y="10" fill="#29231e" stroke="#29231e" stroke-width="7"/>
+              <use href="#intro-glyph-year" y="6" fill="#514537" stroke="#514537" stroke-width="6"/>
+              <use href="#intro-glyph-year" y="2" fill="url(#intro-rim)" stroke="url(#intro-rim)" stroke-width="6"/>
+              <use href="#intro-glyph-year" fill="url(#intro-stone)" stroke="#393731" stroke-width="2"/>
+              <use href="#intro-glyph-year" fill="url(#intro-grain)"/>
+          </g>
+          <g transform="translate(500 158) scale(2.32 1)">
+              <g id="intro-year-dust" class="intro-burst" fill="url(#intro-dust)">
+                  <ellipse cx="-55" rx="52" ry="18"/><ellipse cx="46" rx="64" ry="22"/>
+              </g>
+              <g id="intro-year-chips" class="intro-burst"><use href="#intro-chips"/></g>
+              <g id="intro-year-specks" class="intro-burst"><use href="#intro-specks"/></g>
+          </g>
+          <g id="intro-of" class="intro-slab">
+              <use href="#intro-glyph-of" y="10" fill="#29231e" stroke="#29231e" stroke-width="7"/>
+              <use href="#intro-glyph-of" y="6" fill="#514537" stroke="#514537" stroke-width="6"/>
+              <use href="#intro-glyph-of" y="2" fill="url(#intro-rim)" stroke="url(#intro-rim)" stroke-width="6"/>
+              <use href="#intro-glyph-of" fill="url(#intro-stone)" stroke="#393731" stroke-width="2"/>
+              <use href="#intro-glyph-of" fill="url(#intro-grain)"/>
+          </g>
+          <g transform="translate(500 251) scale(1.75 1)">
+              <g id="intro-of-dust" class="intro-burst" fill="url(#intro-dust)">
+                  <ellipse cx="-55" rx="52" ry="18"/><ellipse cx="46" rx="64" ry="22"/>
+              </g>
+              <g id="intro-of-chips" class="intro-burst"><use href="#intro-chips"/></g>
+              <g id="intro-of-specks" class="intro-burst"><use href="#intro-specks"/></g>
+          </g>
+          <g id="intro-palestine" class="intro-slab">
+              <use href="#intro-glyph-palestine" y="10" fill="#29231e" stroke="#29231e" stroke-width="7"/>
+              <use href="#intro-glyph-palestine" y="6" fill="#514537" stroke="#514537" stroke-width="6"/>
+              <use href="#intro-glyph-palestine" y="2" fill="url(#intro-rim)" stroke="url(#intro-rim)" stroke-width="6"/>
+              <use href="#intro-glyph-palestine" fill="url(#intro-stone)" stroke="#393731" stroke-width="2"/>
+              <use href="#intro-glyph-palestine" fill="url(#intro-grain)"/>
+          </g>
+          <g transform="translate(500 417) scale(4.34 1)">
+              <g id="intro-palestine-dust" class="intro-burst" fill="url(#intro-dust)">
+                  <ellipse cx="-55" rx="52" ry="18"/><ellipse cx="46" rx="64" ry="22"/>
+              </g>
+              <g id="intro-palestine-chips" class="intro-burst"><use href="#intro-chips"/></g>
+              <g id="intro-palestine-specks" class="intro-burst"><use href="#intro-specks"/></g>
+          </g>
+      </svg>
+      <div class="intro-stage">
+          <!-- Shared coordinates: floor y=159, wick tip (160,88). -->
+          <svg viewBox="0 0 320 200" focusable="false">
+              <defs>
+                  <radialGradient id="intro-halo">
+                      <stop stop-color="#ffbf54" stop-opacity=".66"/>
+                      <stop offset=".25" stop-color="#f29127" stop-opacity=".28"/>
+                      <stop offset="1" stop-color="#e77714" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="intro-copper" x2="1" y2=".2">
+                      <stop stop-color="#573022"/><stop offset=".65" stop-color="#e1a16e"/>
+                      <stop offset="1" stop-color="#ffda90"/>
+                  </linearGradient>
+                  <linearGradient id="intro-wax">
+                      <stop stop-color="#875630"/><stop offset=".38" stop-color="#ffe9b3"/>
+                      <stop offset=".78" stop-color="#efbb73"/><stop offset="1" stop-color="#a86834"/>
+                  </linearGradient>
+              </defs>
+              <g class="intro-light">
+                  <circle cx="160" cy="84" r="175" fill="url(#intro-halo)"/>
+              </g>
+              <g id="intro-floor">
+                  <ellipse cx="148" cy="159" rx="161" ry="19" fill="url(#intro-halo)"/>
+                  <ellipse cx="72" cy="160" rx="57" ry="4" fill="#080402" opacity=".8"/>
+                  <ellipse cx="161" cy="159" rx="22" ry="3" fill="#080402" opacity=".8"/>
+              </g>
+              <g id="intro-walker" fill="url(#intro-copper)" stroke="#301b15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <g id="intro-left-leg">
+                      <path d="M49 132v20h13v-20"/>
+                      <g id="intro-left-foot"><path d="M64 144V159H33Q32 143 49 143Z"/></g>
+                  </g>
+                  <g id="intro-right-leg">
+                      <path d="M82 132v20h13v-20"/>
+                      <g id="intro-right-foot"><path d="M80 144V159H112Q113 143 96 143Z"/></g>
+                  </g>
+                  <g id="intro-chassis">
+                      <g id="intro-left-arm">
+                          <path d="M45 98Q16 100 22 134L33 132Q30 114 47 112"/>
+                          <circle cx="28" cy="135" r="8"/>
+                      </g>
+                      <g id="intro-body">
+                          <rect x="40" y="83" width="65" height="61" rx="14"/>
+                          <path fill="#fff4df" d="M36 86Q70 93 106 86L99 99L84 100L59 110L39 98Z"/>
+                          <path d="M43 91l12 11 10-10 10 9 11-10 8 6M48 98l7-6 11 10" fill="none"/>
+                          <g stroke="none">
+                              <path fill="#222" d="M54 113h36v6H54z"/>
+                              <path fill="#fff" d="M54 119h36v6H54z"/>
+                              <path fill="#007a3d" d="M54 125h36v6H54z"/>
+                              <path fill="#ce1126" d="M54 113l18 9-18 9Z"/>
+                          </g>
+                      </g>
+                      <g id="intro-head">
+                          <g id="intro-antenna">
+                              <path d="M71 26V10"/>
+                              <circle cx="71" cy="10" r="7" fill="#79bdb5"/>
+                          </g>
+                          <rect x="21" y="22" width="100" height="66" rx="26"/>
+                          <rect x="28" y="29" width="86" height="52" rx="20" fill="#283f57"/>
+                          <g id="intro-gaze">
+                              <path d="M44 42l12-3m30 0 12 3" stroke="#f4d66d"/>
+                              <path id="intro-eyes" d="M50 52v5m42-5v5" stroke="#acf1dc" stroke-width="9"/>
+                              <path d="M60 65q11 12 22 0" stroke="#fff4df" fill="none"/>
+                          </g>
+                      </g>
+                      <g id="intro-right-arm">
+                          <path d="M94 99Q92 124 94 143H104Q106 120 104 99Z"/>
+                          <circle cx="99" cy="123" r="7" fill="#f4d66d"/>
+                          <circle cx="99" cy="145" r="8"/>
+                          <path d="M99 150v11" stroke="#ffda90" stroke-width="4"/>
+                          <circle cx="99" cy="99" r="8"/>
+                      </g>
+                  </g>
+              </g>
+              <g id="intro-candle">
+                  <path d="M149 96Q160 100 171 96V157Q160 161 149 157Z" fill="url(#intro-wax)"/>
+                  <path d="M149 96Q160 90 171 96Q170 111 166 101Q161 96 158 104T152 100Z" fill="#fff0c6"/>
+                  <path d="M160 96Q162 92 160 88" fill="none" stroke="#513022" stroke-width="2"/>
+              </g>
+              <g id="intro-spark" stroke="#fffad3" stroke-linecap="round">
+                  <path d="M160 76v24m-12-12h24m-18-6 12 12m0-12-12 12"/>
+                  <circle cx="160" cy="88" r="3" fill="white"/>
+              </g>
+              <g class="intro-light">
+                  <g id="intro-flame-impact"><g id="intro-flame">
+                      <circle cx="160" cy="80" r="33" fill="url(#intro-halo)"/>
+                      <path d="M160 91C144 87 160 71 158 61C164 73 174 86 160 91" fill="#ffae23"/>
+                      <path d="M160 90Q152 86 161 74Q167 88 160 90" fill="#fffad0"/>
+                  </g></g>
+              </g>
+          </svg>
+      </div>
+      </div>
+      <button type="button" class="intro-skip" hidden>Skip Intro</button>
+  </div>
     
   <header class="site-header" data-global-chrome>
       <div class="header-container">
