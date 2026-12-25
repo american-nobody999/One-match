@@ -2,6 +2,70 @@
 //Author: Leslie Brockman
 //Date modified: 12-25-2026
 "use strict";
+
+// Capture non-bubbling errors, including those from images added after startup.
+(function initImageRecovery() {
+    const history = new WeakMap();
+    const delays = [1500, 3000];
+
+    function failedSource(image) {
+        if (!image.isConnected || !image.complete || image.naturalWidth !== 0) return '';
+        // Empty dynamic slots have no request. Let the browser choose responsive candidates.
+        if (image.currentSrc) return image.currentSrc;
+        return image.getAttribute('src')?.trim() ? image.src : '';
+    }
+
+    function recover(image) {
+        if (!(image instanceof HTMLImageElement)) return;
+        const url = failedSource(image);
+        if (!url) return;
+
+        let sources = history.get(image);
+        if (!sources) {
+            sources = new Map();
+            history.set(image, sources);
+        }
+        let state = sources.get(url);
+        if (!state) {
+            state = { attempts: 0, timer: null, exhausted: false };
+            sources.set(url, state);
+            console.warn('[Images] Request failed', url);
+        }
+        if (state.timer !== null || state.exhausted) return;
+        if (state.attempts >= delays.length) {
+            state.exhausted = true;
+            console.warn('[Images] Retries exhausted', url);
+            return;
+        }
+
+        state.timer = window.setTimeout(() => {
+            state.timer = null;
+            // A carousel, viewport change, removal or successful load can invalidate a retry.
+            if (failedSource(image) !== url) return;
+            state.attempts++;
+            console.warn(`[Images] Retry ${state.attempts}/${delays.length}`, url);
+            // Reapply original markup, never pin currentSrc or change lazy loading.
+            if (image.getAttribute('src')?.trim()) {
+                image.setAttribute('src', image.getAttribute('src'));
+            } else if (image.hasAttribute('srcset')) {
+                image.setAttribute('srcset', image.getAttribute('srcset'));
+            } else {
+                const source = image.closest('picture')?.querySelector('source[srcset]');
+                if (source) source.setAttribute('srcset', source.getAttribute('srcset'));
+            }
+        }, delays[state.attempts] + Math.floor(Math.random() * 251));
+    }
+
+    document.addEventListener('error', event => recover(event.target), true);
+    // A parser-initiated request may have failed before this script loaded.
+    const checkExisting = () => Array.from(document.images).forEach(recover);
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', checkExisting, { once: true });
+    } else {
+        checkExisting();
+    }
+})();
+
 document.addEventListener('DOMContentLoaded', function() {
    // ============== LANGUAGE TOGGLE ==============
 const langToggles = document.querySelectorAll('.lang-toggle');
@@ -41,26 +105,28 @@ setLanguageVisibility(arabicLanguageSelectors, true);
     const menuToggle = document.getElementById('menu-toggle');
     const mainNav = document.querySelector('.main-nav');
     
-    menuToggle.addEventListener('click', function() {
-        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-        
-        menuToggle.setAttribute('aria-expanded', !isExpanded);
-        mainNav.classList.toggle('active');
-        
-        // Change hamburger icon
-        menuToggle.textContent = isExpanded ? '☰' : '✕';
-    });
+    if (menuToggle && mainNav) {
+        menuToggle.addEventListener('click', function() {
+            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
 
-    // Close mobile menu when clicking a nav link
-    document.querySelectorAll('.nav-btn').forEach(link => {
-        link.addEventListener('click', () => {
-            if (window.innerWidth <= 768) {
-                mainNav.classList.remove('active');
-                menuToggle.setAttribute('aria-expanded', 'false');
-                menuToggle.textContent = '☰';
-            }
+            menuToggle.setAttribute('aria-expanded', !isExpanded);
+            mainNav.classList.toggle('active');
+
+            // Change hamburger icon
+            menuToggle.textContent = isExpanded ? '☰' : '✕';
         });
-    });
+
+        // Close mobile menu when clicking a nav link
+        document.querySelectorAll('.nav-btn').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    mainNav.classList.remove('active');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    menuToggle.textContent = '☰';
+                }
+            });
+        });
+    }
 
     // ============== QUEST TABS HAMBURGER (united.html) ==============
     const questTabsToggle = document.getElementById('quest-tabs-toggle');
@@ -597,7 +663,7 @@ setLanguageVisibility(arabicLanguageSelectors, true);
     document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape') {
             const nav = document.querySelector('.main-nav');
-            if (nav && nav.classList.contains('active')) {
+            if (menuToggle && nav && nav.classList.contains('active')) {
                 nav.classList.remove('active');
                 menuToggle.setAttribute('aria-expanded', 'false');
                 menuToggle.textContent = '☰';
