@@ -1,7 +1,7 @@
 /* 
    Author: Leslie Brockman
    Date: 10-17-2026
-   Date modified: 12-18-2026
+   Date modified: 12-25-2026
 */
 :where(.world-leaders-page) h2 {
 font-family: var(--font-ar);
@@ -517,4 +517,68 @@ html[lang="ar"] .world-leaders-section, html[lang="ar"] .world-leader-modal { di
     padding-block-start: .45rem;
     border-block-start: 1px solid #a7784780;
     color: #5d4335;
+}
+
+
+/* Desktop World Leaders layout. Keep the existing narrow-screen flow. */
+@media (min-width: 769px) {
+    .world-leaders-page .world-leaders-main {
+        --section-gap: clamp(1rem, 2vw, 1.5rem);
+        box-sizing: border-box;
+        max-width: 1200px;
+        min-height: auto;
+        padding: .75rem var(--section-gap) var(--section-gap);
+        justify-content: flex-start;
+        gap: var(--section-gap);
+    }
+
+    .world-leaders-main > .world-leaders-date {
+        width: 100%;
+        margin-block: 0;
+        line-height: 1.25;
+    }
+
+    .world-leaders-main > .world-leaders-date > span {
+        white-space: nowrap;
+        flex: none;
+    }
+
+    /* The campaign image retains its inline max-width and automatic height. */
+    .world-leaders-main > img {
+        width: min(100%, 700px);
+        margin: 0 auto;
+    }
+
+    .world-leaders-main > :is(.world-leaders-appeal, .world-leaders-archive-link) {
+        margin-block: 0;
+    }
+
+    .world-leaders-main .world-leaders-appeal p {
+        max-width: 68ch;
+        margin-inline: auto;
+    }
+
+    .world-leaders-main .world-leaders-section {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .world-leaders-main .section-title { margin-block: 0 var(--section-gap); }
+
+    /* Let the two compact cards share the column alongside the countdown. */
+    .world-leaders-main .world-leaders-grid {
+        align-items: start;
+        grid-template-rows: auto 1fr;
+        gap: var(--section-gap);
+    }
+
+    .world-leaders-grid > .trump-minimal { grid-row: span 2; }
+
+    .world-leaders-grid .world-leader-trigger img {
+        max-width: min(100%, 300px);
+        aspect-ratio: auto;
+        margin-bottom: 0;
+    }
+
+    .world-leaders-grid .video-wrapper iframe { max-width: 100%; }
 }
