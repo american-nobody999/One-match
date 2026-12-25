@@ -1,0 +1,144 @@
+/*
+ * Cinematic intro styles for the webpage, handling animations and reduced motion.
+ * author: Leslie Brockman
+ * date modified: 12-25-2026
+ */
+/* Keep the overlay out of layout until the per-tab playback check passes. */
+#cinematic-intro[hidden] { display: none; }
+
+#cinematic-intro {
+    position: fixed;
+    inset: 0;
+    height: 100dvh;
+    --intro-size: 66vh;
+    touch-action: pinch-zoom;
+    overscroll-behavior: contain;
+    z-index: 10000;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #000;
+    visibility: hidden;
+    animation: cinematic-intro-fade 1s ease-in-out 11s both;
+}
+
+#cinematic-intro .intro-stage {
+    position: absolute;
+    bottom: 14%;
+    left: 50%;
+    width: min(94vw, var(--intro-size), 620px);
+    transform: translateX(-50%);
+    pointer-events: none;
+    /* Avoid a flash of the final pose while the deferred controller loads. */
+    animation: cinematic-static-reveal 3.5s step-end both;
+}
+
+@keyframes cinematic-static-reveal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+#cinematic-intro .intro-stage svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+#cinematic-intro #intro-eyes {
+    filter: drop-shadow(0 0 4px #70fff4);
+}
+
+#cinematic-intro #intro-left-arm { transform-origin: 44px 102px; }
+#cinematic-intro #intro-right-arm {
+    transform-origin: 99px 99px;
+    transform: rotate(-23deg);
+}
+#cinematic-intro #intro-head { transform-origin: 71px 85px; }
+#cinematic-intro #intro-antenna { transform-origin: 71px 24px; }
+#cinematic-intro #intro-left-foot { transform-origin: 53px 156px; }
+#cinematic-intro #intro-right-foot { transform-origin: 91px 156px; }
+#cinematic-intro #intro-flame { transform-origin: 160px 90px; }
+#cinematic-intro #intro-spark {
+    transform-origin: 160px 88px;
+    opacity: 0;
+}
+#cinematic-intro .intro-light { transform-origin: 160px 88px; }
+
+/* Static lit scene for reduced motion and script failure. */
+#cinematic-intro #intro-walker {
+    filter: drop-shadow(2px 0 3px #ffa43a80);
+}
+
+#cinematic-intro .intro-skip {
+    position: absolute;
+    right: calc(1rem + env(safe-area-inset-right, 0px));
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    padding: 0.75rem;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: #aaa8a2;
+    font: 0.875rem/1.4 system-ui, sans-serif;
+    cursor: pointer;
+}
+
+#cinematic-intro .intro-skip:is(:hover, :focus-visible) {
+    color: white;
+    text-decoration: underline;
+}
+
+@keyframes cinematic-intro-fade {
+    from { opacity: 1; visibility: visible; }
+    to { opacity: 0; visibility: hidden; }
+}
+
+@supports (height: 100dvh) {
+    #cinematic-intro { --intro-size: 66dvh; }
+}
+
+#cinematic-intro .intro-world {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+#cinematic-intro .intro-monument {
+    position: absolute;
+    width: min(96vw, var(--intro-size), 1100px);
+    height: auto;
+    top: 28%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: visible;
+    font-family: Rockwell, "Georgia", "Times New Roman", serif;
+    font-weight: 900;
+    stroke-linejoin: bevel;
+}
+
+#cinematic-intro .intro-burst {
+    opacity: 0;
+    transform-origin: 0 0;
+}
+
+#cinematic-intro .intro-slab,
+#cinematic-intro #intro-flag {
+    animation: cinematic-static-reveal 5s step-end both;
+}
+
+@media (max-aspect-ratio: 4/5) {
+    #cinematic-intro .intro-monument { top: 29%; }
+}
+
+#cinematic-intro #intro-flame-impact { transform-origin: 160px 90px; }
+
+@media (prefers-reduced-motion: reduce) {
+    #cinematic-intro {
+        animation-duration: .5s;
+        animation-delay: 2s;
+    }
+
+    #cinematic-intro .intro-stage,
+    #cinematic-intro .intro-slab,
+    #cinematic-intro #intro-flag { animation: none; }
+}
