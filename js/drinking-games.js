@@ -1,6 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
-//Date: 12-18-2026
+//Date: 12-24-2026
+    
 // The lounge owns its dialogs and wheel; main.js owns language and navigation.
 (() => {
     const page = document.querySelector('.drinking-games-page');
@@ -76,44 +77,38 @@
     // Weekly edits belong here. Null mediaUrl means a complete text-only surprise.
     // Supported content types: text, image, video, embed (approved URLs only).
     const surprises = [
-        { sectionId: 1, id: 'bonus-song', titleEn: 'Bonus Song', titleAr: 'أغنية إضافية', type: 'embed', descriptionEn: "I close my eyes...Heaven help MEEEEEEEE.... 😂", descriptionAr: "أغمض عينيّ... يا رب ساعدنييييييي.... 😂", mediaUrl: "https://www.youtube-nocookie.com/embed/UXDuCWQtciI", mediaTitleEn: 'Bonus Song — YouTube video', mediaTitleAr: 'أغنية إضافية — فيديو يوتيوب' },
+        { sectionId: 1, id: 'bonus-song', titleEn: 'Bonus Song', titleAr: 'أغنية إضافية', type: 'embed', descriptionEn: "I mean, could have given my Dolly back. That was always an option.", descriptionAr: "أعني، كان بإمكانكم إعادة دميتي إليّ. كان ذلك خيارًا متاحًا دائمًا.", mediaUrl: "https://www.youtube-nocookie.com/embed/cxggMDgwePo", mediaTitleEn: 'Bonus Song — YouTube video', mediaTitleAr: 'أغنية إضافية — فيديو يوتيوب' },
         {
             sectionId: 2, id: 'meme-madness', titleEn: 'Meme Madness', titleAr: 'جنون الميمات', type: 'image',
-            descriptionEn: "Millions of Us, 24/7. Go Take a Nap.",
-            descriptionAr: "الملايين منا، على مدار الساعة. اذهب وخذ قيلولة.",
-            mediaUrl: "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/alert.png",
-            mediaTitleEn: "Fictional editorial satire — Millions of Us, 24/7. Go Take a Nap.",
-            mediaTitleAr: "عمل ساخر تحريري خيالي — الملايين منا، على مدار الساعة. اذهب وخذ قيلولة.",
+            descriptionEn: "Jacob's First-Class Accommodations",
+            descriptionAr: "إقامة جاكوب من الدرجة الأولى",
+            mediaUrl: "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/jacob.png",
+            mediaTitleEn: "Jacob's First-Class Accommodations",
+            mediaTitleAr: "إقامة جاكوب من الدرجة الأولى",
             satire: true
         },
         {
             sectionId: 3, id: 'surprise-video', type: 'text', mediaUrl: null,
-            titleEn: 'Important Big Words to Know',
-            titleAr: 'كلمات مهمة وكبيرة يجب معرفتها',
-            numberAr: '٣',
-            descriptionEn: "Sanctions\n(noun)\n\nA diplomatic instrument designed to put pressure on governments, with the unfortunate tendency to deliver the pressure directly to ordinary people's kitchen tables.\n\nWhen sanctions are imposed on nations for opposing the occupation, ordinary families are made to bear the consequences of political disagreements. When economic pressure deprives innocent civilians of basic necessities, where does diplomacy end and collective punishment begin? And where is that same political resolve when it comes to accountability for alleged* Israeli war crimes?",
-            descriptionAr: "العقوبات\n(اسم)\n\nأداة دبلوماسية تهدف إلى الضغط على الحكومات، لكنها تميل، للأسف، إلى إيصال هذا الضغط مباشرةً إلى موائد المواطنين العاديين.\n\nعندما تُفرض العقوبات على الدول بسبب معارضتها للاحتلال، تُجبر الأسر العادية على تحمل عواقب الخلافات السياسية. وعندما يحرم الضغط الاقتصادي المدنيين الأبرياء من احتياجاتهم الأساسية، أين تنتهي الدبلوماسية وأين يبدأ العقاب الجماعي؟ وأين تلك الإرادة السياسية نفسها عندما يتعلق الأمر بالمساءلة عن جرائم الحرب المزعومة* التي ارتكبتها إسرائيل؟",
-            footnoteEn: '*Legal reasons.',
-            footnoteAr: '*لأسباب قانونية.'
+            titleEn: 'Phase 1 Ceasefire — October 10, 2025',
+            titleAr: 'المرحلة الأولى من وقف إطلاق النار — ١٠ أكتوبر ٢٠٢٥',
+            numberAr: '٣'
         },
         {
             sectionId: 4, id: 'mystery-box', type: 'image',
             titleEn: 'Breaking News: Reality Has Entered the Chat',
             titleAr: 'خبر عاجل: الواقع انضمّ إلى الدردشة',
-            descriptionEn: "Just Sit Down, Princesses. The People Will Take It From Here.",
-            descriptionAr: "اجلسوا فحسب، أيتها الأميرات. سيتولى الشعب الأمر من هنا.",
-            mediaUrl: "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/tower.png",
-            mediaTitleEn: "Fictional editorial satire — Just Sit Down, Princesses. The People Will Take It From Here.",
-            mediaTitleAr: "عمل ساخر تحريري خيالي — اجلسوا فحسب، أيتها الأميرات. سيتولى الشعب الأمر من هنا.",
-            disclaimerCommentEn: 'Are you happy now? Does everyone in the room know I used an AI tool for this? Can you see it in the back? 😉',
-            disclaimerCommentAr: 'هل أنتم سعداء الآن؟ هل يعرف الجميع في القاعة أنني استخدمت أداة ذكاء اصطناعي لهذا؟ هل ترون ذلك في الصفوف الخلفية؟ 😉',
+            descriptionEn: "Pass It. Implement It. Enforce It.",
+            descriptionAr: "أقرّوه. نفّذوه. افرضوا الالتزام به.",
+            mediaUrl: "https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/arcade/pressure.png",
+            mediaTitleEn: "Pass It. Implement It. Enforce It.",
+            mediaTitleAr: "أقرّوه. نفّذوه. افرضوا الالتزام به.",
             satire: true
         },
         {
             sectionId: 5, id: 'ridiculous-challenge', titleEn: 'Ridiculous Challenge', titleAr: 'تحدٍّ طريف', type: 'embed',
-            descriptionEn: "I'm going to the station to get more coffee ☕, anyone want anything?",
-            descriptionAr: "سأذهب إلى المحطة لإحضار المزيد من القهوة ☕، هل يريد أحد شيئًا؟",
-            mediaUrl: "https://www.youtube-nocookie.com/embed/iMHlDRWX5kg",
+            descriptionEn: "A Future for Us ALL",
+            descriptionAr: "مستقبل لنا جميعًا",
+            mediaUrl: "https://www.youtube-nocookie.com/embed/rFcRMoItbUw",
             mediaTitleEn: 'Ridiculous Challenge — YouTube video',
             mediaTitleAr: 'تحدٍّ طريف — فيديو يوتيوب'
         },
@@ -243,33 +238,7 @@
             description.classList.toggle('wheel-result-statement', surprise.sectionId === 6);
             const descriptionText = surprise[ar ? 'descriptionAr' : 'descriptionEn'];
             description.textContent = descriptionText;
-            if (surprise.sectionId === 3) {
-                const [headword, ...paragraphs] = descriptionText.split('\n\n');
-                const [term, ...pronunciationAndPart] = headword.split('\n');
-                const part = pronunciationAndPart.pop();
-                const name = document.createElement('strong');
-                name.textContent = term;
-                const grammar = document.createElement('em');
-                grammar.textContent = part;
-                description.replaceChildren(name, '\n', ...pronunciationAndPart.map(line => line + '\n'), grammar);
-                paragraphs.forEach((text, index) => {
-                    description.append('\n\n');
-                    if (index === 1 || index === 2) {
-                        const label = document.createElement('strong');
-                        const labelEnd = text.indexOf(':') + 1;
-                        label.textContent = text.slice(0, labelEnd);
-                        description.append(label, text.slice(labelEnd));
-                    } else description.append(text);
-                });
-                const note = surprise[ar ? 'footnoteAr' : 'footnoteEn'];
-                if (note) {
-                    const footnote = document.createElement('small');
-                    const italic = document.createElement('i');
-                    italic.textContent = note;
-                    footnote.append(italic);
-                    description.append(document.createElement('br'), footnote);
-                }
-            }
+            document.getElementById('wheel-commitments').hidden = surprise.sectionId !== 3;
             const emphasisText = surprise[ar ? 'emphasisAr' : 'emphasisEn'];
             if (emphasisText) {
                 const lead = document.createElement('span');
@@ -283,7 +252,7 @@
                 afterword.textContent = surprise[ar ? 'afterwordAr' : 'afterwordEn'];
                 description.append(afterword);
             }
-            description.hidden = surprise.type !== 'text' && !descriptionText;
+            description.hidden = !descriptionText;
             surpriseView.dataset.sectionId = String(surprise.sectionId);
             const image = media.querySelector('img');
             if (image) image.alt = surprise[ar ? 'mediaTitleAr' : 'mediaTitleEn'] || surprise[ar ? 'titleAr' : 'titleEn'];
@@ -533,6 +502,13 @@
     ];
     const featured = root.querySelector('[data-current-loser]');
     const currentLoser = {
+        id: 'donald-trump-2026-12-25',
+        nameEn: 'Donald Trump',
+        nameAr: 'دونالد ترامب',
+        awardDate: '2026-12-25',
+        cardHtml: root.querySelector('#trump-week-card').innerHTML
+    };
+    const archivedBenGvir = {
         id: 'itamar-ben-gvir-2026-12-18',
         nameEn: 'Itamar Ben-Gvir',
         nameAr: 'إيتمار بن غفير',
@@ -703,7 +679,7 @@
     });
     // Keep one trophy per recipient, including consecutive award weeks.
     archivedKatz.awardDates = ['2026-11-27', '2026-12-04', '2026-12-11'];
-    previousLosers.unshift(archivedKatz);
+    previousLosers.unshift(archivedBenGvir, archivedKatz);
     const grid = root.querySelector('[data-trophy-grid]');
     const archive = root.querySelector('[data-archived-loser]');
     let activeTrophy = null;
@@ -928,7 +904,7 @@
             archive.replaceChildren();
         }
     });
-    if (ready(currentLoser)) renderCard(currentLoser, featured);
+    if (currentLoser.cardHtml || ready(currentLoser)) renderCard(currentLoser, featured);
     syncLanguage(root);
     new MutationObserver(() => syncLanguage(root)).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();
