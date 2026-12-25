@@ -1,887 +1,652 @@
-/* 
-   Author: Leslie Brockman
-   Date: 10-99-2026
-   Date modified: 10/29/2026
-*/
-:where(.leslie-page) main {
-display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+/* 1. Leslie Brockman | Created 2026-10-19 | Updated 2026-12-24
+   Leslie page, Phase 2. Load after styles2.css. */
+
+/* 2. American steampunk design variables */
+.leslie-page {
+    --liberty-navy: #172B40;
+    --deep-crimson: #94383D;
+    --aged-brass: #B88D4B;
+    --parchment: #E8DCC3;
+    --electric-violet: #8752C7;
+    --electric-blue: #36B9D6;
+    --industrial-charcoal: #20252C;
+    --warm-ivory: #F5EFE3;
+    --copper: #C58D64;
+    --brass-light: #E9C988;
+    --brass-metal: linear-gradient(105deg, #956732, var(--brass-light) 35%, var(--aged-brass) 70%, #DAAE6A);
+    --nameplate: linear-gradient(110deg, #C59A57, #F1D598 36%, #D5AC69 78%, #E9C988);
+    --electric-glow: 0 0 0 1px var(--electric-blue), 0 0 14px #36B9D666;
+    --brushed-metal: linear-gradient(125deg, #ffffff0d, transparent 30%, #10182026 76%, #ffffff08);
+    --rivet: radial-gradient(circle at 40% 35%, var(--warm-ivory), var(--aged-brass) 38%, #694721 56%, #101923 65%, transparent 72%);
+    --brass-edge: 1px solid var(--aged-brass);
+    --panel-depth: 0 12px 26px #0C18284D, inset 0 1px #ffffff20;
+    --card-depth: 0 3px 9px #0C182833;
+    --panel-radius-lg: 1rem;
+    --card-radius: .55rem;
+    --panel-space: clamp(1.25rem, 4vw, 3rem);
+    --section-gap: clamp(1.25rem, 3vw, 2.5rem);
+    --gallery-gap: 1.5rem;
+    --editorial-font: Georgia, "Times New Roman", serif;
+}
+
+/* 3. Page foundation and background. Keep the blueprint behind the page chrome. */
+body.leslie-page {
+    background-color: var(--liberty-navy);
+    background-image:
+        radial-gradient(ellipse at 50% 10rem, #F5EFE31A, transparent 48rem),
+        radial-gradient(ellipse at 0 18rem, #36B9D624, transparent 42rem),
+        radial-gradient(ellipse at 100% 42rem, #94383D42, transparent 46rem),
+        linear-gradient(#E8DCC309 1px, transparent 1px),
+        linear-gradient(90deg, #E8DCC309 1px, transparent 1px);
+    background-size: auto, auto, auto, 2rem 2rem, 2rem 2rem;
+}
+
+main.leslie-page,
+.leslie-page .leslie-collections {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--section-gap);
+}
+
+main.leslie-page {
+    max-width: 82.5rem;
+    margin-inline: auto;
+    padding: var(--section-gap) clamp(.65rem, 3vw, 2.5rem);
+    overflow-wrap: anywhere;
     text-align: center;
-    padding: 2.5rem 1.5rem;
-    min-height: calc(100vh - 300px);
+    color: var(--warm-ivory);
 }
 
-:where(.leslie-page) main img {
-max-width: 300px;
-    width: 100%;
-    margin-bottom: 2rem;
-    border-radius: 12px;
+/* 4. Typography. main.js switches the root language and the visible spans. */
+main.leslie-page :is(h2, h3, h4) {
+    font-family: var(--editorial-font);
+    line-height: 1.18;
+    text-wrap: balance;
 }
 
-:where(.leslie-page) main p {
-max-width: 600px;
-    font-size: 1.3rem;
-    line-height: 1.6;
+main.leslie-page h2 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(1.6rem, 3.6vw, 3rem);
+    color: var(--warm-ivory);
+    text-shadow: 0 2px 2px #10192366;
 }
 
-:where(.leslie-page) .image-gallery-section {
-border: 5px solid #000;
-    border-radius: 18px;
-    box-shadow: 0 10px 25px rgba(207, 17, 39, 0.55);
-    margin: 2.8rem auto;
+/* Newspaper rule with a crimson center and brass ends. */
+main.leslie-page h2::after {
+    content: "";
+    display: block;
+    width: min(12rem, 62%);
+    height: .32rem;
+    margin: .9rem auto 0;
+    background: linear-gradient(var(--deep-crimson), var(--deep-crimson)) center / 30% 100% no-repeat,
+                var(--brass-metal) center / 100% 1px no-repeat;
 }
 
-:where(.leslie-page) .gallery-card a {
-display: block;
-    width: 100%;
-    height: 100%;
+main.leslie-page p {
+    margin: 0;
+    font-size: clamp(1rem, .92rem + .4vw, 1.2rem);
+    line-height: 1.7;
+    text-indent: 0;
 }
 
-:where(.leslie-page) .gallery-card a img {
-width: 100%;
-    height: 100%;
-    object-fit: cover;
+main.leslie-page:lang(ar) {
+    direction: rtl;
 }
 
-:where(.leslie-page) h2 {
-text-align: center;
-    font-size: 2rem;
-    margin: 2rem auto 1rem;
-    max-width: 1200px;
-    padding: 0 1.5rem;
-    color: var(--dark);
+main.leslie-page :is(.lang-ar, .p-ar) {
+    direction: rtl;
+    font-family: var(--font-ar);
+    letter-spacing: normal;
+    line-height: 1.7;
 }
 
-:where(.leslie-page) main h2 {
-text-align: center;
-    font-size: 2rem;
-    margin: 2rem auto 1rem;
-    max-width: 1200px;
-    padding: 0 1.5rem;
-    color: var(--dark);
+.leslie-page :is(.civic-exhibit-label, .art-exhibit-label, .art-exhibit-footer,
+                 .playlist-marquee, .playlist-stage-label, .playlist-venue-footer) {
+    direction: ltr;
+    color: var(--brass-light);
+    font: 700 clamp(.75rem, .68rem + .25vw, .9rem)/1.6 var(--font-en);
+    text-transform: uppercase;
+    letter-spacing: .13em;
+    margin-bottom: 1rem;
 }
 
-.leslie-page main.leslie-page {
-max-width: 1320px;
-    margin: 0 auto;
-    padding: 2rem 0.85rem 2.5rem;
+.leslie-page :is(.art-exhibit-footer, .playlist-venue-footer) {
+    margin: 1.4rem 0 0;
 }
 
-.leslie-page .leslie-1,
-.leslie-page .leslie-3,
-.leslie-page .scroll-panels {
-max-width: 1240px;
-    margin: 2rem auto;
-    padding: clamp(1.5rem, 3vw, 2.5rem);
-    box-sizing: border-box;
-    border: 2px solid #303C22;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow:
-        inset 0 0 0 1px #303C22,
-        inset 0 0 0 4px #FFFFFF,
-        inset 0 0 0 7px #151515,
-        inset 0 0 0 10px #C9AA65,
-        inset 0 0 0 13px #A52A32;
+/* 5. Shared industrial panel components */
+.leslie-page :is(.leslie-1, .leslie-3, .scroll-panels, .artistic-outrage, .leslie-video-gallery-section) {
+    position: relative;
+    min-width: 0;
+    padding: var(--panel-space);
+    border: var(--brass-edge);
+    border-radius: var(--panel-radius-lg);
+    background: var(--brushed-metal), var(--panel-light, none), var(--panel-surface, var(--liberty-navy));
+    box-shadow: var(--panel-depth);
 }
 
-.leslie-page .leslie-1 {
-min-height: 120px;
+/* Two non-interactive rails carry the four corner fasteners. */
+.leslie-page :is(.leslie-1, .leslie-3, .scroll-panels, .artistic-outrage, .leslie-video-gallery-section)::before,
+.leslie-page :is(.leslie-1, .leslie-3, .scroll-panels, .artistic-outrage, .leslie-video-gallery-section)::after {
+    content: "";
+    position: absolute;
+    inset-inline: .55rem;
+    height: .65rem;
+    pointer-events: none;
+    background:
+        var(--rivet) left center / .65rem .65rem no-repeat,
+        var(--rivet) right center / .65rem .65rem no-repeat,
+        var(--brass-metal) left .9rem center / 5% 1px no-repeat,
+        var(--brass-metal) right .9rem center / 5% 1px no-repeat;
+}
+
+.leslie-page :is(.leslie-1, .leslie-3, .scroll-panels, .artistic-outrage, .leslie-video-gallery-section)::before {
+    top: .55rem;
+}
+
+.leslie-page :is(.leslie-1, .leslie-3, .scroll-panels, .artistic-outrage, .leslie-video-gallery-section)::after {
+    bottom: .55rem;
+}
+
+/* Override the shared fixed card and image dimensions only inside this page. */
+.leslie-page :is(.civic-gallery, .artistic-outrage > .scrollable-gallery) {
     display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 1rem;
+    align-items: flex-start;
+    gap: var(--gallery-gap);
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: .5rem .25rem 1rem;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
 }
 
-.leslie-page .leslie-1 > h2 {
-text-align: center;
+.leslie-page .gallery-card {
+    min-width: 0;
+    border: var(--brass-edge);
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-depth);
+    background: var(--warm-ivory);
+}
+
+.leslie-page :is(.civic-gallery, .artistic-outrage) .gallery-card {
+    flex: 0 0 var(--card-width, calc((100% - 2 * var(--gallery-gap)) / 3));
+}
+
+.leslie-page :is(.gallery-card, .leslie-1-media) img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+}
+
+/* 6. Personal introduction — headquarters */
+.leslie-page .leslie-1 {
+    --panel-light: radial-gradient(ellipse at 0 15%, #36B9D625, transparent 50%),
+                   radial-gradient(ellipse at 100% 85%, #94383D55, transparent 55%);
+    --button-background: var(--nameplate);
+    --button-hover-background: linear-gradient(110deg, #F8E2B2, #D5AC69, #F1D598);
+    --button-text: var(--liberty-navy);
+    --button-border: var(--brass-light);
+    --button-focus: var(--electric-blue);
+}
+
+/* The masthead ornament occupies its own row, even at high zoom. */
+.leslie-page .hq-ornament {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: .65rem;
+    pointer-events: none;
+}
+
+.leslie-page .hq-ornament::before,
+.leslie-page .hq-ornament::after {
+    content: "";
+    width: 2rem;
+    aspect-ratio: 1;
+    background: radial-gradient(circle, var(--aged-brass) 54%, transparent 56%),
+                repeating-conic-gradient(var(--brass-light) 0 14deg, transparent 14deg 30deg);
+    mask-image: radial-gradient(circle, transparent 24%, black 26% 69%, transparent 71%);
+    animation: leslie-gear 48s linear infinite;
+}
+
+.leslie-page .hq-ornament::after { animation-direction: reverse; }
+
+.leslie-page .hq-ornament span {
+    width: min(8rem, 35%);
+    height: .8rem;
+    background: radial-gradient(circle, var(--electric-blue) 2px, transparent 6px),
+                var(--brass-metal) center / 100% 1px no-repeat;
+}
+
+@keyframes leslie-gear {
+    to { transform: rotate(1turn); }
+}
+
+.leslie-page .leslie-1 h2 {
+    max-width: 28ch;
+    margin-inline: auto;
+    font-weight: 900;
+    letter-spacing: -.025em;
+}
+
+.leslie-page .sovereign-heading-emojis {
+    display: inline-block;
+    max-width: 100%;
+    margin-inline: .25em;
+    font-size: .75em;
+}
+
+.leslie-page .leslie-1 .site-button {
+    font-family: var(--editorial-font);
+    box-shadow: inset 0 1px #fff9, 0 3px #825728, var(--card-depth);
+}
+
+.leslie-page .leslie-1 .site-button:is(:hover, :focus-visible) {
+    box-shadow: var(--electric-glow);
 }
 
 .leslie-page .leslie-1 > .div-img {
-    display: block;
-    align-self: center;
-    max-width: 100%;
     width: auto;
-    height: auto;
+    margin: 0 auto var(--section-gap);
+    border: var(--brass-edge);
+    border-radius: var(--card-radius);
 }
 
 .leslie-page .leslie-1-row {
     display: flex;
+    justify-content: center;
+    gap: var(--gallery-gap);
     align-items: center;
-    gap: 1rem;
-    width: 100%;
-    min-width: 0;
 }
 
 .leslie-page .leslie-1-media {
-flex: 0 0 clamp(240px, 30vw, 320px);
-    padding: 0;
-    border: 0;
-    box-shadow: none;
+    flex: 0 0 clamp(15rem, 30vw, 20rem);
+    padding: .55rem;
+    border-radius: var(--card-radius);
+    background: var(--brass-metal);
+    box-shadow: inset 0 2px #FFF5D3AA, 0 4px #76532D, var(--panel-depth);
 }
 
-.leslie-page .leslie-1-media img {
-display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    min-height: 0;
+.leslie-page .leslie-1-bio {
+    flex: 1;
+    min-width: 0;
+    max-width: 60ch;
+    text-align: start;
+}
+
+.leslie-page .leslie-1 > div:last-child {
+    margin-top: var(--gallery-gap);
+    text-align: center;
+}
+
+/* 7. Civic research galleries — independent archive drawers */
+.leslie-page .leslie-3 {
+    --panel-surface: var(--industrial-charcoal);
+    --panel-light: linear-gradient(var(--liberty-navy), transparent 20rem);
+}
+
+.leslie-page .civic-gallery-group {
+    min-width: 0;
+    margin-top: var(--gallery-gap);
+    padding: clamp(.6rem, 2vw, 1.5rem);
+    border-radius: var(--card-radius);
+    background: var(--brushed-metal), linear-gradient(120deg, var(--warm-ivory), var(--parchment));
+    color: var(--industrial-charcoal);
+    box-shadow: inset 4px 0 var(--deep-crimson), var(--card-depth);
+}
+
+/* Keep native disclosure semantics. The chevron points down or up in either language. */
+.leslie-page :is(.civic-gallery-group, .scroll-panel) > summary {
+    list-style: none;
+    cursor: pointer;
+    border-radius: .3rem;
+    transition: box-shadow .2s ease;
+}
+
+.leslie-page summary::-webkit-details-marker { display: none; }
+
+.leslie-page .civic-gallery-group summary,
+.leslie-page .paper-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+    padding: .7rem 1rem;
+    color: var(--liberty-navy);
+    background: var(--brushed-metal), var(--nameplate);
+    border: var(--brass-edge);
+    box-shadow: inset 0 1px #FFF6D9, 0 2px 4px #20252C26;
+}
+
+.leslie-page .civic-gallery-group h3 {
     margin: 0;
-    padding: 0;
-    object-fit: contain;
+    flex: 1;
+    min-width: 0;
+    font-size: clamp(1.15rem, 2vw, 1.55rem);
+}
+
+.leslie-page .civic-gallery-group summary::before {
+    content: "";
+    width: .7rem;
+    height: .7rem;
+    background: var(--rivet);
+    flex: none;
+}
+
+.leslie-page .civic-gallery-group[open] summary::before {
+    background: var(--electric-blue);
+    border: 2px solid var(--liberty-navy);
+    border-radius: 50%;
+    box-shadow: 0 0 6px var(--electric-blue);
+}
+
+.leslie-page .civic-gallery-group summary::after,
+.leslie-page .paper-action::after {
+    content: "";
+    flex: none;
+    width: .55rem;
+    height: .55rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.leslie-page .civic-gallery-group[open] summary::after,
+.leslie-page .scroll-panel[open] .paper-action::after {
+    transform: rotate(225deg);
+}
+
+.leslie-page .civic-gallery-group .civic-gallery {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: var(--brass-edge);
+    scrollbar-color: var(--aged-brass) var(--liberty-navy);
+}
+
+.leslie-page .civic-gallery:is(:hover, :focus-visible) {
+    scrollbar-color: var(--electric-blue) var(--liberty-navy);
+}
+
+.leslie-page .civic-gallery::-webkit-scrollbar { height: .7rem; }
+.leslie-page .civic-gallery::-webkit-scrollbar-track { background: var(--liberty-navy); }
+.leslie-page .civic-gallery::-webkit-scrollbar-thumb { background: var(--brass-metal); }
+.leslie-page .civic-gallery::-webkit-scrollbar-thumb:hover { background: var(--electric-blue); }
+
+.leslie-page .civic-gallery .gallery-card {
     border: 0;
     border-radius: 0;
     box-shadow: none;
 }
 
-.leslie-page .leslie-1-bio {
-flex: 1;
-    min-width: 0;
-    border: 3px solid #000;
-    border-radius: 12px;
-    padding: 1rem;
-    background: #fff;
-    box-shadow: 0 4px 12px rgba(207, 17, 39, 0.25);
+.leslie-page .charity-source-links {
     display: flex;
-    align-items: center;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: .6rem;
+    margin-top: 1rem;
+}
+
+.leslie-page .charity-source-links a {
+    padding: .35rem .9rem;
+    border: var(--brass-edge);
+    border-radius: var(--card-radius);
+    background: var(--liberty-navy);
+    color: var(--brass-light);
+    font-size: .9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.leslie-page .charity-source-links a:hover,
+.leslie-page .civic-gallery-group summary:hover,
+.leslie-page .scroll-panel summary:hover .paper-action {
+    box-shadow: var(--electric-glow);
+}
+
+/* 8. Civic engagement paper — use the page scroll for the entire document. */
+.leslie-page .scroll-panels {
+    --panel-light: var(--brass-metal);
+    padding: clamp(1.4rem, 3vw, 2rem);
+}
+
+.leslie-page .scroll-panel {
+    background: repeating-linear-gradient(4deg, #77451405 0 1px, transparent 1px 4px),
+                radial-gradient(ellipse, var(--warm-ivory), var(--parchment) 85%);
+    color: var(--industrial-charcoal);
+    border: 1px solid #76532D;
+    border-radius: var(--card-radius);
+    box-shadow: inset 0 0 2rem #88562020, var(--card-depth);
+}
+
+.leslie-page .scroll-panel summary {
+    padding: clamp(1rem, 4vw, 3rem);
+}
+
+.leslie-page .scroll-panel h3 {
+    margin: 0 auto;
+    max-width: 38ch;
+    font-size: clamp(1.35rem, 2.5vw, 2rem);
+    color: var(--liberty-navy);
+}
+
+.leslie-page .paper-action {
+    width: fit-content;
+    max-width: 100%;
+    margin: 1.25rem auto 0;
+    font-size: 1rem;
+    border-radius: .3rem;
+    transition: box-shadow .2s ease;
+}
+
+.leslie-page .scroll-panel-body {
+    padding: 0 clamp(1rem, 4vw, 3rem) 2rem;
+    font-family: var(--editorial-font);
+    text-align: start;
+}
+
+.leslie-page .scroll-panel-body p {
+    max-width: 68ch;
+    margin: 0 auto 1em;
+    text-indent: 1.5em;
+    line-height: 1.8;
+}
+
+.leslie-page .paper-header {
     text-align: center;
+    margin-bottom: 2em;
+    padding-bottom: 1rem;
+    border-bottom: 3px double var(--aged-brass);
 }
 
-.leslie-page .leslie-1-bio p {
-margin: 0;
-    line-height: 1.65;
+.leslie-page .paper-header p {
+    margin: .25em auto;
+    text-indent: 0;
 }
 
-.leslie-page .leslie-3 h2,
-.leslie-page .image-gallery-section h2,
-.leslie-page .scroll-panel h2,
-.leslie-page .scroll-panel h3,
-.leslie-page .scroll-panel h4 {
-text-align: center;
+.leslie-page .paper-header + p {
+    text-indent: 2em;
 }
 
-.leslie-page .image-gallery-section {
-margin: 1.5rem auto;
-    padding: 1rem 0.85rem 1.15rem;
-    border: 3px solid #000;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow: 0 7px 18px rgba(0, 151, 54, 0.26);
+.leslie-page .references {
+    margin-top: 3em;
 }
 
-.leslie-page .image-gallery-scroll {
-display: flex;
-    gap: 1rem;
-    overflow-x: auto;
-    overflow-y: hidden;
-    padding: 0.8rem;
-    scroll-behavior: smooth;
-    scrollbar-width: thin;
-    scrollbar-color: var(--primary-green) transparent;
+.leslie-page .references h4 {
+    text-align: center;
+    margin-bottom: 1em;
+    font-size: 1.4rem;
+    color: var(--deep-crimson);
 }
 
-.leslie-page .image-gallery-scroll::-webkit-scrollbar {
-height: 10px;
+.leslie-page .references p {
+    padding-inline-start: 1.5em;
+    text-indent: -1.5em;
 }
 
-.leslie-page .image-gallery-scroll::-webkit-scrollbar-thumb {
-background: var(--primary-green);
-    border-radius: 10px;
+/* 9. Artistic Outrage */
+.leslie-page .artistic-outrage {
+    --panel-surface: var(--industrial-charcoal);
+    --panel-light: radial-gradient(ellipse at 50% 0, #8752C747, transparent 75%);
+    border-color: var(--copper);
+    --track-color: var(--brass-light);
 }
 
-.leslie-page .image-gallery-scroll::-webkit-scrollbar-track {
-background: transparent;
+.leslie-page .artistic-outrage .gallery-card {
+    padding: .45rem;
+    background: var(--industrial-charcoal);
+    border-color: var(--copper);
+    transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.leslie-page .image-gallery-scroll img {
-flex: 0 0 calc((100% - 2rem) / 3);
-    width: calc((100% - 2rem) / 3);
-    height: 360px;
-    object-fit: cover;
-    border: none;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 151, 54, 0.35);
+.leslie-page .artistic-outrage .gallery-card p {
+    padding: .75rem .35rem .3rem;
+    font-size: 1rem;
 }
 
-.leslie-page .scrollable-gallery {
-padding: 0.8rem;
-    border: none;
+/* 10. Playlist and video components */
+.leslie-page .leslie-video-gallery-section {
+    --panel-space: clamp(1.25rem, 2.5vw, 2rem);
+    --panel-light: radial-gradient(ellipse at 50% 0, #36B9D629, transparent 65%);
 }
 
-.leslie-page .gallery-card {
-flex: 0 0 calc((100% - 2rem) / 3);
-    width: calc((100% - 2rem) / 3);
-    border: none;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 151, 54, 0.35);
-}
-
-.leslie-page .gallery-card img {
-width: 100%;
-    height: 100%;
-    max-height: 400px;
-    object-fit: contain;
-    border: none;
-    background: #fff;
+.leslie-page .playlist-notes {
+    color: var(--electric-blue);
+    font-size: 1.25em;
 }
 
 .leslie-page .leslie-video-gallery {
-scroll-snap-type: x mandatory;
-    align-items: flex-start;
+    --video-gap: .875rem;
+    --video-columns: 3;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--video-gap);
+    max-width: 62rem;
+    padding: .75rem;
+    margin: 0 auto;
+    overflow: visible;
+    border: var(--brass-edge);
+    background: linear-gradient(180deg, var(--deep-crimson), #542734);
+    box-shadow: var(--card-depth);
 }
 
-.leslie-page .leslie-video-gallery .video-card {
-aspect-ratio: 16 / 9;
-    background: #000;
-    scroll-snap-align: start;
+/* Fixed row fractions keep the final pair centered at the same size. */
+.leslie-page .video-card {
+    flex: 0 0 calc((100% + var(--video-gap)) / var(--video-columns) - var(--video-gap));
+    background: var(--liberty-navy);
 }
 
-.leslie-page .leslie-video-gallery .video-card iframe {
-display: block;
+.leslie-page .video-card iframe {
+    display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
     border: 0;
 }
 
-.leslie-page .scroll-panels {
-display: grid;
-    gap: 1.2rem;
+/* 11. Accessibility and interaction states */
+.leslie-page .artistic-outrage .scrollable-gallery {
+    scrollbar-color: var(--track-color, var(--deep-crimson)) transparent;
 }
 
-.leslie-page .scroll-panel {
-border: 0;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow: 0 6px 16px rgba(207, 17, 39, 0.35);
+.leslie-page .artistic-outrage .scrollable-gallery::-webkit-scrollbar-thumb {
+    background: var(--copper);
 }
 
-.leslie-page .scroll-panel-body {
-max-height: 72vh;
-    overflow: auto;
-    padding: 1rem;
-    scrollbar-width: thin;
-    scrollbar-color: var(--primary-green) transparent;
+main.leslie-page :focus-visible,
+.leslie-page .video-card:focus-within {
+    outline: 3px solid var(--electric-blue);
+    outline-offset: 3px;
 }
 
+.leslie-page :is(.civic-gallery, .scroll-panel summary):focus-visible {
+    outline-color: var(--deep-crimson);
+    outline-offset: -3px;
+}
+
+.leslie-page :is(.civic-gallery-group summary, .charity-source-links a):focus-visible {
+    outline-color: var(--deep-crimson);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .leslie-page .artistic-outrage .gallery-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 4px 12px #10192366, 0 0 0 2px var(--electric-violet);
+    }
+}
+
+/* 12. Responsive layouts */
 @media (min-width: 1600px) {
-.leslie-page main.leslie-page {
-max-width: 1440px;
+    main.leslie-page { max-width: 90rem; }
 }
 
-:where(.leslie-page) main p {
-font-size: 1.35rem;
-            max-width: 720px;
+@media (max-width: 1199px) {
+    .leslie-page .leslie-video-gallery {
+        --video-columns: 2;
+        width: 78%;
+        min-width: min(100%, 37rem);
+        max-width: 41rem;
+    }
 }
 
-:where(.leslie-page) .gallery-card {
-flex-basis: 340px;
-}
-}
-
-@media (min-width: 992px) and (max-width: 1199px) {
-.leslie-page main.leslie-page {
-padding-left: 0.85rem;
-            padding-right: 0.85rem;
-}
-
-:where(.leslie-page) .gallery-card {
-flex-basis: 280px;
-}
-}
-
-@media (min-width: 769px) and (max-width: 991px) {
-:where(.leslie-page) .gallery-card {
-flex: 0 0 280px;
-            width: 280px;
-}
-}
-
-/* Stack the biography at tablet widths; retain the section's 1rem gap. */
 @media (max-width: 991px) {
-.leslie-page .leslie-1-row {
-flex-direction: column;
-}
+    .leslie-page .leslie-1-row { flex-direction: column; }
 
-.leslie-page .leslie-1-media {
-flex: none;
-    width: min(100%, 320px);
-    align-self: center;
-}
+    .leslie-page .leslie-1-media {
+        flex: none;
+        width: min(100%, 20rem);
+    }
 
-.leslie-page .leslie-1-bio {
-width: 100%;
-}
+    .leslie-page .leslie-1-bio { width: 100%; }
+    .leslie-page .artistic-outrage { --card-width: calc((100% - var(--gallery-gap)) / 2); }
 }
 
 @media (max-width: 768px) {
-:where(.leslie-page) main {
-min-height: auto;
-            padding: 1.5rem 0.85rem;
-}
+    .leslie-page { --gallery-gap: 1rem; }
+    .leslie-page .civic-gallery { --card-width: 100%; }
+    .leslie-page .artistic-outrage { --card-width: 90%; }
 
-:where(.leslie-page) main p {
-max-width: 100%;
-            font-size: 1.05rem;
-            line-height: 1.55;
-}
-
-:where(.leslie-page) .scrollable-gallery {
-gap: 1rem;
-            padding: 1rem;
-            margin: 1.5rem auto;
-}
-
-:where(.leslie-page) .gallery-card {
-flex: 0 0 250px;
-}
-
-:where(.leslie-page) .gallery-card img {
-height: 250px;
-}
-
-:where(.leslie-page) main h2 {
-font-size: 1.5rem;
-            margin: 1.5rem auto 0.75rem;
-            padding: 0 1rem;
-}
-
-.leslie-page main.leslie-page {
-padding: 1.2rem 0.5rem 1.8rem;
-}
-
-.leslie-page .leslie-1,
-.leslie-page .leslie-3,
-.leslie-page .scroll-panels,
-.leslie-page .image-gallery-section {
-margin: 1.25rem auto;
-}
-
-.leslie-page .image-gallery-section {
-padding: 0.75rem 0.55rem 0.9rem;
-}
-
-.leslie-page .image-gallery-scroll img,
-.leslie-page .gallery-card {
-flex: 0 0 100%;
-            width: 100%;
-}
-
-:where(.leslie-page) .image-gallery-section,
-:where(.leslie-page) .scrollable-gallery {
-width: 100%;
-            max-width: 100%;
-}
-
-:where(.leslie-page) .scrollable-gallery {
-padding-left: 0.5rem;
-            padding-right: 0.5rem;
-}
-
-:where(.leslie-page) .gallery-card {
-flex: 0 0 clamp(220px, 75vw, 320px);
-}
-
-:where(.leslie-page) .gallery-card img {
-height: auto;
-            aspect-ratio: 4 / 3;
-            object-fit: contain;
-            background: #fff;
-}
-}
-
-@media (min-width: 576px) and (max-width: 768px) {
-:where(.leslie-page) main p {
-font-size: 1rem;
-}
-
-:where(.leslie-page) .gallery-card {
-flex-basis: 250px;
-            width: 250px;
-}
-
-.leslie-page .image-gallery-scroll img,
-.leslie-page .gallery-card {
-flex-basis: 100%;
-            width: 100%;
-}
-}
-
-@media (max-width: 480px) {
-:where(.leslie-page) main p {
-font-size: 0.98rem;
-            line-height: 1.5;
-}
-
-.leslie-page .image-gallery-scroll img,
-.leslie-page .gallery-card {
-flex: 0 0 100%;
-            width: 100%;
-}
-
-.leslie-page .scroll-panel-body {
-max-height: 68vh;
-}
-
-:where(.leslie-page) .gallery-card {
-flex: 0 0 82vw;
-}
-}
-
-@media (min-width: 420px) and (max-width: 575px) {
-:where(.leslie-page) .gallery-card {
-flex-basis: 82vw;
-            width: 82vw;
-}
-
-.leslie-page .image-gallery-scroll img,
-.leslie-page .gallery-card {
-flex-basis: 100%;
-            width: 100%;
-}
-}
-
-@media (max-width: 359px) {
-.leslie-page .leslie-1,
-.leslie-page .leslie-3,
-.leslie-page .scroll-panels {
-margin: 0.9rem auto;
-}
-
-:where(.leslie-page) .gallery-card {
-flex-basis: 88vw;
-            width: 88vw;
-}
-
-.leslie-page .image-gallery-scroll img,
-.leslie-page .gallery-card {
-flex-basis: 100%;
-            width: 100%;
-}
-}
-
-/* Keep the shared mobile control above the positioned title. */
-@media (max-width: 768px) {
+    /* Keep the shared menu control above the positioned title. */
     .leslie-page .site-header[data-global-chrome] .menu-toggle {
         position: relative;
         z-index: 1;
     }
 }
 
-/* Body only: retain the existing white reading panels and main canvas. */
-body.leslie-page { background-color: #D9E2CE; }
-/* Allow text and scrolling galleries to shrink within their reading panels. */
-.leslie-page :is(.leslie-1-media, .leslie-1-bio, .leslie-1, .leslie-3, .scroll-panels, .scroll-panel, .scroll-panel-body, .image-gallery-section, .image-gallery-scroll, .scrollable-gallery) { min-width: 0; max-width: 100%; }
-.leslie-page main.leslie-page { overflow-wrap: anywhere; }
-.leslie-page :is(.lang-ar, .p-ar, .h2-ar, .h3-ar) { direction: rtl; }
-@media (max-width: 768px) {
-    .leslie-page .image-gallery-scroll img { max-width: 100%; }
-    .leslie-page .leslie-1-media img { height: auto; min-height: 0; }
-}
-
-/* Civic galleries share one frame-free track and natural-ratio image cards. */
-.leslie-page .civic-gallery-group {
-    min-width: 0;
-    margin: 1.5rem 0;
-}
-
-.leslie-page .civic-gallery-group > h3 {
-    margin: 0 0 1rem;
-    text-align: center;
-    font-size: 1.5rem;
-    color: var(--dark);
-}
-
-.leslie-page .civic-gallery {
-    display: flex;
-    align-items: flex-start;
-    gap: 1.5rem;
-    width: 100%;
-    min-width: 0;
-    padding: 0.8rem;
-    margin: 0;
-    border: 0;
-    border-radius: 12px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-behavior: smooth;
-    box-shadow: 0 10px 25px rgba(207, 17, 39, 0.55);
-    scrollbar-width: thin;
-    scrollbar-color: var(--primary-green) transparent;
-}
-
-.leslie-page .civic-gallery > .gallery-card {
-    flex: 0 0 calc((100% - 3rem) / 3);
-    width: calc((100% - 3rem) / 3);
-    min-width: 0;
-    border: 0;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 151, 54, 0.35);
-}
-
-.leslie-page .civic-gallery > .gallery-card img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    max-height: none;
-    margin: 0;
-    border: 0;
-    border-radius: 12px;
-    aspect-ratio: auto;
-    object-fit: contain;
-    box-shadow: none;
-}
-
-.leslie-page .leslie-collections {
-    width: 100%;
-    max-width: 1240px;
-    min-width: 0;
-}
-
-@media (max-width: 768px) {
-    .leslie-page .civic-gallery { gap: 1rem; }
-    .leslie-page .civic-gallery > .gallery-card {
-        flex-basis: 100%;
-        width: 100%;
+@media (max-width: 699px) {
+    .leslie-page .leslie-video-gallery {
+        --video-columns: 1;
+        width: 80%;
+        min-width: min(100%, 18rem);
+        max-width: 21rem;
+        padding: .5rem;
     }
 }
 
-/* Civic discussion: a dark research exhibition with isolated styling. */
-.leslie-page .leslie-3 {
-    background-color: #191C17;
-    color: #F2E9D6;
-    border-radius: 18px;
-    margin: 1.5rem auto;
-    padding: clamp(1.25rem, 4vw, 3rem);
-}
-
-.leslie-page .leslie-3 > .civic-exhibit-label {
-    max-width: none;
-    margin: 0 auto 1rem;
-    color: #D8AE49;
-    font-size: 0.8rem;
-    line-height: 1.6;
-    letter-spacing: 0.1em;
-    text-align: center;
-}
-
-.leslie-page .leslie-3 > h2 {
-    background: transparent;
-    color: #F2E9D6;
-    margin: 0 auto 1.5rem;
-    padding: 0;
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-    text-align: center;
-}
-
-.leslie-page .leslie-3 > h2::after {
-    content: "";
-    display: block;
-    width: 3.5rem;
-    height: 3px;
-    margin: 1rem auto 0;
-    background: #A72D35;
-}
-
-.leslie-page .leslie-3 > .civic-gallery-group {
-    background: #34352C;
-    color: #F2E9D6;
-    border-radius: 12px;
-    padding: clamp(0.75rem, 2vw, 1.5rem);
-    margin: 1.5rem 0;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-}
-
-.leslie-page .leslie-3 .civic-gallery-group > h3 {
-    color: #F2E9D6;
-}
-
-.leslie-page .leslie-3 .civic-gallery {
-    box-shadow: none;
-    scrollbar-color: #D8AE49 #34352C;
-}
-
-.leslie-page .leslie-3 .civic-gallery > .gallery-card {
-    background: #22251F;
-    border: 1px solid #D8AE49;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(216, 174, 73, 0.16);
-}
-
-.leslie-page .leslie-3 .civic-gallery > .gallery-card img {
-    background: transparent;
-    border-radius: 8px;
-}
-
-/* Artistic Outrage: an independent dark exhibition beneath the paper. */
-.leslie-page .artistic-outrage {
-    background: #191C17;
-    color: #F2E9D6;
-    padding: clamp(1.25rem, 4vw, 3rem);
-    border: 0;
-    border-radius: 18px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
-    min-width: 0;
-}
-
-.leslie-page .artistic-outrage > h2 {
-    color: #F2E9D6;
-    margin: 0 auto 1.5rem;
-    padding: 0;
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-    text-align: center;
-}
-
-.leslie-page .artistic-outrage > h2::after {
-    content: "";
-    display: block;
-    width: 3.5rem;
-    height: 3px;
-    margin: 1rem auto 0;
-    background: #A72D35;
-}
-
-.leslie-page .artistic-outrage > .art-exhibit-label,
-.leslie-page .artistic-outrage > .art-exhibit-footer {
-    max-width: none;
-    margin: 0 auto 1rem;
-    color: #D8AE49;
-    font-size: 0.8rem;
-    line-height: 1.6;
-    letter-spacing: 0.12em;
-    text-align: center;
-}
-
-.leslie-page .artistic-outrage > .art-exhibit-footer {
-    margin: 1.5rem auto 0;
-    color: #BBA66D;
-}
-
-.leslie-page .artistic-outrage > .scrollable-gallery {
-    display: flex;
-    align-items: flex-start;
-    gap: 1.5rem;
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    margin: 0;
-    padding: 1rem;
-    border: 0;
-    background: transparent;
-    box-shadow: none;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scrollbar-color: #D8AE49 #191C17;
-}
-
-.leslie-page .artistic-outrage .gallery-card {
-    flex: 0 0 calc((100% - 3rem) / 3);
-    width: calc((100% - 3rem) / 3);
-    min-width: 0;
-    padding: 0.5rem;
-    border: 1px solid #D8AE49;
-    border-radius: 10px;
-    background: #191C17;
-    box-shadow: 0 3px 12px rgba(216, 174, 73, 0.16);
-    transition: transform 180ms ease, box-shadow 180ms ease;
-}
-
-.leslie-page .artistic-outrage .gallery-card img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    max-height: none;
-    margin: 0;
-    border: 0;
-    border-radius: 4px;
-    background: transparent;
-    box-shadow: none;
-    object-fit: contain;
-    aspect-ratio: auto;
-}
-
-.leslie-page .artistic-outrage :focus-visible {
-    outline: 2px solid #D8AE49;
-    outline-offset: 3px;
-}
-
-.leslie-page .artistic-outrage .scrollable-gallery::-webkit-scrollbar-thumb {
-    background: #D8AE49;
-}
-
-@media (max-width: 991px) {
-    .leslie-page .artistic-outrage .gallery-card {
-        flex-basis: calc((100% - 1.5rem) / 2);
-        width: calc((100% - 1.5rem) / 2);
-    }
-}
-
-@media (max-width: 768px) {
-    .leslie-page .artistic-outrage > .scrollable-gallery { gap: 1rem; }
-    .leslie-page .artistic-outrage .gallery-card {
-        flex-basis: 90%;
-        width: 90%;
-    }
-}
-
-@media (hover: hover) and (pointer: fine) {
-    .leslie-page .artistic-outrage .gallery-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 7px 18px rgba(216, 174, 73, 0.35);
-    }
-}
-
+/* 13. Reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
+    .leslie-page :is(.civic-gallery, .scrollable-gallery) {
+        scroll-behavior: auto;
+    }
+
+    .leslie-page .hq-ornament::before,
+    .leslie-page .hq-ornament::after {
+        animation: none;
+    }
+
+    .leslie-page :is(.leslie-1 .site-button, .paper-action, .civic-gallery-group > summary, .scroll-panel > summary),
     .leslie-page .artistic-outrage .gallery-card,
     .leslie-page .artistic-outrage .gallery-card:hover {
         transition: none;
         transform: none;
     }
-    .leslie-page .artistic-outrage > .scrollable-gallery { scroll-behavior: auto; }
-}
-
-/* Playlist venue: isolated from the adjacent artwork exhibition. */
-.leslie-page .leslie-video-gallery-section {
-    width: 100%;
-    min-width: 0;
-    margin: 1.5rem auto;
-    padding: clamp(1.25rem, 4vw, 3rem);
-    background: #191C17;
-    color: #F2E9D6;
-    border-radius: 18px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
-}
-
-.leslie-page .leslie-video-gallery-section > h2 {
-    margin: 0 auto 1.5rem;
-    padding: 0;
-    color: #F2E9D6;
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-    text-align: center;
-}
-
-.leslie-page .leslie-video-gallery-section > h2::after {
-    content: "";
-    display: block;
-    width: 3.5rem;
-    height: 3px;
-    margin: 1rem auto 0;
-    background: #A72D35;
-}
-
-.leslie-page .leslie-video-gallery-section > :is(.playlist-marquee, .playlist-stage-label, .playlist-venue-footer) {
-    max-width: none;
-    margin: 0 auto 1rem;
-    color: #BBA66D;
-    font-size: 0.8rem;
-    line-height: 1.6;
-    letter-spacing: 0.1em;
-    text-align: center;
-}
-
-.leslie-page .leslie-video-gallery-section .playlist-notes {
-    color: #D8AE49;
-    font-size: 1.25em;
-}
-
-.leslie-page .leslie-video-gallery-section > .playlist-venue-footer {
-    margin: 1.5rem auto 0;
-}
-
-.leslie-page .leslie-video-gallery-section > .leslie-video-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
-    gap: 1.5rem;
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    margin: 0;
-    padding: clamp(0.75rem, 2vw, 1.5rem);
-    border: 0;
-    border-radius: 12px;
-    background-color: #421F25;
-    box-shadow: 0 8px 24px rgba(167, 45, 53, 0.25);
-    scroll-snap-type: none;
-}
-
-.leslie-page .leslie-video-gallery-section .video-card {
-    width: 100%;
-    min-width: 0;
-    aspect-ratio: auto;
-    background: #191C17;
-    border: 1px solid #D8AE49;
-    border-radius: 8px;
-    box-shadow: 0 3px 12px rgba(216, 174, 73, 0.16);
-}
-
-.leslie-page .leslie-video-gallery-section .video-card iframe {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    border: 0;
-}
-
-.leslie-page .leslie-video-gallery-section :focus-visible {
-    outline: 2px solid #D8AE49;
-    outline-offset: 3px;
-}
-
-@media (min-width: 1600px) {
-    .leslie-page .leslie-video-gallery-section > .leslie-video-gallery {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 768px) {
-    .leslie-page .leslie-video-gallery-section > .leslie-video-gallery {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 1rem;
-    }
-}
-
-/* Top introduction: coordinate with the dark exhibitions below. */
-.leslie-page .leslie-1 {
-    background-color: #191C17;
-    color: #F2E9D6;
-    border-radius: 18px;
-    margin: 1.5rem auto;
-    padding: clamp(1.25rem, 4vw, 3rem);
-}
-
-.leslie-page .leslie-1 > h2 {
-    color: #F2E9D6;
-    margin: 0 auto 1rem;
-    padding: 0;
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-}
-
-.leslie-page .leslie-1 > h2::after {
-    content: "";
-    display: block;
-    width: 3.5rem;
-    height: 3px;
-    margin: 1rem auto 0;
-    background: #A72D35;
-}
-
-.leslie-page .leslie-1 .leslie-1-bio {
-    background: #34352C;
-    color: #F2E9D6;
-    box-shadow: 0 4px 14px rgba(216, 174, 73, 0.12);
-}
-
-.leslie-page .leslie-1 .site-button {
-    --button-background: #34352C;
-    --button-text: #F2E9D6;
-    --button-border: #D8AE49;
-    --button-hover-background: #A72D35;
-    --button-focus: #D8AE49;
-    box-shadow: 0 3px 12px rgba(216, 174, 73, 0.16);
 }
