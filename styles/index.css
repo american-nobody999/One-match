@@ -417,6 +417,45 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
 }
 
 /* Telegraph receiver and framed portrait */
+/* David floats in the unused part of the telegraph / portrait row. */
+.headquarters .hq-david {
+    overflow: visible;
+    position: absolute;
+    display: block;
+    width: auto;
+    aspect-ratio: 228 / 170;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    user-select: none;
+}
+.headquarters .david-optics {
+    transform-origin: 71px 54.5px;
+    filter: drop-shadow(0 0 4px #47eaff);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .headquarters .david-salute {
+        transform-origin: 99px 100px;
+        animation: hq-salute 2.4s ease-in-out infinite alternate;
+    }
+    .headquarters .david-pennant {
+        transform-origin: 150px 37px;
+        animation: hq-ripple 1.2s ease-in-out infinite alternate;
+    }
+    .headquarters .david-optics { animation: hq-blink 5.6s ease-in-out infinite; }
+}
+@keyframes hq-salute {
+    from { transform: rotate(-4deg); }
+    to { transform: rotate(6deg); }
+}
+@keyframes hq-ripple {
+    from { transform: skewY(-4deg) scaleX(.93); }
+    to { transform: skewY(5deg); }
+}
+@keyframes hq-blink {
+    0%, 92%, 96%, 100% { transform: scaleY(1); }
+    94% { transform: scaleY(.08); }
+}
+
 .headquarters .telegraph { grid-column: 1; }
 .headquarters .portrait { grid-column: 2; --surface: var(--wood); }
 .headquarters .telegram i { margin-inline-end: .8rem; }
@@ -956,6 +995,7 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
 
 @media (max-width: 960px) {
     .headquarters :is(.telegraph,.portrait) { grid-column: 1 / -1; }
+    .headquarters .hq-david { display: none; }
 }
 @media (max-width: 700px) {
     .headquarters :is(.press-bed,.hero-story,.weekly-dispatch-feature) { grid-template-columns: minmax(0, 1fr); }
