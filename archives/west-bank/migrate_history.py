@@ -62,6 +62,8 @@ def validate(row, regions):
             raise ValueError("Expected a source object")
         require_text(source, "labelEn")
         require_text(source, "labelAr")
+        if "url" in source and source["url"] is None:
+            continue
         url = require_text(source, "url")
         parts = urlsplit(url)
         if parts.scheme not in ("https", "http") or not parts.hostname or re.search(r"\s", url):
