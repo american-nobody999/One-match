@@ -1,6 +1,6 @@
 "use strict";
-//author: Leslie Borkcman
-// Date: 11-18-2026
+//author: Leslie Brockman
+// Date Modified: 12-25-2026
 // Shared report selection/presentation for the explorer and these archive pages only.
 (() => {
     const communities = window.WEST_BANK_COMMUNITIES || [];
@@ -189,8 +189,8 @@
             const links = document.createElement('ul');
             for (const source of update.sources) {
                 const item = document.createElement('li');
-                const link = element('a', source.labelEn, source.labelAr);
-                link.href = source.url;
+                const link = element(source.url ? 'a' : 'span', source.labelEn, source.labelAr);
+                if (source.url) link.href = source.url;
                 item.append(link);
                 links.append(item);
             }
