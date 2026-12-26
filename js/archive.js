@@ -236,7 +236,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     function parseMonth(source, series, month, url) {
         if (/<!doctype|<\/?(?:html|head|body)(?:\s|\/?>)/i.test(source)) throw new Error('Expected HTML fragments only.');
         const parsed = new DOMParser().parseFromString(source, 'text/html');
-        const tags = new Set(['ARTICLE', 'H2', 'H3', 'H4', 'H5', 'H6', 'TIME', 'DIV', 'SPAN', 'P', 'UL', 'OL', 'LI', 'A', 'STRONG', 'EM', 'B', 'I', 'U', 'S', 'BLOCKQUOTE', 'BR', 'HR', 'CODE', 'PRE', 'DL', 'DT', 'DD', 'SUP', 'SUB', 'CITE', 'ABBR', 'IMG', 'SECTION', 'IFRAME', 'FIGURE']);
+        const tags = new Set(['ARTICLE', 'H2', 'H3', 'H4', 'H5', 'H6', 'TIME', 'DIV', 'SPAN', 'BDI', 'P', 'UL', 'OL', 'LI', 'A', 'STRONG', 'EM', 'B', 'I', 'U', 'S', 'BLOCKQUOTE', 'BR', 'HR', 'CODE', 'PRE', 'DL', 'DT', 'DD', 'SUP', 'SUB', 'CITE', 'ABBR', 'IMG', 'SECTION', 'IFRAME', 'FIGURE']);
         const attributes = new Set(['class', 'id', 'lang', 'dir', 'datetime', 'href', 'title', 'rel', 'target', 'start', 'type', 'value', 'data-entry-date', 'data-demo']);
         const ids = new Set();
         if (parsed.head.children.length) throw new Error('Unexpected document metadata.');
