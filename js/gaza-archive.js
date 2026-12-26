@@ -63,8 +63,8 @@
             const links = document.createElement('ul');
             for (const source of update.sources) {
                 const item = document.createElement('li');
-                const link = element('a', source.labelEn, source.labelAr);
-                link.href = source.url;
+                const link = element(source.url ? 'a' : 'span', source.labelEn, source.labelAr);
+                if (source.url) link.href = source.url;
                 item.append(link);
                 if (source.publicationDate) {
                     const published = document.createElement('time');
