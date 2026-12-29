@@ -1,5 +1,5 @@
 //Author:Leslie Brockman
-//12-19-2026
+//12-29-2026
 //Arcade game interaction script
 "use strict";
 
@@ -165,13 +165,12 @@
     }
 
     const cards = grid.querySelectorAll(".arcade-game-card");
-    let index = 0;
     for (const card of cards) {
         if (card.querySelector('a[href*="drinking-games.html"]')) continue;
         const panel = card.querySelector(".arcade-control-panel");
         const decoration = panel?.querySelector(".arcade-joystick");
         const lights = panel?.querySelector(".arcade-control-buttons");
-        if (!decoration || !lights || index >= 4) continue;
+        if (!decoration || !lights) continue;
 
         const stick = makeButton("arcade-joystick", "Move joystick with drag or arrow keys / حرّك العصا بالسحب أو بمفاتيح الأسهم");
         const shaft = document.createElement("span");
@@ -195,6 +194,5 @@
         panel.setAttribute("role", "group");
         panel.setAttribute("aria-label", "Cabinet lights and joystick / أضواء الجهاز وعصا التحكم");
         card.classList.add("playful-controls");
-        index++;
     }
 })();
