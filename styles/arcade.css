@@ -1,7 +1,7 @@
 /**
  * Author: Leslie Brockman
  * Arcade Page
- * Date modified: 12-19-2026
+ * Date modified: 12-29-2026
  * Description: CSS styling for the arcade page.
  */
 body.arcade-page {
@@ -28,7 +28,7 @@ body.arcade-page {
     font-size: clamp(1.8rem, 5vw, 3rem);
 }
 
-/* Phase 2 — four powered cabinets and a centered fifth bay */
+/* Centered rows of powered cabinets */
 .arcade-page main:has(.arcade-game-grid) {
     box-sizing: border-box;
     width: 100%;
@@ -42,37 +42,31 @@ body.arcade-page {
         repeating-conic-gradient(from -5deg at 50% -180%, #05050e 0 .6deg, transparent .6deg 10deg);
     container-type: inline-size;
     overflow-x: clip;
-    display: grid;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     box-sizing: border-box;
     width: 100%;
     max-width: 84rem;
     margin-inline: auto;
-    grid-template-columns: minmax(0, 1fr);
     align-items: stretch;
     gap: var(--bay-gap);
 }
 .arcade-page .arcade-game-grid > .arcade-game-card[class] {
     box-sizing: border-box;
-    grid-column: auto;
-    grid-row: auto;
     min-width: 0;
     width: 100%;
     max-width: 26rem;
-    justify-self: center;
-    margin-inline: auto;
 }
-
+.arcade-page .arcade-game-grid:not(.arcade-lounge) > .arcade-game-card {
+    flex: 0 0 calc((100% + var(--bay-gap)) / var(--bay-count) - var(--bay-gap));
+    margin-inline: 0;
+}
 @media (min-width: 40rem) {
-    .arcade-page main .arcade-game-grid {
-        --bay-count: 2;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+    .arcade-page main .arcade-game-grid { --bay-count: 2; }
 }
 @media (min-width: 70rem) {
-    .arcade-page main .arcade-game-grid {
-        --bay-count: 4;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
+    .arcade-page main .arcade-game-grid { --bay-count: 4; }
 }
 
 /* Phase 6A — the lounge occupies its own row. */
@@ -80,8 +74,6 @@ body.arcade-page {
     --lounge-brass: linear-gradient(105deg, #72401f, #f2ce82 19%, #a36a32 38%, #ffe0a2 63%, #85512d 90%);
     --lounge-bolt: radial-gradient(circle, #ffe4a1 1px, #bd8244 2px, #321c14 3px, transparent 4px);
     --lounge-light: #ff9c384d;
-    grid-column: 1 / -1;
-    justify-self: center;
     width: min(100%, 29rem);
     max-width: 100%;
     height: auto;
@@ -92,7 +84,7 @@ body.arcade-page {
     gap: .8rem;
     position: relative;
     overflow: visible;
-    margin: .85rem auto 4rem;
+    margin: calc(.85rem + var(--bay-gap)) auto 4rem;
     padding: 1rem clamp(.85rem, 3vw, 1.65rem) 1.25rem;
     background:
         var(--lounge-bolt) top left / 20px 20px no-repeat,
@@ -267,21 +259,37 @@ body.arcade-page {
     .arcade-page .arcade-game-grid > .arcade-game-card:has(.lounge-doorway) .arcade-launch:active { transform: translateY(2px); }
 }
 
-/* Cabinet finishes follow the existing game order. */
-.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(1 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+/* Keep finishes attached to destinations when cabinets move. */
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="flip.html"]) {
     --cab-accent: #39FF14;
     --cab-depth: #064b36;
 }
-.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(2 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="rocks.html"]) {
     --cab-accent: #FF6633;
     --cab-depth: #651628;
 }
-.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(3 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="bilal.html"]) {
+    --cab-accent: #72ff49;
+    --cab-depth: #765394;
+    --cab-metal: #efb956;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="circus.html"]) {
+    --cab-accent: #ff389e;
+    --cab-depth: #b7112f;
+    --cab-metal: #ffc45c;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="gaza-center.html"]) {
+    --cab-accent: #60e6db;
+    --cab-depth: #8268ac;
+    --cab-metal: #e9bc71;
+    --bezel-glow: 0 0 20px #d2baff80;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="cosmic-oracle.html"]) {
     --cab-accent: #A855F7;
     --cab-depth: #462669;
     --cab-metal: #88849f;
 }
-.arcade-page .arcade-game-grid > .arcade-game-card:nth-child(4 of .arcade-game-card:not(:has(a[href*="drinking-games.html"]))) {
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="sailing-gaza.html"]) {
     --cab-accent: #00E5FF;
     --cab-depth: #063962;
     --cab-metal: #d5a651;
@@ -398,7 +406,8 @@ body.arcade-page {
     box-sizing: border-box;
     display: grid;
     place-items: center;
-    min-height: 3.65em;
+    /* Reserve three title lines plus padding and borders across both rows. */
+    min-height: calc(4.35em + 4px);
     margin: 0 -1.12rem .65rem;
     padding: .3em;
     position: relative;
@@ -416,6 +425,9 @@ body.arcade-page {
     font-size: clamp(1.18rem, 1.6vw, 1.5rem);
     line-height: 1.25;
     text-align: center;
+}
+.arcade-page .arcade-game-grid > .arcade-game-card:has(a[href="bilal.html"]) h3 {
+    color: #dfc0ff;
 }
 .arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) :is(h3, .arcade-launch) > :is(.lang-en, .lang-ar) {
     color: inherit;
@@ -463,7 +475,7 @@ body.arcade-page {
     background: radial-gradient(ellipse, var(--cab-depth), #04050b 85%);
     border: 2px solid var(--rail);
     border-radius: 11% / 14%;
-    box-shadow: var(--bezel), 0 0 8px var(--light);
+    box-shadow: var(--bezel), var(--bezel-glow, 0 0 8px var(--light));
     overflow: hidden;
 }
 .arcade-page .arcade-game-grid > .arcade-game-card:not(:has(a[href*="drinking-games.html"])) .arcade-game-media img {
@@ -756,10 +768,6 @@ body.arcade-page {
 @keyframes arcade-nudge { 50% { rotate: 22deg; } }
 @keyframes arcade-tap { 30% { filter: brightness(1.45); } }
 
-.arcade-page .arcade-game-grid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-    gap: 1.5rem;
-}
 
 /* Reusable upright cabinets; all chrome is local to the game cards. */
 .arcade-page .arcade-game-card {
@@ -947,7 +955,6 @@ body.arcade-page {
 }
 .arcade-page .arcade-main::before { left: 0; top: 5rem; }
 .arcade-page .arcade-main::after { right: 0; bottom: 3rem; transform: rotate(24deg); }
-.arcade-page .arcade-game-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.8rem, 1.8vw, 1.4rem); align-items: stretch; }
 .arcade-page .arcade-game-card {
     padding: clamp(.7rem, 1.2vw, 1rem); border-color: #579c62;
     background: linear-gradient(100deg, #050a06, #243027 8%, #101711 16% 84%, #243027 92%, #050a06);
@@ -969,11 +976,9 @@ body.arcade-page {
 .arcade-page .arcade-game-card p { margin: 0 0 .8rem; font-size: .92rem; line-height: 1.5; text-indent: 0; }
 .arcade-page .arcade-game-card .arcade-launch { min-height: 44px; padding: .55rem .85rem; font-size: .9rem; }
 @media (max-width: 960px) {
-    .arcade-page .arcade-game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .arcade-page .arcade-game-card h3 { font-size: clamp(1rem, 2vw, 1.2rem); }
 }
 @media (max-width: 600px) {
-    .arcade-page .arcade-game-grid { grid-template-columns: minmax(0, 1fr); }
     .arcade-page .arcade-main::before, .arcade-page .arcade-main::after { opacity: .12; width: 150px; }
 }
 /* Arcade hall — brushed wall plates and twin power conduits */
