@@ -1,0 +1,290 @@
+<!--
+  Author: Leslie Brockman
+  Date: 12-28-2026
+-->
+
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sticker World</title>
+  <link rel="stylesheet" href="styles/sticker-world.css">
+  <script defer src="js/sticker-world.js"></script>
+</head>
+<body class="sticker-world">
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="die-cut" x="-20%" y="-20%" width="140%" height="140%">
+        <feMorphology in="SourceAlpha" operator="dilate" radius="3" result="edge"/>
+        <feFlood flood-color="white"/>
+        <feComposite in2="edge" operator="in"/>
+        <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+  </svg>
+  <main>
+    <header>
+      <a id="back" href="gaza-center.html"><span aria-hidden="true">←</span> <span data-ar="رجوع">Back</span></a>
+      <h1 data-ar="عالم الملصقات">Sticker World</h1>
+      <button id="language" lang="ar">العربية</button>
+    </header>
+    <div id="scenes" role="group" aria-label="Scenes" data-label="المشاهد"></div>
+    <div class="book">
+      <section class="page" aria-labelledby="scene-name">
+        <div id="preview" dir="ltr" role="group" aria-labelledby="scene-name">
+          <div id="scene-background" aria-hidden="true"></div>
+          <div id="sticker-layer">
+            <button id="placement" hidden aria-label="Use arrows to move, Enter to place" data-label="استخدم الأسهم للتحريك ومفتاح الإدخال للوضع"></button>
+          </div>
+        </div>
+        <div class="tools" role="group" aria-label="Sticker tools" data-label="أدوات الملصقات"></div>
+      </section>
+      <aside>
+        <h2 id="tray-title" data-ar="الملصقات">Stickers</h2>
+        <div id="tray" role="group" aria-labelledby="tray-title"></div>
+        <h2 id="personal-title" data-ar="ملصقاتي">My stickers</h2>
+        <div id="personal" role="group" aria-labelledby="personal-title"></div>
+        <button id="open" aria-haspopup="dialog"><span aria-hidden="true">🎨</span> <span data-ar="اصنع ملصقًا">Make a sticker</span></button>
+      </aside>
+    </div>
+  </main>
+  <dialog aria-labelledby="workshop-title">
+    <form method="dialog">
+      <h2 id="workshop-title" data-ar="ورشة الملصقات">Sticker workshop</h2>
+      <button aria-label="Close" data-label="إغلاق">×</button>
+    </form>
+    <canvas width="640" height="400" aria-label="Drawing canvas" data-label="لوحة الرسم"></canvas>
+    <div id="palette" role="group" aria-label="Colors" data-label="الألوان"></div>
+    <div id="brushes" role="group" aria-label="Drawing tools" data-label="أدوات الرسم"></div>
+    <div id="drawing-status" role="status"></div>
+    <button id="create" data-ar="أنشئ الملصق">Create sticker</button>
+  </dialog>
+
+  <!-- Only the selected template enters the live preview. -->
+  <template id="art-garden">
+    <svg viewBox="0 0 800 500" focusable="false">
+      <defs>
+        <linearGradient id="morning" x2="0" y2="1">
+          <stop stop-color="#92d6f9"/><stop offset="1" stop-color="#fffbd7"/>
+        </linearGradient>
+        <linearGradient id="meadow" x2="0" y2="1">
+          <stop stop-color="#ceec85"/><stop offset="1" stop-color="#80ce92"/>
+        </linearGradient>
+        <path id="puff" fill="#fff" d="M0 0a22 22 0 0 1 25-27c5-50 78-51 86-6q42-12 46 33Q83 10 0 0"/>
+        <g id="bloom">
+          <path d="M0 0Q-19-18 0-10Q17-23 0 0" fill="#499f69"/>
+          <path fill="currentColor" d="M0-29C8-43 16-30 9-25C24-22 14-9 5-18C3-3-11-10-6-20C-22-13-21-30-9-27C-16-39-2-41 0-29"/>
+          <circle cy="-25" r="5" fill="#ffcf56"/>
+        </g>
+        <g id="toadstool">
+          <ellipse rx="28" ry="6" fill="#4a9367" opacity=".3"/>
+          <rect x="-10" y="-33" width="20" height="34" rx="8" fill="#fff2ce"/>
+          <path d="M-30-23Q-21-69 7-57Q29-46 30-23Q0-13-30-23" fill="#ee7372"/>
+          <g fill="#ffefd6"><circle cx="-13" cy="-34" r="5"/><circle cx="2" cy="-49" r="6"/><circle cx="15" cy="-32" r="4"/></g>
+        </g>
+      </defs>
+      <rect width="800" height="500" fill="url(#morning)"/>
+      <g opacity=".84"><use href="#puff" x="242" y="99"/><use href="#puff" transform="translate(607 145) scale(.8)"/></g>
+      <path d="M0 281Q165 164 394 265Q624 147 800 236V500H0" fill="#8acfa1"/>
+      <path d="M0 310Q192 223 469 294T800 260V500H0" fill="url(#meadow)"/>
+      <path d="M510 299C664 341 351 366 393 416Q412 449 611 500H413C153 375 644 349 498 298" fill="#ffe1a4"/>
+      <ellipse cx="93" cy="347" rx="114" ry="16" fill="#67b783"/>
+      <path d="M40 346Q87 311 68 209L21 158L84 188L109 125L102 221L175 166L112 254Q99 317 145 346L99 335L84 351L79 334Z" fill="#ad7357"/>
+      <path d="M86 309Q99 268 88 232" fill="none" stroke="#df9d69" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-20 195V64Q23 37 47 57C103-16 190 46 177 93C276 134 204 238 137 202Q98 247 44 211Q5 233-20 195" fill="#48ac87"/>
+      <path d="M-20 155V64Q23 37 47 57C103-16 190 46 177 93Q223 111 202 148Q169 184 124 152Q65 203 46 149Q12 172-20 155" fill="#87d580"/>
+      <g fill="#ffe18a"><circle cx="35" cy="110" r="10"/><circle cx="117" cy="82" r="9"/><circle cx="158" cy="166" r="10"/><circle cx="75" cy="182" r="8"/></g>
+      <use href="#toadstool" x="73" y="423"/><use href="#toadstool" transform="translate(111 433) scale(.65)"/>
+      <g color="#fffaf1"><use href="#bloom" x="32" y="438"/><use href="#bloom" x="159" y="395"/><use href="#bloom" x="734" y="449"/></g>
+      <g color="#fc92ad"><use href="#bloom" x="133" y="408"/><use href="#bloom" x="702" y="467"/><use href="#bloom" x="766" y="462"/></g>
+    </svg>
+  </template>
+
+  <template id="art-coast">
+    <svg viewBox="0 0 800 500" focusable="false">
+      <defs>
+        <linearGradient id="haze" x2="0" y2="1">
+          <stop stop-color="#93d7f9"/><stop offset="1" stop-color="#fff1cf"/>
+        </linearGradient>
+        <linearGradient id="sea" x2="0" y2="1">
+          <stop stop-color="#389dbd"/><stop offset=".65" stop-color="#58d8cf"/><stop offset="1" stop-color="#adf1dc"/>
+        </linearGradient>
+        <linearGradient id="sand" x2=".2" y2="1">
+          <stop stop-color="#ffe8ac"/><stop offset="1" stop-color="#f6c579"/>
+        </linearGradient>
+        <g id="shell">
+          <ellipse cy="3" rx="15" ry="4" fill="#da9958" opacity=".45"/>
+          <path fill="currentColor" d="M-5 2Q-31-15-17-20Q-15-30-7-25Q0-34 7-25Q17-30 18-19Q30-14 5 2Z"/>
+          <path d="M-4-3L-13-18M0-4V-23M4-3L13-18" stroke="#fff4df" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </defs>
+      <rect width="800" height="210" fill="url(#haze)"/>
+      <circle cx="657" cy="96" r="46" fill="#fff1ac" stroke="#fff9ca" stroke-opacity=".45" stroke-width="16"/>
+      <path d="M0 134Q56 139 111 176Q161 165 258 208H0" fill="#9ac4bf"/>
+      <path d="M0 207V160H29V182H44V149H67V175H82V165H98V191H132V177H151V196L206 207" fill="#ffe1bf"/>
+      <path d="M0 192Q102 183 236 207H0" fill="#7eb4ae"/>
+      <path d="M228 88q13-5 20 7q5-14 19-14M279 61q9-3 14 5q3-9 12-9" fill="none" stroke="#6994ae" stroke-width="4" stroke-linecap="round"/>
+      <rect y="206" width="800" height="199" fill="url(#sea)"/>
+      <g fill="none" stroke="white" stroke-linecap="round">
+        <path d="M29 262q43 10 78 0t64 0M258 230q26 5 61 0M482 293q39 9 74 0t58 0M652 245q28 6 49 0M190 316q20 6 58 0" stroke-width="4" opacity=".64"/>
+        <path d="M630 215h55m-68 11h36m14 0h29m-51 10h23" stroke="#fff6bf" stroke-width="5"/>
+      </g>
+      <path d="M-8 339C168 322 274 422 496 367S695 304 810 317V510H-8Z" fill="url(#sand)" stroke="#fffaf0" stroke-width="11"/>
+      <path d="M0 313C184 300 264 395 488 346S694 279 800 292" fill="none" stroke="#dffff7" stroke-width="4" opacity=".75"/>
+      <use href="#shell" transform="translate(78 402) rotate(-24)" color="#fa978a"/>
+      <use href="#shell" transform="translate(126 424) rotate(22) scale(.65)" color="#b494cd"/>
+      <use href="#shell" transform="translate(708 372) rotate(27) scale(.82)" color="#f39979"/>
+      <use href="#shell" transform="translate(542 433) rotate(-17) scale(.6)" color="#ca91ac"/>
+    </svg>
+  </template>
+
+  <template id="art-stars">
+    <svg viewBox="0 0 800 500" focusable="false">
+      <defs>
+        <linearGradient id="cosmos" x2=".28" y2="1">
+          <stop stop-color="#24245f"/><stop offset=".55" stop-color="#574292"/><stop offset="1" stop-color="#c998e5"/>
+        </linearGradient>
+        <radialGradient id="peach" cx=".3" cy=".2" r=".85">
+          <stop stop-color="#ffe599"/><stop offset=".7" stop-color="#ff978b"/><stop offset="1" stop-color="#c4619c"/>
+        </radialGradient>
+        <linearGradient id="moon" x2="0" y2="1">
+          <stop stop-color="#e3dcff"/><stop offset="1" stop-color="#a49edb"/>
+        </linearGradient>
+        <path id="glint" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#ffe8ac"/>
+        <g id="dust" fill="#f8efff">
+          <circle cx="21" cy="30" r="2"/><circle cx="92" cy="13" r="1.5"/>
+          <circle cx="145" cy="65" r="2.4"/><circle cx="227" cy="41" r="1.8"/>
+          <circle cx="45" cy="130" r="1.6"/><circle cx="101" cy="101" r="2"/>
+          <circle cx="173" cy="125" r="1.5"/><circle cx="248" cy="90" r="2"/>
+        </g>
+        <g id="crater">
+          <ellipse rx="45" ry="13" fill="#f3e9ff"/>
+          <ellipse cy="-3" rx="45" ry="13" fill="#938acb"/>
+          <ellipse cy="1" rx="39" ry="9" fill="#aaa2da"/>
+        </g>
+      </defs>
+      <rect width="800" height="500" fill="url(#cosmos)"/>
+      <use href="#dust"/><use href="#dust" x="263" y="39"/><use href="#dust" x="539" y="8"/>
+      <use href="#dust" x="29" y="177"/><use href="#dust" x="275" y="199"/><use href="#dust" x="528" y="168"/>
+      <use href="#glint" x="57" y="173"/><use href="#glint" x="285" y="57"/>
+      <use href="#glint" x="558" y="121"/><use href="#glint" x="482" y="263"/>
+      <use href="#glint" x="745" y="202"/><use href="#glint" x="192" y="240"/>
+      <g transform="translate(139 115) rotate(-23)">
+        <ellipse rx="102" ry="20" fill="none" stroke="#deb3fa" stroke-width="10"/>
+        <circle r="60" fill="url(#peach)"/>
+        <path d="M-44-40Q0-24 44-40M-54-24Q0-7 54-24" fill="none" stroke="#fff1ae" stroke-width="6" opacity=".55"/>
+        <path d="M-102 0A102 20 0 0 0 102 0" fill="none" stroke="#ffe4bc" stroke-width="10"/>
+      </g>
+      <circle cx="670" cy="96" r="36" fill="#67cbd1"/>
+      <path d="M640 76Q662 131 705 94Q700 53 659 62Q647 66 640 76" fill="#a2f1df"/>
+      <circle cx="720" cy="56" r="10" fill="#ffc5ee"/>
+      <path d="M0 321Q91 271 199 350Q295 386 496 366Q581 369 687 312Q760 264 800 301V500H0" fill="#9684c7"/>
+      <path d="M0 348Q139 327 327 375T800 335V500H0" fill="url(#moon)"/>
+      <use href="#crater" x="103" y="399"/><use href="#crater" transform="translate(172 430) scale(.43)"/>
+      <use href="#crater" transform="translate(679 450) scale(1.42)"/><use href="#crater" transform="translate(753 381) scale(.5)"/>
+      <use href="#crater" transform="translate(371 469) scale(.55)"/>
+    </svg>
+  </template>
+
+  <template id="art-village">
+    <svg viewBox="0 0 800 500" focusable="false">
+      <defs>
+        <linearGradient id="apricot" x2="0" y2="1">
+          <stop stop-color="#ffd1ba"/><stop offset="1" stop-color="#fff4c0"/>
+        </linearGradient>
+        <linearGradient id="pasture" x2="0" y2="1">
+          <stop stop-color="#e3e595"/><stop offset="1" stop-color="#b3ce80"/>
+        </linearGradient>
+        <g id="house">
+          <path d="M5 0V-63H96V0" fill="#fbe6bc"/>
+          <path d="M96 0V-63L123-54V0" fill="#d8aa81"/>
+          <path d="M2-63V-70H97L126-61V-54L96-63Z" fill="#bf805f"/>
+          <path d="M17-25V-42a8 8 0 0 1 16 0V-25ZM67-25V-42a8 8 0 0 1 16 0V-25ZM40 0V-25a11 11 0 0 1 22 0V0" stroke="#fff6df" stroke-width="4" fill="#488484"/>
+          <path d="M9-55h12m-8 43h13m48-5h15M53-52h10m39 12h10m-5 23h12" stroke="#c89670" opacity=".6" stroke-width="4"/>
+        </g>
+        <g id="olive">
+          <ellipse rx="63" ry="9" fill="#63885f" opacity=".4"/>
+          <path d="M-21 0Q1-26-20-64L-49-85L-42-92L-4-71L-8-108L5-112L10-69L45-99L50-90Q-4-40 20 0L1-6Z" fill="#916249"/>
+          <path d="M-38-73C-96-67-85-133-47-132C-40-174 17-164 27-141C73-154 91-100 52-84Q31-70 10-86Q-17-56-38-73" fill="#588b63"/>
+          <path d="M-73-108Q-71-136-47-132C-40-174 17-164 27-141Q65-149 71-114Q45-102 26-119Q8-87-21-110Q-48-90-73-108" fill="#94b966"/>
+          <path d="M-53-116l7-4m18-16 10-5m31 15 8-5m22 33 10-5m-63 18 8-5" stroke="#d7df8f" stroke-linecap="round" stroke-width="5"/>
+        </g>
+      </defs>
+      <rect width="800" height="300" fill="url(#apricot)"/>
+      <circle cx="571" cy="109" r="54" fill="#fff7be"/>
+      <path d="M0 185Q112 120 301 208Q477 126 620 202Q733 137 800 158V340H0" fill="#d5b49a"/>
+      <path d="M0 200Q126 169 347 245Q592 132 800 213V360H0" fill="#a2b587"/>
+      <path d="M388 253Q542 193 766 222M470 255Q605 212 800 249" stroke="#d9d59a" stroke-width="8" fill="none"/>
+      <use href="#olive" transform="translate(338 260) scale(.47)"/>
+      <path d="M148 167a41 41 0 0 1 82 0" fill="#e7bb8a"/>
+      <use href="#house" x="138" y="236"/>
+      <use href="#house" transform="translate(56 268) scale(1.12)"/>
+      <use href="#house" transform="translate(231 269) scale(.87)"/>
+      <path d="M0 260Q150 239 383 291Q571 311 800 232V500H0" fill="#8fb375"/>
+      <path d="M0 319Q154 251 405 310T800 303V500H0" fill="url(#pasture)"/>
+      <path d="M237 286C510 319 90 370 285 419Q442 454 453 500H304C241 438 9 411 232 349Q358 306 220 286" fill="#ffe1a9"/>
+      <use href="#olive" transform="translate(64 353) scale(.79)"/>
+      <use href="#olive" transform="translate(607 322) scale(.58)"/>
+      <use href="#olive" transform="translate(720 390) scale(1.14)"/>
+    </svg>
+  </template>
+
+  <template id="art-circus">
+    <svg viewBox="0 0 800 500" focusable="false">
+      <defs>
+        <linearGradient id="fair-sky" x2="0" y2="1">
+          <stop stop-color="#c5ccff"/><stop offset="1" stop-color="#ffe4d5"/>
+        </linearGradient>
+        <linearGradient id="fairground" x2="0" y2="1">
+          <stop stop-color="#ffe2ae"/><stop offset="1" stop-color="#ffc4a6"/>
+        </linearGradient>
+        <g id="tent">
+          <ellipse rx="141" ry="13" fill="#c97983" opacity=".3"/>
+          <path d="M0-200V-256" stroke="#815482" stroke-width="5"/>
+          <path d="M2-256Q28-266 55-245Q33-248 2-231" fill="currentColor"/>
+          <path d="M-118 0L-111-112H111L118 0Z" fill="#fff5ce"/>
+          <path d="M-118 0L-111-112H-81L-86 0ZM-54 0L-50-112H50L54 0ZM86 0L81-112H111L118 0Z" fill="currentColor"/>
+          <path d="M-51 0Q-8-45 0-108Q8-45 51 0" fill="#714770"/>
+          <path d="M-130-110Q-30-158 0-219Q30-158 130-110Z" fill="#fff5ce"/>
+          <path d="M-130-110Q-30-158 0-219Q-19-161-78-110ZM-26-110L0-219L26-110ZM78-110Q19-161 0-219Q30-158 130-110Z" fill="currentColor"/>
+          <path d="M-130-110H130q-26 39-52 0q-26 39-52 0q-26 39-52 0q-26 39-52 0q-26 39-52 0" fill="#f3b749" stroke="#ffdc76" stroke-width="5" stroke-linejoin="round"/>
+          <circle cy="-219" r="8" fill="#ffd354"/>
+        </g>
+        <path id="pennant" d="M-18 0H18L0 34Z"/>
+      </defs>
+      <rect width="800" height="500" fill="url(#fair-sky)"/>
+      <path d="M0 300Q140 242 346 287Q507 230 800 284V500H0" fill="#c39aca"/>
+      <path d="M0 308Q354 274 800 306V500H0" fill="url(#fairground)"/>
+      <use href="#tent" transform="translate(100 344) scale(1.05)" color="#eb7287"/>
+      <use href="#tent" transform="translate(698 320) scale(.82)" color="#46b7bc"/>
+      <path d="M0 6Q400 134 800 6" fill="none" stroke="#916296" stroke-width="4"/>
+      <g fill="#ff778d">
+        <use href="#pennant" transform="translate(40 18) rotate(16)"/>
+        <use href="#pennant" transform="translate(280 64) rotate(6)"/>
+        <use href="#pennant" transform="translate(520 64) rotate(-6)"/>
+        <use href="#pennant" transform="translate(760 18) rotate(-16)"/>
+      </g>
+      <g fill="#ffce53">
+        <use href="#pennant" transform="translate(100 34) rotate(14)"/>
+        <use href="#pennant" transform="translate(340 69) rotate(3)"/>
+        <use href="#pennant" transform="translate(580 57) rotate(-8)"/>
+      </g>
+      <g fill="#50bcba">
+        <use href="#pennant" transform="translate(160 47) rotate(11)"/>
+        <use href="#pennant" x="400" y="70"/>
+        <use href="#pennant" transform="translate(640 47) rotate(-11)"/>
+      </g>
+      <g fill="#a075ca">
+        <use href="#pennant" transform="translate(220 57) rotate(8)"/>
+        <use href="#pennant" transform="translate(460 69) rotate(-3)"/>
+        <use href="#pennant" transform="translate(700 34) rotate(-14)"/>
+      </g>
+      <ellipse cx="410" cy="411" rx="151" ry="23" fill="#d68d86" opacity=".45"/>
+      <path d="M268 376H532V402C532 438 268 438 268 402Z" fill="#a55392"/>
+      <path d="M270 384Q400 427 530 384" fill="none" stroke="#ffd275" stroke-width="7" stroke-dasharray="8 15"/>
+      <ellipse cx="400" cy="375" rx="132" ry="26" fill="#f592a3" stroke="#ffea99" stroke-width="7"/>
+    </svg>
+  </template>
+</body>
+</html>
