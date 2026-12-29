@@ -1,0 +1,336 @@
+/*Author: Leslie Brockman
+  Date: 12-28-2026
+*/
+
+
+
+
+.sticker-world {
+  --ink: #51316e;
+  --paper: #fff9ed;
+  --gold: #f4d66d;
+  --shadow: 0 4px 0 #58356c26, 0 8px 18px #44345b12;
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 700 1rem/1.3 ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  background: radial-gradient(#ffffff70 1.4px, transparent 1.6px) 0 0 / 22px 22px,
+    linear-gradient(145deg, #ace1d8, #d8edf9 54%, #e8dcfa);
+}
+.sticker-world * { box-sizing: border-box; }
+.sticker-world main { width: min(96%, 1180px); margin: auto; padding: 16px 0 32px; }
+.sticker-world :is(header, form, .tools, #brushes, #palette) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sticker-world :is(header, form) { justify-content: space-between; margin-bottom: 18px; }
+.sticker-world :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 46px;
+  min-width: 46px;
+  padding: 6px 14px;
+  border: 2px solid white;
+  border-radius: 17px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  font: inherit;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+.sticker-world button:disabled { cursor: default; color: #78668b; }
+.sticker-world :is(button:enabled, a):hover { filter: brightness(1.04); }
+.sticker-world :focus-visible { outline: 4px solid #28205e; outline-offset: 3px; }
+.sticker-world #back > :first-child { font-size: 1.4rem; }
+.sticker-world:dir(rtl) #back > :first-child { transform: scaleX(-1); }
+.sticker-world h1 {
+  margin: 0;
+  color: #803fa5;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  font-weight: 1000;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 6px white;
+  filter: drop-shadow(0 4px #dab24d);
+  transform: rotate(-2deg);
+}
+.sticker-world h1::before, .sticker-world h1::after {
+  content: "✦";
+  color: var(--gold);
+  margin-inline: .42em;
+  font-size: .67em;
+  vertical-align: middle;
+}
+.sticker-world #scenes {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 2%;
+}
+.sticker-world #scenes button {
+  border-radius: 20px 20px 0 0;
+  border-bottom: none;
+  padding: 10px 6px;
+  font-size: clamp(.85rem, 1.4vw, 1rem);
+  box-shadow: none;
+}
+.sticker-world #scenes [aria-pressed=true] {
+  border-color: #804599;
+  box-shadow: inset 0 -6px #804599;
+}
+.sticker-world #scenes [aria-hidden], .sticker-world #open [aria-hidden] { font-size: 1.75rem; }
+.sticker-world .book {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(280px, 28%, 330px);
+  background: var(--paper);
+  border: 6px solid #9956b6;
+  border-radius: 26px;
+  box-shadow: 0 5px #fff4df, 0 10px #744091, 0 20px 32px #44345b36;
+}
+.sticker-world .page, .sticker-world aside {
+  padding: clamp(12px, 1.7vw, 22px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.sticker-world #preview {
+  position: relative;
+  overflow: hidden;
+  flex: none;
+  aspect-ratio: 8 / 5;
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: inset 0 2px 9px #49376326, 0 0 0 4px white;
+  background: #e7f6ff;
+}
+.sticker-world :is(#scene-background, #sticker-layer) {
+  position: absolute;
+  inset: 0;
+}
+.sticker-world #scene-background {
+  pointer-events: none;
+  user-select: none;
+}
+.sticker-world #scene-background svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.sticker-world aside {
+  position: relative;
+  background: #fff4df;
+  border-inline-start: 2px solid #ddc9af;
+  border-radius: 20px;
+}
+.sticker-world aside::before {
+  content: "";
+  position: absolute;
+  inset-block: 5%;
+  inset-inline-start: -11px;
+  width: 20px;
+  background: radial-gradient(ellipse 10px 4px, #f4d66d 60%, #90602b 95%, transparent) center / 100% 34px;
+}
+.sticker-world h2 { margin: 0; font-size: 1.25rem; }
+.sticker-world aside h2:first-child::after {
+  content: "";
+  display: block;
+  height: 5px;
+  margin-top: 6px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #ef97ae, var(--gold), #79bdb5, #83b8d1, #ba8bd3);
+}
+.sticker-world #tray {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.sticker-world #tray button {
+  min-width: 0;
+  padding: 0;
+  background: #fffdf9;
+  border-radius: 14px;
+  box-shadow: 0 2px #eadcca;
+}
+.sticker-world #tray [aria-pressed="true"] {
+  background: #efe7fc;
+  border-color: #9956b6;
+}
+.sticker-world :is(#tray, #sticker-layer) button {
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  cursor: grab;
+}
+.sticker-world .sticker-art {
+  display: block;
+  width: 100%;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #51316e59);
+}
+.sticker-world #tray svg { height: 42px; }
+.sticker-world #sticker-layer { container-type: inline-size; }
+.sticker-world #sticker-layer button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 44px;
+  min-height: 44px;
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 50%;
+}
+.sticker-world #sticker-layer .sticker-art {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--diameter);
+  max-width: 100%;
+  transform: translate(-50%, -50%) rotate(var(--angle));
+}
+.sticker-world #sticker-layer [aria-pressed="true"],
+.sticker-world #sticker-layer #placement {
+  outline: 2px dashed #713598;
+  box-shadow: 0 0 0 3px #fff9;
+}
+.sticker-world #sticker-layer button:focus-visible {
+  outline: 3px solid #28205e;
+  outline-offset: -2px;
+}
+.sticker-world #placement { z-index: 1; opacity: .72; pointer-events: none; }
+.sticker-world #placement[hidden] { display: none; }
+.sticker-world #sticker-layer:has(#placement:not([hidden])) { cursor: crosshair; }
+.sticker-world .drag-copy {
+  position: fixed;
+  z-index: 10;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: .9;
+}
+.sticker-world #personal {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  align-content: start;
+  gap: 6px;
+  padding: 2px;
+  min-height: 54px;
+  max-height: 120px;
+  overflow-y: auto;
+  flex: 1;
+  border: 2px dashed #c8aada;
+  border-radius: 14px;
+  background: #ffffff80;
+}
+.sticker-world #personal > div {
+  display: flex;
+  gap: 3px;
+}
+.sticker-world #personal button { padding: 0; font-size: 1.5rem; }
+.sticker-world #personal [data-art] {
+  flex: 1;
+  min-width: 0;
+  background: #efe7fc;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.sticker-world #personal [aria-pressed="true"] { border-color: #9956b6; }
+.sticker-world #personal :focus-visible { outline-offset: -4px; }
+.sticker-world img.sticker-art {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.sticker-world #personal img { height: 44px; }
+.sticker-world #open, .sticker-world dialog > button {
+  background: var(--gold);
+  width: 100%;
+  padding: 10px;
+  font-size: 1.15rem;
+}
+.sticker-world dialog {
+  width: min(94%, 580px);
+  color: inherit;
+  border: 5px solid #9956b6;
+  border-radius: 24px;
+  background: var(--paper);
+}
+.sticker-world dialog::backdrop { background: #30194480; }
+.sticker-world canvas {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+  background: repeating-conic-gradient(#f3effb 0 25%, white 0 50%) 0 0 / 24px 24px;
+  box-shadow: 0 0 0 2px #dfcfea;
+  touch-action: none;
+  cursor: crosshair;
+}
+.sticker-world dialog form { flex-wrap: nowrap; }
+.sticker-world #drawing-status:not(:empty) { margin-bottom: 10px; text-align: center; }
+.sticker-world #palette {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(44px, 50px));
+}
+.sticker-world :is(#palette, #brushes) { margin-block: 14px; }
+.sticker-world :is(.tools, #palette, #brushes, form) button {
+  padding: 0;
+  font-size: 1.55rem;
+  background: #efe7fc;
+}
+.sticker-world #palette button {
+  min-width: 44px;
+  background: var(--swatch);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #b8aace;
+}
+.sticker-world #palette [aria-pressed="true"]::after {
+  content: "✓";
+  color: white;
+  font-size: 1rem;
+  background: var(--ink);
+  width: 22px;
+  border-radius: 50%;
+}
+.sticker-world #brushes [aria-pressed="true"] {
+  background: var(--gold);
+  border-color: #9956b6;
+}
+.sticker-world #brushes button:disabled { opacity: .55; }
+.sticker-world #brushes [data-size]::after {
+  content: "";
+  width: var(--dot);
+  height: var(--dot);
+  background: currentColor;
+  border-radius: 50%;
+}
+@media (max-width: 490px) {
+  .sticker-world #palette { grid-template-columns: repeat(4, 46px); }
+  .sticker-world dialog { padding: 12px; }
+}
+
+@media (max-width: 900px) {
+  .sticker-world .book { grid-template-columns: 1fr; }
+  .sticker-world aside { border: 0; border-top: 2px dashed #ddc9af; }
+  .sticker-world aside::before { display: none; }
+  .sticker-world #tray { grid-template-columns: repeat(10, 1fr); }
+  .sticker-world #scenes button { flex-direction: column; }
+}
+@media (max-width: 600px) {
+  .sticker-world header { display: grid; grid-template-columns: auto auto; margin-bottom: 10px; }
+  .sticker-world h1 { grid-area: 2 / 1 / 3 / 3; text-align: center; }
+  .sticker-world #scenes { margin: 0; gap: 2px; }
+  .sticker-world #scenes button {
+    padding: 6px 1px 10px;
+    font-size: .75rem;
+    overflow-wrap: anywhere;
+    border-radius: 14px 14px 0 0;
+  }
+  .sticker-world #tray { grid-template-columns: repeat(5, 1fr); }
+  .sticker-world .tools { gap: 4px; }
+  .sticker-world .book { border-width: 4px; }
+}
