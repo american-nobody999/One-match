@@ -1,5 +1,5 @@
 //Author: Leslie Brockman
-//Date: 12-22-2026
+//Date: 12-28-2026
 //Description: JavaScript for handling the interactive elements in the Gaza Center virtual room.
 (() => {
   'use strict';
@@ -136,6 +136,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   const link = document.querySelector(".gc-fidget");
   const destination = link.getAttribute("href");
+  const stickerLink = document.querySelector(".gc-art a.gc-shelf-trigger");
+  const stickerDestination = stickerLink?.getAttribute("href");
   const toggle = document.querySelector("#lang-toggle");
   if (new URLSearchParams(location.search).get("lang") === "ar" && document.documentElement.lang !== "ar") {
     toggle.click();
@@ -146,6 +148,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function updateDestination() {
     const arabic = document.documentElement.lang === "ar";
     link.setAttribute("href", destination + (arabic ? "?lang=ar" : ""));
+    stickerLink?.setAttribute("href", stickerDestination + (arabic ? "?lang=ar" : ""));
   }
   updateDestination();
   toggle.addEventListener("click", updateDestination);
