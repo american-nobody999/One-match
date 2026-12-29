@@ -1,6 +1,6 @@
 
 /* Author: Leslie Brockman */
-/* Date modified: 12-20-2026 */
+/* Date modified: 12-28-2026 */
 /* Description: CSS for styling the Gaza Center virtual room. */
 .gaza-center .gc-room {
   --sea: #79BDB5;
@@ -661,6 +661,10 @@ html:lang(ar) .gaza-center .gc-room {
   transform-box: fill-box;
   transform-origin: left center;
   animation: gc-shelf-breeze 5s ease-in-out infinite;
+}
+
+.gaza-center .gc-art a.gc-shelf-trigger {
+  text-decoration: none;
 }
 
 .gaza-center .gc-art .gc-shelf-trigger > .lang-en {
