@@ -1,7 +1,7 @@
 "use strict";
 //Author: Leslie Brockman
 //Date:11-01-2026
-//Date modified: 12-24-2026
+//Date modified: 12-30-2026
 // Explorer only: main.js remains responsible for shared language and navigation.
 (() => {
     const explorer = document.querySelector('.west-bank-page .community-explorer');
@@ -17,7 +17,8 @@
         { id: 'jericho-jordan-valley', en: 'Jericho & Jordan Valley', ar: 'أريحا والأغوار' },
         { id: 'other-areas', en: 'Other Areas', ar: 'مناطق أخرى' },
         { id: 'jerusalem', en: 'Jerusalem', ar: 'القدس' },
-        { id: 'qalqilya', en: 'Qalqilya', ar: 'قلقيلية' }
+        { id: 'qalqilya', en: 'Qalqilya', ar: 'قلقيلية' },
+        { id: 'bethlehem', en: 'Bethlehem', ar: 'بيت لحم' }
     ];
     const regionRoot = document.getElementById('region-buttons');
     const communityRoot = document.getElementById('community-buttons');
