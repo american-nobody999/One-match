@@ -1,7 +1,7 @@
 /*
  * Cinematic intro styles for the webpage, handling animations and reduced motion.
  * author: Leslie Brockman
- * date modified: 12-25-2026
+ * date modified: 01-01-2027
  */
 /* Keep the overlay out of layout until the per-tab playback check passes. */
 #cinematic-intro[hidden] { display: none; }
@@ -95,6 +95,38 @@
 
 @supports (height: 100dvh) {
     #cinematic-intro { --intro-size: 66dvh; }
+}
+
+/* Earlier sibling of the scene, outside the impact shake. */
+#cinematic-intro .intro-rain {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    mask-image: linear-gradient(black 73%, transparent 100%);
+    -webkit-mask-image: linear-gradient(black 73%, transparent 100%);
+}
+
+#cinematic-intro .intro-stream {
+    position: absolute;
+    top: 0;
+    height: auto;
+    filter: drop-shadow(0 0 3px #ff00284d);
+    animation: intro-ribbon-fall var(--fall) linear calc(var(--rain-cue) + var(--lag)) infinite backwards;
+}
+
+@keyframes intro-ribbon-fall {
+    from { transform: translate(-50%, -100%); }
+    to { transform: translate(-50%, 100vh); transform: translate(-50%, 100dvh); }
+}
+
+@media (max-width: 700px) {
+    #cinematic-intro .intro-stream:nth-child(odd) { display: none; }
+    #cinematic-intro .intro-stream { max-width: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #cinematic-intro .intro-rain { display: none; }
 }
 
 #cinematic-intro .intro-world {
