@@ -1,6 +1,6 @@
 // Cinematic intro sequence for the webpage, handling animations, skip functionality, and accessibility.
 //author: Leslie Brockman
-//date modified: 12-25-2026
+//date modified: 01-02-2027
 (() => {
     'use strict';
 
@@ -203,11 +203,18 @@
         { opacity: 1, transform: 'translateY(205px)' },
         { opacity: 1, transform: 'translateY(0)' }
     ], rise, rise + 950, 1, ease);
+    const unfurl = rise + 310;
     play('#intro-cloth', [
         { clipPath: 'inset(0 100% 0 0)' },
         { clipPath: 'inset(0 0% 0 0)' }
-    ], rise + 310, rise + 1000, 1, ease);
+    ], unfurl, rise + 1000, 1, ease);
     waveFlag();
+
+    const rain = intro.querySelector('.intro-rain');
+    if (rain) {
+        rain.style.setProperty('--rain-cue', (unfurl - elapsed) + 'ms');
+        rain.hidden = false;
+    }
 
     function waveFlag() {
         // Shared stripe boundaries keep the hoist fixed as the wave travels outward.
