@@ -1,5 +1,5 @@
 // Author: Leslie Brockman
-// Date modified: 12-25-2026
+// Date modified: 01-01-2027
 // Homepage only. Changed weekly
 // Begin David Testing 3 and change out next week's entries
 
@@ -24,37 +24,30 @@ document.addEventListener('DOMContentLoaded', () => {
             headline: { en: 'NO BABY GOES COLD THIS WINTER!', ar: 'لن يبرد أي طفل هذا الشتاء!' },
             organization: { en: 'Ele Elna Elak | إلنا إلك', ar: 'إلنا إلك | Ele Elna Elak' },
             description: {
-                en: "Ele Elna Elak has increased the challenge to **15,000** winter kits. Let's keep going!\n\nEverything is wet in Palestine right now. Everyone is in need of warm, dry clothes.\n\n**15,000** WINTER KITS.\n\nTHAT'S OUR CHALLENGE.\n\nLet's keep backing them. Get your debit cards out! ❤️ 🇵🇸",
-                ar: 'رفعت مبادرة إلي إلنا إلك التحدي إلى **15,000** حقيبة شتوية. فلنواصل!\n\nكل شيء مبتلّ في فلسطين الآن، والجميع بحاجة إلى ملابس دافئة وجافة.\n\n**15,000** حقيبة شتوية.\n\nهذا هو تحدّينا!\n\nفلنواصل دعمهم. أخرجوا بطاقاتكم المصرفية! ❤️ 🇵🇸'
+                en: "Ele Elna Elak has increased the challenge to **15,000** winter kits. Let's keep going!\n\nEverything is wet in Palestine right now. Everyone is in need of warm, dry clothes.\n\n**15,000** WINTER KITS.\n\nTHAT'S OUR CHALLENGE.\n\nLet's keep backing them. Get your debit cards out! ❤️ 🇵🇸\n\nThis is our final week featuring Ele Elna Elak in the Weekly Dispatch, but our support does not end here! You can continue following their work and supporting their mission through their permanent home in Leslie's Quests.",
+                ar: 'رفعت مبادرة إلي إلنا إلك التحدي إلى **15,000** حقيبة شتوية. فلنواصل!\n\nكل شيء مبتلّ في فلسطين الآن، والجميع بحاجة إلى ملابس دافئة وجافة.\n\n**15,000** حقيبة شتوية.\n\nهذا هو تحدّينا!\n\nفلنواصل دعمهم. أخرجوا بطاقاتكم المصرفية! ❤️ 🇵🇸\n\nهذا هو الأسبوع الأخير الذي نسلّط فيه الضوء على فريق إلنا إلك في النشرة الأسبوعية، لكن دعمنا لا ينتهي هنا! يمكنكم مواصلة متابعة أعمالهم ودعم رسالتهم من خلال صفحتهم الدائمة في مهام ليزلي.'
             },
             imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/united/ele1.jpg',
             imageAlt: { en: 'Ele Elna Elak Palestinian humanitarian campaign logo.', ar: 'شعار إلنا إلك، الحملة الإنسانية الفلسطينية.' },
             destinationUrl: 'quests.html#quest-5',
-            destinationLabel: { en: 'Explore Their Story', ar: 'اكتشف قصتهم' },
+            destinationLabel: { en: "Find Them in Leslie's Quests", ar: 'تجدونهم في مهام ليزلي' },
             secondaryDestinationUrl: 'https://eleelnaelak.org/',
             secondaryDestinationLabel: { en: 'Support Their Work', ar: 'ادعم عملهم' },
             week: { en: '', ar: '' }
         },
         {
-            slot: "Feature slot 2 — Leslie's Quests", active: true,
-            alignment: 'quests',
-            category: { en: "Leslie's Quests", ar: 'مهام ليزلي' },
+            slot: 'Feature slot 2 — The Arcade', active: true,
+            alignment: 'arcade',
+            category: { en: 'The Arcade', ar: 'صالة الألعاب' },
             headline: { en: 'New Adventures Await!', ar: 'مغامرات جديدة بانتظاركم!' },
             description: {
-                en: "Our quest board is growing!\n\nThe Gaza Circus School has found its permanent home in Leslie's Quests.\n\nThe Big Top is open! Enjoy the games, meet the performers, and help rebuild the circus for the children of Gaza.",
-                ar: 'تتوسع لوحة مهامنا!\n\nوجدت مدرسة سيرك غزة مكانها الدائم ضمن مهام ليزلي.\n\nخيمة السيرك الكبرى مفتوحة! استمتعوا بالألعاب، وتعرّفوا على المؤدين، وساعدوا في إعادة بناء السيرك لأطفال غزة.'
+                en: 'Our Arcade is growing!\n\nBilal Charity Team, Gaza Circus School, and the Gaza Center for Psychological Support now have their own homes inside our Arcade.\n\nHelp Bilal Charity Team pack humanitarian aid boxes, visit the Big Top with Gaza Circus School, or explore the playful activities at the Gaza Center for Psychological Support.\n\nPlay, explore, learn, and discover the incredible people behind these projects.',
+                ar: 'صالة ألعابنا تتوسع!\n\nأصبح لكل من فريق بلال الخيري، ومدرسة سيرك غزة، ومركز غزة للدعم النفسي مكان خاص داخل صالة ألعابنا.\n\nساعد فريق بلال الخيري في تجهيز صناديق المساعدات الإنسانية، وزُر خيمة السيرك مع مدرسة سيرك غزة، أو استكشف الأنشطة الترفيهية في مركز غزة للدعم النفسي.\n\nالعب واستكشف وتعلّم وتعرّف على الأشخاص الرائعين الذين يقفون وراء هذه المشاريع.'
             },
-            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/1016/quest.png',
-            imageAlt: { en: "Leslie's Quests artwork", ar: 'رسم لمهام ليزلي' },
-            logoUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/gcs.png',
-            logoAlt: { en: 'Gaza Circus School artwork.', ar: 'لوحة مدرسة سيرك غزة.' },
-            destinationUrl: 'quests.html#quest-10',
-            destinationLabel: { en: 'Big Top in Leslie’s Quests', ar: 'الخيمة الكبرى في مهام ليزلي' },
-            secondaryDestinationUrl: 'https://chuffed.org/project/213680-gaza-circus-school',
-            secondaryDestinationLabel: { en: 'Help Rebuild the Circus', ar: 'ساعدوا في إعادة بناء السيرك' },
-            relatedLinks: [
-                { url: 'quests.html', label: { en: "Explore Leslie's Quests", ar: 'استكشفوا مهام ليزلي' }, internalButton: true }
-            ]
+            imageUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/index/aracade.png',
+            imageAlt: { en: 'Arcade artwork', ar: 'رسم صالة الألعاب' },
+            destinationUrl: 'arcade.html',
+            destinationLabel: { en: 'Explore the Arcade', ar: 'استكشف صالة الألعاب' }
         },
         {
             slot: 'Feature slot 3 — Gaza Center', active: true,
@@ -64,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
             imageAlt: { en: 'Pending Project', ar: 'مشروع قيد التطوير' },
             logoUrl: 'https://raw.githubusercontent.com/american-nobody999/three-match-image/main/image/center/center.jpg',
             destinationUrl: 'gaza-center.html',
-            destinationLabel: { en: 'Phase 3 of 6', ar: 'المرحلة ٣ من ٦' }
+            destinationLabel: { en: 'Phase 4 of 6', ar: 'المرحلة ٤ من ٦' }
         }
     ];
     // END WEEKLY EDITING AREA
@@ -96,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // The image box has a CSS-defined height independent of the artwork.
     const imageBox = document.createElement('div');
     imageBox.className = 'weekly-dispatch-image';
-    template.querySelector('.weekly-dispatch-media').replaceChildren(imageBox);
+    template.querySelector('.weekly-dispatch-image').replaceWith(imageBox);
     const indicator = find('.weekly-dispatch-indicator');
     const meter = find('.dispatch-meter');
     const count = find('.dispatch-count');
