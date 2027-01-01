@@ -1,6 +1,6 @@
 
 /* Author: Leslie Brockman
-   Date modified: 12-25-2026 */
+   Date modified: 01-01-2027 */
 /* Description: CSS for styling the main index page and shared elements. */
 
 @media (max-width: 768px) {
@@ -1088,13 +1088,19 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
     text-decoration: underline;
     text-underline-offset: .12em;
 }
-.headquarters [data-dispatch-card="quests"] .weekly-dispatch-logo {
-    width: min(100%, 17rem);
-    height: clamp(6rem, 13vw, 9rem);
-    object-fit: contain;
-    margin: .35rem auto;
+.headquarters .dispatch-arcade-logos { display: none; }
+.headquarters [data-dispatch-card="arcade"] .dispatch-arcade-logos {
+    display: flex;
+    justify-content: center;
+    gap: clamp(.4rem, 1vw, .8rem);
+    margin-top: .5rem;
 }
-.headquarters [data-dispatch-card="quests"] .weekly-dispatch-link {
+.headquarters .dispatch-arcade-logos img {
+    width: min(27%, 4.5rem);
+    height: clamp(2.75rem, 6vw, 4.5rem);
+    object-fit: contain;
+}
+.headquarters [data-dispatch-card="arcade"] .weekly-dispatch-link {
     min-width: 0;
     overflow-wrap: anywhere;
     text-align: center;
@@ -1102,15 +1108,15 @@ html[lang="ar"] .headquarters p { font-size: 1.18rem; direction: rtl; }
 @media (max-width: 700px) {
     /* Keep the two rows together inside the height reserved for the tallest card. */
     .headquarters .weekly-dispatch-feature { align-content: center; }
-    .headquarters [data-dispatch-card="quests"] {
+    .headquarters [data-dispatch-card="arcade"] {
         gap: .5rem;
         text-align: center;
     }
-    .headquarters [data-dispatch-card="quests"] .weekly-dispatch-image {
+    .headquarters [data-dispatch-card="arcade"] .weekly-dispatch-image {
         height: clamp(8rem, 36vw, 12rem);
     }
-    .headquarters [data-dispatch-card="quests"] .weekly-dispatch-info { text-align: center; }
-    .headquarters [data-dispatch-card="quests"] .weekly-dispatch-links { justify-content: center; }
+    .headquarters [data-dispatch-card="arcade"] .weekly-dispatch-info { text-align: center; }
+    .headquarters [data-dispatch-card="arcade"] .weekly-dispatch-links { justify-content: center; }
 }
 
 /* Keep the logo box the same size in the height probe and the live card. */
